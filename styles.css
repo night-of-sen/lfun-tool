@@ -520,3 +520,36 @@ html[data-theme="dark"] .re-hl mark{background:#a16207;color:#fff}
 /* 开发者提交免责提示（卡片与详情页） */
 .card-notice{margin:8px 0 0;font-size:12px;line-height:1.6;color:var(--muted)}
 .detail-notice{margin:12px 0 0;font-size:13px;line-height:1.7;color:var(--muted)}
+
+/* Guides（/guides/，SEO 文章，PHP 渲染） */
+.guide-list{display:grid;gap:14px;margin:0 0 24px}
+.guide-card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.guide-card .guide-cover{display:block}
+.guide-card .guide-cover img{display:block;width:100%;height:auto}
+.guide-card .guide-body{padding:18px}
+.guide-title{margin:0 0 8px;font-size:19px;font-weight:700;line-height:1.35}
+.guide-title a:hover{text-decoration:underline}
+.guide-desc{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.guide-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0;font-size:13px;color:var(--muted)}
+.guide-empty{margin:0 0 50px;font-size:14px;color:var(--muted)}
+.pagination{display:flex;align-items:center;gap:14px;margin:0 0 24px}
+.pagination .page-info{font-size:13px;color:var(--muted)}
+.guide-article{margin-bottom:24px}
+.guide-article .guide-meta{margin:0 0 18px}
+.guide-article .guide-cover{margin:0 0 22px}
+.guide-article .guide-cover img{display:block;width:100%;height:auto;border-radius:var(--radius)}
+.guide-article .guide-cover figcaption{margin-top:8px;font-size:12.5px;color:var(--muted)}
+.guide-content{font-size:15.5px;line-height:1.75}
+.guide-content h2{margin:28px 0 10px;font-size:21px;line-height:1.4}
+.guide-content h3{margin:22px 0 8px;font-size:17px;line-height:1.4}
+.guide-content p{margin:0 0 14px}
+.guide-content ul,.guide-content ol{margin:0 0 14px;padding-left:22px}
+.guide-content li{margin-bottom:6px}
+.guide-content img{max-width:100%;height:auto;border-radius:var(--radius)}
+.guide-content figure{margin:0 0 18px}
+.guide-content figcaption{margin-top:8px;font-size:12.5px;color:var(--muted)}
+.guide-content a{color:var(--accent);text-decoration:underline}
+.guide-content blockquote{margin:0 0 14px;padding:10px 16px;border-left:3px solid var(--border);color:var(--muted)}
+.guide-content code{font-family:"Geist Mono",ui-monospace,monospace;font-size:.88em;background:var(--panel-2);border-radius:5px;padding:1px 5px}
+.guide-content pre{overflow:auto;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:14px}
+.guide-content pre code{background:none;padding:0}

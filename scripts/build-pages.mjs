@@ -1665,6 +1665,7 @@ function robots() {
     "Disallow: /.git/",
     "",
     "Sitemap: " + DOMAIN + "/sitemap.xml",
+    "Sitemap: " + DOMAIN + "/sitemap-guides.xml",
     ""
   ].join("\n");
 }

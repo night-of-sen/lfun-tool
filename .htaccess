@@ -73,6 +73,13 @@ ErrorDocument 404 /404.html
   RewriteRule ^category/(writing|doc|notes|learn)/?$ /category/writing-knowledge/ [R=301,L]
   RewriteRule ^zh/category/(writing|doc|notes|learn)/?$ /zh/category/writing-knowledge/ [R=301,L]
 
+  # /guides/[slug] 交给 PHP：SEO 文章详情页（DB 驱动，见 guides/article.php）
+  # /guides/ 本身由 DirectoryIndex 交给 guides/index.php，不需要重写
+  RewriteRule ^guides/([a-z0-9-]+)/?$ /guides/article.php?slug=$1 [L,QSA]
+
+  # SEO 文章 sitemap：PHP 按库内已发布文章动态生成（见 sitemap-guides.php）
+  RewriteRule ^sitemap-guides\.xml$ /sitemap-guides.php [L]
+
   # /go/<tool_id> 交给 PHP：302 跳转 + 记录点击（PRD 模块二）
   # 放过构建期兜底跳转表，它由静态文件直接提供
   RewriteCond %{REQUEST_URI} !^/go/affiliates\.json$

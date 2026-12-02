@@ -22,4 +22,11 @@ return [
 
   // 自检接口的令牌：访问 /api/selftest.php?token=xxx 时用
   'selftest_token' => '',
+
+  // SEO 文章接收接口令牌：POST /api/v1/seo/ingest 的 Bearer Token，随机字符串，至少 32 位
+  // 生成方法（本地有 PHP 时）: php -r "echo bin2hex(random_bytes(24));"
+  'seo_ingest_token' => '',
+
+  // 本站的 site_id（/guides 与 sitemap-guides.xml 只展示这个 site_id 的文章），默认 'tools'，一般不用改
+  'site_id' => 'tools',
 ];
