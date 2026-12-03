@@ -28,13 +28,25 @@ function valid_email(string $e): bool {
 }
 
 // 隐私：IP 只存 hash，不存原文（PRD §10）
+// 使用 client_ip() 而非硬读 REMOTE_ADDR，避免挂了 Cloudflare/反向代理后全站访客共用同一代理 IP
 function client_ip_hash(): string {
-  $ip = $_SERVER['REMOTE_ADDR'] ?? '';
+  $ip = client_ip();
+  if ($ip === '') { $ip = (string) ($_SERVER['REMOTE_ADDR'] ?? ''); }
   $salt = (string) cfg('db_pass') . '|lfun-ip';
   return substr(hash('sha256', $salt . $ip), 0, 32);
 }
 
-// 提交时的客户端 IP：CDN/代理在前时优先取其转发的客户端 IP；仅用于国家解析，不入库
+// 仅允许 http/https 外链，防止开放重定向或 javascript:/data: 注入
+function is_http_url(string $url): bool {
+  if ($url === '' || strlen($url) > 2000) { return false; }
+  if (preg_match('/[\r\n]/', $url)) { return false; }
+  $parts = parse_url($url);
+  if (!is_array($parts)) { return false; }
+  $scheme = strtolower((string) ($parts['scheme'] ?? ''));
+  return ($scheme === 'http' || $scheme === 'https') && !empty($parts['host']);
+}
+
+// 提交时的客户端 IP：CDN/代理在前时优先取其转发的客户端 IP；仅用于国家解析与限流哈希，不入库
 function client_ip(): string {
   $candidates = [];
   if (!empty($_SERVER['HTTP_CF_CONNECTING_IP'])) { $candidates[] = (string) $_SERVER['HTTP_CF_CONNECTING_IP']; }
@@ -82,8 +94,22 @@ function honeypot_ok(string $field = '_hp'): bool {
   return trim((string) ($_POST[$field] ?? '')) === '';
 }
 
+function start_admin_session(): void {
+  if (session_status() === PHP_SESSION_ACTIVE) { return; }
+  $isHttps = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+    || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+  session_set_cookie_params([
+    'lifetime' => 0,
+    'path' => '/',
+    'httponly' => true,
+    'secure' => $isHttps,
+    'samesite' => 'Lax',
+  ]);
+  session_start();
+}
+
 function require_admin(): void {
-  if (session_status() !== PHP_SESSION_ACTIVE) { session_start(); }
+  start_admin_session();
   if (empty($_SESSION['lfun_admin'])) {
     header('Location: /admin/?need=1');
     exit;
@@ -98,13 +124,13 @@ function admin_login(string $user, string $pass): bool {
 }
 
 function csrf_token(): string {
-  if (session_status() !== PHP_SESSION_ACTIVE) { session_start(); }
+  start_admin_session();
   if (empty($_SESSION['csrf'])) { $_SESSION['csrf'] = bin2hex(random_bytes(16)); }
   return $_SESSION['csrf'];
 }
 
 function csrf_check(): void {
-  if (session_status() !== PHP_SESSION_ACTIVE) { session_start(); }
+  start_admin_session();
   $sent = (string) ($_POST['csrf'] ?? '');
   if (empty($_SESSION['csrf']) || !hash_equals((string) $_SESSION['csrf'], $sent)) {
     fail('CSRF 校验失败，请刷新页面重试', 403);

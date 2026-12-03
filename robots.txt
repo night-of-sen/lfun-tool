@@ -1,6 +1,10 @@
 User-agent: *
 Allow: /
 
+Disallow: /admin/
+Disallow: /api/
+Disallow: /go/
+Disallow: /data/
 Disallow: /scripts/
 Disallow: /.git/
 

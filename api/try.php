@@ -16,14 +16,30 @@ $tool_id = post_str('tool_id', 80);
 if ($tool_id === '' || !preg_match('/^[a-z0-9._-]+$/i', $tool_id)) { fail('tool_id 不正确', 400); }
 
 $target = '';
-$jsonFile = __DIR__ . '/../data/tools.json';
-if (is_file($jsonFile)) {
-  $data = json_decode((string) file_get_contents($jsonFile), true);
-  if (is_array($data) && isset($data['items']) && is_array($data['items'])) {
-    foreach ($data['items'] as $it) {
-      if (($it['id'] ?? '') === $tool_id) {
-        $target = (string) ($it['homepage'] ?? $it['work_url'] ?? '');
-        break;
+$lookupFile = __DIR__ . '/../data/tools-lookup.json';
+if (is_file($lookupFile)) {
+  $map = json_decode((string) file_get_contents($lookupFile), true);
+  if (is_array($map) && isset($map[$tool_id]) && is_array($map[$tool_id])) {
+    $it = $map[$tool_id];
+    $target = (string) ($it['target'] ?? $it['cloud'] ?? $it['homepage'] ?? $it['work_url'] ?? '');
+    if ($target === '' && !empty($it['repo'])) {
+      $target = 'https://github.com/' . (string) $it['repo'];
+    }
+  }
+}
+if ($target === '') {
+  $jsonFile = __DIR__ . '/../data/tools.json';
+  if (is_file($jsonFile)) {
+    $data = json_decode((string) file_get_contents($jsonFile), true);
+    if (is_array($data) && isset($data['items']) && is_array($data['items'])) {
+      foreach ($data['items'] as $it) {
+        if (($it['id'] ?? '') === $tool_id) {
+          $target = (string) ($it['cloud'] ?? '')
+            ?: ((string) ($it['homepage'] ?? '')
+            ?: ((string) ($it['work_url'] ?? '')
+            ?: (!empty($it['repo']) ? 'https://github.com/' . (string) $it['repo'] : '')));
+          break;
+        }
       }
     }
   }

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daily News · Open Source Toolkit</title>
+    <link>https://tools.lfun.cloud/news/</link>
+    <atom:link href="https://tools.lfun.cloud/news/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>AI industry news + site tool updates, refreshed daily.</description>
+    <language>en</language>
+    <item>
+      <title>2026-11-24 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-24/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights center on the costs and governance of AI: one analysis asks whether cheaper tokens can cover massive capex, while another looks at gas power demand from data center growth. Debates over model consciousness and open-source control intensified, with LeCun accusing Dario of hyping risks, and GitHub reminded maintainers they need fixes, not more AI bug reports.
+
+- The Download: AI’s gas power boom and a consciousness reality check (MIT Technology Review)
+- LLM agents work for their parent companies, not for you (Hacker News)
+- Jevons Paradox in AI: Cheaper Tokens Won&#39;t Pay for Capex (Hacker News)
+- Declare is a UI language for you and your AI (Hacker News)
+- OpenAI and Cisco introduce Shirudo (OpenAI)
+- A legendary philosopher isn’t buying Anthropic’s consciousness argument (MIT Technology Review)
+- &quot;Dario is hyping the dangers so OSS models are illegal and he stays in control&quot; (Hacker News)
+- The Download: AI’s judgment problem and carbon removal’s crop threat (MIT Technology Review)</description>
+    </item>
+    <item>
+      <title>2026-11-23 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-23/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-23/</guid>
+      <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights include Z.ai&#39;s GLM-5.4, its first Loop Transformer, pitched at generalized coding. On the open-source side, GitHub Blog argues maintainers need fixes rather than more AI bug reports, and details an Agent Host Protocol for sessions that continue across devices. Also featured: a beginner&#39;s guide to local AI, a game where you play an LLM&#39;s subagent, and MIT Technology Review&#39;s update on AI&#39;s most misunderstood graph.
+
+- GLM-5.4: Toward Generalized Coding with Our First Loop Transformer (Hacker News)
+- A Beginner&#39;s Guide to Local AI with Inkling, Qwen, and Unsloth (Hacker News)
+- Show HN: I built a game where you are an LLM&#39;s subagent (Hacker News)
+- Perplexity and Intelligence (OpenAI)
+- The most misunderstood graph in AI just got a major update (MIT Technology Review)
+- Maintainers don&amp;#8217;t need more AI bug reports. They need fixes. (GitHub Blog)
+- Building the Agent Host Protocol for sessions that continue across devices (GitHub Blog)</description>
+    </item>
+    <item>
+      <title>2026-11-22 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-22/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-22/</guid>
+      <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Today’s highlights center on AI power, governance, and safety: Anthropic’s 2028 power mix is 87% gas and 11% coal, Pandex offers official European law for AI agents over MCP, and OpenAI addresses adversarial distillation. On the technical side, MIT Technology Review covers a major update to AI’s most misunderstood graph, Hebbia reports financial-research gains with GPT-6 Astra, and GitHub focuses on maintainer fixes and a cross-device Agent Host Protocol.
+
+- 87% of the Anthropic power will come from gas and 11% from coal in 2028 (Hacker News)
+- The Mythology of Conscious AI (Hacker News)
+- Pandex – Official European Law for AI Agents, over MCP (Hacker News)
+- The most misunderstood graph in AI just got a major update (MIT Technology Review)
+- Combatting adversarial distillation (OpenAI)
+- Hebbia sees improvements in financial research with GPT-6 Astra (OpenAI)
+- Can AI help scientists identify promising drug candidates? (OpenAI)
+- The Download: a living liver, a billion-dollar battery deal, and AI hype (MIT Technology Review)</description>
+    </item>
+    <item>
+      <title>2026-11-21 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-21/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-21/</guid>
+      <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s focus is AI and the markets: an AI sell-off erased Nasdaq&#39;s 2026 gains, weighing on Anthropic&#39;s second trading day. On the research side, a paper proposes language models that rewrite their own weights, while MIT Technology Review covers a major update to AI&#39;s most misunderstood graph. OpenAI published work on countering adversarial distillation, MedChemBench, and the engineering behind ChatGPT&#39;s speed.
+
+- ClawDOS – An AI coding agent for DOS (Hacker News)
+- The most misunderstood graph in AI just got a major update (MIT Technology Review)
+- Language Models Can Rewrite Their Own Weights (Hacker News)
+- Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day (Hacker News)
+- Combatting adversarial distillation (OpenAI)
+- Hebbia sees improvements in financial research with GPT-6 Astra (OpenAI)
+- Can AI help scientists identify promising drug candidates? (OpenAI)
+- The Download: a living liver, a billion-dollar battery deal, and AI hype (MIT Technology Review)</description>
+    </item>
+    <item>
+      <title>2026-11-20 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-20/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-20/</guid>
+      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
+      <description>AI shows progress in chip architecture design and black hole physics, while Anthropic makes its Nasdaq debut. OpenAI highlights ChatGPT performance, Daybreak deployment, and Codex security resources. GitHub covers AI bug reports and cross-device sessions, and MIT Technology Review focuses on AI smell, hype, and hydropower.
+
+- Frostbite: A new CPU architecture discovered, designed and verified by AI (Hacker News)
+- Claude solves two open problems in the physics of black holes (Hacker News)
+- Anthropic’s Nasdaq debut (Hacker News)
+- Pete Warden on local AI, open models, voice interfaces, the future of hardware (Hacker News)
+- The Download: a living liver, a billion-dollar battery deal, and AI hype (MIT Technology Review)
+- How OpenAI’s Performance Factory keeps ChatGPT fast (OpenAI)
+- Deploying Daybreak Red (OpenAI)
+- See PR scans in action (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-19 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-19/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-19/</guid>
+      <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Model news dominates: Google debuts Gemini 4 Neon, Microsoft ships seven price-performance models, and Anthropic prices its IPO. OpenAI publishes several pieces on frontier risk management, the Codex sandbox, and research acceleration. GitHub and MIT Technology Review cover maintainer burden, cross-device agent sessions, AI smell, and the hype index.
+
+- Anthropic prices initial public offering (Hacker News)
+- LLM assisted reverse engineering (Hacker News)
+- Gemini 4 Neon (Hacker News)
+- Seven new models at scalable price-performance (Hacker News)
+- The AI Hype Index: AI is everywhere (MIT Technology Review)
+- The Download: AI learns to smell and hydropower struggles (MIT Technology Review)
+- This smell startup says its AI nose is as good as a human’s (MIT Technology Review)
+- The Silent Consensus (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-18 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-18/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-18/</guid>
+      <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI had a busy day, releasing GPT-6.2 Astra and Sol, launching ChatGPT for Sales, and partnering with Le Groupe Figaro to bring its journalism into ChatGPT. Attention also turned to AI&#39;s practical bottlenecks: Harvard researchers say coding agents shifted pressure to code review, and Google&#39;s AI answers reportedly cut search traffic by 40%. Other discussions covered AI smell, protein-sequence training and trustworthy AI governance.
+
+- This smell startup says its AI nose is as good as a human’s (MIT Technology Review)
+- AI is killing All About Berlin (Hacker News)
+- Why is Gemini 4 Carbon taking so long? (Hacker News)
+- Claude was trained on protein sequences at scale (Hacker News)
+- Google&#39;s AI answers reducing search traffic by 40% (Hacker News)
+- Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT (OpenAI)
+- Harvard researchers find AI coding agents shifted the bottleneck to code review (Hacker News)
+- Maintainers don&amp;#8217;t need more AI bug reports. They need fixes. (GitHub Blog)</description>
+    </item>
+    <item>
+      <title>2026-11-17 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-17/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-17/</guid>
+      <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI made several announcements: strengthening NATO and allied cyber defenses with AI, broadening scientists&#39; access, and new tools to fight online child sexual abuse. GitHub&#39;s Octoverse reports record commits and pushes in 2026 as developers build with agents, alongside a practical guide to agent skills. Meanwhile, Windows 11 reportedly collects telemetry on which coding agents and developer tools developers use.
+
+- How the Claude Code team thinks about verification (Hacker News)
+- Strengthening NATO and allied cyber defenses with AI (OpenAI)
+- Windows 11 is collecting data on which coding agents and developer tools you use (Hacker News)
+- Broadening access to AI for scientists (OpenAI)
+- Strengthening the fight against online child sexual abuse with new tools and support (OpenAI)
+- Building trustworthy AI by fencing it in, not predicting it (MIT Technology Review)
+- Building AI that can work across the enterprise (MIT Technology Review)
+- Science at the Frontier: How scientists use ChatGPT (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-16 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-16/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-16/</guid>
+      <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI had a busy day: a strategic partnership with LVMH&#39;s media division, the launch of ChatGPT Wallet and a science blog, plus lattice work toward the Standard Model. GitHub&#39;s Octoverse reports record commits and pushes in 2026 as developers build with agents, alongside a practical guide to portable agent skills. MIT Technology Review covers preserving minds, open AI risks, AI regulation and data-center power strains.
+
+- LVMH’s Media Division announces strategic partnership with OpenAI (OpenAI)
+- A step toward defining the Standard Model on a lattice (OpenAI)
+- Our new blog for science (OpenAI)
+- Introducing ChatGPT Wallet (OpenAI)
+- Build once, run on any agent: A practical guide to agent skills (GitHub Blog)
+- The Download: preserving minds and weighing open AI risks (MIT Technology Review)
+- The Download: Pelosi’s successor targets AI and data centers face power woes (MIT Technology Review)
+- Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents (GitHub Blog)</description>
+    </item>
+    <item>
+      <title>2026-11-15 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-15/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-15/</guid>
+      <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights include a roughly 200-line pure Jax reimplementation of DeepSeek V3 and OpenAI&#39;s launch of ChatGPT Wallet alongside several enterprise customer stories. GitHub shared a guide to portable agent skills, while MIT Technology Review covered mind preservation, open AI risks and data-center power constraints.
+
+- Show HN: DeepSeek V3 in ~200 lines of pure Jax (Hacker News)
+- Introducing ChatGPT Wallet (OpenAI)
+- Shield helps technicians hand off legacy portal work with OpenAI (OpenAI)
+- Build once, run on any agent: A practical guide to agent skills (GitHub Blog)
+- How Amplitude ships product improvements in 1–2 days with OpenAI (OpenAI)
+- Gondola doubles revenue as its team builds more with Codex (OpenAI)
+- The Download: preserving minds and weighing open AI risks (MIT Technology Review)
+- The Download: Pelosi’s successor targets AI and data centers face power woes (MIT Technology Review)</description>
+    </item>
+    <item>
+      <title>2026-11-14 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-14/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-14/</guid>
+      <pubDate>Sat, 14 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights center on Hacker News: a thread asks which concrete AI skills to learn independently, while a report alleges Nvidia funded AI startups to buy its GPUs and engineer scarcity. On the product side, OpenAI launched ChatGPT Wallet, GitHub published a guide to portable agent skills, and several firms shared how Codex speeds their work.
+
+- Ask HN: What are the most useful, concrete AI skills to independently learn? (Hacker News)
+- Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs (Hacker News)
+- After 600 experiments, here&#39;s what I discovered about JEPA world models (Hacker News)
+- Jonathan Blow – If AI solved coding, why is my software still the same? [video] (Hacker News)
+- Introducing ChatGPT Wallet (OpenAI)
+- Shield helps technicians hand off legacy portal work with OpenAI (OpenAI)
+- Build once, run on any agent: A practical guide to agent skills (GitHub Blog)
+- How Amplitude ships product improvements in 1–2 days with OpenAI (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-13 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-13/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-13/</guid>
+      <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Today’s highlights include a Claude outage and elevated errors across Claude services; new AI offerings such as Edge0-145B, Gemini 4 Hydrogen, and the Foundation Models framework; plus OpenAI customer stories, AI children’s safety research, and MIT Technology Review’s AI coverage.
+
+- Claude Is Down (Hacker News)
+- Elevated errors on claude.ai, Claude Code, and platform.claude.com (Hacker News)
+- Edge0-145B: Frontier AI Capabilities on Your Own Computer (Hacker News)
+- Build once, run on any agent: A practical guide to agent skills (GitHub Blog)
+- Foundation Models framework (Hacker News)
+- How Amplitude ships product improvements in 1–2 days with OpenAI (OpenAI)
+- Gemini 4 Hydrogen and Orchestrator (Hacker News)
+- Gondola doubles revenue as its team builds more with Codex (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-12 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-12/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-12/</guid>
+      <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI published a batch of customer and program posts covering Codex adoption, AI in the legal sector, and ChatGPT Plus for servicemembers. Elsewhere, United Airlines banned AI agents from booking flights, Pelosi&#39;s successor readied AI regulation, and GitHub reported record commits driven by agents.
+
+- Holiday Extras is rethinking what it can build with Codex (OpenAI)
+- Supporting research on AI and children’s safety (OpenAI)
+- Gilbert + Tobin rethinks the business of law with AI (OpenAI)
+- United Airlines bans AI agents from booking flights on behalf of travelers (Hacker News)
+- Gemini Decisions API (Hacker News)
+- The Download: preserving minds and weighing open AI risks (MIT Technology Review)
+- My AI agents found an unmapped Maya site? (Hacker News)
+- ChatGPT Plus for veterans and servicemembers (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-11 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-11-11/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-11/</guid>
+      <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI published a wave of updates spanning law firms, education and caregivers, and introduced Businesses in ChatGPT. MIT Technology Review focused on Pelosi&#39;s successor and AI regulation, plus the still-unmade climate case for AI. GitHub&#39;s Octoverse reports that developers building with agents pushed commits and pushes to new highs in 2026.
+
+- Gilbert + Tobin rethinks the business of law with AI (OpenAI)
+- ChatGPT Plus for veterans and servicemembers (OpenAI)
+- Tracking Anthropic-discovered vulnerabilities (Hacker News)
+- Apple has new Mac app coming to make running local AI models easy (Hacker News)
+- Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives (Hacker News)
+- Claude Whiteboards, Claude Sheets, and Claude Data (Hacker News)
+- The Download: Pelosi’s successor targets AI and data centers face power woes (MIT Technology Review)
+- Helping caregivers use AI in everyday life (OpenAI)</description>
+    </item>
+  </channel>
+</rss>

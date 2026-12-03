@@ -60,36 +60,22 @@ function slugify(s) {
 function prettify(repoName) {
   return String(repoName).split(/[-_]+/).map((w) => (w ? w.charAt(0).toUpperCase() + w.slice(1) : w)).join(" ");
 }
-// topics 关键词 -> 站内分类（与 discover.mjs 同一套规则，命中不了进 dev）
+// topics 关键词 -> 站内 14 个再平衡主分类（与 discover.mjs 同步）
 const TOPIC_CAT = [
-  [/^(ai|llm|gpt|machine-learning|deep-learning|neural|diffusion|transformer)/, "ai-agents"],
-  [/^(agent|agents|mcp|autonomous)/, "ai-agents"],
+  [/^(awesome|awesome-list|curated-list|roadmap|interview|tutorial|course|learn|books|cheatsheet|datasets)$/, "learning-lists"],
+  [/^(llm-inference|text-to-speech|tts|asr|ocr|diffusion|text-to-image|text-to-video|computer-vision|fine-tuning|speech-recognition|ollama|vllm|pytorch|tensorflow)$/, "ai-models"],
+  [/^(ai|llm|gpt|machine-learning|deep-learning|neural|transformer|agent|agents|mcp|autonomous|claude|copilot)/, "ai-agents"],
   [/^(game|gaming|godot|bevy)/, "fun-games"],
-  [/^(video|ffmpeg|streaming|webrtc)/, "video-media"],
-  [/^(image|photo|screenshot|ocr)/, "design-creativity"],
-  [/^(audio|music|podcast|tts)/, "video-media"],
-  [/^(security|privacy|encryption|password|auth)/, "infra-security"],
-  [/^(auth|oauth|login)/, "infra-security"],
-  [/^(database|sql|postgres|mysql|vector-database|sqlite)/, "infra-security"],
-  [/^(docker|kubernetes|devops|homelab|selfhosted|self-hosted)/, "infra-security"],
-  [/^(editor|ide|neovim|vscode)/, "dev-tools"],
-  [/^(browser|chrome-extension|firefox)/, "productivity"],
-  [/^(mobile|ios|android|flutter|react-native)/, "mobile-iot"],
-  [/^(finance|trading|crypto|bitcoin|blockchain)/, "business-support"],
-  [/^(email|smtp)/, "marketing-growth"],
-  [/^(chat|messaging|discord|slack)/, "marketing-growth"],
-  [/^(design|ui|css|tailwind|figma|component)/, "design-creativity"],
-  [/^(documentation|markdown|notes|note-taking|wiki)/, "writing-knowledge"],
-  [/^(downloader|download)/, "productivity"],
-  [/^(monitoring|observability|logging|metrics)/, "infra-security"],
-  [/^(network|proxy|vpn|dns|wireguard)/, "infra-security"],
-  [/^(tutorial|course|learn|awesome|roadmap)/, "writing-knowledge"],
-  [/^(payment|stripe|billing)/, "business-support"],
-  [/^(iot|raspberry-pi|arduino|home-assistant|esp32)/, "mobile-iot"],
-  [/^(cli|terminal|shell|tui|command-line)/, "dev-tools"],
-  [/^(diagram|whiteboard|mermaid|graph)/, "design-creativity"],
-  [/^(form|survey)/, "productivity"],
-  [/^(cms|blog|static-site)/, "writing-knowledge"],
+  [/^(video|ffmpeg|streaming|webrtc|audio|music|podcast)/, "video-media"],
+  [/^(image|photo|screenshot|design|figma|diagram|whiteboard|mermaid|graph)/, "design-creativity"],
+  [/^(security|privacy|encryption|password|auth|oauth|login|database|sql|postgres|mysql|vector-database|sqlite|docker|kubernetes|devops|homelab|selfhosted|self-hosted|monitoring|observability|logging|metrics|network|proxy|vpn|dns|wireguard)/, "infra-security"],
+  [/^(react|vue|svelte|angular|nextjs|nuxt|astro|django|fastapi|flask|spring|laravel|tailwind|bootstrap|ui|components|css|icons|framework|sdk|library|orm|charts|visualization)/, "dev-frameworks"],
+  [/^(editor|ide|neovim|vscode|cli|terminal|shell|tui|command-line|git)/, "dev-tools"],
+  [/^(browser|chrome-extension|firefox|downloader|download|form|survey|productivity)/, "productivity"],
+  [/^(mobile|ios|android|flutter|react-native|iot|raspberry-pi|arduino|home-assistant|esp32)/, "mobile-iot"],
+  [/^(finance|trading|crypto|bitcoin|blockchain|payment|stripe|billing|ecommerce|crm|erp)/, "business-support"],
+  [/^(email|smtp|chat|messaging|discord|slack|seo|analytics|marketing)/, "marketing-growth"],
+  [/^(documentation|markdown|notes|note-taking|wiki|cms|blog|static-site)/, "writing-knowledge"],
 ];
 function categoryFor(topics) {
   const ts = (topics || []).map((t) => String(t).toLowerCase());

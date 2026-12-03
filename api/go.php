@@ -25,8 +25,8 @@ if ($target === '') {
     if (is_array($map) && isset($map[$id]) && is_string($map[$id])) { $target = $map[$id]; }
   }
 }
-if ($target === '') {
-  // 没有任何联盟配置：回到首页，不要跳去不明地址
+if ($target === '' || !is_http_url($target)) {
+  // 没有任何合法联盟配置：回到首页，不要跳去不明地址
   header('Location: /', true, 302);
   exit;
 }

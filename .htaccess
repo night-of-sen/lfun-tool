@@ -2,6 +2,7 @@
 
 DirectoryIndex index.html index.php
 AddType application/json .json
+AddType application/rss+xml .xml
 AddDefaultCharset UTF-8
 
 # 自定义 404
@@ -9,31 +10,38 @@ ErrorDocument 404 /404.html
 
 # gzip 压缩
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml application/xml application/rss+xml
 </IfModule>
 
 # brotli（支持的浏览器用它，比 gzip 再小一截）
 <IfModule mod_brotli.c>
-  AddOutputFilterByType BROTLI_COMPRESS text/html text/css text/javascript application/javascript application/json image/svg+xml application/xml
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/css text/javascript application/javascript application/json image/svg+xml application/xml application/rss+xml
 </IfModule>
 
-# 缓存：HTML 和 JSON 不缓存（改完刷新即生效），其他静态资源缓存 1 小时
+# 缓存策略：HTML 和动态 JSON 不缓存；带版本指纹的静态资源和字体长期缓存
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresDefault "access plus 1 hours"
   ExpiresByType text/html "access plus 0 seconds"
-  ExpiresByType application/json "access plus 0 seconds"
+  ExpiresByType application/json "access plus 5 minutes"
+  ExpiresByType text/css "access plus 30 days"
+  ExpiresByType text/javascript "access plus 30 days"
+  ExpiresByType application/javascript "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
 </IfModule>
 
-# 不对外暴露脚本、文档和 Git 元数据（站点本身不受影响）
+# 不对外暴露脚本、文档、压缩包、数据库迁移和内部数据文件
 <IfModule mod_alias.c>
   RedirectMatch 404 ^/scripts(/|$)
   RedirectMatch 404 ^/\.git(/|$)
-  RedirectMatch 404 \.(md|mjs|ya?ml)$
+  RedirectMatch 404 ^/(config\.local[^/]*|api/lib/|api/migrations/)
+  RedirectMatch 404 ^/data/(tools|tools-lookup|readmes|readmes-zh|desc-zh|news|news-tools-snapshot|cloud-audit|link-report)\.json$
+  RedirectMatch 404 \.(md|mjs|ya?ml|zip|cmd|bat|sh|sql|bak)$
 </IfModule>
 
-# www 与主域名同时可访问会被判定为重复内容，统一 301 到主域名
-# 冗余的 index.html 同理：/index.html 和 / 是同一个页面，只保留一个 URL
+# www 与主域名收敛、index.html 去重、历史路径 301
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
@@ -46,10 +54,10 @@ ErrorDocument 404 /404.html
   RewriteCond %{THE_REQUEST} \s/+(.+)/index\.html[\s?] [NC]
   RewriteRule ^ /%1/ [R=301,L,NE]
 
-  # 默认语言改为英文：旧的 /en/* 301 到 /*（英文内容已搬到根路径）
+  # 默认语言为英文：旧 /en/* 301 到 /*
   RewriteRule ^en/(.*)$ /$1 [R=301,L]
 
-  # P1 分类迁移：旧分类 301 到新主分类（根路径与 /zh/ 路径）
+  # 旧分类 301 到新主分类（根路径与 /zh/ 路径）
   RewriteRule ^category/(ai|agent|skill)/?$ /category/ai-agents/ [R=301,L]
   RewriteRule ^zh/category/(ai|agent|skill)/?$ /zh/category/ai-agents/ [R=301,L]
   RewriteRule ^category/(commerce|payment|finance|crm|support|notify|compliance|i18n)/?$ /category/business-support/ [R=301,L]
@@ -73,14 +81,25 @@ ErrorDocument 404 /404.html
   RewriteRule ^category/(writing|doc|notes|learn)/?$ /category/writing-knowledge/ [R=301,L]
   RewriteRule ^zh/category/(writing|doc|notes|learn)/?$ /zh/category/writing-knowledge/ [R=301,L]
 
+  # 开发者提交不再作为主题分类，收敛至探索页社区筛选视图
+  RewriteRule ^category/developer-submissions/?$ /explore/?source=community [R=301,L]
+  RewriteRule ^zh/category/developer-submissions/?$ /zh/explore/?source=community [R=301,L]
+
+  # 下线历史无意义自动对比页，301 收敛到对应分类页（避免 404）
+  RewriteRule ^compare/bootstrap-vs-30-seconds-of-code/?$ /category/dev-frameworks/ [R=301,L]
+  RewriteRule ^zh/compare/bootstrap-vs-30-seconds-of-code/?$ /zh/category/dev-frameworks/ [R=301,L]
+  RewriteRule ^compare/build-your-own-x-vs-freecodecamp/?$ /category/learning-lists/ [R=301,L]
+  RewriteRule ^zh/compare/build-your-own-x-vs-freecodecamp/?$ /zh/category/learning-lists/ [R=301,L]
+  RewriteRule ^compare/flutter-vs-rustdesk/?$ /category/mobile-iot/ [R=301,L]
+  RewriteRule ^zh/compare/flutter-vs-rustdesk/?$ /zh/category/mobile-iot/ [R=301,L]
+  RewriteRule ^compare/godot-vs-imgui/?$ /category/fun-games/ [R=301,L]
+  RewriteRule ^zh/compare/godot-vs-imgui/?$ /zh/category/fun-games/ [R=301,L]
+  RewriteRule ^compare/gpt4free-vs-awesome-chatgpt-prompts-zh/?$ /category/ai-agents/ [R=301,L]
+  RewriteRule ^zh/compare/gpt4free-vs-awesome-chatgpt-prompts-zh/?$ /zh/category/ai-agents/ [R=301,L]
+  RewriteRule ^compare/(mangatranslate-vs-foxphone|mangatranslate-vs-what-time-zone-am-i|what-time-zone-am-i-vs-foxphone)/?$ /explore/?source=community [R=301,L]
+  RewriteRule ^zh/compare/(mangatranslate-vs-foxphone|mangatranslate-vs-what-time-zone-am-i|what-time-zone-am-i-vs-foxphone)/?$ /zh/explore/?source=community [R=301,L]
+
   # /go/<tool_id> 交给 PHP：302 跳转 + 记录点击（PRD 模块二）
-  # 放过构建期兜底跳转表，它由静态文件直接提供
   RewriteCond %{REQUEST_URI} !^/go/affiliates\.json$
   RewriteRule ^go/([^/]+)/?$ /api/go.php?id=$1 [L,QSA]
-</IfModule>
-
-
-# 后端内部文件不允许直接访问
-<IfModule mod_alias.c>
-  RedirectMatch 404 ^/(config\.local[^/]*|api/lib/)
 </IfModule>

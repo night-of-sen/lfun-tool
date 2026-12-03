@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-573M99RHVE');</script>
+<title>yt-dlp 和 You Get 怎么选？· 开源工具集</title>
+<meta name="description" content="yt-dlp 与 You Get 的对比：星数、许可证、使用方式、支持平台逐项对照，并给出怎么选的建议。">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="canonical" href="https://tools.lfun.cloud/zh/compare/yt-dlp-vs-you-get/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/compare/yt-dlp-vs-you-get/">
+<link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/compare/yt-dlp-vs-you-get/">
+<link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/compare/yt-dlp-vs-you-get/">
+<link rel="alternate" type="application/rss+xml" title="每日新闻 · 开源工具集" href="https://tools.lfun.cloud/zh/news/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="yt-dlp 和 You Get 怎么选？· 开源工具集">
+<meta property="og:description" content="yt-dlp 与 You Get 的对比：星数、许可证、使用方式、支持平台逐项对照，并给出怎么选的建议。">
+<meta property="og:url" content="https://tools.lfun.cloud/zh/compare/yt-dlp-vs-you-get/">
+<meta property="og:image" content="https://tools.lfun.cloud/og.png">
+<meta property="og:site_name" content="开源工具集">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"yt-dlp 和 You Get 怎么选？· 开源工具集","url":"https://tools.lfun.cloud/zh/compare/yt-dlp-vs-you-get/","inLanguage":"zh-CN","description":"yt-dlp 与 You Get 的对比：星数、许可证、使用方式、支持平台逐项对照，并给出怎么选的建议。","about":[{"@type":"SoftwareApplication","name":"yt-dlp","url":"https://tools.lfun.cloud/zh/tool/yt-dlp/"},{"@type":"SoftwareApplication","name":"You Get","url":"https://tools.lfun.cloud/zh/tool/you-get/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tools.lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"热门工具对比","item":"https://tools.lfun.cloud/zh/compare/"},{"@type":"ListItem","position":3,"name":"yt-dlp vs You Get","item":"https://tools.lfun.cloud/zh/compare/yt-dlp-vs-you-get/"}]}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+<link rel="stylesheet" href="/styles.css?v=1eb782c4">
+<script>window.__LANG__="zh";window.__ASSET_V__="1eb782c4";</script>
+<script src="/assets/i18n.zh.js?v=1eb782c4"></script>
+</head>
+<body>
+<div class="app-frame">
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/zh/">
+      <span class="brand-mark">🧰</span>
+      <span class="brand-name">开源工具集</span>
+    </a>
+    <nav class="topnav" aria-label="导航">
+      <a class="nav-item" href="/zh/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>首页</span></a>
+      <a class="nav-item" href="/zh/explore/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span>工具库</span></a>
+      <a class="nav-item" href="/zh/online/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg><span>在线工具</span></a>
+      <a class="nav-item" href="/zh/categories/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>分类总览</span></a>
+      <a class="nav-item" href="/zh/news/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h4v4H7z"/><path d="M14 8h3"/><path d="M14 11h3"/><path d="M7 15h10"/></svg><span>新闻</span></a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn-primary topbar-submit" href="/zh/submit/">提交收录</a>
+      <a class="btn-ghost lang-switch" href="/compare/yt-dlp-vs-you-get/" hreflang="en">English</a>
+      <button id="theme-toggle" class="btn-ghost" type="button" title="切换主题">🌙</button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a class="mobile-nav-item" href="/zh/">首页</a>
+  <a class="mobile-nav-item" href="/zh/explore/">工具库</a>
+  <a class="mobile-nav-item" href="/zh/online/">在线工具</a>
+  <a class="mobile-nav-item" href="/zh/categories/">分类总览</a>
+  <a class="mobile-nav-item" href="/zh/news/">新闻</a>
+</nav>
+<main class="wrap">
+  <nav class="crumbs">
+    <a href="/zh/">首页</a>
+    <span>/</span><a href="/zh/compare/">热门工具对比</a>
+    <span>/</span><strong>yt-dlp vs You Get</strong>
+  </nav>
+  <h1 class="hero-title">yt-dlp 和 You Get 怎么选？</h1>
+  <p class="hero-sub">同赛道热门开源工具逐项对照</p>
+  <div class="cmp">
+  <div class="cmp-col">
+    <figure class="repo-card-wrap"><img class="repo-card" src="https://opengraph.githubassets.com/1/yt-dlp/yt-dlp" alt="yt-dlp 仓库概览卡片" width="1200" height="675" loading="lazy"></figure>
+    <h2 class="cmp-name"><a href="/zh/tool/yt-dlp/">yt-dlp</a></h2>
+    <p class="cmp-desc">全能命令行视频下载器，支持上千个网站</p>
+    <div class="tags"><span class="tag">下载</span><span class="tag">视频</span></div>
+    <p class="cmp-link"><a href="/zh/tool/yt-dlp/">查看详情 →</a></p>
+  </div>
+  <div class="cmp-col">
+    <figure class="repo-card-wrap"><img class="repo-card" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fyou-get.org%2F?w=1200" alt="You Get 网站截图" width="1200" height="675" loading="lazy" referrerpolicy="no-referrer"></figure>
+    <h2 class="cmp-name"><a href="/zh/tool/you-get/">You Get</a></h2>
+    <p class="cmp-desc">面向开发者的简易下载器，通过网络抓取获取内容。</p>
+    <div class="tags"></div>
+    <p class="cmp-link"><a href="/zh/tool/you-get/">查看详情 →</a></p>
+  </div>
+  </div>
+  <table class="cmp-table"><thead><tr><th></th><th>yt-dlp</th><th>You Get</th></tr></thead><tbody>
+    <tr><th>星数</th><td>★ 210.4k</td><td>★ 56.8k</td></tr>
+    <tr><th>语言</th><td>Python</td><td>Python</td></tr>
+    <tr><th>许可证</th><td>Unlicense</td><td>—</td></tr>
+    <tr><th>最近更新</th><td>2026-11-23</td><td>2026-11-15</td></tr>
+    <tr><th>使用门槛</th><td>需下载安装</td><td>开发库/框架</td></tr>
+    <tr><th>使用方式</th><td>⌨️ 命令行</td><td>📦 开发库</td></tr>
+    <tr><th>平台</th><td>Windows macOS Linux</td><td>—</td></tr>
+    <tr><th>分类</th><td>视频与媒体</td><td>开发与命令行工具</td></tr>
+  </tbody></table>
+  <section class="prose"><h2>怎么选</h2><ul class="cmp-advice">
+    <li>只有 yt-dlp 支持命令行。</li>
+    <li>只有 You Get 支持作为开发库引用。</li>
+    <li>yt-dlp 额外支持 Windows、macOS、Linux。</li>
+    <li>yt-dlp 的社区规模明显更大（210.4k vs 56.8k），遇到问题更容易搜到答案、插件和教程。</li>
+    <li>yt-dlp 最近更新更晚（2026-11-23），近期维护更活跃。</li>
+  </ul></section>
+  <p class="back-link"><a href="/zh/compare/">← 热门工具对比</a></p>
+</main>
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="/zh/"><span class="brand-mark">🧰</span><span class="brand-name">开源工具集</span></a>
+      <p class="footer-sub">在线即用 / 可自托管 / 桌面应用 / 命令行</p>
+      <p class="footer-note">星数会持续变化，由 GitHub Actions 每周自动同步。</p>
+    </div>
+    <div class="footer-news">
+      <div class="news-text"><strong>订阅周报</strong><span>每周一期：新收录 Top 5 ＋ 涨星榜，随时可退订。</span></div>
+<form class="news-form" data-news-form data-ctx="footer" method="POST" action="/api/subscribe.php">
+  <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off">
+  <div class="news-row">
+    <input type="email" name="email" required placeholder="you@example.com" aria-label="订阅周报">
+    <button type="submit" class="btn-primary">订阅</button>
+  </div>
+  <p class="news-msg" data-news-msg aria-live="polite" hidden></p>
+</form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-links"><a href="/zh/explore/">工具库</a><a href="/zh/online/">在线工具</a><a href="/zh/categories/">分类总览</a><a href="/zh/compare/">热门工具对比</a><a href="/zh/news/">新闻</a><a href="/zh/news/rss.xml">RSS 订阅</a><a href="/zh/submit/">提交收录</a><a href="/zh/partner/">商务合作</a><a href="/zh/about/">关于本站</a><a href="/zh/disclaimer/">免责声明</a><a href="https://globalfacthub.com" target="_blank" rel="noopener">GlobalFactHub</a><a href="/compare/yt-dlp-vs-you-get/">English</a></p>
+    <p class="footer-disclosure">本站部分外链为联盟链接，不影响排序与收录。</p>
+  </div>
+</footer>
+<script src="/app.js?v=1eb782c4"></script>
+</div></body></html>

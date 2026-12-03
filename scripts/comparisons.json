@@ -1,0 +1,26 @@
+{
+  "note": "人工策展的高意图同赛道对比组合（替代旧版按星数硬配产生的无意义对比页）",
+  "pairs": [
+    ["ollama", "vllm"],
+    ["ollama", "llama-cpp"],
+    ["open-webui", "anything-llm"],
+    ["open-webui", "jan"],
+    ["claude-code", "opencode"],
+    ["n8n", "dify"],
+    ["excalidraw", "tldraw"],
+    ["neovim", "helix"],
+    ["vscode", "zed"],
+    ["fzf", "ripgrep"],
+    ["react", "vue"],
+    ["echarts", "chart-js"],
+    ["supabase", "appwrite"],
+    ["strapi", "directus"],
+    ["bitwarden", "vaultwarden"],
+    ["uptime-kuma", "grafana"],
+    ["caddy", "traefik"],
+    ["outline", "wikijs"],
+    ["immich", "photoprism"],
+    ["yt-dlp", "you-get"],
+    ["playwright", "stagehand"]
+  ]
+}

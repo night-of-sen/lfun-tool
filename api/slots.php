@@ -27,13 +27,20 @@ try {
 
 if (!$ids) { json_out(['ok' => true, 'html' => '', 'count' => 0]); }
 
-// 工具数据来自构建产物，不需要数据库
+// 工具数据优先读轻量查找表（约 180 KB），不存在时退回 data/tools.json
 $items = [];
-$dataFile = __DIR__ . '/../data/tools.json';
-if (is_file($dataFile)) {
-  $decoded = json_decode((string) file_get_contents($dataFile), true);
-  if (is_array($decoded) && isset($decoded['items']) && is_array($decoded['items'])) {
-    foreach ($decoded['items'] as $t) { $items[(string) $t['id']] = $t; }
+$lookupFile = __DIR__ . '/../data/tools-lookup.json';
+if (is_file($lookupFile)) {
+  $decoded = json_decode((string) file_get_contents($lookupFile), true);
+  if (is_array($decoded)) { $items = $decoded; }
+}
+if (!$items) {
+  $dataFile = __DIR__ . '/../data/tools.json';
+  if (is_file($dataFile)) {
+    $decoded = json_decode((string) file_get_contents($dataFile), true);
+    if (is_array($decoded) && isset($decoded['items']) && is_array($decoded['items'])) {
+      foreach ($decoded['items'] as $t) { $items[(string) $t['id']] = $t; }
+    }
   }
 }
 
@@ -45,32 +52,43 @@ try {
 } catch (Throwable $e) {}
 
 $badge = $lang === 'zh' ? '赞助' : 'Sponsored';
+$langPrefix = $lang === 'zh' ? '/zh' : '';
 $html = '';
+$count = 0;
 foreach ($ids as $id) {
+  if ($count >= $limit) { break; }
   $t = $items[$id] ?? null;
   if (!$t) { continue; }
   if ($slot === 'category' && $cat !== '' && (string) ($t['category'] ?? '') !== $cat) { continue; }
   $name = (string) ($t['name'] ?? $id);
   $repo = (string) ($t['repo'] ?? '');
-  $desc = $lang === 'zh' ? (string) ($t['desc'] ?? '') : (string) ($t['descEn'] ?? $t['desc'] ?? '');
-  $out = (string) ($t['cloud'] ?? '') ?: ((string) ($t['homepage'] ?? '') ?: ('https://github.com/' . $repo));
+  $desc = $lang === 'zh' ? (string) ($t['desc'] ?? $t['descEn'] ?? '') : (string) ($t['descEn'] ?? $t['desc'] ?? '');
+  $out = (string) ($t['target'] ?? '')
+    ?: ((string) ($t['cloud'] ?? '') ?: ((string) ($t['homepage'] ?? '') ?: ($repo !== '' ? ('https://github.com/' . $repo) : '')));
+  if ($out === '' && !isset($aff[$id])) { continue; }
   $href = isset($aff[$id]) ? '/go/' . rawurlencode($id) . '/' : $out;
-  $rel = isset($aff[$id]) ? 'sponsored nofollow noopener' : 'sponsored nofollow noopener';
-  $owner = explode('/', $repo)[0];
+  $rel = 'sponsored nofollow noopener';
+  $owner = $repo !== '' ? explode('/', $repo)[0] : '';
   $initial = mb_substr($name, 0, 1);
+  $avatarHtml = $owner !== ''
+    ? '<img class="icon" src="https://github.com/' . h($owner) . '.png?size=96" alt="" loading="lazy" data-initial="' . h($initial) . '" onerror="iconFail(this)">'
+    : '<span class="icon icon-fallback">' . h($initial) . '</span>';
+  $starsHtml = $repo !== ''
+    ? '<span class="stat">★ <span class="star-n">' . h(number_format((int) ($t['stars'] ?? 0))) . '</span></span>'
+    : '';
 
   $html .= '<article class="card sponsor-card">'
     . '<div class="card-head">'
-    . '<img class="icon" src="https://github.com/' . h($owner) . '.png?size=96" alt="" loading="lazy" data-initial="' . h($initial) . '" onerror="iconFail(this)">'
+    . $avatarHtml
     . '<div class="card-titles">'
-    . '<h3 class="card-name"><a href="/tool/' . h($id) . '/">' . h($name) . '</a> <span class="sponsor-badge">' . h($badge) . '</span></h3>'
-    . '<div class="card-repo">' . h($repo) . '</div>'
+    . '<h3 class="card-name"><a href="' . $langPrefix . '/tool/' . h($id) . '/">' . h($name) . '</a> <span class="sponsor-badge">' . h($badge) . '</span></h3>'
+    . ($repo !== '' ? '<div class="card-repo">' . h($repo) . '</div>' : '')
     . '</div></div>'
     . '<p class="card-desc">' . h($desc) . '</p>'
-    . '<div class="card-foot"><span class="stat">★ <span class="star-n">' . h(number_format((int) ($t['stars'] ?? 0))) . '</span></span>'
+    . '<div class="card-foot">' . $starsHtml
     . '<span class="actions"><a class="btn-primary" href="' . h($href) . '" target="_blank" rel="' . $rel . '">'
     . h($lang === 'zh' ? '访问官网' : 'Visit site') . '</a></span></div>'
     . '</article>';
-  if ($slot === 'category') { break; }
+  $count++;
 }
-json_out(['ok' => true, 'html' => $html, 'count' => $html === '' ? 0 : substr_count($html, '<article')]);
+json_out(['ok' => true, 'html' => $html, 'count' => $count]);

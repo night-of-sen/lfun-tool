@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>每日新闻 · 开源工具集</title>
+    <link>https://tools.lfun.cloud/zh/news/</link>
+    <atom:link href="https://tools.lfun.cloud/zh/news/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>AI 行业动态＋本站工具动态，每天更新。</description>
+    <language>zh-CN</language>
+    <item>
+      <title>2026-11-24 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-24/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日焦点围绕 AI 的代价与治理：有分析质疑更便宜的 token 能否覆盖巨额资本开支，也有报道关注数据中心扩张带来的燃气发电热潮。与此同时，关于模型意识与开源控制的争论升温，LeCun 公开指责 Dario 夸大风险；GitHub 则提醒维护者需要的是修复而非更多 AI 缺陷报告。
+
+- 《下载》：AI 带动的燃气发电热潮与一场意识议题的现实检验 (MIT Technology Review)
+- LLM 智能体为母公司效力，而不是为你 (Hacker News)
+- AI 中的杰文斯悖论：更便宜的 token 无法覆盖资本开支 (Hacker News)
+- Declare：为你和你的 AI 打造的 UI 语言 (Hacker News)
+- OpenAI 与思科推出 Shirudo (OpenAI)
+- 一位著名哲学家并不认同 Anthropic 的意识论证 (MIT Technology Review)
+- “Dario 夸大危险，是为了让开源模型非法、自己保持控制” (Hacker News)
+- 《下载》：AI 的判断力问题与碳移除对农作物的威胁 (MIT Technology Review)</description>
+    </item>
+    <item>
+      <title>2026-11-23 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-23/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-23/</guid>
+      <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日焦点包括智谱发布首个 Loop Transformer 模型 GLM-5.4，主打通用编程能力。开源侧，GitHub 博客呼吁维护者需要的是修复而非更多 AI 报告，并介绍可跨设备延续会话的 Agent Host 协议。此外还有本地 AI 入门指南、一款扮演 LLM 子代理的游戏，以及 MIT 科技评论对 AI 最被误解图表的更新解读。
+
+- GLM-5.4：以我们的首个 Loop Transformer 迈向通用编程 (Hacker News)
+- 本地 AI 入门指南：Inkling、Qwen 与 Unsloth (Hacker News)
+- Show HN：我做了一个游戏，你就是 LLM 的子代理 (Hacker News)
+- Perplexity 与智能 (OpenAI)
+- AI 领域最被误解的那张图迎来重大更新 (MIT Technology Review)
+- 维护者不需要更多 AI 生成的 bug 报告，他们需要修复 (GitHub Blog)
+- 构建 Agent Host 协议，让会话跨设备延续 (GitHub Blog)</description>
+    </item>
+    <item>
+      <title>2026-11-22 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-22/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-22/</guid>
+      <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻围绕AI的能源、治理与安全展开：Anthropic 2028年电力结构显示87%来自天然气、11%来自煤炭，Pandex提供基于MCP的AI代理欧洲官方法律，OpenAI讨论应对对抗性蒸馏。技术进展方面，MIT解读AI中最被误解图表的重大更新，Hebbia借助GPT-6 Astra改进金融研究，GitHub关注维护者负担与跨设备Agent会话协议。
+
+- 2028年，Anthropic 87%的电力将来自天然气，11%来自煤炭 (Hacker News)
+- 有意识AI的神话 (Hacker News)
+- Pandex——基于MCP的AI代理欧洲官方法律 (Hacker News)
+- AI中最被误解的图表刚刚获得重大更新 (MIT Technology Review)
+- 应对对抗性蒸馏 (OpenAI)
+- Hebbia借助GPT-6 Astra在金融研究中取得改进 (OpenAI)
+- AI能帮助科学家识别有前景的候选药物吗？ (OpenAI)
+- The Download：活体肝脏、十亿美元电池交易与AI炒作 (MIT Technology Review)</description>
+    </item>
+    <item>
+      <title>2026-11-21 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-21/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-21/</guid>
+      <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日焦点在 AI 与资本市场：AI 股抛售令纳斯达克回吐 2026 年全部涨幅，Anthropic 上市次日承压。研究侧，有论文提出语言模型可重写自身权重，MIT 科技评论解读 AI 最被误解图表的重大更新。OpenAI 则发布应对对抗性蒸馏、MedChemBench 及 ChatGPT 性能工程等内容。
+
+- ClawDOS：面向 DOS 的 AI 编程智能体 (Hacker News)
+- AI 领域最被误解的图表迎来重大更新 (MIT Technology Review)
+- 语言模型能够重写自身权重 (Hacker News)
+- AI 抛售拖累 Anthropic 上市次日，纳斯达克回吐 2026 年全部涨幅 (Hacker News)
+- 应对对抗性蒸馏 (OpenAI)
+- Hebbia 借助 GPT-6 Astra 提升金融研究表现 (OpenAI)
+- AI 能帮科学家识别有前景的药物候选吗？ (OpenAI)
+- 每日速递：存活的肝脏、十亿美元电池交易与 AI 炒作 (MIT Technology Review)</description>
+    </item>
+    <item>
+      <title>2026-11-20 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-20/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-20/</guid>
+      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
+      <description>AI在芯片架构设计与黑洞物理问题求解上取得进展，Anthropic完成纳斯达克首秀。OpenAI介绍ChatGPT性能保障、Daybreak部署及Codex安全插件等资源。GitHub关注AI错误报告与跨设备会话协议，MIT科技评论则聚焦AI嗅觉、AI炒作和水电困境。
+
+- Frostbite：AI发现、设计并验证的新型CPU架构 (Hacker News)
+- Claude解决黑洞物理学的两个开放问题 (Hacker News)
+- Anthropic的纳斯达克首秀 (Hacker News)
+- Pete Warden谈本地AI、开放模型、语音界面与硬件未来 (Hacker News)
+- The Download：存活肝脏、十亿美元电池交易与AI炒作 (MIT Technology Review)
+- OpenAI的Performance Factory如何保持ChatGPT快速 (OpenAI)
+- 部署Daybreak Red (OpenAI)
+- 查看PR扫描的实际演示 (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-19 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-19/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-19/</guid>
+      <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日模型发布密集：谷歌推出Gemini 4 Neon，微软一次发布七款主打性价比的新模型，Anthropic则为首次公开募股定价。OpenAI连发多文，谈前沿AI风险管理、Codex沙箱与研究加速。GitHub与MIT科技评论关注开源维护负担、跨设备Agent会话，以及AI嗅觉与炒作现状。
+
+- Anthropic 敲定首次公开募股发行价 (Hacker News)
+- 大语言模型辅助的逆向工程 (Hacker News)
+- Gemini 4 Neon 来了 (Hacker News)
+- 七款新模型：可扩展的性价比 (Hacker News)
+- AI 炒作指数：AI 无处不在 (MIT Technology Review)
+- 《下载》：AI 学会闻味，水电陷入困境 (MIT Technology Review)
+- 这家嗅觉初创公司称其 AI 鼻子可媲美人类 (MIT Technology Review)
+- 沉默的共识 (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-18 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-18/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-18/</guid>
+      <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日OpenAI动作密集：发布GPT-6.2 Astra与Sol、ChatGPT for Sales，并与费加罗报业集团合作把其新闻带入ChatGPT。业界关注AI落地瓶颈：哈佛研究指AI编程代理把压力转移到代码审查，谷歌AI回答据报令搜索流量下滑40%。此外，AI嗅觉、蛋白质序列训练与可信AI治理等话题持续引发讨论。
+
+- 这家嗅觉初创公司称其AI鼻子与人类嗅觉一样好 (MIT Technology Review)
+- AI正在杀死All About Berlin (Hacker News)
+- Gemini 4 Carbon为何耗时如此之久？ (Hacker News)
+- Claude曾大规模接受蛋白质序列训练 (Hacker News)
+- 谷歌AI回答使搜索流量减少40% (Hacker News)
+- 费加罗集团与OpenAI合作，将费加罗新闻带入ChatGPT (OpenAI)
+- 哈佛研究者发现AI编程代理把瓶颈转移到代码审查 (Hacker News)
+- 维护者不需要更多AI错误报告，他们需要修复 (GitHub Blog)</description>
+    </item>
+    <item>
+      <title>2026-11-17 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-17/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-17/</guid>
+      <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI 今日多线发布：与北约及盟国强化网络防御、扩大科研人员 AI 使用权限，并推出加强网络儿童安全的新工具与支持。GitHub 的 Octoverse 显示 2026 年提交与推送量创新高，开发者普遍借助 AI 代理开发，并发布代理技能实践指南。与此同时，Windows 11 被指收集开发者所用编码代理与工具遥测数据，引发关注。
+
+- Claude Code 团队如何看待验证 (Hacker News)
+- 用 AI 强化北约及盟国网络防御 (OpenAI)
+- Windows 11 正在收集你使用哪些编码代理与开发者工具的数据 (Hacker News)
+- 让更多科学家获得 AI 使用机会 (OpenAI)
+- 以新工具与支持加强打击网络儿童性虐待 (OpenAI)
+- 用设限约束而非预测来构建可信 AI (MIT Technology Review)
+- 构建可跨企业运转的 AI (MIT Technology Review)
+- 前沿科学：科学家如何使用 ChatGPT (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-16 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-16/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-16/</guid>
+      <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日OpenAI动作密集：LVMH媒体部门与其达成战略合作，并推出ChatGPT Wallet和科学博客，同时发布格点标准模型研究进展。GitHub方面，Octoverse显示2026年提交与推送量创新高，开发者正大量借助智能体构建，官方还给出跨智能体技能的实践指南。MIT科技评论则聚焦心智保存、开放AI风险，以及AI监管与数据中心电力压力。
+
+- LVMH媒体部门宣布与OpenAI建立战略合作 (OpenAI)
+- 在格点上定义标准模型迈出的一步 (OpenAI)
+- 我们全新的科学博客 (OpenAI)
+- 推出ChatGPT Wallet (OpenAI)
+- 一次构建、随处运行：Agent技能实用指南 (GitHub Blog)
+- The Download：保存心智与权衡开放AI风险 (MIT Technology Review)
+- The Download：佩洛西继任者瞄准AI，数据中心面临电力困境 (MIT Technology Review)
+- Octoverse：2026年开发者用智能体构建，提交与推送量创新高 (GitHub Blog)</description>
+    </item>
+    <item>
+      <title>2026-11-15 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-15/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-15/</guid>
+      <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日焦点包括用约200行纯 Jax 复现 DeepSeek V3 的开源尝试，以及 OpenAI 推出 ChatGPT 钱包并连发多份企业客户案例。GitHub 发布跨智能体技能指南，MIT 科技评论则关注心智保存、开放 AI 风险与数据中心电力瓶颈。
+
+- Show HN：用约200行纯 Jax 实现 DeepSeek V3 (Hacker News)
+- OpenAI 推出 ChatGPT 钱包 (OpenAI)
+- Shield 借助 OpenAI 接手技术人员遗留门户工作 (OpenAI)
+- 一次构建，随处运行：智能体技能实用指南 (GitHub Blog)
+- Amplitude 如何借助 OpenAI 在1–2天内交付产品改进 (OpenAI)
+- Gondola 团队借助 Codex 加强开发，营收翻倍 (OpenAI)
+- The Download：保存心智与权衡开放 AI 风险 (MIT Technology Review)
+- The Download：佩洛西继任者瞄准 AI，数据中心面临电力困境 (MIT Technology Review)</description>
+    </item>
+    <item>
+      <title>2026-11-14 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-14/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-14/</guid>
+      <pubDate>Sat, 14 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日热点集中在 Hacker News：一条帖子征集可自学的实用 AI 技能，另有报道称英伟达通过资助 AI 初创公司购买其 GPU 制造稀缺。产品与企业动态方面，OpenAI 推出 ChatGPT 钱包，GitHub 发布跨智能体技能指南，多家公司披露用 Codex 提效。
+
+- Ask HN：有哪些最实用、最具体的 AI 技能值得自学？ (Hacker News)
+- 英伟达被指资助 AI 初创公司购买自家 GPU，人为制造稀缺 (Hacker News)
+- 600 次实验后，我对 JEPA 世界模型的发现 (Hacker News)
+- Jonathan Blow：如果 AI 已解决编程，为何我的软件还是老样子？[视频] (Hacker News)
+- 推出 ChatGPT 钱包 (OpenAI)
+- Shield 借助 OpenAI 帮技术人员交接旧门户工作 (OpenAI)
+- 一次构建，随处运行：智能体技能实用指南 (GitHub Blog)
+- Amplitude 如何借助 OpenAI 在 1–2 天内交付产品改进 (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-13 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-13/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-13/</guid>
+      <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻包括 Claude 服务宕机与错误率升高；Edge0-145B、Gemini 4 Hydrogen 与 Foundation Models 框架等 AI 产品动态；以及 OpenAI 客户案例和 AI 儿童安全研究、MIT 科技评论的 AI 议题。
+
+- Claude 服务中断 (Hacker News)
+- claude.ai、Claude Code 与 platform.claude.com 错误率升高 (Hacker News)
+- Edge0-145B：在你自己的电脑上实现前沿 AI 能力 (Hacker News)
+- 一次构建，随处运行：智能体技能实用指南 (GitHub Blog)
+- Foundation Models 框架 (Hacker News)
+- Amplitude 如何借助 OpenAI 在 1–2 天内交付产品改进 (OpenAI)
+- Gemini 4 Hydrogen 与 Orchestrator (Hacker News)
+- Gondola 收入翻倍，团队用 Codex 构建更多 (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-12 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-12/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-12/</guid>
+      <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
+      <description>今日 OpenAI 连发多篇客户与合作内容，覆盖 Codex 应用、法律行业 AI 转型及军人专属 ChatGPT Plus。监管与基础设施侧，美联航禁止 AI 代理代订机票，佩洛西继任者准备推动 AI 监管，GitHub 则报告代理驱动下提交量创新高。
+
+- Holiday Extras 用 Codex 重新思考能构建什么 (OpenAI)
+- 支持 AI 与儿童安全研究 (OpenAI)
+- Gilbert + Tobin 用 AI 重塑法律业务 (OpenAI)
+- 美联航禁止 AI 代理代客订票 (Hacker News)
+- Gemini Decisions API (Hacker News)
+- The Download：保存心智与权衡开放 AI 风险 (MIT Technology Review)
+- 我的 AI 代理发现了一处未记录的玛雅遗址？ (Hacker News)
+- 面向退伍军人和现役军人的 ChatGPT Plus (OpenAI)</description>
+    </item>
+    <item>
+      <title>2026-11-11 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-11-11/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-11/</guid>
+      <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI 今日多线发文，覆盖律所、教育、照护者等场景落地，并在 ChatGPT 中推出 Businesses 功能。MIT 科技评论则聚焦佩洛西继任者的 AI 监管立场与尚未成立的 AI 气候论证。GitHub 数据显示，开发者用智能体编程推动提交与推送量在 2026 年创新高。
+
+- Gilbert + Tobin 借助 AI 重新思考法律业务 (OpenAI)
+- 面向退伍军人和现役军人的 ChatGPT Plus (OpenAI)
+- 追踪 Anthropic 发现的漏洞 (Hacker News)
+- 苹果将推新 Mac 应用，让本地 AI 模型更易运行 (Hacker News)
+- Show HN：让编程智能体告别 2019 年的 JavaScript，转向现代 Web 原语 (Hacker News)
+- Claude 白板、Claude 表格与 Claude 数据 (Hacker News)
+- The Download：佩洛西继任者瞄准 AI，数据中心面临电力困境 (MIT Technology Review)
+- 帮助照护者在日常生活中使用 AI (OpenAI)</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,39 @@
+name: 每日新闻更新
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # 每天 01:00 UTC（北京时间 09:00）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 抓取每日新闻
+        run: node scripts/fetch-news.mjs
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+
+      - name: 仅重建新闻页、RSS 与 Sitemap
+        run: node scripts/build-pages.mjs --news-only
+
+      - name: 有变化才提交
+        run: |
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "今日新闻无变化，跳过提交"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/news.json data/news-tools-snapshot.json news zh/news sitemap.xml
+            git commit -m "chore: 更新每日新闻"
+            git push
+          fi

@@ -6,18 +6,31 @@ require_once __DIR__ . '/../api/lib/db.php';
 require_once __DIR__ . '/../api/lib/util.php';
 require_once __DIR__ . '/../api/lib/mail.php';
 
-if (session_status() !== PHP_SESSION_ACTIVE) { session_start(); }
+start_admin_session();
 
 $err = '';
 if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && isset($_POST['do_login'])) {
+  rate_limit('admin_login', 8, 900);
   if (admin_login((string) ($_POST['user'] ?? ''), (string) ($_POST['pass'] ?? ''))) {
+    session_regenerate_id(true);
     $_SESSION['lfun_admin'] = true;
+    $_SESSION['csrf'] = bin2hex(random_bytes(16));
     header('Location: /admin/');
     exit;
   }
-  $err = '账号或密码不正确' . ((string) cfg('admin_pass_hash') === '' ? '（尚未设置 admin_pass_hash）' : '');
+  $err = '账号或密码不正确';
 }
-if (isset($_GET['logout'])) { $_SESSION = []; session_destroy(); header('Location: /admin/'); exit; }
+if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && ($_POST['action'] ?? '') === 'logout') {
+  csrf_check();
+  $_SESSION = [];
+  if (ini_get('session.use_cookies')) {
+    $params = session_get_cookie_params();
+    setcookie(session_name(), '', time() - 42000, $params['path'], $params['domain'], (bool) $params['secure'], (bool) $params['httponly']);
+  }
+  session_destroy();
+  header('Location: /admin/');
+  exit;
+}
 
 $authed = !empty($_SESSION['lfun_admin']);
 if (!$authed) {
@@ -199,7 +212,7 @@ form.inline{display:contents}
 </style></head><body>
 <header><b>开源工具集后台</b>
 <nav><?php foreach ($nav as $k => $label): ?><a class="<?= $p === $k ? 'on' : '' ?>" href="?p=<?= h($k) ?>"><?= h($label) ?></a><?php endforeach; ?></nav>
-<span style="margin-left:auto"><a class="muted" href="?logout=1">退出</a></span></header>
+<form method="post" style="margin-left:auto"><input type="hidden" name="csrf" value="<?= h($csrf) ?>"><input type="hidden" name="action" value="logout"><button class="ghost" type="submit">退出</button></form></header>
 <main>
 <?php if ($msg !== ''): ?><div class="msg"><?= h($msg) ?></div><?php endif; ?>
 
