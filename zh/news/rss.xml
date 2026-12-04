@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-04 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-12-04/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻：MIT Technology Review关注AI在制药业的内部影响与规模化治理；OpenAI相关动态涉及融资压力、对齐衡量和前沿智能需求。开发者社区则讨论无线程Actor模型、AI编程安全与反制黑客智能体的蜜罐。
+
+- AI如何从内部劫持制药业 (MIT Technology Review)
+- 无线程的操作系统：Actor模型 (Hacker News)
+- 生成式AI之后的知识债务 (Hacker News)
+- OpenAI融资遇阻：“泡沫已泄气” (Hacker News)
+- 我离开大厂，用AI做开发 (Hacker News)
+- 能反制黑客智能体的蜜罐 (Hacker News)
+- Intuit与OpenAI构建NightFalcon保障复杂工作流 (OpenAI)
+- 重新思考大规模AI治理 (MIT Technology Review)</description>
+    </item>
+    <item>
       <title>2026-11-24 · 每日新闻</title>
       <link>https://tools.lfun.cloud/zh/news/2026-11-24/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-24/</guid>
@@ -212,22 +228,6 @@
 - The Download：保存心智与权衡开放 AI 风险 (MIT Technology Review)
 - 我的 AI 代理发现了一处未记录的玛雅遗址？ (Hacker News)
 - 面向退伍军人和现役军人的 ChatGPT Plus (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-11-11 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-11/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-11/</guid>
-      <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI 今日多线发文，覆盖律所、教育、照护者等场景落地，并在 ChatGPT 中推出 Businesses 功能。MIT 科技评论则聚焦佩洛西继任者的 AI 监管立场与尚未成立的 AI 气候论证。GitHub 数据显示，开发者用智能体编程推动提交与推送量在 2026 年创新高。
-
-- Gilbert + Tobin 借助 AI 重新思考法律业务 (OpenAI)
-- 面向退伍军人和现役军人的 ChatGPT Plus (OpenAI)
-- 追踪 Anthropic 发现的漏洞 (Hacker News)
-- 苹果将推新 Mac 应用，让本地 AI 模型更易运行 (Hacker News)
-- Show HN：让编程智能体告别 2019 年的 JavaScript，转向现代 Web 原语 (Hacker News)
-- Claude 白板、Claude 表格与 Claude 数据 (Hacker News)
-- The Download：佩洛西继任者瞄准 AI，数据中心面临电力困境 (MIT Technology Review)
-- 帮助照护者在日常生活中使用 AI (OpenAI)</description>
     </item>
   </channel>
 </rss>

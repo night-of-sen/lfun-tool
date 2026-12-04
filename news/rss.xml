@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-04 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-12-04/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today’s highlights: MIT Technology Review examines AI’s impact inside the drug industry and governance at scale, while OpenAI-related items cover funding pressure, alignment measurement, and demand for frontier intelligence. Developer discussions focus on a threadless Actor Model OS, secure AI-assisted coding, and honeypots that counter hacking agents.
+
+- Here’s how AI is hijacking the drug industry from the inside (MIT Technology Review)
+- An OS with no threads: The Actor Model (Hacker News)
+- Intellectual Debt After Generative AI (Hacker News)
+- OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot; (Hacker News)
+- I quit big tech to build with AI (Hacker News)
+- Honeypots that hack the hacking agent back (Hacker News)
+- Intuit and OpenAI build NightFalcon to secure complex workflows (OpenAI)
+- Rethinking governance for AI at scale (MIT Technology Review)</description>
+    </item>
+    <item>
       <title>2026-11-24 · Daily News</title>
       <link>https://tools.lfun.cloud/news/2026-11-24/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-24/</guid>
@@ -212,22 +228,6 @@
 - The Download: preserving minds and weighing open AI risks (MIT Technology Review)
 - My AI agents found an unmapped Maya site? (Hacker News)
 - ChatGPT Plus for veterans and servicemembers (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-11-11 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-11/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-11/</guid>
-      <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI published a wave of updates spanning law firms, education and caregivers, and introduced Businesses in ChatGPT. MIT Technology Review focused on Pelosi&#39;s successor and AI regulation, plus the still-unmade climate case for AI. GitHub&#39;s Octoverse reports that developers building with agents pushed commits and pushes to new highs in 2026.
-
-- Gilbert + Tobin rethinks the business of law with AI (OpenAI)
-- ChatGPT Plus for veterans and servicemembers (OpenAI)
-- Tracking Anthropic-discovered vulnerabilities (Hacker News)
-- Apple has new Mac app coming to make running local AI models easy (Hacker News)
-- Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives (Hacker News)
-- Claude Whiteboards, Claude Sheets, and Claude Data (Hacker News)
-- The Download: Pelosi’s successor targets AI and data centers face power woes (MIT Technology Review)
-- Helping caregivers use AI in everyday life (OpenAI)</description>
     </item>
   </channel>
 </rss>

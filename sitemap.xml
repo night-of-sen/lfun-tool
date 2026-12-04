@@ -95,7 +95,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/news/"/>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -104,7 +104,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/news/"/>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1945,6 +1945,24 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://tools.lfun.cloud/zh/news/2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/news/2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/news/2026-12-04/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tools.lfun.cloud/news/2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/news/2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/news/2026-12-04/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://tools.lfun.cloud/zh/news/2026-11-24/</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/news/2026-11-24/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/2026-11-24/"/>
@@ -2463,24 +2481,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/2026-10-27/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/news/2026-10-27/"/>
     <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tools.lfun.cloud/zh/news/2026-10-26/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/news/2026-10-26/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/2026-10-26/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/news/2026-10-26/"/>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tools.lfun.cloud/news/2026-10-26/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/news/2026-10-26/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/2026-10-26/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/news/2026-10-26/"/>
-    <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
