@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-05 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-12-05/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-05/</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights include an OpenAI preprint said to disprove the smooth four-dimensional Poincaré conjecture and discussion of its matrix-multiplication work. Anthropic explains capability measurement, while IEEE Spectrum reports Claude still falls for old jailbreaks. AI also pushes deeper into the drug industry and government services, with new OpenAI customer cases.
+
+- OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf] (Hacker News)
+- My OpenAI Dot made a discovery without me asking (Hacker News)
+- OpenAI&#39;s matrix multiplication paper solved a harder problem in computer science (Hacker News)
+- Measuring model capabilities for pacing the frontier (Hacker News)
+- Claude still falls for old jailbreak exploits (Hacker News)
+- Expanding AI access for California’s public servants (OpenAI)
+- The Download: Air-breathing satellites and AI&amp;#8217;s drug industry takeover (MIT Technology Review)
+- Here’s how AI is hijacking the drug industry from the inside (MIT Technology Review)</description>
+    </item>
+    <item>
       <title>2026-12-04 · Daily News</title>
       <link>https://tools.lfun.cloud/news/2026-12-04/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-04/</guid>
@@ -212,22 +228,6 @@
 - How Amplitude ships product improvements in 1–2 days with OpenAI (OpenAI)
 - Gemini 4 Hydrogen and Orchestrator (Hacker News)
 - Gondola doubles revenue as its team builds more with Codex (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-11-12 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-12/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-12/</guid>
-      <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI published a batch of customer and program posts covering Codex adoption, AI in the legal sector, and ChatGPT Plus for servicemembers. Elsewhere, United Airlines banned AI agents from booking flights, Pelosi&#39;s successor readied AI regulation, and GitHub reported record commits driven by agents.
-
-- Holiday Extras is rethinking what it can build with Codex (OpenAI)
-- Supporting research on AI and children’s safety (OpenAI)
-- Gilbert + Tobin rethinks the business of law with AI (OpenAI)
-- United Airlines bans AI agents from booking flights on behalf of travelers (Hacker News)
-- Gemini Decisions API (Hacker News)
-- The Download: preserving minds and weighing open AI risks (MIT Technology Review)
-- My AI agents found an unmapped Maya site? (Hacker News)
-- ChatGPT Plus for veterans and servicemembers (OpenAI)</description>
     </item>
   </channel>
 </rss>

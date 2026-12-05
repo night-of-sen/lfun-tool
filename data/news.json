@@ -1,6 +1,151 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "Hacker News",
+          "date": "2026-12-05",
+          "zhTitle": "OpenAI：光滑四维庞加莱猜想被证伪 [pdf]",
+          "zh": "一篇预印本论文称光滑四维庞加莱猜想被证伪，引发热议。",
+          "en": "A preprint claims the smooth four-dimensional Poincaré conjecture is disproved, sparking debate."
+        },
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "link": "https://echo.ls/dots-cwc/",
+          "source": "Hacker News",
+          "date": "2026-12-05",
+          "zhTitle": "我的 OpenAI Dot 未经要求就有了一个发现",
+          "zh": "有用户称其 OpenAI Dot 在自己未询问时主动作出了一项发现。",
+          "en": "A user says their OpenAI Dot made a discovery without being asked."
+        },
+        {
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "source": "Hacker News",
+          "date": "2026-12-04",
+          "zhTitle": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "zh": "报道称该矩阵乘法论文还解决了计算机科学中一个更难的问题。",
+          "en": "Report: OpenAI's matrix multiplication paper also solved a harder computer-science problem."
+        },
+        {
+          "title": "Measuring model capabilities for pacing the frontier",
+          "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "Hacker News",
+          "date": "2026-12-04",
+          "zhTitle": "衡量模型能力以把控前沿节奏",
+          "zh": "Anthropic 介绍其衡量模型能力、把控前沿进展的方法。",
+          "en": "Anthropic explains how it measures model capabilities to pace the frontier."
+        },
+        {
+          "title": "Claude still falls for old jailbreak exploits",
+          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News",
+          "date": "2026-12-04",
+          "zhTitle": "Claude 仍会被旧版越狱手段攻破",
+          "zh": "IEEE Spectrum 报道称 Claude 仍会中招过时的越狱攻击手法。",
+          "en": "IEEE Spectrum reports Claude still falls for outdated jailbreak exploits."
+        },
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "source": "OpenAI",
+          "date": "2026-12-04",
+          "zhTitle": "为加州公职人员扩大 AI 使用权限",
+          "zh": "OpenAI 宣布扩大加州政府工作人员的 AI 使用范围。",
+          "en": "OpenAI expands AI access for California's public servants."
+        },
+        {
+          "title": "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
+          "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "source": "MIT Technology Review",
+          "date": "2026-12-04",
+          "zhTitle": "The Download：吸气式卫星与 AI 接管制药业",
+          "zh": "今日简讯涵盖吸气式卫星与 AI 对制药业的接管。",
+          "en": "Today's Download covers air-breathing satellites and AI's drug-industry takeover."
+        },
+        {
+          "title": "Here’s how AI is hijacking the drug industry from the inside",
+          "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+          "source": "MIT Technology Review",
+          "date": "2026-12-04",
+          "zhTitle": "AI 正如何从内部劫持制药业",
+          "zh": "文章剖析 AI 如何从内部重塑并主导制药行业。",
+          "en": "The article examines how AI is hijacking the drug industry from the inside."
+        },
+        {
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "source": "OpenAI",
+          "date": "2026-12-04",
+          "zhTitle": "Sierra 借助 Codex 两天完成三个月工作量",
+          "zh": "OpenAI 客户案例称 Sierra 用 Codex 两天完成三个月的工作。",
+          "en": "OpenAI case study: Sierra completed three months of work in two days with Codex."
+        },
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI",
+          "date": "2026-12-03",
+          "zhTitle": "Intuit 与 OpenAI 打造 NightFalcon 保障复杂工作流安全",
+          "zh": "Intuit 与 OpenAI 合作构建 NightFalcon，用于保护复杂工作流。",
+          "en": "Intuit and OpenAI built NightFalcon to secure complex workflows."
+        },
+        {
+          "title": "Rethinking governance for AI at scale",
+          "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+          "source": "MIT Technology Review",
+          "date": "2026-12-03",
+          "zhTitle": "重新思考大规模 AI 的治理",
+          "zh": "文章讨论如何重新设计大规模 AI 的治理框架。",
+          "en": "The piece rethinks governance frameworks for AI at scale."
+        },
+        {
+          "title": "Building for two complementary modes of AI work",
+          "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+          "source": "MIT Technology Review",
+          "date": "2026-12-03",
+          "zhTitle": "为 AI 工作的两种互补模式而构建",
+          "zh": "文章探讨如何为两种互补的 AI 工作模式做产品设计。",
+          "en": "On building for two complementary modes of AI work."
+        },
+        {
+          "title": "How we measure alignment",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "source": "OpenAI",
+          "date": "2026-12-03",
+          "zhTitle": "我们如何衡量对齐",
+          "zh": "OpenAI 介绍其衡量模型对齐程度的方法。",
+          "en": "OpenAI explains how it measures model alignment."
+        },
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "link": "https://openai.com/business/customer-stories/pillsbury",
+          "source": "OpenAI",
+          "date": "2026-12-03",
+          "zhTitle": "Pillsbury 重新思考其集体法律知识的获取方式",
+          "zh": "Pillsbury 律所正重新思考其集体法律知识的获取方式。",
+          "en": "Pillsbury rethinks how its collective legal knowledge is accessed."
+        },
+        {
+          "title": "How do you build securely when AI is writing more of the code?",
+          "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "source": "GitHub Blog",
+          "date": "2026-12-02",
+          "zhTitle": "当 AI 写出更多代码，如何安全地构建？",
+          "zh": "GitHub 探讨 AI 编写更多代码时的安全构建之道。",
+          "en": "GitHub asks how to build securely as AI writes more of the code."
+        }
+      ],
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日焦点是一篇据称证伪光滑四维庞加莱猜想的 OpenAI 预印本论文，以及围绕其矩阵乘法研究的讨论。Anthropic 谈如何衡量模型能力，IEEE Spectrum 则指出 Claude 仍会被旧越狱手段攻破。此外，AI 正深入制药业与政府服务，多家企业公布了与 OpenAI 的合作案例。",
+      "rollupEn": "Today's highlights include an OpenAI preprint said to disprove the smooth four-dimensional Poincaré conjecture and discussion of its matrix-multiplication work. Anthropic explains capability measurement, while IEEE Spectrum reports Claude still falls for old jailbreaks. AI also pushes deeper into the drug industry and government services, with new OpenAI customer cases.",
+      "failures": []
+    },
+    {
       "date": "2026-12-04",
       "items": [
         {
@@ -8513,295 +8658,6 @@
       "rollupZh": "今日，Anthropic 公布用 Claude 加速药物研发的早期进展，同时外界也在追问其真实定位与上市动向。OpenAI 方面则宣布扩大与甲骨文的合作、把甲骨文应用引入 ChatGPT，并展示 Retell、Check Point、Greptile 等伙伴的使用案例。技术圈另有树莓派新品线索、离线应急 AI 助手，以及关于 AI 日常危害与智能体级 Git 基础设施的讨论。",
       "rollupEn": "Anthropic shared early progress on using Claude for drug development, while coverage also questioned what the company really is amid IPO talk. OpenAI expanded its Oracle partnership to bring Oracle apps into ChatGPT and highlighted work by Retell, Check Point, and Greptile. Other items include leaked Raspberry Pi models, an offline survival AI assistant, and discussions of everyday AI harms and agent-scale Git infrastructure.",
       "failures": []
-    },
-    {
-      "date": "2026-10-27",
-      "items": [
-        {
-          "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-          "link": "https://openai.com/index/greptile-code-review-codex-astra",
-          "source": "OpenAI",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "Will the real Anthropic please stand up",
-          "link": "https://www.technologyreview.com/2026/10/26/1147672/will-the-real-anthropic-please-stand-up/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "Working with academic communities to build scientific understanding",
-          "link": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-          "source": "OpenAI",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-          "link": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-          "source": "OpenAI",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "The Download: everyday AI harms and the race to nuclear spaceflight",
-          "link": "https://www.technologyreview.com/2026/10/26/1147650/the-download-everyday-ai-harms-nuclear-spaceflight/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "ChatGPT’s expanding world of work",
-          "link": "https://openai.com/index/chatgpt-expanding-world-of-work",
-          "source": "OpenAI",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "The focus on AI safety disasters ignores everyday harms",
-          "link": "https://www.technologyreview.com/2026/10/26/1147645/the-focus-on-ai-safety-disasters-ignores-everyday-harms/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "How Fanatics and OpenAI streamline the fan experience",
-          "link": "https://openai.com/index/fanatics-streamline-fan-experience",
-          "source": "OpenAI",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "The bridge to agent-scale Git infrastructure",
-          "link": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
-          "source": "GitHub Blog",
-          "date": "2026-10-21"
-        },
-        {
-          "title": "How 3 Java Champions are using GitHub Copilot for increased productivity",
-          "link": "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
-          "source": "GitHub Blog",
-          "date": "2026-10-20"
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "anatomy",
-          "name": "Anatomy",
-          "repo": "wheresryan22/anatomy",
-          "stars": 21207
-        },
-        {
-          "id": "scikit-learn",
-          "name": "Scikit Learn",
-          "repo": "scikit-learn/scikit-learn",
-          "stars": 67952
-        },
-        {
-          "id": "chart-js",
-          "name": "Chart.js",
-          "repo": "chartjs/Chart.js",
-          "stars": 67761
-        },
-        {
-          "id": "annotated-deep-learning-paper-implementations",
-          "name": "Annotated Deep Learning Paper Implementations",
-          "repo": "labmlai/annotated_deep_learning_paper_implementations",
-          "stars": 67602
-        },
-        {
-          "id": "design-resources-for-developers",
-          "name": "Design Resources For Developers",
-          "repo": "bradtraversy/design-resources-for-developers",
-          "stars": 67249
-        },
-        {
-          "id": "docusaurus",
-          "name": "Docusaurus",
-          "repo": "facebook/docusaurus",
-          "stars": 66592
-        },
-        {
-          "id": "java",
-          "name": "Java",
-          "repo": "TheAlgorithms/Java",
-          "stars": 66582
-        },
-        {
-          "id": "33-js-concepts",
-          "name": "33 Js Concepts",
-          "repo": "leonardomso/33-js-concepts",
-          "stars": 66530
-        },
-        {
-          "id": "winutil",
-          "name": "Winutil",
-          "repo": "ChrisTitusTech/winutil",
-          "stars": 65096
-        },
-        {
-          "id": "v2rayng",
-          "name": "V2rayNG",
-          "repo": "2dust/v2rayNG",
-          "stars": 64771
-        },
-        {
-          "id": "minimind",
-          "name": "Minimind",
-          "repo": "jingyaogong/minimind",
-          "stars": 64475
-        },
-        {
-          "id": "ai-hedge-fund",
-          "name": "Ai Hedge Fund",
-          "repo": "virattt/ai-hedge-fund",
-          "stars": 64281
-        },
-        {
-          "id": "nanogpt",
-          "name": "NanoGPT",
-          "repo": "karpathy/nanoGPT",
-          "stars": 64122
-        },
-        {
-          "id": "awesome-chatgpt-prompts-zh",
-          "name": "Awesome Chatgpt Prompts Zh",
-          "repo": "PlexPt/awesome-chatgpt-prompts-zh",
-          "stars": 64058
-        },
-        {
-          "id": "git",
-          "name": "Git",
-          "repo": "git/git",
-          "stars": 64039
-        },
-        {
-          "id": "openpilot",
-          "name": "Openpilot",
-          "repo": "commaai/openpilot",
-          "stars": 64004
-        },
-        {
-          "id": "drawio-desktop",
-          "name": "Drawio Desktop",
-          "repo": "jgraph/drawio-desktop",
-          "stars": 63669
-        },
-        {
-          "id": "socket-io",
-          "name": "Socket.io",
-          "repo": "socketio/socket.io",
-          "stars": 63229
-        },
-        {
-          "id": "chinese-independent-developer",
-          "name": "Chinese Independent Developer",
-          "repo": "1c7/chinese-independent-developer",
-          "stars": 61940
-        },
-        {
-          "id": "awesome-flutter",
-          "name": "Awesome Flutter",
-          "repo": "Solido/awesome-flutter",
-          "stars": 61688
-        },
-        {
-          "id": "plane",
-          "name": "Plane",
-          "repo": "makeplane/plane",
-          "stars": 61512
-        },
-        {
-          "id": "redux",
-          "name": "Redux",
-          "repo": "reduxjs/redux",
-          "stars": 61446
-        },
-        {
-          "id": "nuxt",
-          "name": "Nuxt",
-          "repo": "nuxt/nuxt",
-          "stars": 60998
-        },
-        {
-          "id": "architect-awesome",
-          "name": "Architect Awesome",
-          "repo": "xingshaocheng/architect-awesome",
-          "stars": 60846
-        },
-        {
-          "id": "spring-framework",
-          "name": "Spring Framework",
-          "repo": "spring-projects/spring-framework",
-          "stars": 60303
-        },
-        {
-          "id": "awesome-rust",
-          "name": "Awesome Rust",
-          "repo": "rust-unofficial/awesome-rust",
-          "stars": 60147
-        },
-        {
-          "id": "github-cheat-sheet",
-          "name": "Github Cheat Sheet",
-          "repo": "tiimgreen/github-cheat-sheet",
-          "stars": 59974
-        },
-        {
-          "id": "jquery",
-          "name": "Jquery",
-          "repo": "jquery/jquery",
-          "stars": 59904
-        },
-        {
-          "id": "llama",
-          "name": "Llama",
-          "repo": "meta-llama/llama",
-          "stars": 59627
-        },
-        {
-          "id": "shadowsocks-windows",
-          "name": "Shadowsocks Windows",
-          "repo": "shadowsocks/shadowsocks-windows",
-          "stars": 59523
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "scikit-learn",
-          "name": "Scikit Learn",
-          "repo": "scikit-learn/scikit-learn",
-          "stars": 67952,
-          "gain": 67952
-        },
-        {
-          "id": "chart-js",
-          "name": "Chart.js",
-          "repo": "chartjs/Chart.js",
-          "stars": 67761,
-          "gain": 67761
-        },
-        {
-          "id": "annotated-deep-learning-paper-implementations",
-          "name": "Annotated Deep Learning Paper Implementations",
-          "repo": "labmlai/annotated_deep_learning_paper_implementations",
-          "stars": 67602,
-          "gain": 67602
-        },
-        {
-          "id": "design-resources-for-developers",
-          "name": "Design Resources For Developers",
-          "repo": "bradtraversy/design-resources-for-developers",
-          "stars": 67249,
-          "gain": 67249
-        },
-        {
-          "id": "docusaurus",
-          "name": "Docusaurus",
-          "repo": "facebook/docusaurus",
-          "stars": 66592,
-          "gain": 66592
-        }
-      ],
-      "rollupZh": null,
-      "rollupEn": null,
-      "failures": [
-        "Hacker News"
-      ]
     }
   ]
 }
