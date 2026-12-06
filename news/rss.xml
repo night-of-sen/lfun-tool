@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-06 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-12-06/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-06/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI and Anthropic issued a rare joint statement on cryptography advances, as OpenAI also detailed its alignment measurement approach and widened AI access for California government staff. On the industry side, Sierra and Intuit shared how Codex and a custom system sped up work and secured workflows, while GitHub focused on secure development and multi-agent code review. Researchers debated the bitter lesson for agent memory, letting LLMs borrow others&#39; representations, and edge questions like replacing managers with AI or agents buying drugs on the dark web.
+
+- Time to Replace the Managers with AI? (Hacker News)
+- Plato&#39;s Key-a rotation and a global scale let an LLM use other&#39;s representations (Hacker News)
+- The bitter lesson for agent memory (Hacker News)
+- Claude Coke: Would Al agents buy cocaine from the dark web? (Hacker News)
+- I gave Claude a $100 drone and some instructions (Hacker News)
+- Joint statement from OpenAI and Anthropic on recent advances in cryptography (OpenAI)
+- Expanding AI access for California’s public servants (OpenAI)
+- The Download: Air-breathing satellites and AI&amp;#8217;s drug industry takeover (MIT Technology Review)</description>
+    </item>
+    <item>
       <title>2026-12-05 · Daily News</title>
       <link>https://tools.lfun.cloud/news/2026-12-05/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-05/</guid>
@@ -212,22 +228,6 @@
 - Shield helps technicians hand off legacy portal work with OpenAI (OpenAI)
 - Build once, run on any agent: A practical guide to agent skills (GitHub Blog)
 - How Amplitude ships product improvements in 1–2 days with OpenAI (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-11-13 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-13/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-13/</guid>
-      <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today’s highlights include a Claude outage and elevated errors across Claude services; new AI offerings such as Edge0-145B, Gemini 4 Hydrogen, and the Foundation Models framework; plus OpenAI customer stories, AI children’s safety research, and MIT Technology Review’s AI coverage.
-
-- Claude Is Down (Hacker News)
-- Elevated errors on claude.ai, Claude Code, and platform.claude.com (Hacker News)
-- Edge0-145B: Frontier AI Capabilities on Your Own Computer (Hacker News)
-- Build once, run on any agent: A practical guide to agent skills (GitHub Blog)
-- Foundation Models framework (Hacker News)
-- How Amplitude ships product improvements in 1–2 days with OpenAI (OpenAI)
-- Gemini 4 Hydrogen and Orchestrator (Hacker News)
-- Gondola doubles revenue as its team builds more with Codex (OpenAI)</description>
     </item>
   </channel>
 </rss>

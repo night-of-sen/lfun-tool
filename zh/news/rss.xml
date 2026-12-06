@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-06 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-12-06/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-06/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日，OpenAI与Anthropic罕见就密码学进展发表联合声明，OpenAI同时介绍了其对齐衡量方法并扩大加州政府的AI使用权限。产业侧，Sierra与Intuit分享了用Codex和定制系统提效与保障工作流的案例；GitHub则聚焦AI大量写代码时的安全构建与Copilot代码审查。研究社区热议智能体记忆的“苦涩教训”、LLM借鉴他人表征的方法，以及AI是否该取代管理者、能否在暗网购药等边界问题。
+
+- 是时候用AI取代管理者了吗？ (Hacker News)
+- 柏拉图的钥匙——旋转与全局缩放让LLM使用他人的表征 (Hacker News)
+- 智能体记忆的“苦涩教训” (Hacker News)
+- Claude可乐：AI智能体会从暗网购买可卡因吗？ (Hacker News)
+- 我给Claude一台100美元的无人机和一些指令 (Hacker News)
+- OpenAI与Anthropic关于密码学最新进展的联合声明 (OpenAI)
+- 扩大加州公务员的AI使用权限 (OpenAI)
+- The Download：吸气式卫星与AI对制药业的接管 (MIT Technology Review)</description>
+    </item>
+    <item>
       <title>2026-12-05 · 每日新闻</title>
       <link>https://tools.lfun.cloud/zh/news/2026-12-05/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-05/</guid>
@@ -212,22 +228,6 @@
 - Shield 借助 OpenAI 帮技术人员交接旧门户工作 (OpenAI)
 - 一次构建，随处运行：智能体技能实用指南 (GitHub Blog)
 - Amplitude 如何借助 OpenAI 在 1–2 天内交付产品改进 (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-11-13 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-13/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-13/</guid>
-      <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻包括 Claude 服务宕机与错误率升高；Edge0-145B、Gemini 4 Hydrogen 与 Foundation Models 框架等 AI 产品动态；以及 OpenAI 客户案例和 AI 儿童安全研究、MIT 科技评论的 AI 议题。
-
-- Claude 服务中断 (Hacker News)
-- claude.ai、Claude Code 与 platform.claude.com 错误率升高 (Hacker News)
-- Edge0-145B：在你自己的电脑上实现前沿 AI 能力 (Hacker News)
-- 一次构建，随处运行：智能体技能实用指南 (GitHub Blog)
-- Foundation Models 框架 (Hacker News)
-- Amplitude 如何借助 OpenAI 在 1–2 天内交付产品改进 (OpenAI)
-- Gemini 4 Hydrogen 与 Orchestrator (Hacker News)
-- Gondola 收入翻倍，团队用 Codex 构建更多 (OpenAI)</description>
     </item>
   </channel>
 </rss>
