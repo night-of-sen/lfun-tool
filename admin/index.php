@@ -106,6 +106,20 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
       $st = db()->prepare('UPDATE partner_inquiries SET status = ? WHERE id = ?');
       $st->execute([in_array($_POST['status'] ?? '', ['new', 'contacted', 'closed'], true) ? $_POST['status'] : 'new', (int) ($_POST['id'] ?? 0)]);
       $msg = '已更新';
+    } elseif ($do === 'edit_decide') {
+      $eid = (int) ($_POST['id'] ?? 0);
+      $approve = ($_POST['decision'] ?? '') === 'approve';
+      $q = db()->prepare("SELECT * FROM submission_edits WHERE id = ? AND status = 'pending'");
+      $q->execute([$eid]);
+      $ed = $q->fetch();
+      if (!$ed) { throw new RuntimeException('该修改已处理或不存在'); }
+      if ($approve) {
+        $f = json_decode((string) $ed['fields'], true) ?: [];
+        db()->prepare('UPDATE submissions SET tool_name=?, oneliner=?, work_url=?, screenshot_url=?, tags=? WHERE id=?')
+          ->execute([(string) ($f['tool_name'] ?? ''), (string) ($f['oneliner'] ?? ''), (string) ($f['work_url'] ?? ''), (string) ($f['screenshot_url'] ?? ''), (string) ($f['tags'] ?? ''), (int) $ed['submission_id']]);
+      }
+      db()->prepare('UPDATE submission_edits SET status = ? WHERE id = ?')->execute([$approve ? 'approved' : 'rejected', $eid]);
+      $msg = $approve ? '修改已通过并生效（下次每日重建同步到页面）' : '修改已驳回';
     } elseif ($do === 'submission_status') {
       $newStatus = in_array($_POST['status'] ?? '', ['pending', 'paid_pending', 'approved', 'rejected'], true) ? $_POST['status'] : 'pending';
       $sid = (int) ($_POST['id'] ?? 0);
@@ -179,8 +193,9 @@ $voteSpikes = array_values(array_filter($voteSpikes, fn($r) => (int) ($r['n'] ??
 $clickTotal = rows('SELECT COUNT(*) AS n FROM clicks');
 $today = date('Y-m-d');
 $activeSponsors = rows('SELECT * FROM sponsorships WHERE status = ? AND start_date <= ? AND end_date >= ?', ['active', $today, $today]);
+$edits = rows("SELECT e.*, s.repo_url, s.tool_name AS cur_name, s.oneliner AS cur_one, s.work_url AS cur_work, s.screenshot_url AS cur_shot, s.tags AS cur_tags FROM submission_edits e JOIN submissions s ON s.id = e.submission_id WHERE e.status = 'pending' ORDER BY e.id DESC LIMIT 100");
 $csrf = csrf_token();
-$nav = ['dash' => '概览', 'sponsors' => '赞助排期', 'affiliates' => '联盟链接', 'inquiries' => '合作咨询', 'subs' => '提交队列', 'news' => '订阅者'];
+$nav = ['dash' => '概览', 'sponsors' => '赞助排期', 'affiliates' => '联盟链接', 'inquiries' => '合作咨询', 'subs' => '提交队列', 'edits' => '修改复审', 'news' => '订阅者'];
 header('Content-Type: text/html; charset=utf-8');
 ?><!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -319,6 +334,20 @@ form.inline{display:contents}
 <select name="status"><?php foreach (['pending', 'paid_pending', 'approved', 'rejected'] as $opt): ?><option value="<?= $opt ?>"<?= $r['status'] === $opt ? ' selected' : '' ?>><?= $opt ?></option><?php endforeach; ?></select>
 <button class="ghost">更新</button></form></td></tr><?php endforeach; ?>
 <?php if (!$subs): ?><tr><td colspan="15" class="muted">暂无提交</td></tr><?php endif; ?></table></div></div>
+
+<?php elseif ($p === 'edits'): ?>
+<div class="card"><h3>作者修改待复审（<?= count($edits) ?>）</h3>
+<p class="muted">仅对已上线工具的作者修改生效；通过后写入提交记录，下次每日重建同步到页面。</p>
+<?php foreach ($edits as $r): $f = json_decode((string) $r['fields'], true) ?: []; ?>
+<table style="margin-bottom:14px"><tr><th colspan="3"><?= h((string) $r['repo_url']) ?> · <?= h((string) $r['created_at']) ?></th></tr>
+<tr><th>字段</th><th>当前</th><th>修改为</th></tr>
+<?php foreach (['tool_name' => 'cur_name', 'oneliner' => 'cur_one', 'work_url' => 'cur_work', 'screenshot_url' => 'cur_shot', 'tags' => 'cur_tags'] as $k => $cur): ?>
+<tr><td><?= h($k) ?></td><td class="muted" style="word-break:break-all"><?= h((string) $r[$cur]) ?></td><td style="word-break:break-all;<?= ((string) ($f[$k] ?? '')) !== (string) $r[$cur] ? 'color:var(--g);font-weight:700' : '' ?>"><?= h((string) ($f[$k] ?? '')) ?></td></tr>
+<?php endforeach; ?></table>
+<form method="post" class="row"><input type="hidden" name="csrf" value="<?= h($csrf) ?>"><input type="hidden" name="action" value="edit_decide"><input type="hidden" name="id" value="<?= (int) $r['id'] ?>">
+<button name="decision" value="approve">通过</button><button name="decision" value="reject" class="ghost">驳回</button></form><hr style="border:0;border-top:1px solid var(--soft);margin:16px 0">
+<?php endforeach; ?>
+<?php if (!$edits): ?><p class="muted">暂无待复审的修改</p><?php endif; ?></div>
 
 <?php else: ?>
 <div class="card"><h3>订阅者</h3>
