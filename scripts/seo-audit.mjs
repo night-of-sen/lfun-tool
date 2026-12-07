@@ -91,7 +91,7 @@ for (const p of pages) {
       if (!assetExists.has(target)) broken.set(target, (broken.get(target) || 0) + 1);
       continue;
     }
-    if (!exists.has(target)) broken.set(target, (broken.get(target) || 0) + 1);
+    if (!exists.has(target) && !assetExists.has(target + "index.php")) broken.set(target, (broken.get(target) || 0) + 1);
   }
 }
 if (broken.size) for (const [t, n] of broken) console.log("      → " + t + "（" + n + " 处）");

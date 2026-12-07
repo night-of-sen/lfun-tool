@@ -101,6 +101,7 @@ export function robotsTxt() {
     "Allow: /",
     "",
     "Disallow: /admin/",
+    "Disallow: /account/",
     "Disallow: /api/",
     "Disallow: /go/",
     "Disallow: /data/",

@@ -22,6 +22,11 @@ function gh_http(string $url, array $headers, ?array $post = null): ?array {
   return is_array($j) ? $j : null;
 }
 
+if (isset($_GET['error'])) {
+  header('Location: /account/');
+  exit;
+}
+
 if (!isset($_GET['code'])) {
   rate_limit('gh_oauth', 20, 3600);
   $_SESSION['gh_state'] = bin2hex(random_bytes(16));

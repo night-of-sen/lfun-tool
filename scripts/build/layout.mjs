@@ -221,6 +221,10 @@ export function shellStart(ctx, opt) {
         <span class="sb-ico">${ICONS.plus}</span>
         <span class="sb-txt">${esc(t.navSubmit)}</span>
       </a>
+      <a class="sb-item" href="/account/">
+        <span class="sb-ico">${ICONS.shield}</span>
+        <span class="sb-txt">${esc(t.navAccount)}</span>
+      </a>
       <a class="sb-item${activeNav === "partner" ? " active" : ""}" href="${esc(contentPath(lang, "partner"))}">
         <span class="sb-ico">${ICONS.briefcase}</span>
         <span class="sb-txt">${esc(t.navPartner)}</span>
@@ -298,6 +302,7 @@ export function shellEnd(ctx, opt) {
         [t.navNews, newsPath(lang)],
         [t.rssLabel, newsRssPath(lang)],
         [t.navSubmit, contentPath(lang, "submit")],
+        [t.navAccount, "/account/"],
         [t.navPartner, contentPath(lang, "partner")],
         [t.aboutLabel, contentPath(lang, "about")],
         [t.disclaimerLabel, contentPath(lang, "disclaimer")],

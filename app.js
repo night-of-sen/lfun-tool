@@ -1218,16 +1218,18 @@
       Array.prototype.forEach.call(root.querySelectorAll("[data-rk-tab]"), function (b) { b.classList.toggle("active", b.getAttribute("data-rk-tab") === k); });
       ["stars", "usage", "votes"].forEach(function (x) { panel(x).hidden = x !== k; });
       rangeBar.hidden = k === "stars";
+      if (note) note.textContent = k === "usage" ? (lb.usageNote || "") : "";
       if (k !== "stars") load(k);
     }
     function load(k) {
-      var key = k + range;
+      var reqRange = range;
+      var key = k + reqRange;
       var p = panel(k);
       if (loaded[key]) { p.innerHTML = loaded[key]; return; }
       p.innerHTML = '<li class="rk-empty">' + esc(lb.loading || "") + "</li>";
       Promise.all([
         loadIndex(),
-        fetch("/api/rankings.php?type=" + k + "&range=" + range + "&limit=50", { credentials: "same-origin" }).then(function (r) { return r.json(); })
+        fetch("/api/rankings.php?type=" + k + "&range=" + reqRange + "&limit=50", { credentials: "same-origin" }).then(function (r) { return r.json(); })
       ]).then(function (res) {
         var map = {};
         res[0].forEach(function (it) { map[it.id] = it; });
@@ -1236,11 +1238,12 @@
         var html = items.length ? items.map(function (r, i) {
           var it = map[r.id];
           var val = k === "usage" ? r.score + " " + (lb.usage || "") : r.votes + " " + (lb.votes || "");
-          return '<li class="rk-row' + (i < 3 ? " rk-top" : "") + '"><span class="rk-pos">' + (i + 1) + '</span><a class="rk-name" href="' + prefix + "/tool/" + esc(it.id) + '/">' + esc(it.n) + "<small>" + esc(it.r || "") + '</small></a><span class="rk-val"><b>' + esc(val) + '</b></span><button type="button" class="vote-btn" data-vote="' + esc(it.id) + '">' + SVG_HEART + '<span class="vote-n">' + (k === "votes" ? r.votes : 0) + '</span></button></li>';
+          var onCls = voted.has(it.id) ? " on" : "";
+          return '<li class="rk-row' + (i < 3 ? " rk-top" : "") + '"><span class="rk-pos">' + (i + 1) + '</span><a class="rk-name" href="' + prefix + "/tool/" + esc(it.id) + '/">' + esc(it.n) + "<small>" + esc(it.r || "") + '</small></a><span class="rk-val"><b>' + esc(val) + '</b></span><button type="button" class="vote-btn' + onCls + '" data-vote="' + esc(it.id) + '">' + SVG_HEART + '<span class="vote-n">' + (k === "votes" ? r.votes : 0) + '</span></button></li>';
         }).join("") : '<li class="rk-empty">' + esc(lb.empty || "") + "</li>";
         loaded[key] = html;
-        if (cur === k) p.innerHTML = html;
-      }).catch(function () { p.innerHTML = '<li class="rk-empty">' + esc(lb.empty || "") + "</li>"; });
+        if (cur === k && range === reqRange) p.innerHTML = html;
+      }).catch(function () { if (cur === k && range === reqRange) p.innerHTML = '<li class="rk-empty">' + esc(lb.empty || "") + "</li>"; });
     }
     root.addEventListener("click", function (e) {
       var tb = e.target.closest("[data-rk-tab]");
@@ -1291,7 +1294,7 @@
       var c = canvas.getContext("2d");
       var mono = "ui-monospace, Menlo, Consolas, monospace";
       var sans = 'system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
-      var pad = Math.round(W * 0.075), t = S.tpl;
+      var U = Math.min(W, H), pad = Math.round(U * 0.075), t = S.tpl;
       var bg = ["#fafbfa", "#00994d", "#0b1410", "#f5f0e8"][t];
       var ink = ["#18201b", "#ffffff", "#7dffb2", "#1c1a17"][t];
       var sub = ["#5b665f", "rgba(255,255,255,.85)", "#4fb37c", "#6b655c"][t];
@@ -1304,27 +1307,31 @@
       if (t === 0) { c.fillStyle = "#18201b"; c.fillRect(pad - 4 + 10, pad - 4 + 10, W - pad * 2 + 8, H - pad * 2 + 8); c.fillStyle = "#fff"; c.fillRect(pad - 4, pad - 4, W - pad * 2 + 8, H - pad * 2 + 8); c.strokeStyle = "#18201b"; c.lineWidth = 4; c.strokeRect(pad - 4, pad - 4, W - pad * 2 + 8, H - pad * 2 + 8); }
       if (t === 2) { c.strokeStyle = "#7dffb2"; c.lineWidth = 3; c.strokeRect(pad / 2, pad / 2, W - pad, H - pad); }
       if (t === 3) { c.fillStyle = "#1c1a17"; c.fillRect(pad, pad, W - pad * 2, 4); }
-      var x = pad + (t === 0 ? 28 : 0), maxW = W - x * 2, y = pad + (t === 3 ? 60 : 40) + (t === 0 ? 20 : 0);
+      var inner = t === 0 ? Math.round(U * 0.032) : 0;
+      var x = pad + inner, maxW = W - x * 2, y = pad + inner + Math.round(U * (t === 3 ? 0.045 : 0.025));
       c.textBaseline = "top";
-      c.fillStyle = t === 0 ? "#00994d" : sub; c.font = "700 " + Math.round(W * 0.026) + "px " + mono;
+      c.fillStyle = t === 0 ? "#00994d" : sub; c.font = "700 " + Math.round(U * 0.028) + "px " + mono;
       c.fillText(t === 3 ? "OPEN SOURCE PICK" : "[ tools.lfun.cloud ]", x, y);
-      y += Math.round(W * 0.09);
-      c.fillStyle = ink; c.font = (t === 3 ? "800 " : "800 ") + Math.round(W * (t === 3 ? 0.092 : 0.085)) + "px " + (t === 3 ? "Georgia, 'Songti SC', serif" : sans);
-      y = wrap(c, info.name, x, y, maxW, Math.round(W * 0.105), 2) + Math.round(W * 0.03);
-      c.fillStyle = sub; c.font = "400 " + Math.round(W * 0.036) + "px " + sans;
-      y = wrap(c, info.desc, x, y, maxW, Math.round(W * 0.056), S.size === 2 ? 3 : 6);
-      var by = H - pad - Math.round(W * 0.2);
-      c.fillStyle = ink; c.font = "700 " + Math.round(W * 0.07) + "px " + mono;
+      y += Math.round(U * 0.085);
+      c.fillStyle = ink; c.font = "800 " + Math.round(U * (t === 3 ? 0.092 : 0.086)) + "px " + (t === 3 ? "Georgia, 'Songti SC', serif" : sans);
+      y = wrap(c, info.name, x, y, maxW, Math.round(U * 0.105), S.size === 2 ? 1 : 2) + Math.round(U * 0.03);
+      c.fillStyle = sub; c.font = "400 " + Math.round(U * 0.038) + "px " + sans;
+      wrap(c, info.desc, x, y, maxW, Math.round(U * 0.056), S.size === 2 ? 3 : 6);
+      var footBottom = H - pad - inner;
+      var by = footBottom - Math.round(U * 0.22);
+      c.fillStyle = ink; c.font = "700 " + Math.round(U * 0.07) + "px " + mono;
       var starTxt = info.stars > 0 ? "★ " + (info.stars >= 1000 ? (info.stars / 1000).toFixed(1) + "k" : info.stars) : "";
       if (starTxt) c.fillText(starTxt, x, by);
-      c.fillStyle = sub; c.font = "400 " + Math.round(W * 0.03) + "px " + mono;
-      if (info.repo) c.fillText(info.repo, x, by + Math.round(W * 0.095));
-      c.font = "700 " + Math.round(W * 0.03) + "px " + mono; c.fillStyle = t === 0 ? "#00994d" : ink;
-      c.fillText(url.replace(/^https?:\/\//, ""), x, H - pad - Math.round(W * 0.03) - (t === 0 ? 20 : 0));
+      c.fillStyle = sub; c.font = "400 " + Math.round(U * 0.03) + "px " + mono;
+      if (info.repo) c.fillText(info.repo, x, by + Math.round(U * 0.095));
+      c.font = "700 " + Math.round(U * 0.03) + "px " + mono; c.fillStyle = t === 0 ? "#00994d" : ink;
+      c.fillText(url.replace(/^https?:\/\//, ""), x, footBottom - Math.round(U * 0.036));
     }
     function toast(m) { if (typeof showToast === "function") showToast(m); }
     function blob() { return new Promise(function (r) { canvas.toBlob(r, "image/png"); }); }
+    var copyReq = 0;
     function getCopy() {
+      var rid = ++copyReq;
       srcEl.textContent = T.busy;
       var fd = new FormData();
       fd.append("tool_id", info.id); fd.append("name", info.name); fd.append("desc", info.desc);
@@ -1332,9 +1339,10 @@
       fetch("/api/share-copy.php", { method: "POST", body: fd, credentials: "same-origin" })
         .then(function (r) { return r.json(); })
         .then(function (d) {
-          if (d && d.ok) { ta.value = d.copy; srcEl.textContent = d.source === "deepseek" ? T.ds : T.tmpl; }
+          if (rid !== copyReq) return;
+          if (d && d.ok) { ta.value = d.copy; srcEl.textContent = d.source === "deepseek" ? T.ds : T.tmpl; links(); }
           else srcEl.textContent = (d && d.error) || "";
-        }).catch(function () { srcEl.textContent = ""; });
+        }).catch(function () { if (rid === copyReq) srcEl.textContent = ""; });
     }
     function group(cls, items, key) {
       return items.map(function (it, i) { return '<button type="button" class="chip' + (i === S[key] ? " active" : "") + '" data-sg="' + key + '" data-i="' + i + '">' + esc(it) + "</button>"; }).join("");
@@ -1370,7 +1378,7 @@
         if (!a) return;
         var act = a.getAttribute("data-a");
         if (act === "gen") getCopy();
-        else if (act === "cptxt") { navigator.clipboard.writeText(ta.value).then(function () { toast(T.ok); }); }
+        else if (act === "cptxt") { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(ta.value).then(function () { toast(T.ok); }).catch(function () { ta.select(); document.execCommand("copy"); toast(T.ok); }); } else { ta.select(); document.execCommand("copy"); toast(T.ok); } }
         else if (act === "cpimg") {
           blob().then(function (b) { return navigator.clipboard.write([new ClipboardItem({ "image/png": b })]); })
             .then(function () { toast(T.ok); }).catch(function () { toast(T.fail); });
@@ -1423,6 +1431,7 @@
     });
     modalSaveHook = savePreset;
     document.addEventListener("input", function (e) { if (modal && e.target === ta) links(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && modal && !modal.hidden) modal.hidden = true; });
   }
 
   initTheme();

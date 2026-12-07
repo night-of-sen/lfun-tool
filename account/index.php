@@ -48,6 +48,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
     $msg = '如果邮箱格式正确，登录链接已发送，请查收（15 分钟内有效）。';  // 不泄露邮箱是否存在
   } elseif ($do === 'logout') {
     $_SESSION = [];
+    if (ini_get('session.use_cookies')) {
+      $cp = session_get_cookie_params();
+      setcookie(session_name(), '', time() - 42000, $cp['path'], $cp['domain'], (bool) $cp['secure'], (bool) $cp['httponly']);
+    }
     session_destroy();
     header('Location: /account/');
     exit;
@@ -88,6 +92,7 @@ $me = current_user();
 $csrf = user_csrf();
 $subs = []; $stats = []; $pendingEdits = [];
 if ($me) {
+  try { db()->prepare('UPDATE submissions SET user_id = ? WHERE user_id IS NULL AND LOWER(contact_email) = ?')->execute([$me['id'], strtolower((string) $me['email'])]); } catch (Throwable $e) {}
   $st = db()->prepare('SELECT * FROM submissions WHERE user_id = ? ORDER BY id DESC');
   $st->execute([$me['id']]);
   $subs = $st->fetchAll();

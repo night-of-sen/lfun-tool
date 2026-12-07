@@ -244,6 +244,7 @@ form.inline{display:contents}
 <div class="kpi"><span>详情页浏览（Top20 合计）</span><b><?= array_sum(array_map(fn($r) => (int) $r['n'], $viewRows)) ?></b></div>
 <div class="kpi"><span>点赞（Top20 合计）</span><b><?= array_sum(array_map(fn($r) => (int) $r['n'], $voteRows)) ?></b></div>
 <div class="kpi"><span>待审核提交</span><b><?= count(array_filter($subs, fn($r) => in_array($r['status'], ['pending', 'paid_pending'], true))) ?></b></div>
+<div class="kpi"><span>待复审修改</span><b><?= count($edits) ?></b></div>
 <div class="kpi"><span>生效赞助</span><b><?= count($activeSponsors) ?></b></div>
 <div class="kpi"><span>活跃订阅</span><b><?= (int) ($subscribers[0]['n'] ?? 0) ?></b></div>
 <div class="kpi"><span>合作咨询</span><b><?= count($inquiries) ?></b></div>

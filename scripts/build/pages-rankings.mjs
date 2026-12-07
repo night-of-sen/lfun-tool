@@ -45,6 +45,7 @@ export function rankingsPage(ctx, lang) {
     loading: t.rkLoading,
     usage: t.rkUsageUnit,
     votes: t.rkVotesUnit,
+    usageNote: t.rkUsageNote,
   });
 
   return `${head(ctx, { lang, title: `${t.rkTitle} · ${t.siteName}`, desc: t.rkDesc, rel, jsonLd })}
