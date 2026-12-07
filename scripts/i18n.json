@@ -9,17 +9,17 @@
     "scenes": {
       "all": "全部",
       "general": "通用工具",
-      "overseas": "🌏 增长与运营"
+      "overseas": "增长与运营"
     },
     "usages": {
-      "online": "🌐 在线即用",
-      "desktop": "💻 桌面应用",
-      "cli": "⌨️ 命令行",
-      "selfhost": "🐳 可自托管",
-      "lib": "📦 开发库",
-      "list": "📚 清单资源",
-      "extension": "🧩 扩展插件",
-      "mobile": "📱 移动应用"
+      "online": "在线即用",
+      "desktop": "桌面应用",
+      "cli": "命令行",
+      "selfhost": "可自托管",
+      "lib": "开发库",
+      "list": "清单资源",
+      "extension": "扩展插件",
+      "mobile": "移动应用"
     },
     "categories": {
       "ai-agents": "AI 助手与智能体",
@@ -90,7 +90,7 @@
     "disclaimerLabel": "免责声明",
     "onlineHeading": "在线工具",
     "onlineSub": "浏览器里直接可用的小工具，数据不上传服务器",
-    "privacyNote": "🔒 全部在浏览器本地运行，文件和内容不会上传到任何服务器。",
+    "privacyNote": "全部在浏览器本地运行，文件和内容不会上传到任何服务器。",
     "aboutThisTool": "关于这个工具",
     "sideScene": "场景",
     "sideUsage": "使用方式",
@@ -268,7 +268,7 @@
     "nextPage": "下一页",
     "pageInfo": "第 {p} / {total} 页",
     "quickOnlineTitle": "即开即用 · 浏览器本地工具箱",
-    "quickOnlineMore": "查看全部 20 个在线工具 →",
+    "quickOnlineMore": "全部 20 个在线工具",
     "tabLatest": "最新收录",
     "tabPopular": "高星热门",
     "tabOnline": "在线即用",
@@ -284,7 +284,134 @@
     "relatedOpenSource": "相关开源项目推荐",
     "rssLabel": "RSS 订阅",
     "searchResultsTitle": "搜索结果",
-    "clearSearchBtn": "退出搜索"
+    "clearSearchBtn": "退出搜索",
+    "navAiHub": "AI Agent 生态",
+    "navStacks": "实战组合栈",
+    "navCompare": "工具对比",
+    "aiHubTitle": "AI Agent 与模型插件生态中心",
+    "aiHubDesc": "按 DeepSeek、ChatGPT、Claude Code、Gemini/Qwen、MCP 协议、OpenClaw 等 11 大生态精细组织，快速配齐你的 Agent 插件栈。",
+    "aiEcoHeading": "11 大 AI Agent 插件生态",
+    "aiArchHeading": "宿主模型 × 插件协议架构",
+    "aiArchSub": "点击下方任意生态节点筛选对应开源工具与插件，或点击进入专属生态频道。",
+    "stacksTitle": "场景化实战组合栈（Playbooks）",
+    "stacksDesc": "经过实战验证的上下游开源组合方案，按完整工作流一次选型、一键收藏整套工具链。",
+    "stackCollect": "一键收藏整套栈",
+    "stackCollected": "已收藏整套组合栈",
+    "stackToolsHeading": "组合栈核心成员与分工",
+    "wizardTitle": "3 步智能选型向导",
+    "wizardSub": "按你的目标、使用门槛与 Agent 生态，实时筛选最匹配的开源工具与推荐组合栈。",
+    "wizardStep1": "1. 目标场景",
+    "wizardStep2": "2. 使用门槛",
+    "wizardStep3": "3. Agent 生态",
+    "wizardGoals": {
+      "all": "不限目标",
+      "coding": "AI 编程插件",
+      "deepseek": "DeepSeek & 本地",
+      "automation": "ChatGPT & 工作流",
+      "infra": "自托管与基建"
+    },
+    "wizardTiers": {
+      "all": "不限门槛",
+      "online": "在线即用",
+      "cli": "插件 / CLI",
+      "selfhost": "Docker 自托管"
+    },
+    "wizardEcos": {
+      "all": "全部生态",
+      "claude-code": "Claude Code",
+      "deepseek": "DeepSeek",
+      "chatgpt": "ChatGPT / OpenAI",
+      "mcp": "MCP 协议",
+      "gemini-qwen": "Gemini / Qwen",
+      "openclaw": "OpenClaw"
+    },
+    "cmdkPlaceholder": "搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…",
+    "cmdkHint": "输入关键词检索全站 1,747 个项目、11 大 AI 生态、8 套组合栈与 20 个在线工具",
+    "cmdkEmpty": "没有找到匹配项，试试输入 DeepSeek、ChatGPT、MCP、Ollama 或 JSON",
+    "compareAdd": "对比",
+    "compareAdded": "已选",
+    "compareQueue": "对比队列",
+    "compareNow": "并排对比",
+    "compareClear": "清空",
+    "compareMax": "最多同时对比 3 个工具",
+    "compareNeedTwo": "请至少选择 2 个工具进行对比",
+    "recentHeading": "最近浏览",
+    "faqHeading": "常见问题与选型参考",
+    "filterEco": "AI 生态",
+    "ecoAll": "全部生态",
+    "allDomains": "全站 14 个功能领域",
+    "coreChannels": "核心频道",
+    "savedFavorites": "我的收藏",
+    "positionHeading": "核心定位与适用人群",
+    "compatHeading": "生态兼容与能力矩阵",
+    "quickStartHeading": "快速上手与部署命令",
+    "belongsStacks": "所属实战组合栈",
+    "ecoSiblings": "同生态热门工具与插件",
+    "roleAll": "全部形态",
+    "roleMcp": "MCP 服务器",
+    "roleSkill": "Skills & Prompt",
+    "roleCli": "CLI 编程代理",
+    "roleWorkflow": "工作流编排",
+    "roleRuntime": "本地推理底座",
+    "roleRag": "RAG & 采集",
+    "roleBrowser": "浏览器 / GUI",
+    "ecosystems": {
+      "claude-code": {
+        "name": "Claude Code & Skills",
+        "short": "Claude Code",
+        "desc": "Skills 技能包、Hooks、记忆扩展、多会话编排与路由代理"
+      },
+      "chatgpt": {
+        "name": "ChatGPT / OpenAI",
+        "short": "ChatGPT",
+        "desc": "Codex 编程辅助、Prompt 工程模板与 OpenAI 协议兼容生态"
+      },
+      "deepseek": {
+        "name": "DeepSeek 生态",
+        "short": "DeepSeek",
+        "desc": "DeepSeek Harness、本地 R1 部署、微调与高性价比路由客户端"
+      },
+      "gemini-qwen": {
+        "name": "Gemini / Qwen 生态",
+        "short": "Gemini / Qwen",
+        "desc": "Gemini CLI、Qwen 本地部署、多模态图像语音与开源模型底座"
+      },
+      "mcp": {
+        "name": "MCP 协议与服务器",
+        "short": "MCP",
+        "desc": "Model Context Protocol 服务端、GitHub/浏览器/文档连接器"
+      },
+      "coding-agents": {
+        "name": "Cursor / OpenCode 代理",
+        "short": "Coding Agents",
+        "desc": "终端编程智能体、IDE 规则集与自动化 Code Review 工具"
+      },
+      "openclaw": {
+        "name": "OpenClaw 自主 Agent",
+        "short": "OpenClaw",
+        "desc": "OpenClaw、NanoClaw、ZeroClaw 自主执行运行时与插件扩展"
+      },
+      "rag-memory": {
+        "name": "RAG / 记忆 / 采集",
+        "short": "RAG & Memory",
+        "desc": "向量检索、Agent 持久化记忆、PDF OCR 与 AI 网页爬取清洗"
+      },
+      "workflows": {
+        "name": "多智能体与工作流",
+        "short": "Workflows",
+        "desc": "n8n、Dify、LangGraph、CrewAI 编排框架与自动化流水线"
+      },
+      "local-llm": {
+        "name": "本地大模型推理底座",
+        "short": "Local LLM",
+        "desc": "Ollama、vLLM、llama.cpp、Open WebUI 与本地音视频生成"
+      },
+      "browser-gui": {
+        "name": "浏览器 / GUI 操控",
+        "short": "Browser GUI",
+        "desc": "Browser Use、UI-TARS、Stagehand 网页与桌面视觉 Agent"
+      }
+    }
   },
   "en": {
     "htmlLang": "en",
@@ -296,17 +423,17 @@
     "scenes": {
       "all": "All",
       "general": "General",
-      "overseas": "🌏 Growth & operations"
+      "overseas": "Growth & ops"
     },
     "usages": {
-      "online": "🌐 Online",
-      "desktop": "💻 Desktop",
-      "cli": "⌨️ CLI",
-      "selfhost": "🐳 Self-hosted",
-      "lib": "📦 Library",
-      "list": "📚 Lists",
-      "extension": "🧩 Extensions",
-      "mobile": "📱 Mobile app"
+      "online": "Online",
+      "desktop": "Desktop",
+      "cli": "CLI",
+      "selfhost": "Self-hosted",
+      "lib": "Library",
+      "list": "Lists",
+      "extension": "Extensions",
+      "mobile": "Mobile"
     },
     "categories": {
       "ai-agents": "AI agents & workflows",
@@ -377,7 +504,7 @@
     "disclaimerLabel": "Disclaimer",
     "onlineHeading": "Online tools",
     "onlineSub": "Small tools that run right here in your browser. Nothing is uploaded.",
-    "privacyNote": "🔒 Everything runs locally in your browser. Files and content are never uploaded.",
+    "privacyNote": "Runs 100% locally in your browser. Files and content never leave your device.",
     "aboutThisTool": "About this tool",
     "sideScene": "Section",
     "sideUsage": "How to use",
@@ -555,7 +682,7 @@
     "nextPage": "Next",
     "pageInfo": "Page {p} of {total}",
     "quickOnlineTitle": "Instant Browser Tools · Zero Upload",
-    "quickOnlineMore": "All 20 online tools →",
+    "quickOnlineMore": "All 20 online tools",
     "tabLatest": "Latest",
     "tabPopular": "Most starred",
     "tabOnline": "Ready online",
@@ -571,7 +698,134 @@
     "relatedOpenSource": "Related open-source tools",
     "rssLabel": "RSS Feed",
     "searchResultsTitle": "Search results",
-    "clearSearchBtn": "Clear search"
+    "clearSearchBtn": "Clear search",
+    "navAiHub": "AI Agent Hub",
+    "navStacks": "Playbook Stacks",
+    "navCompare": "Comparisons",
+    "aiHubTitle": "AI Agent & Model Plugin Hub",
+    "aiHubDesc": "Organized across 11 specialized ecosystems — DeepSeek, ChatGPT, Claude Code, Gemini/Qwen, MCP, OpenClaw, RAG, and Local LLMs.",
+    "aiEcoHeading": "11 AI Agent Plugin Ecosystems",
+    "aiArchHeading": "Host Models × Plugin Protocols Map",
+    "aiArchSub": "Click any ecosystem node to filter matching projects below, or open its dedicated pillar hub.",
+    "stacksTitle": "Curated Playbook Stacks",
+    "stacksDesc": "Battle-tested end-to-end open-source stacks organized by workflow, ready to inspect and save in one click.",
+    "stackCollect": "Save full stack",
+    "stackCollected": "Saved entire stack",
+    "stackToolsHeading": "Stack Components & Roles",
+    "wizardTitle": "3-Step Tool Finder",
+    "wizardSub": "Match the right open-source tool and workflow stack by goal, setup threshold, and AI ecosystem.",
+    "wizardStep1": "1. Goal",
+    "wizardStep2": "2. Threshold",
+    "wizardStep3": "3. Ecosystem",
+    "wizardGoals": {
+      "all": "Any goal",
+      "coding": "AI coding plugins",
+      "deepseek": "DeepSeek & local",
+      "automation": "ChatGPT & workflows",
+      "infra": "Self-host & infra"
+    },
+    "wizardTiers": {
+      "all": "Any setup",
+      "online": "Ready online",
+      "cli": "Plugin / CLI",
+      "selfhost": "Docker self-host"
+    },
+    "wizardEcos": {
+      "all": "All ecosystems",
+      "claude-code": "Claude Code",
+      "deepseek": "DeepSeek",
+      "chatgpt": "ChatGPT / OpenAI",
+      "mcp": "MCP Protocol",
+      "gemini-qwen": "Gemini / Qwen",
+      "openclaw": "OpenClaw"
+    },
+    "cmdkPlaceholder": "Search tools, DeepSeek/Claude plugins, stacks, or online utils…",
+    "cmdkHint": "Instant search across 1,747 projects, 11 AI ecosystems, 8 stacks, and 20 online tools",
+    "cmdkEmpty": "No matches found. Try DeepSeek, ChatGPT, MCP, Ollama, or JSON.",
+    "compareAdd": "Compare",
+    "compareAdded": "Added",
+    "compareQueue": "Compare queue",
+    "compareNow": "Compare now",
+    "compareClear": "Clear",
+    "compareMax": "Compare up to 3 tools at once",
+    "compareNeedTwo": "Pick at least 2 tools to compare",
+    "recentHeading": "Recently viewed",
+    "faqHeading": "FAQ & Selection Notes",
+    "filterEco": "AI Ecosystem",
+    "ecoAll": "All ecosystems",
+    "allDomains": "All 14 Domains",
+    "coreChannels": "Core Channels",
+    "savedFavorites": "Favorites",
+    "positionHeading": "Positioning & Audience",
+    "compatHeading": "Ecosystem Compatibility & Specs",
+    "quickStartHeading": "Quick Start & Deploy",
+    "belongsStacks": "Featured in Playbook Stacks",
+    "ecoSiblings": "Ecosystem Plugins & Siblings",
+    "roleAll": "All roles",
+    "roleMcp": "MCP servers",
+    "roleSkill": "Skills & prompts",
+    "roleCli": "CLI coding agents",
+    "roleWorkflow": "Workflows",
+    "roleRuntime": "Local runtimes",
+    "roleRag": "RAG & crawling",
+    "roleBrowser": "Browser / GUI",
+    "ecosystems": {
+      "claude-code": {
+        "name": "Claude Code & Skills",
+        "short": "Claude Code",
+        "desc": "SKILL.md packs, hooks, cross-session memory, multi-squad orchestration, and routers"
+      },
+      "chatgpt": {
+        "name": "ChatGPT / OpenAI",
+        "short": "ChatGPT",
+        "desc": "Codex helpers, prompt engineering playbooks, and OpenAI-compatible agent stacks"
+      },
+      "deepseek": {
+        "name": "DeepSeek Ecosystem",
+        "short": "DeepSeek",
+        "desc": "DeepSeek Harness, local R1 runtimes, fine-tuning kits, and low-cost model routers"
+      },
+      "gemini-qwen": {
+        "name": "Gemini / Qwen Ecosystem",
+        "short": "Gemini / Qwen",
+        "desc": "Gemini CLI, local Qwen runners, multimodal image/audio tools, and open weights"
+      },
+      "mcp": {
+        "name": "MCP Servers & Tools",
+        "short": "MCP",
+        "desc": "Model Context Protocol servers for GitHub, Chrome DevTools, Postgres, docs, and files"
+      },
+      "coding-agents": {
+        "name": "Cursor / OpenCode Agents",
+        "short": "Coding Agents",
+        "desc": "Terminal coding agents, IDE rule packs, and autonomous software engineering tools"
+      },
+      "openclaw": {
+        "name": "OpenClaw Ecosystem",
+        "short": "OpenClaw",
+        "desc": "OpenClaw, NanoClaw, ZeroClaw autonomous agent runtimes and extension plugins"
+      },
+      "rag-memory": {
+        "name": "RAG, Memory & Crawling",
+        "short": "RAG & Memory",
+        "desc": "Vector retrieval, persistent agent memory, PDF OCR, and AI-ready web scraping"
+      },
+      "workflows": {
+        "name": "Multi-Agent Workflows",
+        "short": "Workflows",
+        "desc": "n8n, Dify, LangGraph, CrewAI orchestration platforms and agentic pipelines"
+      },
+      "local-llm": {
+        "name": "Local LLM & Multimodal",
+        "short": "Local LLM",
+        "desc": "Ollama, vLLM, llama.cpp, Open WebUI, and offline voice/image/video inference"
+      },
+      "browser-gui": {
+        "name": "Browser & GUI Agents",
+        "short": "Browser GUI",
+        "desc": "Browser Use, UI-TARS, Stagehand web and desktop computer-use agents"
+      }
+    }
   },
   "tagTranslations": {
     "去水印": "Watermark removal",
@@ -904,49 +1158,33 @@
     {
       "key": "ai-agents",
       "zh": "AI 助手与智能体",
-      "en": "AI assistants & agents",
+      "en": "AI agents & workflows",
       "cats": [
         "ai-agents"
       ]
     },
     {
-      "key": "business-support",
-      "zh": "商业与客服",
-      "en": "Business & support",
+      "key": "ai-models",
+      "zh": "大模型与推理引擎",
+      "en": "LLMs & inference",
       "cats": [
-        "business-support"
-      ]
-    },
-    {
-      "key": "design-creativity",
-      "zh": "创作与设计",
-      "en": "Design & creativity",
-      "cats": [
-        "design-creativity"
+        "ai-models"
       ]
     },
     {
       "key": "dev-tools",
-      "zh": "开发工具",
-      "en": "Developer tools",
+      "zh": "开发与命令行工具",
+      "en": "Developer & CLI tools",
       "cats": [
         "dev-tools"
       ]
     },
     {
-      "key": "developer-submissions",
-      "zh": "开发者提交",
-      "en": "Developer Submissions",
+      "key": "dev-frameworks",
+      "zh": "框架与组件库",
+      "en": "Frameworks & UI kits",
       "cats": [
-        "developer-submissions"
-      ]
-    },
-    {
-      "key": "fun-games",
-      "zh": "娱乐与游戏",
-      "en": "Fun & games",
-      "cats": [
-        "fun-games"
+        "dev-frameworks"
       ]
     },
     {
@@ -958,27 +1196,11 @@
       ]
     },
     {
-      "key": "marketing-growth",
-      "zh": "营销与增长",
-      "en": "Marketing & growth",
+      "key": "design-creativity",
+      "zh": "创作与设计",
+      "en": "Design & creativity",
       "cats": [
-        "marketing-growth"
-      ]
-    },
-    {
-      "key": "mobile-iot",
-      "zh": "移动与物联",
-      "en": "Mobile & IoT",
-      "cats": [
-        "mobile-iot"
-      ]
-    },
-    {
-      "key": "productivity",
-      "zh": "效率与协作",
-      "en": "Productivity & collaboration",
-      "cats": [
-        "productivity"
+        "design-creativity"
       ]
     },
     {
@@ -995,6 +1217,54 @@
       "en": "Writing & knowledge",
       "cats": [
         "writing-knowledge"
+      ]
+    },
+    {
+      "key": "productivity",
+      "zh": "效率与协作",
+      "en": "Productivity & collaboration",
+      "cats": [
+        "productivity"
+      ]
+    },
+    {
+      "key": "marketing-growth",
+      "zh": "营销与增长",
+      "en": "Marketing & growth",
+      "cats": [
+        "marketing-growth"
+      ]
+    },
+    {
+      "key": "business-support",
+      "zh": "商业与客服",
+      "en": "Business & support",
+      "cats": [
+        "business-support"
+      ]
+    },
+    {
+      "key": "mobile-iot",
+      "zh": "移动与物联",
+      "en": "Mobile & IoT",
+      "cats": [
+        "mobile-iot"
+      ]
+    },
+    {
+      "key": "fun-games",
+      "zh": "娱乐与游戏",
+      "en": "Fun & games",
+      "cats": [
+        "fun-games"
+      ]
+    },
+    {
+      "key": "learning-lists",
+      "zh": "学习与清单资源",
+      "en": "Learning & awesome lists",
+      "cats": [
+        "learning-lists"
       ]
     }
   ]

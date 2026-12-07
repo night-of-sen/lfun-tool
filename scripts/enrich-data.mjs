@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 数据清洗、分类再平衡、usage/form 回填与双语描述净化脚本
+// 数据清洗、去重、分类再平衡、11 大 AI Agent 插件生态标注、usage/form 回填与双语描述净化脚本
 // 幂等执行：既可一次性清洗存量，也接入 CI 在 sync-github 之后自动补齐新发现条目
 import { readFile, writeFile } from "node:fs/promises";
 import { resolve, dirname } from "node:path";
@@ -23,7 +23,30 @@ try { leads = JSON.parse(await readFile(LEADS_PATH, "utf8")).items || {}; } catc
 
 const CJK_RE = /[\u4e00-\u9fff]/;
 
-// 开发者投稿的明确功能分类映射（不再把「开发者提交」当主分类，改为社区来源标签）
+// 0. 合并/去重明确因组织改名而重复入库的项目（opencode: sst/opencode -> anomalyco/opencode）
+function dedupeList(list) {
+  const hasPrimary = list.some((t) => t.id === "opencode");
+  const secondary = list.find((t) => t.id === "opencode-2");
+  if (hasPrimary && secondary) {
+    const out = [];
+    for (const t of list) {
+      if (t.id === "opencode-2") continue;
+      if (t.id === "opencode") {
+        t.repo = secondary.repo || "anomalyco/opencode";
+        if (secondary.stars > (t.stars || 0)) t.stars = secondary.stars;
+      }
+      out.push(t);
+    }
+    return { list: out, removed: 1 };
+  }
+  return { list, removed: 0 };
+}
+
+const d1 = dedupeList(data.items || []);
+data.items = d1.list;
+const d2 = dedupeList(src.items || []);
+src.items = d2.list;
+
 const COMMUNITY_CAT_MAP = {
   "mangatranslate": "design-creativity",
   "what-time-zone-am-i": "productivity",
@@ -60,9 +83,7 @@ function isLearningOrList(t) {
 function isAiModel(t) {
   const text = combinedText(t);
   const tags = (t.tags || []).map((x) => String(x).toLowerCase());
-  // 明显属于大模型推理、模型权重、训练微调、视觉/语音/视频生成引擎的项目拆入 ai-models
   if (/\b(inference|ollama|vllm|llama\.cpp|llama-cpp|ggml|gguf|mlx|sglang|tensorrt|transformers|diffusers|stable-diffusion|comfyui|whisper|tts|text-to-speech|speech-to-text|voice cloning|voice-cloning|asr|ocr|image generation|video generation|fine-tun|finetun|lora|qlora|unsloth|qwen|deepseek|llama|gemma|mistral|wan2|ltx-|trellis|dinov|yolo|gfpgan|sam2|flux|kokoro|bark|f5-tts|chatterbox|voxcpm|open-webui|gpt4all|jan|localai|lm-studio|pytorch|tensorflow|keras|jax|onnx)\b/i.test(text)) {
-    // 排除纯 agent/mcp/claude-code 编排框架
     if (!/\b(mcp-server|claude-code|coding-agent|browser-use|agent-framework|multi-agent)\b/i.test(text)) {
       return true;
     }
@@ -77,7 +98,6 @@ function isDevFramework(t) {
   const text = combinedText(t);
   const tags = (t.tags || []).map((x) => String(x).toLowerCase());
   if (/\b(framework|ui library|component library|components|react|vue|svelte|angular|nextjs|next\.js|nuxt|astro|remix|django|fastapi|flask|spring|laravel|rails|express|nestjs|hono|elysia|gin|fiber|actix|axum|tailwind|bootstrap|shadcn|radix|chakra|ant-design|element-ui|echarts|chart\.js|d3|three\.js|pixi|gsap|framer|motion|orm|prisma|drizzle|typeorm|graphql|trpc|zod|redux|zustand|axios|lodash|dayjs|sharp|ffmpeg\.wasm|wasm|sdk|library for|toolkit for|javascript library|python library|rust crate|go library|ui kit|css framework|icon|icons|font-awesome|tabler-icons|lucide|normalize\.css)\b/i.test(text)) {
-    // 排除终端工具/编辑器/IDE/CLI
     if (!/\b(editor|ide|terminal|neovim|vim|vscode|shell|cli tool|command-line tool|package manager|debugger|git client)\b/i.test(text)) {
       return true;
     }
@@ -92,15 +112,9 @@ function rebalanceCategory(t) {
   if (t.category === "developer-submissions") {
     return COMMUNITY_CAT_MAP[t.id] || "productivity";
   }
-  if (isLearningOrList(t)) {
-    return "learning-lists";
-  }
-  if (t.category === "ai-agents" && isAiModel(t)) {
-    return "ai-models";
-  }
-  if (t.category === "dev-tools" && isDevFramework(t)) {
-    return "dev-frameworks";
-  }
+  if (isLearningOrList(t)) return "learning-lists";
+  if (t.category === "ai-agents" && isAiModel(t)) return "ai-models";
+  if (t.category === "dev-tools" && isDevFramework(t)) return "dev-frameworks";
   return t.category || "dev-tools";
 }
 
@@ -119,54 +133,41 @@ function inferUsage(t) {
     return [...out];
   }
 
-  // Browser extension / userscript
   if (/\b(chrome extension|browser extension|firefox extension|edge extension|userscript|tampermonkey|violentmonkey|ublock|webextension|add-on|addon)\b/i.test(text) ||
       tags.some((x) => /^(chrome-extension|browser-extension|firefox-extension|userscript|extension)$/.test(x))) {
     out.add("extension");
   }
-
-  // Mobile app
   if (/\b(android app|ios app|mobile app|apk|ipa|f-droid|iphone|ipad|react native app|flutter app)\b/i.test(text) ||
       (t.category === "mobile-iot" && /\b(android|ios|kotlin|swift|apk|mobile)\b/i.test(text) && !/\b(framework|sdk|library|esp32|arduino|zigbee|home-assistant)\b/i.test(text))) {
     out.add("mobile");
   }
-
-  // Self-hosted / server / web platform
   if (hasDocker ||
       /\b(self-hosted|selfhost|docker|kubernetes|k8s|homelab|web ui|webui|dashboard|cms|wiki|erp|crm|helpdesk|media server|home server|reverse proxy|database|analytics platform|monitoring|status page|password manager|cloud storage|chat server|forum|git server|workflow automation|low-code|no-code|open-source alternative to)\b/i.test(text) ||
       tags.some((x) => /^(self-hosted|selfhosted|docker|homelab|server|web-app|cms|wiki|dashboard|monitoring|database)$/.test(x))) {
     out.add("selfhost");
   }
-
-  // CLI / terminal / MCP / coding agent CLI
   if (/\b(cli|command-line|command line|terminal|tui|shell|zsh|bash|fish|tmux|neovim|vim|curl|grep|find|ls|cat|git|package manager|cli tool|coding agent|claude code|codex|mcp server|mcp-server)\b/i.test(text) ||
       tags.some((x) => /^(cli|terminal|tui|shell|command-line|mcp|neovim|vim|cli-tool)$/.test(x))) {
     out.add("cli");
   }
-
-  // Desktop app / GUI / Game
   if (/\b(desktop app|desktop client|electron|tauri|macos|windows|linux app|cross-platform app|gui|ide|code editor|text editor|browser|media player|video editor|image editor|screenshot|screen recorder|launcher|file manager|emulator|game engine|open-source game|2d game|3d game|fps|rpg|debloat|optimizer|window manager)\b/i.test(text) ||
       t.category === "fun-games" ||
       tags.some((x) => /^(desktop|electron|tauri|macos|windows|gui|editor|ide|browser|game|emulator)$/.test(x))) {
     out.add("desktop");
   }
 
-  // Online / Web app (only when non-GitHub, non-docs live site)
   const hp = (t.homepage || t.work_url || "").toLowerCase();
   const hasRealWebHp = hp && !/github\.com|github\.io\/.*docs|readthedocs|npmjs\.com|pypi\.org|crates\.io|pkg\.go\.dev|huggingface\.co\/papers|arxiv\.org/.test(hp);
   if (t.form === "web" || t.approved ||
       (hasRealWebHp && /\b(online|web app|webapp|browser-based|in your browser|playground|hosted|saas|live demo|web tool|generator|converter|visualizer|whiteboard|canvas|diagram)\b/i.test(text))) {
     out.add("online");
   }
-
-  // Library / Framework / SDK / Model / Skill
   if (t.category === "dev-frameworks" ||
       /\b(framework|library|sdk|package|crate|module|toolkit|engine|runtime|compiler|parser|orm|driver|component|ui kit|css|icon|font|plugin|skill|skills|agent framework|api|model|weights|pytorch|tensorflow|inference|fine-tuning|benchmark|dataset)\b/i.test(text) ||
       tags.some((x) => /^(library|framework|sdk|package|component|plugin|api|model|llm|machine-learning|deep-learning|skills|agent-skills)$/.test(x))) {
     out.add("lib");
   }
 
-  // Clean fallback so 0 tools are left with empty usage
   if (out.size === 0) {
     if (hasRealWebHp && !t.repo) out.add("online");
     else if (t.language === "Markdown" || !t.language) out.add("list");
@@ -177,9 +178,45 @@ function inferUsage(t) {
   return [...out];
 }
 
+// 11 大 AI Agent 与模型插件生态识别规则
+const ECO_RULES = [
+  ["claude-code", /claude[-_\s]?code|claude[-_\s]?skill|anthropic|ccusage|claude[-_\s]?mem|claude[-_\s]?squad|claude[-_\s]?router|superpowers/i],
+  ["chatgpt", /chatgpt|openai|\bgpt\b|gpt-?4|codex|whisper/i],
+  ["deepseek", /deepseek/i],
+  ["gemini-qwen", /gemini|qwen|\bgemma\b/i],
+  ["mcp", /\bmcp\b|model[-_\s]?context[-_\s]?protocol|fastmcp|smithery|context7/i],
+  ["coding-agents", /cursor|opencode|windsurf|aider|cline|openhands|swe[-_\s]?agent|coding[-_\s]?agent|copilot|cc[-_\s]?switch|spec[-_\s]?kit/i],
+  ["openclaw", /openclaw|nanoclaw|zeroclaw|claw[-_\s]?code|\bclaw\b/i],
+  ["rag-memory", /\brag\b|firecrawl|ragflow|mem0|memos|mempalace|docling|\bocr\b|scrapling|graphrag|vector[-_\s]?database|crawler/i],
+  ["workflows", /\bn8n\b|\bdify\b|coze|langgraph|langchain|crewai|autogen|metagpt|flowise|langflow|voltagent|multi[-_\s]?agent|workflow/i],
+  ["local-llm", /ollama|\bvllm\b|llama[-._]?cpp|open[-_\s]?webui|comfyui|sd[-_\s]?webui|cherry[-_\s]?studio|\bjan\b|gpt4all|unsloth|sglang|localai|gguf|mlx|whisper|\btts\b|text-to-speech|diffusion|transformers|lmstudio/i],
+  ["browser-gui", /browser[-_\s]?use|computer[-_\s]?use|stagehand|gui[-_\s]?agent|autoglm|ui[-_\s]?tars|page[-_\s]?agent/i]
+];
+
+function inferEcosystems(t) {
+  const txt = combinedText(t);
+  const matched = [];
+  for (const [slug, re] of ECO_RULES) {
+    if (re.test(txt)) matched.push(slug);
+  }
+  return matched;
+}
+
+function inferPluginRole(t, ecosystems) {
+  const txt = combinedText(t);
+  if (!ecosystems.length && t.category !== "ai-agents" && t.category !== "ai-models") return "";
+  if (ecosystems.includes("mcp") || /\bmcp\b|model[-_\s]?context[-_\s]?protocol/i.test(txt)) return "mcp";
+  if (ecosystems.includes("browser-gui")) return "browser";
+  if (/\bskills?\b|slash[-_\s]?command|subagent|prompts?|awesome-claude|harness|rules/i.test(txt)) return "skill";
+  if (ecosystems.includes("workflows") || /\b(n8n|dify|langgraph|crewai|autogen|flowise|langflow|coze)\b/i.test(txt)) return "workflow";
+  if (ecosystems.includes("local-llm") || /\b(ollama|vllm|llama\.cpp|open-webui|comfyui|whisper|tts)\b/i.test(txt)) return "runtime";
+  if (ecosystems.includes("rag-memory") || /\b(rag|firecrawl|ragflow|mem0|memos|ocr)\b/i.test(txt)) return "rag";
+  if (ecosystems.includes("coding-agents") || (t.usage || []).includes("cli")) return "cli";
+  return "";
+}
+
 function cleanBilingualDesc(t) {
   const lead = leads[t.id];
-  // 1. 补齐中文描述（写进 desc-zh.json，保持 tools.json 和 desc-zh.json 都干净）
   const hasGoodZh = t.desc && CJK_RE.test(t.desc);
   if (!hasGoodZh) {
     if (descZh[t.id] && CJK_RE.test(descZh[t.id])) {
@@ -189,12 +226,10 @@ function cleanBilingualDesc(t) {
       descZh[t.id] = lead.zh;
     }
   }
-  // 2. 清理英文描述里的中文字符（167 条历史污染）
   if (!t.descEn || CJK_RE.test(t.descEn)) {
     if (lead && lead.en && !CJK_RE.test(lead.en)) {
       t.descEn = lead.en;
     } else if (t.descEn && CJK_RE.test(t.descEn)) {
-      // 尝试提取双语描述中的英文部分
       const stripped = t.descEn
         .replace(/:[a-z0-9_+-]+:/gi, "")
         .replace(/[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]+/g, " ")
@@ -204,14 +239,12 @@ function cleanBilingualDesc(t) {
       if (stripped.length >= 20) t.descEn = stripped;
     }
   }
-  // 清理 descEn 开头的 GitHub emoji shortcode 如 :octocat: :books:
   if (t.descEn) {
     t.descEn = t.descEn.replace(/^(:[a-z0-9_+-]+:\s*)+/i, "").trim();
   }
 }
 
-let catChanged = 0, usageFilled = 0, zhFixed = 0, enFixed = 0;
-
+let catChanged = 0, usageFilled = 0, zhFixed = 0, enFixed = 0, ecoTagged = 0;
 const srcById = new Map((src.items || []).map((x) => [x.id, x]));
 
 for (const t of data.items) {
@@ -236,11 +269,17 @@ for (const t of data.items) {
   if (!hadZh && t.desc && CJK_RE.test(t.desc)) zhFixed++;
   if (hadBadEn && t.descEn && !CJK_RE.test(t.descEn)) enFixed++;
 
-  // 同步回 tools.source.json，确保下次 sync-github 不会把清洗成果覆盖掉
+  const ecos = inferEcosystems(t);
+  t.ecosystems = ecos;
+  t.pluginRole = inferPluginRole(t, ecos);
+  if (ecos.length) ecoTagged++;
+
   const sItem = srcById.get(t.id);
   if (sItem) {
     sItem.category = t.category;
     sItem.usage = t.usage;
+    sItem.ecosystems = t.ecosystems;
+    sItem.pluginRole = t.pluginRole;
     if (t.desc && (!sItem.desc || !CJK_RE.test(sItem.desc))) sItem.desc = t.desc;
     if (t.descEn && (!sItem.descEn || CJK_RE.test(sItem.descEn))) sItem.descEn = t.descEn;
   }
@@ -250,19 +289,15 @@ await writeFile(TOOLS_PATH, JSON.stringify(data, null, 2) + "\n", "utf8");
 await writeFile(SRC_PATH, JSON.stringify(src, null, 2) + "\n", "utf8");
 await writeFile(DESC_ZH_PATH, JSON.stringify(descZh, null, 2) + "\n", "utf8");
 
-// 统计结果
-const byCat = {};
-let emptyUsage = 0, remainingEnWithZh = 0, remainingZhWithoutZh = 0;
+const byEco = {};
 for (const t of data.items) {
-  byCat[t.category] = (byCat[t.category] || 0) + 1;
-  if (!t.usage || !t.usage.length) emptyUsage++;
-  if (!t.descEn || CJK_RE.test(t.descEn)) remainingEnWithZh++;
-  if (!t.desc || !CJK_RE.test(t.desc)) remainingZhWithoutZh++;
+  for (const e of (t.ecosystems || [])) byEco[e] = (byEco[e] || 0) + 1;
 }
 
-console.log("数据清洗完成:");
+console.log("数据清洗与生态标注完成:");
+console.log("  去重删除:", d1.removed, "条 (opencode-2)");
 console.log("  分类重平衡:", catChanged, "条");
-console.log("  usage 回填:", usageFilled, "条（剩余空 usage:", emptyUsage + "）");
-console.log("  中文简介补齐:", zhFixed, "条（剩余缺中文:", remainingZhWithoutZh + "）");
-console.log("  英文简介净化:", enFixed, "条（剩余含中文:", remainingEnWithZh + "）");
-console.log("  新分类分布:", byCat);
+console.log("  usage 回填:", usageFilled, "条");
+console.log("  中文简介补齐:", zhFixed, "条, 英文净化:", enFixed, "条");
+console.log("  AI 生态标注工具数:", ecoTagged, "条");
+console.log("  11 大 AI Agent 生态分布:", byEco);

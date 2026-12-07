@@ -1,11 +1,19 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, LANGS, TIER_LABELS, PLATFORM_LABELS, has, sceneKey, authorSlug } from "./config.mjs";
+import {
+  ROOT, AI_ECOSYSTEM_ORDER, FLAGSHIP_LIMIT,
+  TIER_LABELS, PLATFORM_LABELS, has, sceneKey, authorSlug
+} from "./config.mjs";
+
+const CJK_RE = /[\u4e00-\u9fff]/;
+
+// 同名分叉长尾仓（默认归入 L3 noindex，防止同站关键词互相蚕食）
+const SECONDARY_CLONE_RE = /^(skills-(?:[2-9]|10)|agent-skills-[2-9]|awesome-claude-skills-[2-9]|claude-code-2|how-to-live-better|marketing-skills|dsh-desktop-2|awesome-gpt-image-2-2|cli-2)$/;
 
 export async function loadSiteData() {
   const h = createHash("sha1");
-  for (const f of ["styles.css", "app.js", "online.js", "sponsors.js", "scripts/i18n.json"]) {
+  for (const f of ["styles.css", "app.js", "online.js", "sponsors.js", "scripts/i18n.json", "scripts/build/icons.mjs"]) {
     try { h.update(await readFile(join(ROOT, f))); } catch (e) {}
   }
   const ASSET_V = h.digest("hex").slice(0, 8);
@@ -31,6 +39,8 @@ export async function loadSiteData() {
   try { ALIASES = JSON.parse(await readFile(join(ROOT, "scripts/aliases.json"), "utf8")); } catch (e) {}
   let curatedPairsRaw = [];
   try { curatedPairsRaw = JSON.parse(await readFile(join(ROOT, "scripts/comparisons.json"), "utf8")).pairs || []; } catch (e) {}
+  let stacksRaw = [];
+  try { stacksRaw = JSON.parse(await readFile(join(ROOT, "scripts/stacks.json"), "utf8")).stacks || []; } catch (e) {}
 
   const items = rawData.items || [];
   const syncedAt = (rawData.generatedAt || "").slice(0, 10);
@@ -50,6 +60,23 @@ export async function loadSiteData() {
     titleKeyCount[k] = (titleKeyCount[k] || 0) + 1;
   }
 
+  // 校验并加载 8 套组合栈
+  const stacks = stacksRaw.map((st) => ({
+    ...st,
+    resolvedTools: (st.tools || [])
+      .map((entry) => ({ ...entry, tool: itemsById.get(entry.id) }))
+      .filter((entry) => !!entry.tool)
+  })).filter((st) => st.resolvedTools.length >= 2);
+
+  // 工具归属组合栈反向映射
+  const stacksByTool = new Map();
+  for (const st of stacks) {
+    for (const entry of st.resolvedTools) {
+      if (!stacksByTool.has(entry.tool.id)) stacksByTool.set(entry.tool.id, []);
+      stacksByTool.get(entry.tool.id).push(st);
+    }
+  }
+
   function titleNeedsOwner(t) {
     const k = (t.name || "") + "\0" + (t.category || "");
     return (titleKeyCount[k] || 0) > 1;
@@ -63,12 +90,33 @@ export async function loadSiteData() {
     const l = toolLeads[t.id];
     return l ? (l[lang] || "") : "";
   }
+
+  // 严格双语纯度：中文页绝不回退渲染整段英文 README（根治 431 个混语页被 Google 降权问题）
   function readmeOf(t, lang) {
-    if (lang === "zh" && readmesZh[t.id]) return readmesZh[t.id];
+    if (lang === "zh") {
+      const zh = readmesZh[t.id];
+      return (zh && CJK_RE.test(zh)) ? zh : "";
+    }
     const r = readmes[t.id];
-    return r && r.summary ? r.summary : "";
+    const sum = r && r.summary ? String(r.summary) : "";
+    if (!sum) return "";
+    const cjkCount = (sum.match(/[\u4e00-\u9fff]/g) || []).length;
+    return cjkCount > sum.length * 0.25 ? "" : sum;
   }
+
   function catLabel(lang, k) { return (T[lang].categories || {})[k] || k; }
+  function ecoLabel(lang, slug) {
+    const e = (T[lang].ecosystems || {})[slug];
+    return e ? e.name : slug;
+  }
+  function ecoShort(lang, slug) {
+    const e = (T[lang].ecosystems || {})[slug];
+    return e ? e.short : slug;
+  }
+  function ecoDesc(lang, slug) {
+    const e = (T[lang].ecosystems || {})[slug];
+    return e ? e.desc : "";
+  }
   function tagLabel(lang, tag) {
     if (lang !== "en") return tag;
     return (T.tagTranslations && T.tagTranslations[tag]) || tag;
@@ -147,7 +195,7 @@ export async function loadSiteData() {
 
   function tierLabel(t, lang) { return TIER_LABELS[lang][deployTier(t)]; }
 
-  // 预计算作者分组（创作者页只给 >= 3 个作品的作者生成，避免过多薄页）
+  // 创作者聚合（>=3 个作品建页；>=5 个作品进入 Sitemap 索引）
   const authorMap = {};
   for (const x of items) {
     const name = authorOf(x);
@@ -159,30 +207,72 @@ export async function loadSiteData() {
   const allAuthors = Object.values(authorMap);
   const multiAuthorList = allAuthors.filter((g) => g.works.length >= 3);
   const multiAuthorSlugs = new Set(multiAuthorList.map((g) => g.slug));
+  const indexableAuthorSlugs = new Set(allAuthors.filter((g) => g.works.length >= 5).map((g) => g.slug));
 
-  // 人工策展的高意图对比页（替代旧版无意义自动配对）
+  // 策展横向对比
   const comparePairList = [];
+  const compareToolIds = new Set();
   for (const [idA, idB] of curatedPairsRaw) {
     const a = itemsById.get(idA);
     const b = itemsById.get(idB);
-    if (a && b) comparePairList.push({ a, b, category: a.category });
+    if (a && b) {
+      comparePairList.push({ a, b, category: a.category });
+      compareToolIds.add(a.id);
+      compareToolIds.add(b.id);
+    }
   }
 
-  // 预计算分类排名，避免在 1748 个详情页里重复 O(N^2) 排序
+  // L2 旗舰深度页筛选门禁：确保进入 Google Sitemap 的工具页全为高价值、非重复、非归档项目
+  const flagshipCandidates = items.filter((t) => {
+    if (t.archived) return false;
+    if (SECONDARY_CLONE_RE.test(t.id)) return false;
+    const hasZh = !!(t.desc && CJK_RE.test(t.desc));
+    const hasEn = !!(t.descEn && !CJK_RE.test(t.descEn));
+    return hasZh && hasEn;
+  }).map((t) => {
+    const score =
+      (t.approved ? 500000 : 0) +
+      (stacksByTool.has(t.id) ? 200000 : 0) +
+      (compareToolIds.has(t.id) ? 150000 : 0) +
+      (affiliateOf(t) ? 100000 : 0) +
+      (readmesZh[t.id] ? 15000 : 0) +
+      (readmes[t.id] && readmes[t.id].summary ? 8000 : 0) +
+      (t.dockerCmd ? 5000 : 0) +
+      (t.stars || 0);
+    return { t, score };
+  }).sort((a, b) => b.score - a.score);
+
+  const flagshipIds = new Set(flagshipCandidates.slice(0, FLAGSHIP_LIMIT).map((x) => x.t.id));
+
+  // 按分类 & 按 11 大 AI Agent 生态预分组
   const catRankMap = new Map();
   const byCat = {};
   for (const t of items) (byCat[t.category] = byCat[t.category] || []).push(t);
   for (const k of Object.keys(byCat)) {
     const sorted = byCat[k].slice().sort((a, b) => (b.stars || 0) - (a.stars || 0));
+    byCat[k] = sorted;
     sorted.forEach((t, idx) => catRankMap.set(t.id, idx + 1));
   }
 
-  // 生成外置多语言脚本，消除 3,893 个 HTML 里重复内联的 37 MB JSON
-  function buildClientI18nJs(lang) {
-    return "window.__I18N__=" + JSON.stringify(T[lang]) + ";\n";
+  const byEco = {};
+  for (const slug of AI_ECOSYSTEM_ORDER) byEco[slug] = [];
+  for (const t of items) {
+    for (const slug of (t.ecosystems || [])) {
+      if (byEco[slug]) byEco[slug].push(t);
+    }
+  }
+  for (const slug of AI_ECOSYSTEM_ORDER) {
+    byEco[slug].sort((a, b) => (b.stars || 0) - (a.stars || 0));
   }
 
-  // 生成极简客户端索引（供首页搜索、/explore/ 筛选分页、/category/ 翻页使用）
+  function buildClientI18nJs(lang) {
+    const payload = {
+      ...T[lang],
+      tierLabels: TIER_LABELS[lang]
+    };
+    return "window.__I18N__=" + JSON.stringify(payload) + ";\n";
+  }
+
   function buildSearchIndex(lang) {
     return items.map((t) => {
       const a = primaryAction(t, lang);
@@ -199,6 +289,7 @@ export async function loadSiteData() {
       (ALIASES[t.id] || []).forEach((x) => extraTokens.push(x));
       if (t.language) extraTokens.push(t.language);
       (t.platforms || []).forEach((p) => { if (PLATFORM_LABELS[p]) extraTokens.push(PLATFORM_LABELS[p]); });
+      (t.ecosystems || []).forEach((ek) => extraTokens.push(ek + " " + ecoLabel(lang, ek)));
 
       return {
         id: t.id,
@@ -206,6 +297,8 @@ export async function loadSiteData() {
         r: t.repo || "",
         d: descOf(t, lang),
         c: t.category,
+        ec: t.ecosystems || [],
+        pr: t.pluginRole || "",
         sc: sceneKey(t),
         u: t.usage || [],
         f: formOf(t),
@@ -215,6 +308,7 @@ export async function loadSiteData() {
         tg: tagsShown,
         st: t.stars || 0,
         lg: t.language || "",
+        lc: t.license || "",
         up: t.pushedAt || "",
         ad: t.addedAt || t.pushedAt || "",
         au: authorOf(t),
@@ -224,7 +318,6 @@ export async function loadSiteData() {
         ap: t.approved ? 1 : 0,
         ar: t.archived ? 1 : 0,
         ca: t.caution || "",
-        ss: t.screenshot_url || "",
         al: a.label,
         au2: a.url,
         sr: extraTokens.join(" ").toLowerCase()
@@ -232,7 +325,6 @@ export async function loadSiteData() {
     });
   }
 
-  // 生成极简 PHP 查找表（供 api/slots.php 和 api/try.php 使用，避免每次解析 1.4 MB tools.json）
   function buildLookupMap() {
     const out = {};
     for (const t of items) {
@@ -252,9 +344,12 @@ export async function loadSiteData() {
 
   return {
     ASSET_V, T, PRICING, AFFILIATES, PAGES, APPS, ALIASES,
-    items, itemsById, syncedAt, newsDays, readmes, byCat, catRankMap,
-    allAuthors, multiAuthorList, multiAuthorSlugs, comparePairList,
-    titleNeedsOwner, descOf, leadOf, readmeOf, catLabel, tagLabel,
+    items, itemsById, syncedAt, newsDays, readmes, byCat, byEco, catRankMap,
+    stacks, stacksByTool, flagshipIds,
+    allAuthors, multiAuthorList, multiAuthorSlugs, indexableAuthorSlugs,
+    comparePairList, compareToolIds,
+    titleNeedsOwner, descOf, leadOf, readmeOf,
+    catLabel, ecoLabel, ecoShort, ecoDesc, tagLabel,
     affiliateOf, goPathFor, outRel, baseAction, primaryAction,
     formOf, priceKeyOf, priceLabelOf, authorOf, deployTier, tierLabel,
     buildClientI18nJs, buildSearchIndex, buildLookupMap

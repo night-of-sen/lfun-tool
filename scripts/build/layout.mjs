@@ -1,171 +1,410 @@
+// 全站统一 App Shell 布局（Style 03: 精密极客硬件仪器 × 交互点阵矩阵）
+// 覆盖首页、AI Agent Hub、专题栈、探索页、分类页、详情页、在线工具、新闻与静态页
+
 import {
-  DOMAIN, LANGS, DEFAULT_LANG, esc, abs, otherLang,
-  homePath, explorePath, categoriesPath, onlineIndexPath, compareIndexPath,
-  newsPath, newsRssPath, contentPath
+  DOMAIN,
+  AI_ECOSYSTEM_ORDER,
+  esc,
+  abs,
+  otherLang,
+  homePath,
+  aiHubPath,
+  aiEcoPath,
+  stacksIndexPath,
+  stackPath,
+  explorePath,
+  catPath,
+  categoriesPath,
+  onlineIndexPath,
+  compareIndexPath,
+  newsPath,
+  newsRssPath,
+  contentPath,
 } from "./config.mjs";
+import { ICONS, FAVICON_DATA_URI, ecoIcon, catIcon } from "./icons.mjs";
 
-export const ICON = {
-  home: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>',
-  compass: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
-  bolt: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg>',
-  grid: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
-  news: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h4v4H7z"/><path d="M14 8h3"/><path d="M14 11h3"/><path d="M7 15h10"/></svg>'
-};
+const GA_TAG = `<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-573M99RHVE');
+</script>`;
 
-const SHARE_SVG = {
-  x: '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
-  fb: '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>',
-  li: '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>'
-};
-
-export function shareButtons(ctx, lang, pageUrl, title) {
-  const L = ctx.T[lang];
-  const u = encodeURIComponent(pageUrl);
-  const t = encodeURIComponent(title || "");
-  return '<div class="share-row">' +
-    '<span class="share-label">' + esc(L.share) + "</span>" +
-    '<a class="share-btn" href="https://twitter.com/intent/tweet?url=' + u + "&text=" + t + '" target="_blank" rel="noopener" title="X" aria-label="X">' + SHARE_SVG.x + "</a>" +
-    '<a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=' + u + '" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">' + SHARE_SVG.fb + "</a>" +
-    '<a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=' + u + '" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">' + SHARE_SVG.li + "</a>" +
-    '<button class="share-btn share-copy" type="button" data-share-copy="' + esc(pageUrl) + '">' + esc(L.shareCopy) + "</button>" +
-    "</div>";
+export function alternatePaths(rel) {
+  const clean = rel || "/";
+  if (clean === "/zh" || clean.startsWith("/zh/")) {
+    const zh = clean === "/zh" ? "/zh/" : clean;
+    const en = clean.slice(3) || "/";
+    return { zh, en };
+  }
+  const en = clean;
+  const zh = clean === "/" ? "/zh/" : `/zh${clean}`;
+  return { zh, en };
 }
 
-export function newsForm(ctx, lang, formCtx) {
-  const L = ctx.T[lang];
-  return [
-    '<form class="news-form" data-news-form data-ctx="' + esc(formCtx) + '" method="POST" action="/api/subscribe.php">',
-    '  <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off">',
-    '  <div class="news-row">',
-    '    <input type="email" name="email" required placeholder="you@example.com" aria-label="' + esc(L.newsTitle) + '">',
-    '    <button type="submit" class="btn-primary">' + esc(L.newsBtn) + "</button>",
-    "  </div>",
-    '  <p class="news-msg" data-news-msg aria-live="polite" hidden></p>',
-    "</form>"
-  ].join("\n");
+export function head(ctx, opt) {
+  const {
+    lang,
+    title,
+    desc,
+    rel,
+    ogType = "website",
+    jsonLd = [],
+    noindex = false,
+  } = opt;
+  const t = ctx.T[lang];
+  const alt = alternatePaths(rel);
+  const canonicalUrl = abs(rel);
+  const zhUrl = abs(alt.zh);
+  const enUrl = abs(alt.en);
+  const ldScripts = (Array.isArray(jsonLd) ? jsonLd : [jsonLd])
+    .filter(Boolean)
+    .map((obj) => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`)
+    .join("\n");
+
+  return `<!doctype html>
+<html lang="${esc(t.htmlLang)}" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+${GA_TAG}
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+${noindex ? `<meta name="robots" content="noindex, follow">\n` : ""}<link rel="canonical" href="${esc(canonicalUrl)}">
+<link rel="alternate" hreflang="en" href="${esc(enUrl)}">
+<link rel="alternate" hreflang="zh-CN" href="${esc(zhUrl)}">
+<link rel="alternate" hreflang="x-default" href="${esc(enUrl)}">
+<link rel="alternate" type="application/rss+xml" title="${esc(t.siteName)} RSS" href="${esc(abs(newsRssPath(lang)))}">
+<meta property="og:type" content="${esc(ogType)}">
+<meta property="og:site_name" content="${esc(t.siteName)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${esc(canonicalUrl)}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(desc)}">
+<link rel="icon" href="${FAVICON_DATA_URI}">
+<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<link rel="stylesheet" href="/styles.css?v=${esc(ctx.ASSET_V)}">
+${ldScripts}
+</head>`;
 }
 
-export function head(ctx, lang, opt) {
-  const L = ctx.T[lang];
-  const alts = LANGS.map((l) =>
-    '<link rel="alternate" hreflang="' + (l === "zh" ? "zh-CN" : "en") + '" href="' + esc(abs(opt.paths[l])) + '">'
-  ).join("\n");
-  const jsonld = opt.jsonld ? opt.jsonld.map((o) =>
-    '<script type="application/ld+json">' + JSON.stringify(o).split("</").join("<\\/") + "</script>"
-  ).join("\n") : "";
-
-  return [
-    "<!doctype html>",
-    '<html lang="' + L.htmlLang + '" data-theme="dark">',
-    "<head>",
-    '<meta charset="utf-8">',
-    '<meta name="viewport" content="width=device-width, initial-scale=1">',
-    "<!-- Google tag (gtag.js) -->",
-    '<script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>',
-    "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-573M99RHVE');</script>",
-    "<title>" + esc(opt.title) + "</title>",
-    '<meta name="description" content="' + esc(opt.desc) + '">',
-    '<meta name="theme-color" content="#0b0b0b">',
-    '<link rel="canonical" href="' + esc(abs(opt.paths[lang])) + '">',
-    alts,
-    '<link rel="alternate" hreflang="x-default" href="' + esc(abs(opt.paths[DEFAULT_LANG])) + '">',
-    '<link rel="alternate" type="application/rss+xml" title="' + esc(L.newsColTitle + " · " + L.siteName) + '" href="' + esc(abs(newsRssPath(lang))) + '">',
-    '<meta property="og:type" content="' + (opt.ogType || "website") + '">',
-    '<meta property="og:title" content="' + esc(opt.title) + '">',
-    '<meta property="og:description" content="' + esc(opt.desc) + '">',
-    '<meta property="og:url" content="' + esc(abs(opt.paths[lang])) + '">',
-    '<meta property="og:image" content="' + DOMAIN + '/og.png">',
-    '<meta property="og:site_name" content="' + esc(L.siteName) + '">',
-    '<meta name="twitter:card" content="summary_large_image">',
-    jsonld,
-    '<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">',
-    '<link rel="stylesheet" href="/styles.css?v=' + ctx.ASSET_V + '">',
-    '<script>window.__LANG__=' + JSON.stringify(lang) + ';window.__ASSET_V__=' + JSON.stringify(ctx.ASSET_V) + ';</script>',
-    '<script src="/assets/i18n.' + lang + '.js?v=' + ctx.ASSET_V + '"></script>',
-    "</head>",
-    "<body>",
-    '<div class="app-frame">'
-  ].join("\n");
+export function breadcrumbJsonLd(items) {
+  if (!items || !items.length) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: it.name,
+      ...(it.url ? { item: abs(it.url) } : {}),
+    })),
+  };
 }
 
-// 精简顶栏：5 个核心主导航 + 右侧操作区，语言切换精准对切当前页
-export function header(ctx, lang, opt = {}) {
-  const L = ctx.T[lang];
-  const active = opt.active || "";
-  const showMenu = !!opt.showMenu;
-  const showFav = !!opt.showFav;
-  const switchHref = (opt.paths && opt.paths[otherLang(lang)]) || L.langSwitchHref;
+export function shellStart(ctx, opt) {
+  const {
+    lang,
+    rel = "/",
+    activeNav = "home",
+    activeCat = "",
+    activeEco = "",
+    crumbs = [],
+    readProgress = false,
+  } = opt;
+  const t = ctx.T[lang];
+  const alt = alternatePaths(rel);
+  const switchHref = lang === "zh" ? alt.en : alt.zh;
 
-  const navItems = [
-    { key: "home", href: homePath(lang), icon: ICON.home, label: L.navHome },
-    { key: "explore", href: explorePath(lang), icon: ICON.compass, label: L.navExplore },
-    { key: "online", href: onlineIndexPath(lang), icon: ICON.bolt, label: L.navOnline },
-    { key: "categories", href: categoriesPath(lang), icon: ICON.grid, label: L.navCategories },
-    { key: "news", href: newsPath(lang), icon: ICON.news, label: L.navNews }
+  const aiTotalCount = new Set(
+    AI_ECOSYSTEM_ORDER.flatMap((slug) => (ctx.byEco[slug] || []).map((x) => x.id))
+  ).size;
+
+  const coreLinks = [
+    { id: "home", href: homePath(lang), icon: ICONS.home, label: t.navHome, count: "" },
+    { id: "ai", href: aiHubPath(lang), icon: ICONS.agentHub, label: t.navAiHub, count: String(aiTotalCount) },
+    { id: "stacks", href: stacksIndexPath(lang), icon: ICONS.stacks, label: t.navStacks, count: String(ctx.stacks.length) },
+    { id: "explore", href: explorePath(lang), icon: ICONS.compass, label: t.navExplore, count: String(ctx.items.length) },
+    { id: "online", href: onlineIndexPath(lang), icon: ICONS.bolt, label: t.navOnline, count: String(ctx.APPS.length) },
+    { id: "compare", href: compareIndexPath(lang), icon: ICONS.scale, label: t.navCompare, count: "" },
+    { id: "news", href: newsPath(lang), icon: ICONS.news, label: t.navNews, count: "" },
   ];
 
-  return [
-    '<header class="topbar">',
-    '  <div class="topbar-inner">',
-    '    <a class="brand" href="' + homePath(lang) + '">',
-    '      <span class="brand-mark">🧰</span>',
-    '      <span class="brand-name">' + esc(L.siteName) + "</span>",
-    "    </a>",
-    '    <nav class="topnav" aria-label="' + esc(L.sideNav) + '">',
-    ...navItems.map((it) =>
-      '      <a class="nav-item' + (active === it.key ? " active" : "") + '" href="' + it.href + '">' + it.icon + "<span>" + esc(it.label) + "</span></a>"
-    ),
-    "    </nav>",
-    '    <div class="topbar-actions">',
-    '      <a class="btn-primary topbar-submit" href="' + contentPath(lang, "submit") + '">' + esc(L.navSubmit) + "</a>",
-    (showMenu ? '      <button id="menu-toggle" class="btn-ghost" type="button" title="' + esc(L.menuToggle) + '">☰ <span class="menu-label">' + esc(L.filterHint) + "</span></button>" : ""),
-    (showFav ? '      <button id="fav-toggle" class="btn-ghost" type="button" title="' + esc(L.favOnly) + '">★ <span id="fav-count">0</span></button>' : ""),
-    '      <a class="btn-ghost lang-switch" href="' + esc(switchHref) + '" hreflang="' + (lang === "en" ? "zh-CN" : "en") + '">' + esc(L.langSwitch) + "</a>",
-    '      <button id="theme-toggle" class="btn-ghost" type="button" title="' + esc(L.themeTitle) + '">🌙</button>',
-    "    </div>",
-    "  </div>",
-    "</header>",
-    '<nav class="mobile-nav" aria-label="Mobile navigation">',
-    ...navItems.map((it) =>
-      '  <a class="mobile-nav-item' + (active === it.key ? " active" : "") + '" href="' + it.href + '">' + esc(it.label) + "</a>"
-    ),
-    "</nav>"
-  ].filter(Boolean).join("\n");
+  const coreHtml = coreLinks
+    .map((item) => {
+      const cls = `sb-item${activeNav === item.id && !activeEco && !activeCat ? " active" : ""}`;
+      const badge = item.count ? `<span class="sb-count">${esc(item.count)}</span>` : "";
+      return `<a class="${cls}" href="${esc(item.href)}"><span class="sb-ico">${item.icon}</span><span class="sb-txt">${esc(item.label)}</span>${badge}</a>`;
+    })
+    .join("");
+
+  const ecosHtml = AI_ECOSYSTEM_ORDER.map((slug) => {
+    const cnt = (ctx.byEco[slug] || []).length;
+    const active = activeEco === slug ? " active" : "";
+    return `<a class="sb-item sb-sub${active}" href="${esc(aiEcoPath(lang, slug))}"><span class="sb-ico">${ecoIcon(slug)}</span><span class="sb-txt">${esc(ctx.ecoShort(lang, slug))}</span><span class="sb-count">${cnt}</span></a>`;
+  }).join("");
+
+  const catKeys = Object.keys(t.categories);
+  const catsHtml = catKeys
+    .map((k) => {
+      const cnt = (ctx.byCat[k] || []).length;
+      const active = activeCat === k ? " active" : "";
+      return `<a class="sb-item sb-sub${active}" href="${esc(catPath(lang, k))}"><span class="sb-ico">${catIcon(k)}</span><span class="sb-txt">${esc(ctx.catLabel(lang, k))}</span><span class="sb-count">${cnt}</span></a>`;
+    })
+    .join("");
+
+  const ecoOpen = activeNav === "ai" || !!activeEco || activeNav === "home";
+  const catOpen = activeNav === "categories" || !!activeCat;
+
+  const crumbHtml = (crumbs.length ? crumbs : [{ name: t.navHome, url: homePath(lang) }])
+    .map((c, idx, arr) => {
+      const sep = idx > 0 ? `<span class="crumb-sep">/</span>` : "";
+      if (idx === arr.length - 1 || !c.url) {
+        return `${sep}<span class="crumb-cur">${esc(c.name)}</span>`;
+      }
+      return `${sep}<a href="${esc(c.url)}">${esc(c.name)}</a>`;
+    })
+    .join("");
+
+  return `<body data-lang="${esc(lang)}" data-nav="${esc(activeNav)}" data-rel="${esc(rel)}">
+<a class="skip-link" href="#main-content">${esc(lang === "zh" ? "跳到正文" : "Skip to content")}</a>
+<div class="app-shell">
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+  <aside class="sidebar" id="app-sidebar" aria-label="${esc(t.sideNav)}">
+    <div class="sb-head">
+      <a class="sb-brand" href="${esc(homePath(lang))}">
+        <span class="brand-logo">${ICONS.brandMark}</span>
+        <span class="brand-meta">
+          <strong>${esc(t.siteName)}</strong>
+          <small>tools.lfun.cloud</small>
+        </span>
+      </a>
+      <button type="button" class="icon-btn sb-close" id="sidebar-close" aria-label="${esc(t.menuToggle)}">${ICONS.close}</button>
+    </div>
+
+    <div class="sb-scroll">
+      <div class="sb-group">
+        <div class="sb-label"><span class="mono-idx">[01]</span> ${esc(t.coreChannels)}</div>
+        <nav class="sb-list">${coreHtml}</nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="${ecoOpen ? "1" : "0"}">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="${ecoOpen ? "true" : "false"}">
+          <span><span class="mono-idx">[02]</span> ${esc(t.aiEcoHeading)}</span>
+          <span class="sb-chev">${ICONS.chevronRight}</span>
+        </button>
+        <nav class="sb-list sb-acc-body">${ecosHtml}</nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="${catOpen ? "1" : "0"}">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="${catOpen ? "true" : "false"}">
+          <span><span class="mono-idx">[03]</span> ${esc(t.allDomains)}</span>
+          <span class="sb-chev">${ICONS.chevronRight}</span>
+        </button>
+        <nav class="sb-list sb-acc-body">${catsHtml}</nav>
+      </div>
+    </div>
+
+    <div class="sb-foot">
+      <a class="sb-item" href="${esc(explorePath(lang))}#fav">
+        <span class="sb-ico">${ICONS.starFill}</span>
+        <span class="sb-txt">${esc(t.savedFavorites)}</span>
+        <span class="sb-count" id="sb-fav-count">0</span>
+      </a>
+      <a class="sb-item${activeNav === "submit" ? " active" : ""}" href="${esc(contentPath(lang, "submit"))}">
+        <span class="sb-ico">${ICONS.plus}</span>
+        <span class="sb-txt">${esc(t.navSubmit)}</span>
+      </a>
+      <a class="sb-item${activeNav === "partner" ? " active" : ""}" href="${esc(contentPath(lang, "partner"))}">
+        <span class="sb-ico">${ICONS.briefcase}</span>
+        <span class="sb-txt">${esc(t.navPartner)}</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn mobile-only" id="sidebar-toggle" aria-label="${esc(t.menuToggle)}">${ICONS.menu}</button>
+        <button type="button" class="icon-btn desktop-only" id="sidebar-collapse" aria-label="${esc(t.menuToggle)}" title="${esc(t.menuToggle)}">${ICONS.menu}</button>
+        <nav class="topbar-crumbs" aria-label="Breadcrumb">${crumbHtml}</nav>
+      </div>
+
+      <button type="button" class="cmdk-trigger" id="cmdk-open" aria-label="${esc(t.cmdkPlaceholder)}">
+        <span class="cmdk-ico">${ICONS.search}</span>
+        <span class="cmdk-ph">${esc(t.cmdkPlaceholder)}</span>
+        <span class="cmdk-kbd"><kbd>/</kbd><kbd>⌘K</kbd></span>
+      </button>
+
+      <div class="topbar-right">
+        <a class="ctrl-btn lang-btn" href="${esc(switchHref)}" hreflang="${lang === "zh" ? "en" : "zh-CN"}">${esc(t.langSwitch)}</a>
+        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="${esc(t.themeTitle)}" title="${esc(t.themeTitle)}">
+          <span class="ico-sun">${ICONS.sun}</span>
+          <span class="ico-moon">${ICONS.moon}</span>
+        </button>
+        <a class="btn-primary topbar-submit" href="${esc(contentPath(lang, "submit"))}">${ICONS.plus}<span>${esc(t.navSubmit)}</span></a>
+      </div>
+    </header>
+    ${readProgress ? `<div class="read-progress" id="read-progress" aria-hidden="true"></div>` : ""}
+    <main class="page-body" id="main-content">`;
 }
 
-export function footer(ctx, lang, opt = {}) {
-  const L = ctx.T[lang];
-  const switchHref = (opt.paths && opt.paths[otherLang(lang)]) || L.langSwitchHref;
+export function shellEnd(ctx, opt) {
+  const { lang, extraScripts = [], includeMainJs = true } = opt;
+  const t = ctx.T[lang];
+  const isZh = lang === "zh";
 
-  return [
-    '<footer class="footer">',
-    '  <div class="footer-grid">',
-    '    <div class="footer-brand">',
-    '      <a class="brand" href="' + homePath(lang) + '"><span class="brand-mark">🧰</span><span class="brand-name">' + esc(L.siteName) + "</span></a>",
-    '      <p class="footer-sub">' + esc(L.brandSub) + "</p>",
-    '      <p class="footer-note">' + esc(L.footerNote) + "</p>",
-    "    </div>",
-    '    <div class="footer-news">',
-    '      <div class="news-text"><strong>' + esc(L.newsTitle) + "</strong><span>" + esc(L.newsDesc) + "</span></div>",
-    newsForm(ctx, lang, "footer"),
-    "    </div>",
-    "  </div>",
-    '  <div class="footer-bottom">',
-    '    <p class="footer-links">' +
-      '<a href="' + explorePath(lang) + '">' + esc(L.navExplore) + "</a>" +
-      '<a href="' + onlineIndexPath(lang) + '">' + esc(L.onlineHeading) + "</a>" +
-      '<a href="' + categoriesPath(lang) + '">' + esc(L.categoriesHeading) + "</a>" +
-      '<a href="' + compareIndexPath(lang) + '">' + esc(L.compareHeading) + "</a>" +
-      '<a href="' + newsPath(lang) + '">' + esc(L.navNews) + "</a>" +
-      '<a href="' + newsRssPath(lang) + '">' + esc(L.rssLabel) + "</a>" +
-      '<a href="' + contentPath(lang, "submit") + '">' + esc(L.navSubmit) + "</a>" +
-      '<a href="' + contentPath(lang, "partner") + '">' + esc(L.navPartner) + "</a>" +
-      '<a href="' + contentPath(lang, "about") + '">' + esc(L.aboutLabel) + "</a>" +
-      '<a href="' + contentPath(lang, "disclaimer") + '">' + esc(L.disclaimerLabel) + "</a>" +
-      '<a href="https://globalfacthub.com" target="_blank" rel="noopener">' + esc(L.navGlobalFactHub) + "</a>" +
-      '<a href="' + esc(switchHref) + '">' + esc(L.langSwitch) + "</a></p>",
-    '    <p class="footer-disclosure">' + esc(L.affiliateDisclosure) + "</p>",
-    "  </div>",
-    "</footer>"
-  ].join("\n");
+  const quickEcosystemChips = AI_ECOSYSTEM_ORDER.slice(0, 6)
+    .map(
+      (slug) =>
+        `<a class="cmdk-chip" href="${esc(aiEcoPath(lang, slug))}">${ecoIcon(slug)}<span>${esc(ctx.ecoShort(lang, slug))}</span></a>`
+    )
+    .join("");
+
+  const footerCols = [
+    {
+      title: t.coreChannels,
+      links: [
+        [t.navHome, homePath(lang)],
+        [t.navAiHub, aiHubPath(lang)],
+        [t.navStacks, stacksIndexPath(lang)],
+        [t.navExplore, explorePath(lang)],
+        [t.navOnline, onlineIndexPath(lang)],
+      ],
+    },
+    {
+      title: t.aiEcoHeading,
+      links: [
+        ["Claude Code & Skills", aiEcoPath(lang, "claude-code")],
+        ["ChatGPT / OpenAI", aiEcoPath(lang, "chatgpt")],
+        ["DeepSeek", aiEcoPath(lang, "deepseek")],
+        ["Gemini / Qwen", aiEcoPath(lang, "gemini-qwen")],
+        ["MCP Protocol", aiEcoPath(lang, "mcp")],
+        ["OpenClaw", aiEcoPath(lang, "openclaw")],
+      ],
+    },
+    {
+      title: isZh ? "站务与合作" : "Project & Partner",
+      links: [
+        [t.navCompare, compareIndexPath(lang)],
+        [t.navCategories, categoriesPath(lang)],
+        [t.navNews, newsPath(lang)],
+        [t.rssLabel, newsRssPath(lang)],
+        [t.navSubmit, contentPath(lang, "submit")],
+        [t.navPartner, contentPath(lang, "partner")],
+        [t.aboutLabel, contentPath(lang, "about")],
+        [t.disclaimerLabel, contentPath(lang, "disclaimer")],
+      ],
+    },
+  ];
+
+  const footerColsHtml = footerCols
+    .map(
+      (col) => `<div class="ft-col">
+        <h4>${esc(col.title)}</h4>
+        <ul>${col.links.map(([label, href]) => `<li><a href="${esc(href)}">${esc(label)}</a></li>`).join("")}</ul>
+      </div>`
+    )
+    .join("");
+
+  const extraScriptTags = extraScripts
+    .map((s) => (s.src ? `<script src="${esc(s.src)}"${s.defer ? " defer" : ""}></script>` : `<script>${s.inline}</script>`))
+    .join("\n");
+
+  const syncedDate = ctx.syncedAt ? ctx.syncedAt.slice(0, 10) : "";
+
+  return `</main>
+    <footer class="site-footer">
+      <div class="ft-inner">
+        <div class="ft-brand">
+          <div class="ft-brand-top">
+            <span class="brand-logo">${ICONS.brandMark}</span>
+            <div>
+              <strong>${esc(t.siteName)}</strong>
+              <p class="ft-sub">${esc(t.brandSub)}</p>
+            </div>
+          </div>
+          <form class="nl-box" id="newsletter-form" data-news-form action="/api/subscribe.php" method="post">
+            <label for="nl-email" class="nl-label">${esc(t.newsTitle)}</label>
+            <p class="nl-desc">${esc(t.newsDesc)}</p>
+            <div class="nl-row">
+              <input type="text" name="_hp" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+              <input id="nl-email" type="email" name="email" required placeholder="you@domain.com" autocomplete="email">
+              <button type="submit" class="btn-primary">${esc(t.newsBtn)}</button>
+            </div>
+            <p class="nl-msg" id="nl-msg" data-news-msg aria-live="polite" hidden></p>
+          </form>
+        </div>
+        ${footerColsHtml}
+      </div>
+      <div class="ft-bottom">
+        <p>${esc(t.footerNote)}${syncedDate ? ` · Sync ${esc(syncedDate)}` : ""}</p>
+        <p>${esc(t.affiliateDisclosure)}</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- ⌘K Global Command Palette -->
+<div class="modal-backdrop" id="cmdk-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cmdk-label">
+  <div class="modal-panel cmdk-panel">
+    <div class="cmdk-head">
+      <span class="cmdk-ico">${ICONS.search}</span>
+      <label id="cmdk-label" class="sr-only">${esc(t.cmdkPlaceholder)}</label>
+      <input type="search" id="cmdk-input" placeholder="${esc(t.cmdkPlaceholder)}" autocomplete="off" spellcheck="false">
+      <button type="button" class="icon-btn" id="cmdk-close" aria-label="Close">${ICONS.close}</button>
+    </div>
+    <div class="cmdk-ecos">${quickEcosystemChips}</div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+    <div class="cmdk-foot">
+      <span>${esc(t.cmdkHint)}</span>
+      <a href="${esc(explorePath(lang))}">${esc(t.exploreAll)} →</a>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Compare Tray -->
+<div class="compare-tray" id="compare-tray" hidden>
+  <div class="compare-tray-inner">
+    <div class="compare-tray-label">${ICONS.scale}<span>${esc(t.compareQueue)}</span></div>
+    <div class="compare-chips" id="compare-chips"></div>
+    <div class="compare-tray-actions">
+      <button type="button" class="btn-primary" id="compare-open">${esc(t.compareNow)}</button>
+      <button type="button" class="btn-ghost" id="compare-clear">${esc(t.compareClear)}</button>
+    </div>
+  </div>
+</div>
+
+<!-- Compare Matrix Modal -->
+<div class="modal-backdrop" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+  <div class="modal-panel compare-panel">
+    <div class="modal-head">
+      <h3 id="compare-modal-title">${ICONS.scale}<span>${esc(t.compareHeading)}</span></h3>
+      <button type="button" class="icon-btn" id="compare-modal-close" aria-label="Close">${ICONS.close}</button>
+    </div>
+    <div class="modal-body" id="compare-body"></div>
+  </div>
+</div>
+
+<div class="toast-box" id="toast-box" aria-live="polite"></div>
+<script>window.__LANG__=${JSON.stringify(lang)};window.__ASSET_V__=${JSON.stringify(ctx.ASSET_V)};</script>
+<script src="/assets/i18n.${esc(lang)}.js?v=${esc(ctx.ASSET_V)}" defer></script>
+${includeMainJs ? `<script src="/app.js?v=${esc(ctx.ASSET_V)}" defer></script>` : ""}
+${extraScriptTags}
+</body>
+</html>`;
+}
+
+export function shareButtons(ctx, lang, url, title) {
+  const t = ctx.T[lang];
+  const tweetHref = `https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(title)}`;
+  return `<div class="share-row">
+  <span class="share-label">${esc(t.share)}</span>
+  <button type="button" class="ctrl-btn share-btn" data-share-copy="${esc(url)}">${ICONS.copy}<span>${esc(t.shareCopy)}</span></button>
+  <a class="ctrl-btn share-btn" href="${esc(tweetHref)}" target="_blank" rel="noopener"><span>X</span>${ICONS.arrowUpRight}</a>
+</div>`;
 }

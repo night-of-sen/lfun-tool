@@ -6,6 +6,21 @@ export const DOMAIN = (process.argv.find((a) => /^https?:\/\//.test(a)) || proce
 export const LANGS = ["zh", "en"];
 export const DEFAULT_LANG = "en";
 export const PAGE_SIZE = 24;
+export const FLAGSHIP_LIMIT = 380; // L2 高质量可索引旗舰工具上限（控制全站 Sitemap 在 ~960 个高质量页）
+
+export const AI_ECOSYSTEM_ORDER = [
+  "claude-code",
+  "chatgpt",
+  "deepseek",
+  "gemini-qwen",
+  "mcp",
+  "coding-agents",
+  "openclaw",
+  "rag-memory",
+  "workflows",
+  "local-llm",
+  "browser-gui"
+];
 
 export function s(v) { return v == null ? "" : String(v); }
 export function esc(v) {
@@ -28,6 +43,10 @@ export function otherLang(lang) { return lang === "en" ? "zh" : "en"; }
 export function abs(p) { return DOMAIN + p; }
 
 export function homePath(lang) { return lang === DEFAULT_LANG ? "/" : "/" + lang + "/"; }
+export function aiHubPath(lang) { return langPrefix(lang) + "/ai-agents/"; }
+export function aiEcoPath(lang, slug) { return langPrefix(lang) + "/ai-agents/" + slug + "/"; }
+export function stacksIndexPath(lang) { return langPrefix(lang) + "/stacks/"; }
+export function stackPath(lang, slug) { return langPrefix(lang) + "/stacks/" + slug + "/"; }
 export function explorePath(lang) { return langPrefix(lang) + "/explore/"; }
 export function toolPath(lang, id) { return langPrefix(lang) + "/tool/" + id + "/"; }
 export function catPath(lang, key) { return langPrefix(lang) + "/category/" + key + "/"; }
@@ -88,7 +107,6 @@ export const USAGE_WORD = {
   en: { online: "online use", selfhost: "self-hosting", desktop: "a desktop app", cli: "CLI use", lib: "use as a library", list: "reading the list", extension: "installing an add-on", mobile: "a mobile app" }
 };
 
-// 20 个浏览器本地工具的分类与相关开源分类映射（用于首页推荐与详情页双向导流）
 export const ONLINE_APP_META = {
   "json-format": { group: "dev", featured: true, relCat: "dev-tools" },
   "csv-json": { group: "dev", featured: false, relCat: "dev-tools" },

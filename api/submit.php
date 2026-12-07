@@ -50,8 +50,8 @@ if ($repo_url !== '' && !preg_match('#^(https?://github\.com/|github\.com/)?[A-Z
 }
 if (!valid_email($email)) { fail('邮箱格式不正确'); }
 if ($author_url !== '' && !valid_http_url($author_url)) { fail('作者主页链接不正确，应为 http/https 链接'); }
-$allowed_categories = ['ai-agents', 'dev-tools', 'infra-security', 'marketing-growth', 'fun-games', 'productivity', 'design-creativity', 'writing-knowledge', 'video-media', 'business-support', 'mobile-iot'];
-if (!in_array($primary_category, $allowed_categories, true)) { fail('主分类不正确，请从 11 个主分类中选择'); }
+$allowed_categories = ['ai-agents', 'ai-models', 'dev-tools', 'dev-frameworks', 'infra-security', 'marketing-growth', 'fun-games', 'productivity', 'design-creativity', 'writing-knowledge', 'video-media', 'business-support', 'mobile-iot', 'learning-lists'];
+if (!in_array($primary_category, $allowed_categories, true)) { fail('主分类不正确，请从 14 个主分类中选择'); }
 // 标签：中文逗号、英文逗号、顿号都按分隔符算，1 至 3 个
 $tags_parts = array_values(array_filter(array_map('trim', preg_split('/[,，、]+/u', $tags_raw) ?: []), fn($x) => $x !== ''));
 if (count($tags_parts) < 1 || count($tags_parts) > 3) { fail('标签请填 1 至 3 个，用逗号分隔'); }

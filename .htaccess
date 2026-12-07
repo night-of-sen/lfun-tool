@@ -99,6 +99,10 @@ ErrorDocument 404 /404.html
   RewriteRule ^compare/(mangatranslate-vs-foxphone|mangatranslate-vs-what-time-zone-am-i|what-time-zone-am-i-vs-foxphone)/?$ /explore/?source=community [R=301,L]
   RewriteRule ^zh/compare/(mangatranslate-vs-foxphone|mangatranslate-vs-what-time-zone-am-i|what-time-zone-am-i-vs-foxphone)/?$ /zh/explore/?source=community [R=301,L]
 
+  # 下线重复入库别名工具页，301 收敛至主条目
+  RewriteRule ^tool/opencode-2/?$ /tool/opencode/ [R=301,L]
+  RewriteRule ^zh/tool/opencode-2/?$ /zh/tool/opencode/ [R=301,L]
+
   # /go/<tool_id> 交给 PHP：302 跳转 + 记录点击（PRD 模块二）
   RewriteCond %{REQUEST_URI} !^/go/affiliates\.json$
   RewriteRule ^go/([^/]+)/?$ /api/go.php?id=$1 [L,QSA]

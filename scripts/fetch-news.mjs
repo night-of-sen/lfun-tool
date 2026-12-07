@@ -189,13 +189,23 @@ for (var s = 0; s < SOURCES.length; s++) {
     failures.push(SOURCES[s].name);
   }
 }
-// 去重（按链接）+ 按时间倒序 + 总量封顶
+// 跨天链接去重：排除过去 3 天已收录过的新闻链接，消除每日归档重复内容（保留最少 3 条兜底）
+var existingNews = await readJson(join(ROOT, "data", "news.json"), { days: [] });
+var recentLinks = {};
+(existingNews.days || []).filter(function (d) { return d.date !== BEIJING; }).slice(0, 3)
+  .forEach(function (d) {
+    (d.items || []).forEach(function (it) { if (it.link) recentLinks[it.link] = true; });
+  });
+
 var seen = {};
-newsItems = newsItems.filter(function (it) {
+var deduped = newsItems.filter(function (it) {
   if (seen[it.link]) return false;
   seen[it.link] = true;
   return true;
-}).sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); }).slice(0, TOTAL_CAP)
+}).sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
+
+var freshOnly = deduped.filter(function (it) { return !recentLinks[it.link]; });
+newsItems = (freshOnly.length >= 3 ? freshOnly : deduped).slice(0, TOTAL_CAP)
   .map(function (it) {
     return { title: it.title, link: it.link, source: it.source, date: it.date };
   });

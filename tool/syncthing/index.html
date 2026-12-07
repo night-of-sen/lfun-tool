@@ -1,148 +1,313 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-573M99RHVE');</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-573M99RHVE');
+</script>
 <title>Syncthing · Infrastructure &amp; security · Open Source Toolkit</title>
-<meta name="description" content="Syncthing: Syncthing is an open source tool for users who need continuous file synchronization directly between devices, without a central server. ⭐ 90.8k · Go · MPL-2.0">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="description" content="Syncthing: Syncthing is an open source tool for users who need continuous file synchronization directly between devices, without a central server. ★ 90.8k · Go · MPL-2.0">
 <link rel="canonical" href="https://tools.lfun.cloud/tool/syncthing/">
-<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/tool/syncthing/">
 <link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/tool/syncthing/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/tool/syncthing/">
 <link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/tool/syncthing/">
-<link rel="alternate" type="application/rss+xml" title="Daily News · Open Source Toolkit" href="https://tools.lfun.cloud/news/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="Open Source Toolkit RSS" href="https://tools.lfun.cloud/news/rss.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Syncthing · Infrastructure &amp; security · Open Source Toolkit">
-<meta property="og:description" content="Syncthing: Syncthing is an open source tool for users who need continuous file synchronization directly between devices, without a central server. ⭐ 90.8k · Go · MPL-2.0">
-<meta property="og:url" content="https://tools.lfun.cloud/tool/syncthing/">
-<meta property="og:image" content="https://tools.lfun.cloud/og.png">
 <meta property="og:site_name" content="Open Source Toolkit">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Syncthing · Infrastructure &amp; security · Open Source Toolkit">
+<meta property="og:description" content="Syncthing: Syncthing is an open source tool for users who need continuous file synchronization directly between devices, without a central server. ★ 90.8k · Go · MPL-2.0">
+<meta property="og:url" content="https://tools.lfun.cloud/tool/syncthing/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Syncthing · Infrastructure &amp; security · Open Source Toolkit">
+<meta name="twitter:description" content="Syncthing: Syncthing is an open source tool for users who need continuous file synchronization directly between devices, without a central server. ★ 90.8k · Go · MPL-2.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<link rel="stylesheet" href="/styles.css?v=a789cbf1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Syncthing","description":"Open Source Continuous File Synchronization","url":"https://tools.lfun.cloud/tool/syncthing/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","author":{"@type":"Organization","name":"syncthing"},"keywords":"Sync, Privacy, Self-hostable","codeRepository":"https://github.com/syncthing/syncthing","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.lfun.cloud/"},{"@type":"ListItem","position":2,"name":"Infrastructure & security","item":"https://tools.lfun.cloud/category/infra-security/"},{"@type":"ListItem","position":3,"name":"Syncthing","item":"https://tools.lfun.cloud/tool/syncthing/"}]}</script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
-<link rel="stylesheet" href="/styles.css?v=1eb782c4">
-<script>window.__LANG__="en";window.__ASSET_V__="1eb782c4";</script>
-<script src="/assets/i18n.en.js?v=1eb782c4"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are the pricing and license terms for Syncthing?","acceptedAnswer":{"@type":"Answer","text":"Syncthing is classified as \"Open source (free)\" (MPL-2.0). Always verify the upstream LICENSE file before commercial redistribution."}},{"@type":"Question","name":"How easy is it to set up or deploy Syncthing?","acceptedAnswer":{"@type":"Answer","text":"Setup tier is \"Download & install\": Download and install locally or via CLI. No server needed."}},{"@type":"Question","name":"Which domain and AI agent ecosystems does Syncthing fit into?","acceptedAnswer":{"@type":"Answer","text":"It is indexed under Infrastructure & security. Check the ecosystem matrix and comparison links on this page for alternatives."}}]}</script>
 </head>
-<body>
-<div class="app-frame">
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="/">
-      <span class="brand-mark">🧰</span>
-      <span class="brand-name">Open Source Toolkit</span>
-    </a>
-    <nav class="topnav" aria-label="Menu">
-      <a class="nav-item" href="/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>Home</span></a>
-      <a class="nav-item active" href="/explore/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span>Directory</span></a>
-      <a class="nav-item" href="/online/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg><span>Online tools</span></a>
-      <a class="nav-item" href="/categories/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Categories</span></a>
-      <a class="nav-item" href="/news/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h4v4H7z"/><path d="M14 8h3"/><path d="M14 11h3"/><path d="M7 15h10"/></svg><span>News</span></a>
-    </nav>
-    <div class="topbar-actions">
-      <a class="btn-primary topbar-submit" href="/submit/">Submit a tool</a>
-      <a class="btn-ghost lang-switch" href="/zh/tool/syncthing/" hreflang="zh-CN">中文</a>
-      <button id="theme-toggle" class="btn-ghost" type="button" title="Toggle theme">🌙</button>
+<body data-lang="en" data-nav="explore" data-rel="/tool/syncthing/">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="app-shell">
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+  <aside class="sidebar" id="app-sidebar" aria-label="Menu">
+    <div class="sb-head">
+      <a class="sb-brand" href="/">
+        <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+        <span class="brand-meta">
+          <strong>Open Source Toolkit</strong>
+          <small>tools.lfun.cloud</small>
+        </span>
+      </a>
+      <button type="button" class="icon-btn sb-close" id="sidebar-close" aria-label="Filter menu"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
     </div>
-  </div>
-</header>
-<nav class="mobile-nav" aria-label="Mobile navigation">
-  <a class="mobile-nav-item" href="/">Home</a>
-  <a class="mobile-nav-item active" href="/explore/">Directory</a>
-  <a class="mobile-nav-item" href="/online/">Online tools</a>
-  <a class="mobile-nav-item" href="/categories/">Categories</a>
-  <a class="mobile-nav-item" href="/news/">News</a>
-</nav>
-<main class="wrap detail-wrap">
-  <nav class="crumbs">
-    <a href="/">Home</a>
-    <span>/</span><a href="/category/infra-security/">Infrastructure &amp; security</a>
-    <span>/</span><strong>Syncthing</strong>
-  </nav>
-  <div class="detail-layout">
-    <article class="detail detail-main" data-id="syncthing">
-      <header class="detail-head">
-        <img class="icon icon-lg" src="https://github.com/syncthing.png?size=160" alt="" data-initial="S" onerror="iconFail(this)">
-        <div>
-          <h1 class="detail-name">Syncthing</h1>
-          <div class="card-repo">syncthing/syncthing</div>
-          <div class="card-meta"><span class="tag price-badge">Open source (free)</span></div>
-        </div>
-        <button class="fav fav-lg" type="button" data-fav="syncthing" title="Save">☆</button>
-      </header>
-      <div class="tier-banner tier-install">
-        <strong>Download &amp; install</strong>
-        <span>Download and install locally or via CLI. No server needed.</span>
+
+    <div class="sb-scroll">
+      <div class="sb-group">
+        <div class="sb-label"><span class="mono-idx">[01]</span> Core Channels</div>
+        <nav class="sb-list"><a class="sb-item" href="/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-home"/></svg></span><span class="sb-txt">Home</span></a><a class="sb-item" href="/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI Agent Hub</span><span class="sb-count">574</span></a><a class="sb-item" href="/stacks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">Playbook Stacks</span><span class="sb-count">8</span></a><a class="sb-item" href="/explore/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">Directory</span><span class="sb-count">1747</span></a><a class="sb-item" href="/online/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">Online tools</span><span class="sb-count">20</span></a><a class="sb-item" href="/compare/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></span><span class="sb-txt">Comparisons</span></a><a class="sb-item" href="/news/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-news"/></svg></span><span class="sb-txt">News</span></a></nav>
       </div>
-      <p class="detail-lead">Syncthing is an open source tool for users who need continuous file synchronization directly between devices, without a central server.</p>
-      <p class="detail-desc">Open Source Continuous File Synchronization</p>
 
-      <div class="tags"><span class="tag">Sync</span><span class="tag">Privacy</span><span class="tag">Self-hostable</span></div>
-      <figure class="repo-card-wrap"><img class="repo-card" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fsyncthing.net?w=1200" alt="Syncthing website screenshot" width="1200" height="675" loading="lazy" referrerpolicy="no-referrer"></figure>
+      <div class="sb-group sb-acc" data-open="0">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="false">
+          <span><span class="mono-idx">[02]</span> 11 AI Agent Plugin Ecosystems</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/ai-agents/claude-code/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></span><span class="sb-txt">Claude Code</span><span class="sb-count">216</span></a><a class="sb-item sb-sub" href="/ai-agents/chatgpt/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg></span><span class="sb-txt">ChatGPT</span><span class="sb-count">173</span></a><a class="sb-item sb-sub" href="/ai-agents/deepseek/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg></span><span class="sb-txt">DeepSeek</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/ai-agents/gemini-qwen/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg></span><span class="sb-txt">Gemini / Qwen</span><span class="sb-count">59</span></a><a class="sb-item sb-sub" href="/ai-agents/mcp/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg></span><span class="sb-txt">MCP</span><span class="sb-count">79</span></a><a class="sb-item sb-sub" href="/ai-agents/coding-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">Coding Agents</span><span class="sb-count">138</span></a><a class="sb-item sb-sub" href="/ai-agents/openclaw/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-openclaw"/></svg></span><span class="sb-txt">OpenClaw</span><span class="sb-count">23</span></a><a class="sb-item sb-sub" href="/ai-agents/rag-memory/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg></span><span class="sb-txt">RAG &amp; Memory</span><span class="sb-count">65</span></a><a class="sb-item sb-sub" href="/ai-agents/workflows/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg></span><span class="sb-txt">Workflows</span><span class="sb-count">95</span></a><a class="sb-item sb-sub" href="/ai-agents/local-llm/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">Local LLM</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/ai-agents/browser-gui/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">Browser GUI</span><span class="sb-count">14</span></a></nav>
+      </div>
 
+      <div class="sb-group sb-acc" data-open="1">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="true">
+          <span><span class="mono-idx">[03]</span> All 14 Domains</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/category/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI agents &amp; workflows</span><span class="sb-count">424</span></a><a class="sb-item sb-sub" href="/category/ai-models/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">LLMs &amp; inference</span><span class="sb-count">78</span></a><a class="sb-item sb-sub" href="/category/dev-tools/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">Developer &amp; CLI tools</span><span class="sb-count">467</span></a><a class="sb-item sb-sub" href="/category/dev-frameworks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-grid"/></svg></span><span class="sb-txt">Frameworks &amp; UI kits</span><span class="sb-count">73</span></a><a class="sb-item sb-sub active" href="/category/infra-security/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span><span class="sb-txt">Infrastructure &amp; security</span><span class="sb-count">106</span></a><a class="sb-item sb-sub" href="/category/design-creativity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">Design &amp; creativity</span><span class="sb-count">76</span></a><a class="sb-item sb-sub" href="/category/video-media/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">Video &amp; media</span><span class="sb-count">51</span></a><a class="sb-item sb-sub" href="/category/writing-knowledge/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-fileText"/></svg></span><span class="sb-txt">Writing &amp; knowledge</span><span class="sb-count">39</span></a><a class="sb-item sb-sub" href="/category/productivity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">Productivity &amp; collaboration</span><span class="sb-count">54</span></a><a class="sb-item sb-sub" href="/category/marketing-growth/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-rss"/></svg></span><span class="sb-txt">Marketing &amp; growth</span><span class="sb-count">68</span></a><a class="sb-item sb-sub" href="/category/business-support/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span><span class="sb-txt">Business &amp; support</span><span class="sb-count">45</span></a><a class="sb-item sb-sub" href="/category/mobile-iot/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">Mobile &amp; IoT</span><span class="sb-count">49</span></a><a class="sb-item sb-sub" href="/category/fun-games/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></span><span class="sb-txt">Fun &amp; games</span><span class="sb-count">57</span></a><a class="sb-item sb-sub" href="/category/learning-lists/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></span><span class="sb-txt">Learning &amp; awesome lists</span><span class="sb-count">160</span></a></nav>
+      </div>
+    </div>
 
+    <div class="sb-foot">
+      <a class="sb-item" href="/explore/#fav">
+        <span class="sb-ico"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg></span>
+        <span class="sb-txt">Favorites</span>
+        <span class="sb-count" id="sb-fav-count">0</span>
+      </a>
+      <a class="sb-item" href="/submit/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg></span>
+        <span class="sb-txt">Submit a tool</span>
+      </a>
+      <a class="sb-item" href="/partner/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span>
+        <span class="sb-txt">Partnerships</span>
+      </a>
+    </div>
+  </aside>
 
-      <section class="readme"><h2>From the README</h2><p>Syncthing should run on every common computer. We are mindful that the latest technology is not always available to every individual.</p></section>
+  <div class="app-main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn mobile-only" id="sidebar-toggle" aria-label="Filter menu"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <button type="button" class="icon-btn desktop-only" id="sidebar-collapse" aria-label="Filter menu" title="Filter menu"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <nav class="topbar-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="crumb-sep">/</span><a href="/category/infra-security/">Infrastructure &amp; security</a><span class="crumb-sep">/</span><span class="crumb-cur">Syncthing</span></nav>
+      </div>
+
+      <button type="button" class="cmdk-trigger" id="cmdk-open" aria-label="Search tools, DeepSeek/Claude plugins, stacks, or online utils…">
+        <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+        <span class="cmdk-ph">Search tools, DeepSeek/Claude plugins, stacks, or online utils…</span>
+        <span class="cmdk-kbd"><kbd>/</kbd><kbd>⌘K</kbd></span>
+      </button>
+
+      <div class="topbar-right">
+        <a class="ctrl-btn lang-btn" href="/zh/tool/syncthing/" hreflang="zh-CN">中文</a>
+        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="Toggle theme" title="Toggle theme">
+          <span class="ico-sun"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-sun"/></svg></span>
+          <span class="ico-moon"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-moon"/></svg></span>
+        </button>
+        <a class="btn-primary topbar-submit" href="/submit/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg><span>Submit a tool</span></a>
+      </div>
+    </header>
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+    <main class="page-body" id="main-content">
+<div class="detail-wrap">
+  <div class="detail-layout">
+    <article class="detail-main fx-card" data-id="syncthing" data-name="Syncthing" data-repo="syncthing/syncthing" data-cat="infra-security">
+      <header class="detail-head">
+        <span class="icon-socket icon-socket-lg"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span>
+        <div class="detail-head-info">
+          <div class="detail-title-row">
+            <h1 class="detail-name">Syncthing</h1>
+            
+          </div>
+          <div class="card-repo">syncthing/syncthing</div>
+          <div class="card-meta"><span class="chip chip-price">Open source (free)</span></div>
+        </div>
+        <div class="detail-head-btns">
+          <button type="button" class="ctrl-btn" data-compare-toggle="syncthing" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>Compare</span></button>
+          <button type="button" class="icon-btn fav-lg" data-fav="syncthing" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button>
+        </div>
+      </header>
+
+      <section class="detail-sec">
+        <h2 class="sr-only">Positioning &amp; Audience</h2>
+        <div class="tier-banner tier-install">
+          <strong>Download &amp; install</strong>
+          <span>Download and install locally or via CLI. No server needed.</span>
+        </div>
+        <p class="detail-lead">Syncthing is an open source tool for users who need continuous file synchronization directly between devices, without a central server.</p>
+        <p class="detail-desc">Open Source Continuous File Synchronization</p>
+        
+        <div class="tags-row"><span class="chip">Sync</span><span class="chip">Privacy</span><span class="chip">Self-hostable</span></div>
+        
+        
+        
+      </section>
+
+      
+      <section class="detail-sec deploy-block">
+      <div class="deploy-head">
+        <h2><span class="mono-idx">[03]</span> Quick Start &amp; Deploy</h2>
+        <button class="ctrl-btn copy-btn" type="button" data-copy="git clone https://github.com/syncthing/syncthing.git"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>Copy</span></button>
+      </div>
+      <pre><code>git clone https://github.com/syncthing/syncthing.git</code></pre>
+      <p class="deploy-note">Clone the official repository directly; follow upstream docs for dependencies and configuration.</p>
+    </section>
+      <section class="detail-sec readme">
+      <h2><span class="mono-idx">[04]</span> From the README</h2>
+      <p>Syncthing should run on every common computer. We are mindful that the latest technology is not always available to every individual.</p>
+    </section>
+      <section class="detail-sec">
+    <h2><span class="mono-idx">[05]</span> FAQ &amp; Selection Notes</h2>
+    <div class="faq-list"><article class="acc-item" data-open="true">
+      <button type="button" class="faq-btn" aria-expanded="true"><span>What are the pricing and license terms for Syncthing?</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>Syncthing is classified as &quot;Open source (free)&quot; (MPL-2.0). Always verify the upstream LICENSE file before commercial redistribution.</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>How easy is it to set up or deploy Syncthing?</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>Setup tier is &quot;Download &amp; install&quot;: Download and install locally or via CLI. No server needed.</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>Which domain and AI agent ecosystems does Syncthing fit into?</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>It is indexed under Infrastructure &amp; security. Check the ecosystem matrix and comparison links on this page for alternatives.</p></div>
+    </article></div>
+  </section>
     </article>
+
     <aside class="detail-aside">
-      <div class="aside-card">
+      <div class="aside-card fx-card">
         <div class="aside-actions">
-          <a class="btn-primary btn-lg btn-block" href="https://github.com/syncthing/syncthing/releases" target="_blank" rel="noopener">Download</a>
-          <a class="btn-secondary btn-lg btn-block" href="https://github.com/syncthing/syncthing" target="_blank" rel="noopener">Repository</a>
-          <button class="vote-btn vote-btn-lg" data-vote="syncthing" type="button">Vote ♡ <span class="vote-n">0</span></button>
+          <a class="btn-primary btn-block" href="https://github.com/syncthing/syncthing/releases" target="_blank" rel="noopener" data-try="syncthing"><span>Download</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <a class="btn-secondary btn-block" href="https://github.com/syncthing/syncthing" target="_blank" rel="noopener"><span>Repository</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <button type="button" class="vote-btn vote-btn-lg" data-vote="syncthing"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span>Vote</span><span class="vote-n" data-vote-n="syncthing">0</span></button>
         </div>
         <dl class="specs-list"><div class="spec-row"><dt>Stars</dt><dd>★ 90.8k</dd></div><div class="spec-row"><dt>Category rank</dt><dd>#9</dd></div><div class="spec-row"><dt>Language</dt><dd>Go</dd></div><div class="spec-row"><dt>License</dt><dd>MPL-2.0</dd></div><div class="spec-row"><dt>Pricing</dt><dd>Open source (free)</dd></div><div class="spec-row"><dt>Category</dt><dd><a href="/category/infra-security/">Infrastructure &amp; security</a></dd></div><div class="spec-row"><dt>Last updated</dt><dd>2026-11-24</dd></div><div class="spec-row"><dt>Listed on</dt><dd>2026-09-24</dd></div></dl>
-        <div class="aside-author"><h3>Author</h3><p>syncthing</p></div>
-        <div class="aside-share"><div class="share-row"><span class="share-label">Share</span><a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Ftool%2Fsyncthing%2F&text=Syncthing" target="_blank" rel="noopener" title="X" aria-label="X"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftools.lfun.cloud%2Ftool%2Fsyncthing%2F" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftools.lfun.cloud%2Ftool%2Fsyncthing%2F" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><button class="share-btn share-copy" type="button" data-share-copy="https://tools.lfun.cloud/tool/syncthing/">Copy link</button></div></div>
+        <div class="aside-author">
+            <h3>Author</h3>
+            <p>syncthing</p>
+            
+          </div>
+        <div class="aside-share"><div class="share-row">
+  <span class="share-label">Share</span>
+  <button type="button" class="ctrl-btn share-btn" data-share-copy="https://tools.lfun.cloud/tool/syncthing/"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>Copy link</span></button>
+  <a class="ctrl-btn share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Ftool%2Fsyncthing%2F&amp;text=Syncthing" target="_blank" rel="noopener"><span>X</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+</div></div>
       </div>
 
+      
     </aside>
   </div>
-  <section class="related"><h2>Similar tools</h2><div class="grid">
-<article class="card" data-id="immich" data-scene="general" data-category="infra-security" data-stars="120015"><div class="card-head"><img class="icon" src="https://github.com/immich-app.png?size=96" alt="" loading="lazy" data-initial="I" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/immich/">Immich</a></h3><div class="card-repo">immich-app/immich</div></div><button class="fav" type="button" data-fav="immich" title="Save" aria-label="Save">☆</button></div><p class="card-desc">High performance self-hosted photo and video management solution.</p><div class="card-tags-row"><span class="tier tier-setup">Self-host setup</span><span class="tag price-badge">Open source (free)</span><span class="tag">Photo management</span><span class="tag">Sync</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="immich" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">120.0k</span></span><span class="stat"><i class="lang-dot" style="background:#3178c6"></i>TypeScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://immich.app" target="_blank" rel="noopener">Deploy</a><a class="btn-secondary btn-sm" href="https://github.com/immich-app/immich" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="nextcloud" data-scene="general" data-category="infra-security" data-stars="37623"><div class="card-head"><img class="icon" src="https://github.com/nextcloud.png?size=96" alt="" loading="lazy" data-initial="N" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/nextcloud/">Nextcloud</a></h3><div class="card-repo">nextcloud/server</div></div><button class="fav" type="button" data-fav="nextcloud" title="Save" aria-label="Save">☆</button></div><p class="card-desc">☁️ Nextcloud server, a safe home for all your data</p><div class="card-tags-row"><span class="tier tier-setup">Self-host setup</span><span class="tag price-badge">Open source (free)</span><span class="tag">Cloud drive</span><span class="tag">Sync</span><span class="tag">Collaboration</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="nextcloud" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">37.6k</span></span><span class="stat"><i class="lang-dot" style="background:#4F5D95"></i>PHP</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://nextcloud.com" target="_blank" rel="noopener">Deploy</a><a class="btn-secondary btn-sm" href="https://github.com/nextcloud/server" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="seafile" data-scene="general" data-category="infra-security" data-stars="15490"><div class="card-head"><img class="icon" src="https://github.com/haiwen.png?size=96" alt="" loading="lazy" data-initial="S" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/seafile/">Seafile</a></h3><div class="card-repo">haiwen/seafile</div></div><button class="fav" type="button" data-fav="seafile" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views</p><div class="card-tags-row"><span class="tier tier-setup">Self-host setup</span><span class="tag price-badge">Open source (free)</span><span class="tag">Cloud drive</span><span class="tag">Sync</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="seafile" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">15.5k</span></span><span class="stat"><i class="lang-dot" style="background:#555555"></i>C</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://www.seafile.com" target="_blank" rel="noopener">Deploy</a><a class="btn-secondary btn-sm" href="https://github.com/haiwen/seafile" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="frp" data-scene="general" data-category="infra-security" data-stars="110764"><div class="card-head"><img class="icon" src="https://github.com/fatedier.png?size=96" alt="" loading="lazy" data-initial="f" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/frp/">frp</a></h3><div class="card-repo">fatedier/frp</div></div><button class="fav" type="button" data-fav="frp" title="Save" aria-label="Save">☆</button></div><p class="card-desc">A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.</p><div class="card-tags-row"><span class="tier tier-install">Download &amp; install</span><span class="tag price-badge">Open source (free)</span><span class="tag">Tunneling</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="frp" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">110.8k</span></span><span class="stat"><i class="lang-dot" style="background:#00ADD8"></i>Go</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/fatedier/frp/releases" target="_blank" rel="noopener">Download</a><a class="btn-secondary btn-sm" href="https://github.com/fatedier/frp" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="uptime-kuma" data-scene="general" data-category="infra-security" data-stars="94824"><div class="card-head"><img class="icon" src="https://github.com/louislam.png?size=96" alt="" loading="lazy" data-initial="U" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/uptime-kuma/">Uptime Kuma</a></h3><div class="card-repo">louislam/uptime-kuma</div></div><button class="fav" type="button" data-fav="uptime-kuma" title="Save" aria-label="Save">☆</button></div><p class="card-desc">A fancy self-hosted monitoring tool</p><div class="card-tags-row"><span class="tier tier-onecmd">One-command deploy</span><span class="tag price-badge">Open source (free)</span><span class="tag">Monitoring</span><span class="tag">Alerts</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="uptime-kuma" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">94.8k</span></span><span class="stat"><i class="lang-dot" style="background:#f1e05a"></i>JavaScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://uptime.kuma.pet" target="_blank" rel="noopener">Deploy</a><a class="btn-secondary btn-sm" href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="netdata" data-scene="general" data-category="infra-security" data-stars="81606"><div class="card-head"><img class="icon" src="https://github.com/netdata.png?size=96" alt="" loading="lazy" data-initial="N" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/netdata/">Netdata</a></h3><div class="card-repo">netdata/netdata</div></div><button class="fav" type="button" data-fav="netdata" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations</p><div class="card-tags-row"><span class="tier tier-cloud">Official cloud</span><span class="tag price-badge">Open source (free)</span><span class="tag">Monitoring</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="netdata" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">81.6k</span></span><span class="stat"><i class="lang-dot" style="background:#00ADD8"></i>Go</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://app.netdata.cloud" target="_blank" rel="noopener">Cloud</a><a class="btn-secondary btn-sm" href="https://github.com/netdata/netdata" target="_blank" rel="noopener">Repository</a></div></div></article>
-  </div></section>
-  <section class="related"><h2>Frequently used together</h2><p class="combo-note">Tools from the same scene but different categories, often combined in one workflow.</p><div class="grid">
-<article class="card" data-id="awesome-selfhosted" data-scene="general" data-category="learning-lists" data-stars="340049"><div class="card-head"><img class="icon" src="https://github.com/awesome-selfhosted.png?size=96" alt="" loading="lazy" data-initial="A" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/awesome-selfhosted/">Awesome Selfhosted</a></h3><div class="card-repo">awesome-selfhosted/awesome-selfhosted</div></div><button class="fav" type="button" data-fav="awesome-selfhosted" title="Save" aria-label="Save">☆</button></div><p class="card-desc">A list of Free Software network services and web applications which can be hosted on your own servers</p><div class="card-tags-row"><span class="tier tier-resource">Guide / List</span><span class="tag price-badge">Open source (free)</span><span class="tag">Curated list</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="awesome-selfhosted" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">340.0k</span></span><span class="stat"><i class="lang-dot" style="background:#083fa1"></i>Markdown</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/awesome-selfhosted/awesome-selfhosted" target="_blank" rel="noopener">Repository</a><a class="btn-secondary btn-sm" href="https://github.com/awesome-selfhosted/awesome-selfhosted" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="n8n" data-scene="general" data-category="ai-agents" data-stars="211952"><div class="card-head"><img class="icon" src="https://github.com/n8n-io.png?size=96" alt="" loading="lazy" data-initial="n" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/n8n/">n8n</a><span class="badge warn">License unclear</span></h3><div class="card-repo">n8n-io/n8n</div></div><button class="fav" type="button" data-fav="n8n" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</p><div class="card-tags-row"><span class="tier tier-cloud">Official cloud</span><span class="tag price-badge">Open source (free)</span><span class="tag">Workflow</span><span class="tag">Automation</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="n8n" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">212.0k</span></span><span class="stat"><i class="lang-dot" style="background:#3178c6"></i>TypeScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://app.n8n.cloud" target="_blank" rel="noopener">Cloud</a><a class="btn-secondary btn-sm" href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="sd-webui" data-scene="general" data-category="ai-models" data-stars="165372"><div class="card-head"><img class="icon" src="https://github.com/AUTOMATIC1111.png?size=96" alt="" loading="lazy" data-initial="S" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/sd-webui/">Stable Diffusion WebUI</a></h3><div class="card-repo">AUTOMATIC1111/stable-diffusion-webui</div></div><button class="fav" type="button" data-fav="sd-webui" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Stable Diffusion web UI</p><div class="card-tags-row"><span class="tier tier-setup">Self-host setup</span><span class="tag price-badge">Open source (free)</span><span class="tag">Text-to-image</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="sd-webui" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">165.4k</span></span><span class="stat"><i class="lang-dot" style="background:#3572A5"></i>Python</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases" target="_blank" rel="noopener">Deploy</a><a class="btn-secondary btn-sm" href="https://github.com/AUTOMATIC1111/stable-diffusion-webui" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="dify" data-scene="general" data-category="ai-agents" data-stars="161825"><div class="card-head"><img class="icon" src="https://github.com/langgenius.png?size=96" alt="" loading="lazy" data-initial="D" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/dify/">Dify</a><span class="badge warn">License unclear</span></h3><div class="card-repo">langgenius/dify</div></div><button class="fav" type="button" data-fav="dify" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.</p><div class="card-tags-row"><span class="tier tier-cloud">Official cloud</span><span class="tag price-badge">Open source (free)</span><span class="tag">AI apps</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="dify" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">161.8k</span></span><span class="stat"><i class="lang-dot" style="background:#3572A5"></i>Python</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://cloud.dify.ai" target="_blank" rel="noopener">Cloud</a><a class="btn-secondary btn-sm" href="https://github.com/langgenius/dify" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="open-webui" data-scene="general" data-category="ai-models" data-stars="159411"><div class="card-head"><img class="icon" src="https://github.com/open-webui.png?size=96" alt="" loading="lazy" data-initial="O" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/open-webui/">Open WebUI</a><span class="badge warn">License unclear</span></h3><div class="card-repo">open-webui/open-webui</div></div><button class="fav" type="button" data-fav="open-webui" title="Save" aria-label="Save">☆</button></div><p class="card-desc">User-friendly AI Interface (Supports Ollama, OpenAI API, ...)</p><div class="card-tags-row"><span class="tier tier-onecmd">One-command deploy</span><span class="tag price-badge">Open source (free)</span><span class="tag">Local LLM</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="open-webui" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">159.4k</span></span><span class="stat"><i class="lang-dot" style="background:#8b949e"></i>Svelte</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://openwebui.com" target="_blank" rel="noopener">Deploy</a><a class="btn-secondary btn-sm" href="https://github.com/open-webui/open-webui" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="langflow" data-scene="general" data-category="ai-agents" data-stars="156903"><div class="card-head"><img class="icon" src="https://github.com/langflow-ai.png?size=96" alt="" loading="lazy" data-initial="L" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/langflow/">Langflow</a></h3><div class="card-repo">langflow-ai/langflow</div></div><button class="fav" type="button" data-fav="langflow" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Langflow is a powerful tool for building and deploying AI-powered agents and workflows.</p><div class="card-tags-row"><span class="tier tier-library">Library / SDK</span><span class="tag price-badge">Open source (free)</span><span class="tag">AI apps</span><span class="tag">Self-hostable</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="langflow" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">156.9k</span></span><span class="stat"><i class="lang-dot" style="background:#3572A5"></i>Python</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://langflow.org" target="_blank" rel="noopener">Deploy</a><a class="btn-secondary btn-sm" href="https://github.com/langflow-ai/langflow" target="_blank" rel="noopener">Repository</a></div></div></article>
-  </div></section>
-  <p class="back-link"><a href="/category/infra-security/">← Infrastructure &amp; security</a></p>
+
+  
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[PEERS]</span> Ecosystem Plugins &amp; Siblings</h2></div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="immich"><div class="card-head"><a class="icon-socket" href="/tool/immich/" aria-label="Immich"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/immich/"><span>Immich</span></a></h3></div><div class="card-repo">immich-app/immich</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="immich" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="immich" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">High performance self-hosted photo and video management solution.</p><div class="card-meta"><a class="chip chip-cat" href="/category/infra-security/">Infrastructure &amp; security</a><span class="chip chip-tier tier-setup">Self-host setup</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="immich" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>120.0k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://immich.app" target="_blank" rel="noopener" data-try="immich"><span>Deploy</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="nextcloud"><div class="card-head"><a class="icon-socket" href="/tool/nextcloud/" aria-label="Nextcloud"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/nextcloud/"><span>Nextcloud</span></a></h3></div><div class="card-repo">nextcloud/server</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="nextcloud" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="nextcloud" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">☁️ Nextcloud server, a safe home for all your data</p><div class="card-meta"><a class="chip chip-cat" href="/category/infra-security/">Infrastructure &amp; security</a><span class="chip chip-tier tier-setup">Self-host setup</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="nextcloud" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>37.6k</span></span><span class="stat-lang"><i style="background:#4F5D95"></i><span>PHP</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://nextcloud.com" target="_blank" rel="noopener" data-try="nextcloud"><span>Deploy</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="seafile"><div class="card-head"><a class="icon-socket" href="/tool/seafile/" aria-label="Seafile"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/seafile/"><span>Seafile</span></a></h3></div><div class="card-repo">haiwen/seafile</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="seafile" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="seafile" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views</p><div class="card-meta"><a class="chip chip-cat" href="/category/infra-security/">Infrastructure &amp; security</a><span class="chip chip-tier tier-setup">Self-host setup</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="seafile" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>15.5k</span></span><span class="stat-lang"><i style="background:#555555"></i><span>C</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://www.seafile.com" target="_blank" rel="noopener" data-try="seafile"><span>Deploy</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="frp"><div class="card-head"><a class="icon-socket" href="/tool/frp/" aria-label="frp"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/frp/"><span>frp</span></a></h3></div><div class="card-repo">fatedier/frp</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="frp" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="frp" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.</p><div class="card-meta"><a class="chip chip-cat" href="/category/infra-security/">Infrastructure &amp; security</a><span class="chip chip-tier tier-install">Download &amp; install</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="frp" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>110.8k</span></span><span class="stat-lang"><i style="background:#00ADD8"></i><span>Go</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/fatedier/frp/releases" target="_blank" rel="noopener" data-try="frp"><span>Download</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="mono-idx">[COMBO]</span> Frequently used together</h2>
+          <p class="sec-sub">Tools from the same scene but different categories, often combined in one workflow.</p>
+        </div>
+      </div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="awesome-selfhosted"><div class="card-head"><a class="icon-socket" href="/tool/awesome-selfhosted/" aria-label="Awesome Selfhosted"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/awesome-selfhosted/"><span>Awesome Selfhosted</span></a></h3></div><div class="card-repo">awesome-selfhosted/awesome-selfhosted</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="awesome-selfhosted" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="awesome-selfhosted" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">A list of Free Software network services and web applications which can be hosted on your own servers</p><div class="card-meta"><a class="chip chip-cat" href="/category/learning-lists/">Learning &amp; awesome lists</a><span class="chip chip-tier tier-resource">Guide / List</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="awesome-selfhosted" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>340.0k</span></span><span class="stat-lang"><i style="background:#083fa1"></i><span>Markdown</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/awesome-selfhosted/awesome-selfhosted" target="_blank" rel="noopener" data-try="awesome-selfhosted"><span>Repository</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="n8n"><div class="card-head"><a class="icon-socket" href="/tool/n8n/" aria-label="n8n"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/n8n/"><span>n8n</span></a></h3><span class="chip chip-warn">License unclear</span></div><div class="card-repo">n8n-io/n8n</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="n8n" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="n8n" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</p><div class="card-meta"><a class="chip chip-cat" href="/category/ai-agents/">AI agents &amp; workflows</a><a class="chip chip-eco" href="/ai-agents/workflows/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg><span>Workflows</span></a><span class="chip chip-tier tier-cloud">Official cloud</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="n8n" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>212.0k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://app.n8n.cloud" target="_blank" rel="noopener" data-try="n8n"><span>Cloud</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="sd-webui"><div class="card-head"><a class="icon-socket" href="/tool/sd-webui/" aria-label="Stable Diffusion WebUI"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/sd-webui/"><span>Stable Diffusion WebUI</span></a></h3></div><div class="card-repo">AUTOMATIC1111/stable-diffusion-webui</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="sd-webui" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="sd-webui" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Stable Diffusion web UI</p><div class="card-meta"><a class="chip chip-cat" href="/category/ai-models/">LLMs &amp; inference</a><a class="chip chip-eco" href="/ai-agents/local-llm/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg><span>Local LLM</span></a><span class="chip chip-tier tier-setup">Self-host setup</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="sd-webui" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>165.4k</span></span><span class="stat-lang"><i style="background:#3572A5"></i><span>Python</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases" target="_blank" rel="noopener" data-try="sd-webui"><span>Deploy</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="dify"><div class="card-head"><a class="icon-socket" href="/tool/dify/" aria-label="Dify"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/dify/"><span>Dify</span></a></h3><span class="chip chip-warn">License unclear</span></div><div class="card-repo">langgenius/dify</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="dify" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="dify" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.</p><div class="card-meta"><a class="chip chip-cat" href="/category/ai-agents/">AI agents &amp; workflows</a><a class="chip chip-eco" href="/ai-agents/rag-memory/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg><span>RAG &amp; Memory</span></a><a class="chip chip-eco" href="/ai-agents/workflows/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg><span>Workflows</span></a><span class="chip chip-tier tier-cloud">Official cloud</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="dify" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>161.8k</span></span><span class="stat-lang"><i style="background:#3572A5"></i><span>Python</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://cloud.dify.ai" target="_blank" rel="noopener" data-try="dify"><span>Cloud</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[ONLINE]</span> Instant Browser Tools · Zero Upload</h2></div>
+      <div class="online-grid"><a class="online-tile fx-card" href="/online/base64/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-base64"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>Base64 Encoder / Decoder</span></h3><p class="online-tile-desc">Convert text to and from Base64, with proper UTF-8 handling for CJK and emoji.</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/online/hash/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-hash"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>Hash Generator</span></h3><p class="online-tile-desc">Compute SHA-1, SHA-256, SHA-384 and SHA-512 hashes locally.</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/online/password/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-lock"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>Password Generator</span></h3><p class="online-tile-desc">Generate strong passwords using the system CSPRNG. Batch mode included.</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a></div>
+    </section>
+</div>
 </main>
-<footer class="footer">
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <a class="brand" href="/"><span class="brand-mark">🧰</span><span class="brand-name">Open Source Toolkit</span></a>
-      <p class="footer-sub">online, self-hosted, desktop, CLI</p>
-      <p class="footer-note">Star counts change over time; synced weekly by GitHub Actions.</p>
+    <footer class="site-footer">
+      <div class="ft-inner">
+        <div class="ft-brand">
+          <div class="ft-brand-top">
+            <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+            <div>
+              <strong>Open Source Toolkit</strong>
+              <p class="ft-sub">online, self-hosted, desktop, CLI</p>
+            </div>
+          </div>
+          <form class="nl-box" id="newsletter-form" data-news-form action="/api/subscribe.php" method="post">
+            <label for="nl-email" class="nl-label">Weekly digest</label>
+            <p class="nl-desc">One email a week: top 5 new tools + trending stars. Unsubscribe anytime.</p>
+            <div class="nl-row">
+              <input type="text" name="_hp" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+              <input id="nl-email" type="email" name="email" required placeholder="you@domain.com" autocomplete="email">
+              <button type="submit" class="btn-primary">Subscribe</button>
+            </div>
+            <p class="nl-msg" id="nl-msg" data-news-msg aria-live="polite" hidden></p>
+          </form>
+        </div>
+        <div class="ft-col">
+        <h4>Core Channels</h4>
+        <ul><li><a href="/">Home</a></li><li><a href="/ai-agents/">AI Agent Hub</a></li><li><a href="/stacks/">Playbook Stacks</a></li><li><a href="/explore/">Directory</a></li><li><a href="/online/">Online tools</a></li></ul>
+      </div><div class="ft-col">
+        <h4>11 AI Agent Plugin Ecosystems</h4>
+        <ul><li><a href="/ai-agents/claude-code/">Claude Code &amp; Skills</a></li><li><a href="/ai-agents/chatgpt/">ChatGPT / OpenAI</a></li><li><a href="/ai-agents/deepseek/">DeepSeek</a></li><li><a href="/ai-agents/gemini-qwen/">Gemini / Qwen</a></li><li><a href="/ai-agents/mcp/">MCP Protocol</a></li><li><a href="/ai-agents/openclaw/">OpenClaw</a></li></ul>
+      </div><div class="ft-col">
+        <h4>Project &amp; Partner</h4>
+        <ul><li><a href="/compare/">Comparisons</a></li><li><a href="/categories/">Categories</a></li><li><a href="/news/">News</a></li><li><a href="/news/rss.xml">RSS Feed</a></li><li><a href="/submit/">Submit a tool</a></li><li><a href="/partner/">Partnerships</a></li><li><a href="/about/">About</a></li><li><a href="/disclaimer/">Disclaimer</a></li></ul>
+      </div>
+      </div>
+      <div class="ft-bottom">
+        <p>Star counts change over time; synced weekly by GitHub Actions. · Sync 2026-11-24</p>
+        <p>Some outbound links on this site are affiliate links. They never affect ranking or inclusion.</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- ⌘K Global Command Palette -->
+<div class="modal-backdrop" id="cmdk-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cmdk-label">
+  <div class="modal-panel cmdk-panel">
+    <div class="cmdk-head">
+      <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+      <label id="cmdk-label" class="sr-only">Search tools, DeepSeek/Claude plugins, stacks, or online utils…</label>
+      <input type="search" id="cmdk-input" placeholder="Search tools, DeepSeek/Claude plugins, stacks, or online utils…" autocomplete="off" spellcheck="false">
+      <button type="button" class="icon-btn" id="cmdk-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
     </div>
-    <div class="footer-news">
-      <div class="news-text"><strong>Weekly digest</strong><span>One email a week: top 5 new tools + trending stars. Unsubscribe anytime.</span></div>
-<form class="news-form" data-news-form data-ctx="footer" method="POST" action="/api/subscribe.php">
-  <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off">
-  <div class="news-row">
-    <input type="email" name="email" required placeholder="you@example.com" aria-label="Weekly digest">
-    <button type="submit" class="btn-primary">Subscribe</button>
-  </div>
-  <p class="news-msg" data-news-msg aria-live="polite" hidden></p>
-</form>
+    <div class="cmdk-ecos"><a class="cmdk-chip" href="/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="cmdk-chip" href="/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><a class="cmdk-chip" href="/ai-agents/deepseek/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg><span>DeepSeek</span></a><a class="cmdk-chip" href="/ai-agents/gemini-qwen/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg><span>Gemini / Qwen</span></a><a class="cmdk-chip" href="/ai-agents/mcp/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg><span>MCP</span></a><a class="cmdk-chip" href="/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a></div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+    <div class="cmdk-foot">
+      <span>Instant search across 1,747 projects, 11 AI ecosystems, 8 stacks, and 20 online tools</span>
+      <a href="/explore/">Explore full directory →</a>
     </div>
   </div>
-  <div class="footer-bottom">
-    <p class="footer-links"><a href="/explore/">Directory</a><a href="/online/">Online tools</a><a href="/categories/">All categories</a><a href="/compare/">Tool Comparisons</a><a href="/news/">News</a><a href="/news/rss.xml">RSS Feed</a><a href="/submit/">Submit a tool</a><a href="/partner/">Partnerships</a><a href="/about/">About</a><a href="/disclaimer/">Disclaimer</a><a href="https://globalfacthub.com" target="_blank" rel="noopener">GlobalFactHub</a><a href="/zh/tool/syncthing/">中文</a></p>
-    <p class="footer-disclosure">Some outbound links on this site are affiliate links. They never affect ranking or inclusion.</p>
+</div>
+
+<!-- Floating Compare Tray -->
+<div class="compare-tray" id="compare-tray" hidden>
+  <div class="compare-tray-inner">
+    <div class="compare-tray-label"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>Compare queue</span></div>
+    <div class="compare-chips" id="compare-chips"></div>
+    <div class="compare-tray-actions">
+      <button type="button" class="btn-primary" id="compare-open">Compare now</button>
+      <button type="button" class="btn-ghost" id="compare-clear">Clear</button>
+    </div>
   </div>
-</footer>
-<script src="/app.js?v=1eb782c4"></script>
-</div></body></html>
+</div>
+
+<!-- Compare Matrix Modal -->
+<div class="modal-backdrop" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+  <div class="modal-panel compare-panel">
+    <div class="modal-head">
+      <h3 id="compare-modal-title"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>Tool Comparisons</span></h3>
+      <button type="button" class="icon-btn" id="compare-modal-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="modal-body" id="compare-body"></div>
+  </div>
+</div>
+
+<div class="toast-box" id="toast-box" aria-live="polite"></div>
+<script>window.__LANG__="en";window.__ASSET_V__="a789cbf1";</script>
+<script src="/assets/i18n.en.js?v=a789cbf1" defer></script>
+<script src="/app.js?v=a789cbf1" defer></script>
+
+</body>
+</html>

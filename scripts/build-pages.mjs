@@ -6,13 +6,17 @@
 import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
 import { join } from "node:path";
 import {
-  ROOT, DOMAIN, LANGS, DEFAULT_LANG,
-  homePath, explorePath, toolPath, catPath, categoriesPath,
+  ROOT, DOMAIN, LANGS, DEFAULT_LANG, AI_ECOSYSTEM_ORDER,
+  homePath, aiHubPath, aiEcoPath, stacksIndexPath, stackPath,
+  explorePath, toolPath, catPath, categoriesPath,
   authorPath, onlinePath, onlineIndexPath, compareIndexPath, comparePath,
   newsPath, newsDayPath, newsRssPath, contentPath
 } from "./build/config.mjs";
 import { loadSiteData } from "./build/data.mjs";
+import { buildIconSpriteSvg } from "./build/icons.mjs";
 import { homePage } from "./build/pages-home.mjs";
+import { aiHubPage, aiEcoPage } from "./build/pages-ai-hub.mjs";
+import { stacksIndexPage, stackDetailPage } from "./build/pages-stacks.mjs";
 import { explorePage } from "./build/pages-explore.mjs";
 import { categoriesIndexPage, categoryPage } from "./build/pages-category.mjs";
 import { toolPage } from "./build/pages-tool.mjs";
@@ -48,9 +52,9 @@ if (NEWS_ONLY) {
   process.exit(0);
 }
 
-// 全量清理所有生成目录（含 news / partner / submit / explore / assets）
+// 全量清理所有生成目录（含 ai-agents / stacks / news / partner / submit / explore / assets）
 const cleanDirs = [
-  "tool", "explore", "category", "categories", "compare", "online",
+  "ai-agents", "stacks", "tool", "explore", "category", "categories", "compare", "online",
   "go", "about", "disclaimer", "author", "news", "partner", "submit", "assets"
 ];
 for (const d of cleanDirs) {
@@ -60,9 +64,10 @@ for (const l of LANGS) {
   await rm(join(ROOT, l), { recursive: true, force: true });
 }
 
-// 写入外置客户端词典与轻量化搜索索引（取代旧版 7.55 MB HTML 全量内嵌和 37 MB 重复 __I18N__）
+// 写入外置客户端词典、SVG 精灵图与轻量化搜索索引
 await mkdir(join(ROOT, "assets"), { recursive: true });
 await mkdir(join(ROOT, "data"), { recursive: true });
+await writeFile(join(ROOT, "assets", "icons.svg"), buildIconSpriteSvg(), "utf8");
 for (const lang of LANGS) {
   await writeFile(join(ROOT, "assets", "i18n." + lang + ".js"), ctx.buildClientI18nJs(lang), "utf8");
   await writeFile(join(ROOT, "data", "index." + lang + ".json"), JSON.stringify(ctx.buildSearchIndex(lang)), "utf8");
@@ -77,6 +82,22 @@ for (const lang of LANGS) {
   await mkdir(homeDir, { recursive: true });
   await writeFile(join(homeDir, "index.html"), homePage(ctx, lang), "utf8");
   written++;
+
+  // AI Agent & Model Hub + 11 大生态落地页
+  await writePage(aiHubPath(lang), aiHubPage(ctx, lang));
+  written++;
+  for (const slug of AI_ECOSYSTEM_ORDER) {
+    await writePage(aiEcoPath(lang, slug), aiEcoPage(ctx, lang, slug));
+    written++;
+  }
+
+  // 8 套情景组合栈索引与详情页
+  await writePage(stacksIndexPath(lang), stacksIndexPage(ctx, lang));
+  written++;
+  for (const st of ctx.stacks) {
+    await writePage(stackPath(lang, st.slug), stackDetailPage(ctx, lang, st));
+    written++;
+  }
 
   await writePage(explorePath(lang), explorePage(ctx, lang));
   written++;
@@ -149,9 +170,11 @@ try {
 
 console.log("生成完成");
 console.log("  语言: " + LANGS.join(" / "));
-console.log("  工具数: " + ctx.items.length);
+console.log("  工具数: " + ctx.items.length + " (L2 旗舰索引: " + ctx.flagshipIds.size + ")");
+console.log("  AI 生态页: " + (AI_ECOSYSTEM_ORDER.length + 1) * LANGS.length);
+console.log("  专题组合栈: " + (ctx.stacks.length + 1) * LANGS.length);
 console.log("  分类数: " + catKeyList.length);
-console.log("  创作者页: " + ctx.multiAuthorList.length * LANGS.length);
+console.log("  创作者页: " + ctx.multiAuthorList.length * LANGS.length + " (可索引: " + ctx.indexableAuthorSlugs.size * LANGS.length + ")");
 console.log("  策展对比页: " + (ctx.comparePairList.length + 1) * LANGS.length);
 console.log("  页面总数: " + written);
 console.log("  域名: " + DOMAIN);

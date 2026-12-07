@@ -1,0 +1,196 @@
+{
+  "note": "8 套精选场景化工具组合栈（Playbook Stacks），所有 toolId 均已核验存在于 data/tools.json",
+  "stacks": [
+    {
+      "slug": "deepseek-local-lab",
+      "badgeZh": "隐私免费 · DeepSeek",
+      "badgeEn": "Private · DeepSeek",
+      "titleZh": "DeepSeek + Ollama 本地私有 AI 实验室",
+      "titleEn": "DeepSeek + Ollama Private Local AI Lab",
+      "descZh": "零 API 费用在本地运行 DeepSeek-R1 与开源模型，配齐 Web 对话界面与企业级 RAG 知识库。",
+      "descEn": "Run DeepSeek-R1 and open models locally with zero API fees, complete with a rich WebUI and enterprise RAG knowledge base.",
+      "tools": [
+        { "id": "ollama", "roleZh": "本地推理引擎与模型管理", "roleEn": "Local LLM runtime & model manager" },
+        { "id": "deepseek-harness", "roleZh": "DeepSeek Agent 执行脚手架", "roleEn": "DeepSeek agent harness & sandbox" },
+        { "id": "open-webui", "roleZh": "类 ChatGPT 本地多模态前端", "roleEn": "Self-hosted ChatGPT-style interface" },
+        { "id": "ragflow", "roleZh": "深度文档解析与企业 RAG 引擎", "roleEn": "Deep document RAG & retrieval engine" }
+      ],
+      "faqZh": [
+        ["这套本地栈最低需要什么硬件？", "Ollama 配合 7B/8B 量化版 DeepSeek-R1 在 16GB 内存电脑或入门级 GPU 上即可流畅运行；70B 以上建议使用多卡或云主机。"],
+        ["Open WebUI 如何连接 Ollama 与 DeepSeek？", "启动 Ollama 后通过一条 Docker 命令启动 Open WebUI，系统会自动识别本地 Ollama 模型列表并支持多知识库挂载。"]
+      ],
+      "faqEn": [
+        ["What hardware is required to run this local stack?", "7B/8B quantized DeepSeek-R1 runs smoothly on 16 GB RAM machines or consumer GPUs; 70B+ models benefit from multi-GPU setups."],
+        ["How do Open WebUI and Ollama connect?", "Run Open WebUI with Docker pointing to your local Ollama endpoint (port 11434) and models appear automatically."]
+      ]
+    },
+    {
+      "slug": "claude-code-power-stack",
+      "badgeZh": "极客编程 · Claude Code",
+      "badgeEn": "AI Coding · Claude Code",
+      "titleZh": "Claude Code + MCP 满血编程插件组合",
+      "titleEn": "Claude Code + MCP Power Coding Stack",
+      "descZh": "为终端编程智能体装上标准 Skills 技能包、实时官方技术文档 MCP、浏览器 DevTools 调试与跨会话记忆。",
+      "descEn": "Supercharge terminal coding agents with standardized Skills, live framework docs via MCP, browser debugging, and persistent memory.",
+      "tools": [
+        { "id": "claude-code", "roleZh": "核心终端 Agent 编程引擎", "roleEn": "Core agentic terminal coding CLI" },
+        { "id": "anthropic-skills", "roleZh": "官方标准化 Agent Skills 技能库", "roleEn": "Official Agent Skills plugin library" },
+        { "id": "context7", "roleZh": "实时最新版官方文档 MCP", "roleEn": "Up-to-date framework docs MCP server" },
+        { "id": "chrome-devtools-mcp", "roleZh": "浏览器控制台与性能调试 MCP", "roleEn": "Browser DevTools & DOM MCP bridge" },
+        { "id": "claude-mem", "roleZh": "跨会话项目记忆持久化插件", "roleEn": "Cross-session coding memory plugin" }
+      ],
+      "faqZh": [
+        ["为什么要在 Claude Code 里配 Context7 MCP？", "模型训练数据存在时间截止，Context7 会在写代码前实时拉取当前版本的库文档，大幅减少 API 幻觉。"],
+        ["这套插件组合是否也兼容 OpenCode 或 Cursor？", "兼容。MCP 服务器与 SKILL.md 技能包均基于开放协议，可在 OpenCode、Cursor、Codex 中直接复用。"]
+      ],
+      "faqEn": [
+        ["Why pair Context7 MCP with Claude Code?", "Models have knowledge cutoffs; Context7 injects current library docs at query time to eliminate outdated API hallucinations."],
+        ["Do these plugins work with OpenCode or Cursor too?", "Yes. Both MCP servers and SKILL.md skill packs follow open specs compatible with OpenCode, Cursor, and Codex."]
+      ]
+    },
+    {
+      "slug": "chatgpt-codex-automation",
+      "badgeZh": "自动化 · ChatGPT / Codex",
+      "badgeEn": "Automation · ChatGPT / Codex",
+      "titleZh": "ChatGPT / Codex + AI 自动化工作流栈",
+      "titleEn": "ChatGPT / Codex + Agentic Workflow Stack",
+      "descZh": "打通多模型编码代理、网页清洗采集、可视化工作流编排与真实浏览器自动化操作。",
+      "descEn": "Connect multi-model coding agents, clean web scraping, visual workflow orchestration, and real browser automation.",
+      "tools": [
+        { "id": "opencode", "roleZh": "支持 OpenAI / DeepSeek 的开源编程代理", "roleEn": "Multi-provider open-source coding agent" },
+        { "id": "n8n", "roleZh": "可视化节点与定时触发编排中枢", "roleEn": "Visual node & webhook automation hub" },
+        { "id": "dify", "roleZh": "Agent 编排与 Prompt 调试平台", "roleEn": "Visual AI agent & RAG builder" },
+        { "id": "firecrawl", "roleZh": "整站抓取与 Markdown 清洗 API", "roleEn": "Clean web-to-Markdown crawler" },
+        { "id": "browser-use", "roleZh": "AI 自主浏览器操作执行器", "roleEn": "LLM-driven browser automation agent" }
+      ],
+      "faqZh": [
+        ["n8n 和 Dify 在同一套流程里如何分工？", "通常由 n8n 负责外部 webhook 监听、邮件/CRM 触发与定时调度，Dify 负责复杂多步 LLM 推理与知识库检索。"],
+        ["Firecrawl 与 Browser Use 区别是什么？", "Firecrawl 专注快速将网页转成干净文本供 RAG 使用；Browser Use 擅长模拟真人点击、登录和填写动态表单。"]
+      ],
+      "faqEn": [
+        ["How do n8n and Dify split responsibilities?", "n8n handles triggers, schedules, and 400+ SaaS integrations, while Dify manages multi-step LLM chains and RAG pipelines."],
+        ["When to choose Firecrawl vs Browser Use?", "Use Firecrawl for fast structured scraping into Markdown; use Browser Use for interactive multi-step browser actions."]
+      ]
+    },
+    {
+      "slug": "mcp-essential-pack",
+      "badgeZh": "协议连接 · MCP",
+      "badgeEn": "Protocol · MCP",
+      "titleZh": "MCP 核心必装服务器全家桶",
+      "titleEn": "Essential MCP Server Pack",
+      "descZh": "精选最高星的模型上下文协议（MCP）服务端：GitHub、官方参考库、实时文档与浏览器控制。",
+      "descEn": "The highest-traction Model Context Protocol servers covering GitHub, reference connectors, live docs, and browser DevTools.",
+      "tools": [
+        { "id": "mcp-servers", "roleZh": "官方核心参考服务器合集", "roleEn": "Official MCP reference server suite" },
+        { "id": "awesome-mcp-servers", "roleZh": "全网高质量 MCP 服务端索引", "roleEn": "Curated ecosystem MCP directory" },
+        { "id": "github-mcp-server", "roleZh": "GitHub Issue/PR/代码检索 MCP", "roleEn": "Official GitHub repository MCP" },
+        { "id": "context7", "roleZh": "实时版本开发文档 MCP", "roleEn": "Version-aware docs MCP" },
+        { "id": "chrome-devtools-mcp", "roleZh": "网页运行态检查与截屏 MCP", "roleEn": "Chrome runtime inspection MCP" }
+      ],
+      "faqZh": [
+        ["同时挂载多个 MCP 服务器会拖慢 Agent 吗？", "每个 MCP 会向模型注入工具 Schema，建议按项目按需启用 3–5 个高频 MCP（如 GitHub + Context7 + DevTools），避免上下文膨胀。"],
+        ["哪些客户端支持这些 MCP？", "Claude Desktop、Claude Code、Cursor、Windsurf、OpenCode、Dify、Cherry Studio 等均已原生支持 MCP。"]
+      ],
+      "faqEn": [
+        ["Does enabling many MCP servers slow down my agent?", "Each server injects tool schemas into the context window, so enable 3–5 essential servers per workspace for best speed and accuracy."],
+        ["Which hosts support these MCP servers?", "Claude Desktop, Claude Code, Cursor, Windsurf, OpenCode, Dify, and Cherry Studio all support standard MCP."]
+      ]
+    },
+    {
+      "slug": "openclaw-autonomous-agent",
+      "badgeZh": "自主执行 · OpenClaw",
+      "badgeEn": "Autonomous · OpenClaw",
+      "titleZh": "OpenClaw 自主智能体实战组合",
+      "titleEn": "OpenClaw Autonomous Agent Stack",
+      "descZh": "围绕 OpenClaw 生态打造的轻量级自主助理与多引擎切换组合，兼顾个人工作流与高扩展性。",
+      "descEn": "Build personal autonomous assistants around OpenClaw with lightweight claw runtimes, provider switching, and live web access.",
+      "tools": [
+        { "id": "openclaw", "roleZh": "核心自主 AI 助手运行时", "roleEn": "Core autonomous personal AI runtime" },
+        { "id": "nanoclaw", "roleZh": "极简低资源占用 Claw 分支", "roleEn": "Minimalist low-footprint Claw runtime" },
+        { "id": "zeroclaw", "roleZh": "快速部署的轻量 Claw 实现", "roleEn": "Zero-overhead Claw execution engine" },
+        { "id": "cc-switch", "roleZh": "多 Agent 密钥与模型配置切换器", "roleEn": "Multi-provider agent config switcher" },
+        { "id": "firecrawl", "roleZh": "自主联网调研与网页抽取", "roleEn": "Live web research & extraction" }
+      ],
+      "faqZh": [
+        ["OpenClaw、NanoClaw 和 ZeroClaw 怎么选？", "需要完整生态和官方插件选 OpenClaw；服务器资源受限或边缘设备跑常驻机器人可选 NanoClaw 或 ZeroClaw。"],
+        ["如何在不同大模型间低成本切换？", "配合 cc-switch 可以在一套工作流中快速切换 DeepSeek、Claude 与本地 Ollama 端点。"]
+      ],
+      "faqEn": [
+        ["How do OpenClaw, NanoClaw, and ZeroClaw differ?", "Pick OpenClaw for the full plugin ecosystem, or NanoClaw/ZeroClaw for ultra-lightweight edge or low-RAM deployments."],
+        ["Can I switch LLM providers easily?", "Yes, pair them with cc-switch to toggle between DeepSeek, Claude, OpenAI, and local Ollama endpoints."]
+      ]
+    },
+    {
+      "slug": "gemini-qwen-multimodal",
+      "badgeZh": "多模态 · Gemini / Qwen",
+      "badgeEn": "Multimodal · Gemini / Qwen",
+      "titleZh": "Gemini / Qwen 多模态与视觉音频工作台",
+      "titleEn": "Gemini / Qwen Multimodal & Media Studio",
+      "descZh": "集合 Qwen 图像生成、Whisper 语音识别、ComfyUI 节点工作流与 llama.cpp 跨硬件推理。",
+      "descEn": "Combine Qwen image generation, Whisper speech recognition, ComfyUI node pipelines, and llama.cpp cross-hardware inference.",
+      "tools": [
+        { "id": "ollama", "roleZh": "一键拉起 Qwen / Gemma 本地模型", "roleEn": "One-command Qwen / Gemma runner" },
+        { "id": "llama-cpp", "roleZh": "C++ 高性能量化推理引擎", "roleEn": "High-efficiency C++ GGUF inference" },
+        { "id": "qwen-image", "roleZh": "Qwen 开源图像生成与编辑模型", "roleEn": "Qwen open image generation engine" },
+        { "id": "comfyui", "roleZh": "可视化节点式扩散模型工作台", "roleEn": "Node-based diffusion studio" },
+        { "id": "whisper", "roleZh": "高精度多语种语音转文字引擎", "roleEn": "Multilingual speech-to-text engine" }
+      ],
+      "faqZh": [
+        ["Qwen 图像和语音工具能否全部离线运行？", "可以。Ollama、llama.cpp、ComfyUI 与 Whisper 均支持完全断网的本地 GPU/Apple Silicon 推理。"],
+        ["Ollama 和 llama.cpp 该怎么配合或二选一？", "Ollama 底层同样基于 llama.cpp，追求开箱即用选 Ollama；需要嵌入 C++ 项目或精细调优参数选 llama.cpp。"]
+      ],
+      "faqEn": [
+        ["Can this multimodal stack run fully offline?", "Yes. Ollama, llama.cpp, ComfyUI, and Whisper all run locally without cloud dependencies."],
+        ["Should I use Ollama or llama.cpp directly?", "Ollama wraps llama.cpp for convenience; choose llama.cpp directly for embedded C++ integration or custom quantization flags."]
+      ]
+    },
+    {
+      "slug": "indie-saas-launch",
+      "badgeZh": "独立开发 · 出海全栈",
+      "badgeEn": "Indie SaaS · Launch Stack",
+      "titleZh": "独立开发者出海全栈开源工具箱",
+      "titleEn": "Indie Hacker Open-Source SaaS Launch Stack",
+      "descZh": "用零授权费开源基础设施一天搭出 SaaS 产品：后端数据库、知识库文档、可用性监控、客服与 HTTPS 网关。",
+      "descEn": "Launch a production SaaS with zero licensing lock-in: backend database, docs wiki, uptime monitoring, support desk, and HTTPS proxy.",
+      "tools": [
+        { "id": "supabase", "roleZh": "Postgres 数据库、鉴权与实时 API", "roleEn": "Postgres backend, auth & realtime API" },
+        { "id": "outline", "roleZh": "团队文档与对外帮助中心", "roleEn": "Team knowledge base & help docs" },
+        { "id": "uptime-kuma", "roleZh": "服务状态页与多渠道告警监控", "roleEn": "Self-hosted status page & uptime alerts" },
+        { "id": "chatwoot", "roleZh": "多渠道客户支持与在线客服台", "roleEn": "Omnichannel customer support inbox" },
+        { "id": "caddy", "roleZh": "全自动 HTTPS 反向代理网关", "roleEn": "Automatic HTTPS reverse proxy" }
+      ],
+      "faqZh": [
+        ["这套 SaaS 栈在初期需要多少服务器成本？", "一台 4 vCPU / 8 GB 内存的 VPS 即可通过 Docker Compose 同时跑起 Supabase、Uptime Kuma 与 Caddy。"],
+        ["Chatwoot 和 Outline 都支持英文与中文吗？", "均内置完善的多语言界面，适合面向全球用户的独立开发团队。"]
+      ],
+      "faqEn": [
+        ["What server spec handles this stack at launch?", "A single 4 vCPU / 8 GB RAM VPS easily hosts Supabase, Uptime Kuma, and Caddy via Docker Compose."],
+        ["Are these tools suitable for global SaaS products?", "Yes, all five support multi-language UIs and production self-hosting or managed cloud options."]
+      ]
+    },
+    {
+      "slug": "selfhost-homelab-core",
+      "badgeZh": "自托管 · 私有云",
+      "badgeEn": "Self-Host · Homelab",
+      "titleZh": "极客自托管私有云核心底座",
+      "titleEn": "Self-Hosted Homelab Core Stack",
+      "descZh": "把密码管理、家庭相册、智能家居中枢与全网广告过滤完全掌握在自己手里。",
+      "descEn": "Take full ownership of passwords, photo backups, smart home automation, and network-wide ad blocking.",
+      "tools": [
+        { "id": "vaultwarden", "roleZh": "轻量 Rust 版 Bitwarden 密码库服务端", "roleEn": "Lightweight Rust Bitwarden server" },
+        { "id": "bitwarden", "roleZh": "全平台官方密码客户端生态", "roleEn": "Cross-platform password client ecosystem" },
+        { "id": "immich", "roleZh": "高性能私有云相册与 AI 搜图", "roleEn": "Self-hosted photo & video backup" },
+        { "id": "home-assistant", "roleZh": "本地优先的全屋智能家居中枢", "roleEn": "Local-first smart home platform" },
+        { "id": "adguardhome", "roleZh": "全网 DNS 级广告与追踪拦截", "roleEn": "Network-wide DNS ad & tracker blocker" }
+      ],
+      "faqZh": [
+        ["Vaultwarden 和官方 Bitwarden 服务端有什么区别？", "Vaultwarden 用 Rust 重写且内存占用仅几十 MB，100% 兼容官方 Bitwarden 浏览器插件与手机 App，极适合个人自建。"],
+        ["这些服务可以通过 Docker 一键部署吗？", "全部提供官方 Docker 镜像，详情页内均附带可一键复制的部署命令。"]
+      ],
+      "faqEn": [
+        ["How does Vaultwarden differ from official Bitwarden server?", "Vaultwarden is a lightweight Rust implementation using minimal RAM while remaining fully compatible with official Bitwarden apps."],
+        ["Do all tools support Docker deployment?", "Yes, every component provides official Docker images and copy-paste deployment snippets on its detail page."]
+      ]
+    }
+  ]
+}

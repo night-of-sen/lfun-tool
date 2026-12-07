@@ -1,6 +1,7 @@
 import {
-  DOMAIN, LANGS, DEFAULT_LANG, esc, abs,
-  homePath, explorePath, toolPath, catPath, categoriesPath,
+  DOMAIN, LANGS, DEFAULT_LANG, AI_ECOSYSTEM_ORDER, esc, abs,
+  homePath, aiHubPath, aiEcoPath, stacksIndexPath, stackPath,
+  explorePath, toolPath, catPath, categoriesPath,
   authorPath, onlinePath, onlineIndexPath, compareIndexPath, comparePath,
   newsPath, newsDayPath, newsRssPath, contentPath
 } from "./config.mjs";
@@ -33,32 +34,46 @@ export function sitemapXml(ctx) {
     }
   };
 
+  // L1 核心中枢与目录支柱页
   add(homePath, "1.0", "daily", siteMod);
+  add(aiHubPath, "0.9", "daily", siteMod);
+  for (const slug of AI_ECOSYSTEM_ORDER) {
+    add((l) => aiEcoPath(l, slug), "0.9", "weekly", newestDate(ctx.byEco[slug] || [], codeMod));
+  }
+  add(stacksIndexPath, "0.9", "weekly", siteMod);
+  for (const st of ctx.stacks) {
+    const stackTools = (st.resolvedTools || []).map((x) => x.tool);
+    add((l) => stackPath(l, st.slug), "0.8", "weekly", newestDate(stackTools, codeMod));
+  }
+
   add(explorePath, "0.9", "daily", siteMod);
   add(categoriesPath, "0.8", "weekly", siteMod);
-  add(onlineIndexPath, "0.9", "monthly", codeMod);
-  add(compareIndexPath, "0.7", "weekly", siteMod);
-  add(newsPath, "0.8", "daily", ctx.newsDays.length ? ctx.newsDays[0].date : codeMod);
-
   for (const k of Object.keys(ctx.byCat).sort()) {
     add((l) => catPath(l, k), "0.8", "weekly", newestDate(ctx.byCat[k], codeMod));
   }
+  add(onlineIndexPath, "0.9", "monthly", codeMod);
   for (const a of ctx.APPS) {
     add((l) => onlinePath(l, a.id), "0.9", "monthly", codeMod);
   }
+  add(compareIndexPath, "0.7", "weekly", siteMod);
   for (const p of ctx.comparePairList) {
     add((l) => comparePath(l, p.a.id, p.b.id), "0.7", "monthly", newestDate([p.a, p.b], codeMod));
   }
+  add(newsPath, "0.8", "daily", ctx.newsDays.length ? ctx.newsDays[0].date : codeMod);
+
+  // 高产创作者页（>=5 作品，与 page 构建 noindex 门禁严格 1:1 对齐）
   for (const g of ctx.multiAuthorList) {
+    if (!ctx.indexableAuthorSlugs.has(g.slug)) continue;
     add((l) => authorPath(l, g.slug), "0.6", "weekly", newestDate(g.works, codeMod));
   }
+
   for (const key of ["about", "disclaimer", "partner", "submit"]) {
     add((l) => contentPath(l, key), "0.5", "monthly", codeMod);
   }
-  for (const d of ctx.newsDays) {
-    add((l) => newsDayPath(l, d.date), "0.5", "monthly", d.date);
-  }
+
+  // L2 旗舰深度工具页（Top 380 高价值项目；L3 长尾 & L4 日报归档设 noindex,follow 排除出 Sitemap）
   for (const t of ctx.items) {
+    if (!ctx.flagshipIds.has(t.id)) continue;
     add((l) => toolPath(l, t.id), "0.7", "weekly", t.pushedAt || codeMod);
   }
 

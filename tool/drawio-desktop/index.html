@@ -1,144 +1,313 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-573M99RHVE');</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-573M99RHVE');
+</script>
 <title>Drawio Desktop · Design &amp; creativity · Open Source Toolkit</title>
-<meta name="description" content="Drawio Desktop: For people who want draw.io as a desktop app: this is the official Electron build of draw.io. ⭐ 64.1k · JavaScript · GPL-3.0">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="description" content="Drawio Desktop: For people who want draw.io as a desktop app: this is the official Electron build of draw.io. ★ 64.1k · JavaScript · GPL-3.0">
+<meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://tools.lfun.cloud/tool/drawio-desktop/">
-<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/tool/drawio-desktop/">
 <link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/tool/drawio-desktop/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/tool/drawio-desktop/">
 <link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/tool/drawio-desktop/">
-<link rel="alternate" type="application/rss+xml" title="Daily News · Open Source Toolkit" href="https://tools.lfun.cloud/news/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="Open Source Toolkit RSS" href="https://tools.lfun.cloud/news/rss.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Drawio Desktop · Design &amp; creativity · Open Source Toolkit">
-<meta property="og:description" content="Drawio Desktop: For people who want draw.io as a desktop app: this is the official Electron build of draw.io. ⭐ 64.1k · JavaScript · GPL-3.0">
-<meta property="og:url" content="https://tools.lfun.cloud/tool/drawio-desktop/">
-<meta property="og:image" content="https://tools.lfun.cloud/og.png">
 <meta property="og:site_name" content="Open Source Toolkit">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Drawio Desktop · Design &amp; creativity · Open Source Toolkit">
+<meta property="og:description" content="Drawio Desktop: For people who want draw.io as a desktop app: this is the official Electron build of draw.io. ★ 64.1k · JavaScript · GPL-3.0">
+<meta property="og:url" content="https://tools.lfun.cloud/tool/drawio-desktop/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Drawio Desktop · Design &amp; creativity · Open Source Toolkit">
+<meta name="twitter:description" content="Drawio Desktop: For people who want draw.io as a desktop app: this is the official Electron build of draw.io. ★ 64.1k · JavaScript · GPL-3.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<link rel="stylesheet" href="/styles.css?v=a789cbf1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Drawio Desktop","description":"Official electron build of draw.io","url":"https://tools.lfun.cloud/tool/drawio-desktop/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","author":{"@type":"Organization","name":"jgraph"},"keywords":"diagram-editor, electron-app, graphics, javascript-applications","codeRepository":"https://github.com/jgraph/drawio-desktop","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.lfun.cloud/"},{"@type":"ListItem","position":2,"name":"Design & creativity","item":"https://tools.lfun.cloud/category/design-creativity/"},{"@type":"ListItem","position":3,"name":"Drawio Desktop","item":"https://tools.lfun.cloud/tool/drawio-desktop/"}]}</script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
-<link rel="stylesheet" href="/styles.css?v=1eb782c4">
-<script>window.__LANG__="en";window.__ASSET_V__="1eb782c4";</script>
-<script src="/assets/i18n.en.js?v=1eb782c4"></script>
 </head>
-<body>
-<div class="app-frame">
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="/">
-      <span class="brand-mark">🧰</span>
-      <span class="brand-name">Open Source Toolkit</span>
-    </a>
-    <nav class="topnav" aria-label="Menu">
-      <a class="nav-item" href="/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>Home</span></a>
-      <a class="nav-item active" href="/explore/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span>Directory</span></a>
-      <a class="nav-item" href="/online/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg><span>Online tools</span></a>
-      <a class="nav-item" href="/categories/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Categories</span></a>
-      <a class="nav-item" href="/news/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h4v4H7z"/><path d="M14 8h3"/><path d="M14 11h3"/><path d="M7 15h10"/></svg><span>News</span></a>
-    </nav>
-    <div class="topbar-actions">
-      <a class="btn-primary topbar-submit" href="/submit/">Submit a tool</a>
-      <a class="btn-ghost lang-switch" href="/zh/tool/drawio-desktop/" hreflang="zh-CN">中文</a>
-      <button id="theme-toggle" class="btn-ghost" type="button" title="Toggle theme">🌙</button>
+<body data-lang="en" data-nav="explore" data-rel="/tool/drawio-desktop/">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="app-shell">
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+  <aside class="sidebar" id="app-sidebar" aria-label="Menu">
+    <div class="sb-head">
+      <a class="sb-brand" href="/">
+        <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+        <span class="brand-meta">
+          <strong>Open Source Toolkit</strong>
+          <small>tools.lfun.cloud</small>
+        </span>
+      </a>
+      <button type="button" class="icon-btn sb-close" id="sidebar-close" aria-label="Filter menu"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
     </div>
-  </div>
-</header>
-<nav class="mobile-nav" aria-label="Mobile navigation">
-  <a class="mobile-nav-item" href="/">Home</a>
-  <a class="mobile-nav-item active" href="/explore/">Directory</a>
-  <a class="mobile-nav-item" href="/online/">Online tools</a>
-  <a class="mobile-nav-item" href="/categories/">Categories</a>
-  <a class="mobile-nav-item" href="/news/">News</a>
-</nav>
-<main class="wrap detail-wrap">
-  <nav class="crumbs">
-    <a href="/">Home</a>
-    <span>/</span><a href="/category/design-creativity/">Design &amp; creativity</a>
-    <span>/</span><strong>Drawio Desktop</strong>
-  </nav>
-  <div class="detail-layout">
-    <article class="detail detail-main" data-id="drawio-desktop">
-      <header class="detail-head">
-        <img class="icon icon-lg" src="https://github.com/jgraph.png?size=160" alt="" data-initial="D" onerror="iconFail(this)">
-        <div>
-          <h1 class="detail-name">Drawio Desktop</h1>
-          <div class="card-repo">jgraph/drawio-desktop</div>
-          <div class="card-meta"><span class="tag price-badge">Open source (free)</span></div>
-        </div>
-        <button class="fav fav-lg" type="button" data-fav="drawio-desktop" title="Save">☆</button>
-      </header>
-      <div class="tier-banner tier-ready">
-        <strong>Ready to use</strong>
-        <span>There is an official hosted version — open it and go. No install, no deployment.</span>
+
+    <div class="sb-scroll">
+      <div class="sb-group">
+        <div class="sb-label"><span class="mono-idx">[01]</span> Core Channels</div>
+        <nav class="sb-list"><a class="sb-item" href="/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-home"/></svg></span><span class="sb-txt">Home</span></a><a class="sb-item" href="/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI Agent Hub</span><span class="sb-count">574</span></a><a class="sb-item" href="/stacks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">Playbook Stacks</span><span class="sb-count">8</span></a><a class="sb-item" href="/explore/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">Directory</span><span class="sb-count">1747</span></a><a class="sb-item" href="/online/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">Online tools</span><span class="sb-count">20</span></a><a class="sb-item" href="/compare/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></span><span class="sb-txt">Comparisons</span></a><a class="sb-item" href="/news/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-news"/></svg></span><span class="sb-txt">News</span></a></nav>
       </div>
-      <p class="detail-lead">For people who want draw.io as a desktop app: this is the official Electron build of draw.io.</p>
-      <p class="detail-desc">Official electron build of draw.io</p>
 
-      <div class="tags"><span class="tag">diagram-editor</span><span class="tag">electron-app</span><span class="tag">graphics</span><span class="tag">javascript-applications</span></div>
-      <figure class="repo-card-wrap"><img class="repo-card" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.diagrams.net?w=1200" alt="Drawio Desktop website screenshot" width="1200" height="675" loading="lazy" referrerpolicy="no-referrer"></figure>
+      <div class="sb-group sb-acc" data-open="0">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="false">
+          <span><span class="mono-idx">[02]</span> 11 AI Agent Plugin Ecosystems</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/ai-agents/claude-code/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></span><span class="sb-txt">Claude Code</span><span class="sb-count">216</span></a><a class="sb-item sb-sub" href="/ai-agents/chatgpt/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg></span><span class="sb-txt">ChatGPT</span><span class="sb-count">173</span></a><a class="sb-item sb-sub" href="/ai-agents/deepseek/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg></span><span class="sb-txt">DeepSeek</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/ai-agents/gemini-qwen/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg></span><span class="sb-txt">Gemini / Qwen</span><span class="sb-count">59</span></a><a class="sb-item sb-sub" href="/ai-agents/mcp/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg></span><span class="sb-txt">MCP</span><span class="sb-count">79</span></a><a class="sb-item sb-sub" href="/ai-agents/coding-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">Coding Agents</span><span class="sb-count">138</span></a><a class="sb-item sb-sub" href="/ai-agents/openclaw/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-openclaw"/></svg></span><span class="sb-txt">OpenClaw</span><span class="sb-count">23</span></a><a class="sb-item sb-sub" href="/ai-agents/rag-memory/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg></span><span class="sb-txt">RAG &amp; Memory</span><span class="sb-count">65</span></a><a class="sb-item sb-sub" href="/ai-agents/workflows/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg></span><span class="sb-txt">Workflows</span><span class="sb-count">95</span></a><a class="sb-item sb-sub" href="/ai-agents/local-llm/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">Local LLM</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/ai-agents/browser-gui/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">Browser GUI</span><span class="sb-count">14</span></a></nav>
+      </div>
 
+      <div class="sb-group sb-acc" data-open="1">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="true">
+          <span><span class="mono-idx">[03]</span> All 14 Domains</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/category/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI agents &amp; workflows</span><span class="sb-count">424</span></a><a class="sb-item sb-sub" href="/category/ai-models/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">LLMs &amp; inference</span><span class="sb-count">78</span></a><a class="sb-item sb-sub" href="/category/dev-tools/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">Developer &amp; CLI tools</span><span class="sb-count">467</span></a><a class="sb-item sb-sub" href="/category/dev-frameworks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-grid"/></svg></span><span class="sb-txt">Frameworks &amp; UI kits</span><span class="sb-count">73</span></a><a class="sb-item sb-sub" href="/category/infra-security/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span><span class="sb-txt">Infrastructure &amp; security</span><span class="sb-count">106</span></a><a class="sb-item sb-sub active" href="/category/design-creativity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">Design &amp; creativity</span><span class="sb-count">76</span></a><a class="sb-item sb-sub" href="/category/video-media/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">Video &amp; media</span><span class="sb-count">51</span></a><a class="sb-item sb-sub" href="/category/writing-knowledge/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-fileText"/></svg></span><span class="sb-txt">Writing &amp; knowledge</span><span class="sb-count">39</span></a><a class="sb-item sb-sub" href="/category/productivity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">Productivity &amp; collaboration</span><span class="sb-count">54</span></a><a class="sb-item sb-sub" href="/category/marketing-growth/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-rss"/></svg></span><span class="sb-txt">Marketing &amp; growth</span><span class="sb-count">68</span></a><a class="sb-item sb-sub" href="/category/business-support/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span><span class="sb-txt">Business &amp; support</span><span class="sb-count">45</span></a><a class="sb-item sb-sub" href="/category/mobile-iot/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">Mobile &amp; IoT</span><span class="sb-count">49</span></a><a class="sb-item sb-sub" href="/category/fun-games/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></span><span class="sb-txt">Fun &amp; games</span><span class="sb-count">57</span></a><a class="sb-item sb-sub" href="/category/learning-lists/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></span><span class="sb-txt">Learning &amp; awesome lists</span><span class="sb-count">160</span></a></nav>
+      </div>
+    </div>
 
+    <div class="sb-foot">
+      <a class="sb-item" href="/explore/#fav">
+        <span class="sb-ico"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg></span>
+        <span class="sb-txt">Favorites</span>
+        <span class="sb-count" id="sb-fav-count">0</span>
+      </a>
+      <a class="sb-item" href="/submit/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg></span>
+        <span class="sb-txt">Submit a tool</span>
+      </a>
+      <a class="sb-item" href="/partner/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span>
+        <span class="sb-txt">Partnerships</span>
+      </a>
+    </div>
+  </aside>
 
-      <section class="readme"><h2>From the README</h2><p>drawio-desktop is a diagramming desktop app based on Electron that wraps the core draw.io editor.</p></section>
+  <div class="app-main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn mobile-only" id="sidebar-toggle" aria-label="Filter menu"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <button type="button" class="icon-btn desktop-only" id="sidebar-collapse" aria-label="Filter menu" title="Filter menu"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <nav class="topbar-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="crumb-sep">/</span><a href="/category/design-creativity/">Design &amp; creativity</a><span class="crumb-sep">/</span><span class="crumb-cur">Drawio Desktop</span></nav>
+      </div>
+
+      <button type="button" class="cmdk-trigger" id="cmdk-open" aria-label="Search tools, DeepSeek/Claude plugins, stacks, or online utils…">
+        <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+        <span class="cmdk-ph">Search tools, DeepSeek/Claude plugins, stacks, or online utils…</span>
+        <span class="cmdk-kbd"><kbd>/</kbd><kbd>⌘K</kbd></span>
+      </button>
+
+      <div class="topbar-right">
+        <a class="ctrl-btn lang-btn" href="/zh/tool/drawio-desktop/" hreflang="zh-CN">中文</a>
+        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="Toggle theme" title="Toggle theme">
+          <span class="ico-sun"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-sun"/></svg></span>
+          <span class="ico-moon"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-moon"/></svg></span>
+        </button>
+        <a class="btn-primary topbar-submit" href="/submit/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg><span>Submit a tool</span></a>
+      </div>
+    </header>
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+    <main class="page-body" id="main-content">
+<div class="detail-wrap">
+  <div class="detail-layout">
+    <article class="detail-main fx-card" data-id="drawio-desktop" data-name="Drawio Desktop" data-repo="jgraph/drawio-desktop" data-cat="design-creativity">
+      <header class="detail-head">
+        <span class="icon-socket icon-socket-lg"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span>
+        <div class="detail-head-info">
+          <div class="detail-title-row">
+            <h1 class="detail-name">Drawio Desktop</h1>
+            
+          </div>
+          <div class="card-repo">jgraph/drawio-desktop</div>
+          <div class="card-meta"><span class="chip chip-price">Open source (free)</span></div>
+        </div>
+        <div class="detail-head-btns">
+          <button type="button" class="ctrl-btn" data-compare-toggle="drawio-desktop" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>Compare</span></button>
+          <button type="button" class="icon-btn fav-lg" data-fav="drawio-desktop" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button>
+        </div>
+      </header>
+
+      <section class="detail-sec">
+        <h2 class="sr-only">Positioning &amp; Audience</h2>
+        <div class="tier-banner tier-ready">
+          <strong>Ready to use</strong>
+          <span>There is an official hosted version — open it and go. No install, no deployment.</span>
+        </div>
+        <p class="detail-lead">For people who want draw.io as a desktop app: this is the official Electron build of draw.io.</p>
+        <p class="detail-desc">Official electron build of draw.io</p>
+        
+        <div class="tags-row"><span class="chip">diagram-editor</span><span class="chip">electron-app</span><span class="chip">graphics</span><span class="chip">javascript-applications</span></div>
+        
+        
+        
+      </section>
+
+      
+      <section class="detail-sec deploy-block">
+      <div class="deploy-head">
+        <h2><span class="mono-idx">[03]</span> Quick Start &amp; Deploy</h2>
+        <button class="ctrl-btn copy-btn" type="button" data-copy="git clone https://github.com/jgraph/drawio-desktop.git"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>Copy</span></button>
+      </div>
+      <pre><code>git clone https://github.com/jgraph/drawio-desktop.git</code></pre>
+      <p class="deploy-note">Clone the official repository directly; follow upstream docs for dependencies and configuration.</p>
+    </section>
+      <section class="detail-sec readme">
+      <h2><span class="mono-idx">[04]</span> From the README</h2>
+      <p>drawio-desktop is a diagramming desktop app based on Electron that wraps the core draw.io editor.</p>
+    </section>
+      <section class="detail-sec">
+    <h2><span class="mono-idx">[05]</span> FAQ &amp; Selection Notes</h2>
+    <div class="faq-list"><article class="acc-item" data-open="true">
+      <button type="button" class="faq-btn" aria-expanded="true"><span>What are the pricing and license terms for Drawio Desktop?</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>Drawio Desktop is classified as &quot;Open source (free)&quot; (GPL-3.0). Always verify the upstream LICENSE file before commercial redistribution.</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>How easy is it to set up or deploy Drawio Desktop?</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>Setup tier is &quot;Ready to use&quot;: There is an official hosted version — open it and go. No install, no deployment.</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>Which domain and AI agent ecosystems does Drawio Desktop fit into?</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>It is indexed under Design &amp; creativity. Check the ecosystem matrix and comparison links on this page for alternatives.</p></div>
+    </article></div>
+  </section>
     </article>
+
     <aside class="detail-aside">
-      <div class="aside-card">
+      <div class="aside-card fx-card">
         <div class="aside-actions">
-          <a class="btn-primary btn-lg btn-block" href="https://www.diagrams.net" target="_blank" rel="noopener">Open online</a>
-          <a class="btn-secondary btn-lg btn-block" href="https://github.com/jgraph/drawio-desktop" target="_blank" rel="noopener">Repository</a>
-          <button class="vote-btn vote-btn-lg" data-vote="drawio-desktop" type="button">Vote ♡ <span class="vote-n">0</span></button>
+          <a class="btn-primary btn-block" href="https://www.diagrams.net" target="_blank" rel="noopener" data-try="drawio-desktop"><span>Open online</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <a class="btn-secondary btn-block" href="https://github.com/jgraph/drawio-desktop" target="_blank" rel="noopener"><span>Repository</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <button type="button" class="vote-btn vote-btn-lg" data-vote="drawio-desktop"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span>Vote</span><span class="vote-n" data-vote-n="drawio-desktop">0</span></button>
         </div>
         <dl class="specs-list"><div class="spec-row"><dt>Stars</dt><dd>★ 64.1k</dd></div><div class="spec-row"><dt>Category rank</dt><dd>#15</dd></div><div class="spec-row"><dt>Language</dt><dd>JavaScript</dd></div><div class="spec-row"><dt>License</dt><dd>GPL-3.0</dd></div><div class="spec-row"><dt>Pricing</dt><dd>Open source (free)</dd></div><div class="spec-row"><dt>Category</dt><dd><a href="/category/design-creativity/">Design &amp; creativity</a></dd></div><div class="spec-row"><dt>Last updated</dt><dd>2026-11-17</dd></div><div class="spec-row"><dt>Listed on</dt><dd>2026-10-27</dd></div></dl>
-        <div class="aside-author"><h3>Author</h3><p>jgraph</p><ul class="aside-works"><li><a href="/tool/drawio/">draw.io</a></li></ul></div>
-        <div class="aside-share"><div class="share-row"><span class="share-label">Share</span><a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Ftool%2Fdrawio-desktop%2F&text=Drawio%20Desktop" target="_blank" rel="noopener" title="X" aria-label="X"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftools.lfun.cloud%2Ftool%2Fdrawio-desktop%2F" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftools.lfun.cloud%2Ftool%2Fdrawio-desktop%2F" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><button class="share-btn share-copy" type="button" data-share-copy="https://tools.lfun.cloud/tool/drawio-desktop/">Copy link</button></div></div>
+        <div class="aside-author">
+            <h3>Author</h3>
+            <p>jgraph</p>
+            <ul class="aside-works"><li><a href="/tool/drawio/">draw.io</a></li></ul>
+          </div>
+        <div class="aside-share"><div class="share-row">
+  <span class="share-label">Share</span>
+  <button type="button" class="ctrl-btn share-btn" data-share-copy="https://tools.lfun.cloud/tool/drawio-desktop/"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>Copy link</span></button>
+  <a class="ctrl-btn share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Ftool%2Fdrawio-desktop%2F&amp;text=Drawio%20Desktop" target="_blank" rel="noopener"><span>X</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+</div></div>
       </div>
 
+      
     </aside>
   </div>
-  <section class="related"><h2>Similar tools</h2><div class="grid">
-<article class="card" data-id="bootstrap" data-scene="general" data-category="design-creativity" data-stars="175123"><div class="card-head"><img class="icon" src="https://github.com/twbs.png?size=96" alt="" loading="lazy" data-initial="B" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/bootstrap/">Bootstrap</a></h3><div class="card-repo">twbs/bootstrap</div></div><button class="fav" type="button" data-fav="bootstrap" title="Save" aria-label="Save">☆</button></div><p class="card-desc">The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</p><div class="card-tags-row"><span class="tier tier-library">Library / SDK</span><span class="tag price-badge">Open source (free)</span><span class="tag">bootstrap</span><span class="tag">css</span><span class="tag">css-framework</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="bootstrap" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">175.1k</span></span><span class="stat"><i class="lang-dot" style="background:#f1e05a"></i>JavaScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://getbootstrap.com" target="_blank" rel="noopener">Docs</a><a class="btn-secondary btn-sm" href="https://github.com/twbs/bootstrap" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="excalidraw" data-scene="general" data-category="design-creativity" data-stars="136228"><div class="card-head"><img class="icon" src="https://github.com/excalidraw.png?size=96" alt="" loading="lazy" data-initial="E" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/excalidraw/">Excalidraw</a></h3><div class="card-repo">excalidraw/excalidraw</div></div><button class="fav" type="button" data-fav="excalidraw" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Virtual whiteboard for sketching hand-drawn like diagrams</p><div class="card-tags-row"><span class="tier tier-ready">Ready to use</span><span class="tag price-badge">Open source (free)</span><span class="tag">Whiteboard</span><span class="tag">Flowchart</span><span class="tag">Collaboration</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="excalidraw" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">136.2k</span></span><span class="stat"><i class="lang-dot" style="background:#3178c6"></i>TypeScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://excalidraw.com" target="_blank" rel="noopener">Open online</a><a class="btn-secondary btn-sm" href="https://github.com/excalidraw/excalidraw" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="shadcn-ui" data-scene="general" data-category="design-creativity" data-stars="128938"><div class="card-head"><img class="icon" src="https://github.com/shadcn-ui.png?size=96" alt="" loading="lazy" data-initial="s" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/shadcn-ui/">shadcn/ui</a></h3><div class="card-repo">shadcn-ui/ui</div></div><button class="fav" type="button" data-fav="shadcn-ui" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.</p><div class="card-tags-row"><span class="tier tier-library">Library / SDK</span><span class="tag price-badge">Open source (free)</span><span class="tag">Design system</span><span class="tag">Developer</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="shadcn-ui" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">128.9k</span></span><span class="stat"><i class="lang-dot" style="background:#3178c6"></i>TypeScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://ui.shadcn.com" target="_blank" rel="noopener">Docs</a><a class="btn-secondary btn-sm" href="https://github.com/shadcn-ui/ui" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="electron" data-scene="general" data-category="design-creativity" data-stars="124070"><div class="card-head"><img class="icon" src="https://github.com/electron.png?size=96" alt="" loading="lazy" data-initial="E" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/electron/">Electron</a></h3><div class="card-repo">electron/electron</div></div><button class="fav" type="button" data-fav="electron" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Build cross-platform desktop apps with JavaScript, HTML, and CSS</p><div class="card-tags-row"><span class="tier tier-install">Download &amp; install</span><span class="tag price-badge">Open source (free)</span><span class="tag">c-plus-plus</span><span class="tag">chrome</span><span class="tag">css</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="electron" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">124.1k</span></span><span class="stat"><i class="lang-dot" style="background:#f34b7d"></i>C++</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/electron/electron/releases" target="_blank" rel="noopener">Download</a><a class="btn-secondary btn-sm" href="https://github.com/electron/electron" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="ant-design" data-scene="general" data-category="design-creativity" data-stars="100362"><div class="card-head"><img class="icon" src="https://github.com/ant-design.png?size=96" alt="" loading="lazy" data-initial="A" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/ant-design/">Ant Design</a></h3><div class="card-repo">ant-design/ant-design</div></div><button class="fav" type="button" data-fav="ant-design" title="Save" aria-label="Save">☆</button></div><p class="card-desc">An enterprise-class UI design language and React UI library</p><div class="card-tags-row"><span class="tier tier-library">Library / SDK</span><span class="tag price-badge">Open source (free)</span><span class="tag">ant-design</span><span class="tag">antd</span><span class="tag">design-systems</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="ant-design" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">100.4k</span></span><span class="stat"><i class="lang-dot" style="background:#3178c6"></i>TypeScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://ant.design" target="_blank" rel="noopener">Docs</a><a class="btn-secondary btn-sm" href="https://github.com/ant-design/ant-design" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="material-ui" data-scene="general" data-category="design-creativity" data-stars="99389"><div class="card-head"><img class="icon" src="https://github.com/mui.png?size=96" alt="" loading="lazy" data-initial="M" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/material-ui/">Material Ui</a></h3><div class="card-repo">mui/material-ui</div></div><button class="fav" type="button" data-fav="material-ui" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Material UI: Comprehensive React component library that implements Google&#39;s Material Design. Free forever.</p><div class="card-tags-row"><span class="tier tier-library">Library / SDK</span><span class="tag price-badge">Open source (free)</span><span class="tag">design-system</span><span class="tag">material-design</span><span class="tag">material-ui</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="material-ui" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">99.4k</span></span><span class="stat"><i class="lang-dot" style="background:#f1e05a"></i>JavaScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://mui.com/material-ui/" target="_blank" rel="noopener">Docs</a><a class="btn-secondary btn-sm" href="https://github.com/mui/material-ui" target="_blank" rel="noopener">Repository</a></div></div></article>
-  </div></section>
-  <section class="related"><h2>Frequently used together</h2><p class="combo-note">Tools from the same scene but different categories, often combined in one workflow.</p><div class="grid">
-<article class="card" data-id="aitoearn" data-scene="general" data-category="dev-tools" data-stars="28661"><div class="card-head"><img class="icon" src="https://github.com/yikart.png?size=96" alt="" loading="lazy" data-initial="A" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/aitoearn/">AiToEarn</a></h3><div class="card-repo">yikart/AiToEarn</div></div><button class="fav" type="button" data-fav="aitoearn" title="Save" aria-label="Save">☆</button></div><p class="card-desc">Let&#39;s use AI to Earn!</p><div class="card-tags-row"><span class="tier tier-install">Download &amp; install</span><span class="tag price-badge">Open source (free)</span><span class="tag">auto-publish</span><span class="tag">douyin</span><span class="tag">douyin-api</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="aitoearn" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">28.7k</span></span><span class="stat"><i class="lang-dot" style="background:#3178c6"></i>TypeScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/yikart/AiToEarn/releases" target="_blank" rel="noopener">Download</a><a class="btn-secondary btn-sm" href="https://github.com/yikart/AiToEarn" target="_blank" rel="noopener">Repository</a></div></div></article>
-<article class="card" data-id="mcp-for-beginners" data-scene="general" data-category="learning-lists" data-stars="17713"><div class="card-head"><img class="icon" src="https://github.com/microsoft.png?size=96" alt="" loading="lazy" data-initial="M" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/tool/mcp-for-beginners/">Mcp For Beginners</a></h3><div class="card-repo">microsoft/mcp-for-beginners</div></div><button class="fav" type="button" data-fav="mcp-for-beginners" title="Save" aria-label="Save">☆</button></div><p class="card-desc">This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.</p><div class="card-tags-row"><span class="tier tier-resource">Guide / List</span><span class="tag price-badge">Open source (free)</span><span class="tag">csharp</span><span class="tag">java</span><span class="tag">javascript</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="mcp-for-beginners" type="button" title="Vote">♡ <span class="vote-n">0</span></button><span class="stat" title="Stars">★ <span class="star-n">17.7k</span></span><span class="stat"><i class="lang-dot" style="background:#8b949e"></i>Jupyter Notebook</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/microsoft/mcp-for-beginners" target="_blank" rel="noopener">Repository</a><a class="btn-secondary btn-sm" href="https://github.com/microsoft/mcp-for-beginners" target="_blank" rel="noopener">Repository</a></div></div></article>
-  </div></section>
-  <p class="back-link"><a href="/category/design-creativity/">← Design &amp; creativity</a></p>
+
+  
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[PEERS]</span> Ecosystem Plugins &amp; Siblings</h2></div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="bootstrap"><div class="card-head"><a class="icon-socket" href="/tool/bootstrap/" aria-label="Bootstrap"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/bootstrap/"><span>Bootstrap</span></a></h3></div><div class="card-repo">twbs/bootstrap</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="bootstrap" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="bootstrap" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</p><div class="card-meta"><a class="chip chip-cat" href="/category/design-creativity/">Design &amp; creativity</a><span class="chip chip-tier tier-library">Library / SDK</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="bootstrap" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>175.1k</span></span><span class="stat-lang"><i style="background:#f1e05a"></i><span>JavaScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://getbootstrap.com" target="_blank" rel="noopener" data-try="bootstrap"><span>Docs</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="excalidraw"><div class="card-head"><a class="icon-socket" href="/tool/excalidraw/" aria-label="Excalidraw"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/excalidraw/"><span>Excalidraw</span></a></h3></div><div class="card-repo">excalidraw/excalidraw</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="excalidraw" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="excalidraw" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Virtual whiteboard for sketching hand-drawn like diagrams</p><div class="card-meta"><a class="chip chip-cat" href="/category/design-creativity/">Design &amp; creativity</a><span class="chip chip-tier tier-ready">Ready to use</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="excalidraw" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>136.2k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://excalidraw.com" target="_blank" rel="noopener" data-try="excalidraw"><span>Open online</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="shadcn-ui"><div class="card-head"><a class="icon-socket" href="/tool/shadcn-ui/" aria-label="shadcn/ui"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/shadcn-ui/"><span>shadcn/ui</span></a></h3></div><div class="card-repo">shadcn-ui/ui</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="shadcn-ui" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="shadcn-ui" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.</p><div class="card-meta"><a class="chip chip-cat" href="/category/design-creativity/">Design &amp; creativity</a><span class="chip chip-tier tier-library">Library / SDK</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="shadcn-ui" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>128.9k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://ui.shadcn.com" target="_blank" rel="noopener" data-try="shadcn-ui"><span>Docs</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="electron"><div class="card-head"><a class="icon-socket" href="/tool/electron/" aria-label="Electron"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/electron/"><span>Electron</span></a></h3></div><div class="card-repo">electron/electron</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="electron" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="electron" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Build cross-platform desktop apps with JavaScript, HTML, and CSS</p><div class="card-meta"><a class="chip chip-cat" href="/category/design-creativity/">Design &amp; creativity</a><span class="chip chip-tier tier-install">Download &amp; install</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="electron" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>124.1k</span></span><span class="stat-lang"><i style="background:#f34b7d"></i><span>C++</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/electron/electron/releases" target="_blank" rel="noopener" data-try="electron"><span>Download</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="mono-idx">[COMBO]</span> Frequently used together</h2>
+          <p class="sec-sub">Tools from the same scene but different categories, often combined in one workflow.</p>
+        </div>
+      </div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="aitoearn"><div class="card-head"><a class="icon-socket" href="/tool/aitoearn/" aria-label="AiToEarn"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/aitoearn/"><span>AiToEarn</span></a></h3></div><div class="card-repo">yikart/AiToEarn</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="aitoearn" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="aitoearn" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Let&#39;s use AI to Earn!</p><div class="card-meta"><a class="chip chip-cat" href="/category/dev-tools/">Developer &amp; CLI tools</a><span class="chip chip-tier tier-install">Download &amp; install</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="aitoearn" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>28.7k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/yikart/AiToEarn/releases" target="_blank" rel="noopener" data-try="aitoearn"><span>Download</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="mcp-for-beginners"><div class="card-head"><a class="icon-socket" href="/tool/mcp-for-beginners/" aria-label="Mcp For Beginners"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/tool/mcp-for-beginners/"><span>Mcp For Beginners</span></a></h3></div><div class="card-repo">microsoft/mcp-for-beginners</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="mcp-for-beginners" title="Compare" aria-label="Compare"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="mcp-for-beginners" title="Save" aria-label="Save"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.</p><div class="card-meta"><a class="chip chip-cat" href="/category/learning-lists/">Learning &amp; awesome lists</a><a class="chip chip-eco" href="/ai-agents/mcp/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg><span>MCP</span></a><a class="chip chip-eco" href="/ai-agents/workflows/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg><span>Workflows</span></a><span class="chip chip-tier tier-resource">Guide / List</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="mcp-for-beginners" aria-label="Vote"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>17.7k</span></span><span class="stat-lang"><i style="background:#64748b"></i><span>Jupyter Notebook</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/microsoft/mcp-for-beginners" target="_blank" rel="noopener" data-try="mcp-for-beginners"><span>Repository</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[ONLINE]</span> Instant Browser Tools · Zero Upload</h2></div>
+      <div class="online-grid"><a class="online-tile fx-card" href="/online/image-compress/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-image-compress"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>Image Compressor</span></h3><p class="online-tile-desc">Compress images in the browser. Adjustable quality and size; files never leave your device.</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/online/color/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-color"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>Color Converter</span></h3><p class="online-tile-desc">Convert between HEX, RGB and HSL, and generate a shade scale.</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/online/image-convert/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-image-convert"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>Image Converter</span></h3><p class="online-tile-desc">Convert images to WebP, JPEG or PNG in your browser, with optional resizing.</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a></div>
+    </section>
+</div>
 </main>
-<footer class="footer">
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <a class="brand" href="/"><span class="brand-mark">🧰</span><span class="brand-name">Open Source Toolkit</span></a>
-      <p class="footer-sub">online, self-hosted, desktop, CLI</p>
-      <p class="footer-note">Star counts change over time; synced weekly by GitHub Actions.</p>
+    <footer class="site-footer">
+      <div class="ft-inner">
+        <div class="ft-brand">
+          <div class="ft-brand-top">
+            <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+            <div>
+              <strong>Open Source Toolkit</strong>
+              <p class="ft-sub">online, self-hosted, desktop, CLI</p>
+            </div>
+          </div>
+          <form class="nl-box" id="newsletter-form" data-news-form action="/api/subscribe.php" method="post">
+            <label for="nl-email" class="nl-label">Weekly digest</label>
+            <p class="nl-desc">One email a week: top 5 new tools + trending stars. Unsubscribe anytime.</p>
+            <div class="nl-row">
+              <input type="text" name="_hp" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+              <input id="nl-email" type="email" name="email" required placeholder="you@domain.com" autocomplete="email">
+              <button type="submit" class="btn-primary">Subscribe</button>
+            </div>
+            <p class="nl-msg" id="nl-msg" data-news-msg aria-live="polite" hidden></p>
+          </form>
+        </div>
+        <div class="ft-col">
+        <h4>Core Channels</h4>
+        <ul><li><a href="/">Home</a></li><li><a href="/ai-agents/">AI Agent Hub</a></li><li><a href="/stacks/">Playbook Stacks</a></li><li><a href="/explore/">Directory</a></li><li><a href="/online/">Online tools</a></li></ul>
+      </div><div class="ft-col">
+        <h4>11 AI Agent Plugin Ecosystems</h4>
+        <ul><li><a href="/ai-agents/claude-code/">Claude Code &amp; Skills</a></li><li><a href="/ai-agents/chatgpt/">ChatGPT / OpenAI</a></li><li><a href="/ai-agents/deepseek/">DeepSeek</a></li><li><a href="/ai-agents/gemini-qwen/">Gemini / Qwen</a></li><li><a href="/ai-agents/mcp/">MCP Protocol</a></li><li><a href="/ai-agents/openclaw/">OpenClaw</a></li></ul>
+      </div><div class="ft-col">
+        <h4>Project &amp; Partner</h4>
+        <ul><li><a href="/compare/">Comparisons</a></li><li><a href="/categories/">Categories</a></li><li><a href="/news/">News</a></li><li><a href="/news/rss.xml">RSS Feed</a></li><li><a href="/submit/">Submit a tool</a></li><li><a href="/partner/">Partnerships</a></li><li><a href="/about/">About</a></li><li><a href="/disclaimer/">Disclaimer</a></li></ul>
+      </div>
+      </div>
+      <div class="ft-bottom">
+        <p>Star counts change over time; synced weekly by GitHub Actions. · Sync 2026-11-24</p>
+        <p>Some outbound links on this site are affiliate links. They never affect ranking or inclusion.</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- ⌘K Global Command Palette -->
+<div class="modal-backdrop" id="cmdk-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cmdk-label">
+  <div class="modal-panel cmdk-panel">
+    <div class="cmdk-head">
+      <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+      <label id="cmdk-label" class="sr-only">Search tools, DeepSeek/Claude plugins, stacks, or online utils…</label>
+      <input type="search" id="cmdk-input" placeholder="Search tools, DeepSeek/Claude plugins, stacks, or online utils…" autocomplete="off" spellcheck="false">
+      <button type="button" class="icon-btn" id="cmdk-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
     </div>
-    <div class="footer-news">
-      <div class="news-text"><strong>Weekly digest</strong><span>One email a week: top 5 new tools + trending stars. Unsubscribe anytime.</span></div>
-<form class="news-form" data-news-form data-ctx="footer" method="POST" action="/api/subscribe.php">
-  <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off">
-  <div class="news-row">
-    <input type="email" name="email" required placeholder="you@example.com" aria-label="Weekly digest">
-    <button type="submit" class="btn-primary">Subscribe</button>
-  </div>
-  <p class="news-msg" data-news-msg aria-live="polite" hidden></p>
-</form>
+    <div class="cmdk-ecos"><a class="cmdk-chip" href="/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="cmdk-chip" href="/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><a class="cmdk-chip" href="/ai-agents/deepseek/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg><span>DeepSeek</span></a><a class="cmdk-chip" href="/ai-agents/gemini-qwen/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg><span>Gemini / Qwen</span></a><a class="cmdk-chip" href="/ai-agents/mcp/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg><span>MCP</span></a><a class="cmdk-chip" href="/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a></div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+    <div class="cmdk-foot">
+      <span>Instant search across 1,747 projects, 11 AI ecosystems, 8 stacks, and 20 online tools</span>
+      <a href="/explore/">Explore full directory →</a>
     </div>
   </div>
-  <div class="footer-bottom">
-    <p class="footer-links"><a href="/explore/">Directory</a><a href="/online/">Online tools</a><a href="/categories/">All categories</a><a href="/compare/">Tool Comparisons</a><a href="/news/">News</a><a href="/news/rss.xml">RSS Feed</a><a href="/submit/">Submit a tool</a><a href="/partner/">Partnerships</a><a href="/about/">About</a><a href="/disclaimer/">Disclaimer</a><a href="https://globalfacthub.com" target="_blank" rel="noopener">GlobalFactHub</a><a href="/zh/tool/drawio-desktop/">中文</a></p>
-    <p class="footer-disclosure">Some outbound links on this site are affiliate links. They never affect ranking or inclusion.</p>
+</div>
+
+<!-- Floating Compare Tray -->
+<div class="compare-tray" id="compare-tray" hidden>
+  <div class="compare-tray-inner">
+    <div class="compare-tray-label"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>Compare queue</span></div>
+    <div class="compare-chips" id="compare-chips"></div>
+    <div class="compare-tray-actions">
+      <button type="button" class="btn-primary" id="compare-open">Compare now</button>
+      <button type="button" class="btn-ghost" id="compare-clear">Clear</button>
+    </div>
   </div>
-</footer>
-<script src="/app.js?v=1eb782c4"></script>
-</div></body></html>
+</div>
+
+<!-- Compare Matrix Modal -->
+<div class="modal-backdrop" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+  <div class="modal-panel compare-panel">
+    <div class="modal-head">
+      <h3 id="compare-modal-title"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>Tool Comparisons</span></h3>
+      <button type="button" class="icon-btn" id="compare-modal-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="modal-body" id="compare-body"></div>
+  </div>
+</div>
+
+<div class="toast-box" id="toast-box" aria-live="polite"></div>
+<script>window.__LANG__="en";window.__ASSET_V__="a789cbf1";</script>
+<script src="/assets/i18n.en.js?v=a789cbf1" defer></script>
+<script src="/app.js?v=a789cbf1" defer></script>
+
+</body>
+</html>

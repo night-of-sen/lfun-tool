@@ -1,146 +1,310 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-573M99RHVE');</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-573M99RHVE');
+</script>
 <title>Tech Interview Handbook · 学习与清单资源 · 开源工具集</title>
-<meta name="description" content="Tech Interview Handbook - 为忙碌的软件工程师精心整理的编程面试准备材料。 ⭐ 143.6k · TypeScript · MIT">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="description" content="Tech Interview Handbook - 为忙碌的软件工程师精心整理的编程面试准备材料。 ★ 143.6k · TypeScript · MIT">
 <link rel="canonical" href="https://tools.lfun.cloud/zh/tool/tech-interview-handbook/">
-<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/tool/tech-interview-handbook/">
 <link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/tool/tech-interview-handbook/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/tool/tech-interview-handbook/">
 <link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/tool/tech-interview-handbook/">
-<link rel="alternate" type="application/rss+xml" title="每日新闻 · 开源工具集" href="https://tools.lfun.cloud/zh/news/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="开源工具集 RSS" href="https://tools.lfun.cloud/zh/news/rss.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Tech Interview Handbook · 学习与清单资源 · 开源工具集">
-<meta property="og:description" content="Tech Interview Handbook - 为忙碌的软件工程师精心整理的编程面试准备材料。 ⭐ 143.6k · TypeScript · MIT">
-<meta property="og:url" content="https://tools.lfun.cloud/zh/tool/tech-interview-handbook/">
-<meta property="og:image" content="https://tools.lfun.cloud/og.png">
 <meta property="og:site_name" content="开源工具集">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Tech Interview Handbook · 学习与清单资源 · 开源工具集">
+<meta property="og:description" content="Tech Interview Handbook - 为忙碌的软件工程师精心整理的编程面试准备材料。 ★ 143.6k · TypeScript · MIT">
+<meta property="og:url" content="https://tools.lfun.cloud/zh/tool/tech-interview-handbook/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tech Interview Handbook · 学习与清单资源 · 开源工具集">
+<meta name="twitter:description" content="Tech Interview Handbook - 为忙碌的软件工程师精心整理的编程面试准备材料。 ★ 143.6k · TypeScript · MIT">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<link rel="stylesheet" href="/styles.css?v=a789cbf1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tech Interview Handbook","description":"为忙碌的软件工程师精心整理的编程面试准备材料","url":"https://tools.lfun.cloud/zh/tool/tech-interview-handbook/","inLanguage":"zh-CN","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","author":{"@type":"Organization","name":"yangshun"},"keywords":"algorithm, algorithm-interview, algorithm-interview-questions, algorithms","codeRepository":"https://github.com/yangshun/tech-interview-handbook","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tools.lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"学习与清单资源","item":"https://tools.lfun.cloud/zh/category/learning-lists/"},{"@type":"ListItem","position":3,"name":"Tech Interview Handbook","item":"https://tools.lfun.cloud/zh/tool/tech-interview-handbook/"}]}</script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
-<link rel="stylesheet" href="/styles.css?v=1eb782c4">
-<script>window.__LANG__="zh";window.__ASSET_V__="1eb782c4";</script>
-<script src="/assets/i18n.zh.js?v=1eb782c4"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Tech Interview Handbook 的定价与开源许可证情况如何？","acceptedAnswer":{"@type":"Answer","text":"Tech Interview Handbook 当前标注为「开源免费」，项目声明协议为 MIT。商用前建议核对原仓库 LICENSE 文件。"}},{"@type":"Question","name":"Tech Interview Handbook 的部署门槛与运行环境要求是什么？","acceptedAnswer":{"@type":"Answer","text":"Tech Interview Handbook 属于「清单/资料」模式：清单、教程或资料集合，不用安装也不用部署，打开仓库直接查阅。"}},{"@type":"Question","name":"Tech Interview Handbook 属于哪个技术生态或适用领域？","acceptedAnswer":{"@type":"Answer","text":"本项目归类在「学习与清单资源」，适合在对应技术栈中集成或对比选型。"}}]}</script>
 </head>
-<body>
-<div class="app-frame">
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="/zh/">
-      <span class="brand-mark">🧰</span>
-      <span class="brand-name">开源工具集</span>
-    </a>
-    <nav class="topnav" aria-label="导航">
-      <a class="nav-item" href="/zh/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>首页</span></a>
-      <a class="nav-item active" href="/zh/explore/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span>工具库</span></a>
-      <a class="nav-item" href="/zh/online/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg><span>在线工具</span></a>
-      <a class="nav-item" href="/zh/categories/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>分类总览</span></a>
-      <a class="nav-item" href="/zh/news/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h4v4H7z"/><path d="M14 8h3"/><path d="M14 11h3"/><path d="M7 15h10"/></svg><span>新闻</span></a>
-    </nav>
-    <div class="topbar-actions">
-      <a class="btn-primary topbar-submit" href="/zh/submit/">提交收录</a>
-      <a class="btn-ghost lang-switch" href="/tool/tech-interview-handbook/" hreflang="en">English</a>
-      <button id="theme-toggle" class="btn-ghost" type="button" title="切换主题">🌙</button>
+<body data-lang="zh" data-nav="explore" data-rel="/zh/tool/tech-interview-handbook/">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<div class="app-shell">
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+  <aside class="sidebar" id="app-sidebar" aria-label="导航">
+    <div class="sb-head">
+      <a class="sb-brand" href="/zh/">
+        <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+        <span class="brand-meta">
+          <strong>开源工具集</strong>
+          <small>tools.lfun.cloud</small>
+        </span>
+      </a>
+      <button type="button" class="icon-btn sb-close" id="sidebar-close" aria-label="筛选菜单"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
     </div>
-  </div>
-</header>
-<nav class="mobile-nav" aria-label="Mobile navigation">
-  <a class="mobile-nav-item" href="/zh/">首页</a>
-  <a class="mobile-nav-item active" href="/zh/explore/">工具库</a>
-  <a class="mobile-nav-item" href="/zh/online/">在线工具</a>
-  <a class="mobile-nav-item" href="/zh/categories/">分类总览</a>
-  <a class="mobile-nav-item" href="/zh/news/">新闻</a>
-</nav>
-<main class="wrap detail-wrap">
-  <nav class="crumbs">
-    <a href="/zh/">首页</a>
-    <span>/</span><a href="/zh/category/learning-lists/">学习与清单资源</a>
-    <span>/</span><strong>Tech Interview Handbook</strong>
-  </nav>
+
+    <div class="sb-scroll">
+      <div class="sb-group">
+        <div class="sb-label"><span class="mono-idx">[01]</span> 核心频道</div>
+        <nav class="sb-list"><a class="sb-item" href="/zh/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-home"/></svg></span><span class="sb-txt">首页</span></a><a class="sb-item" href="/zh/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI Agent 生态</span><span class="sb-count">574</span></a><a class="sb-item" href="/zh/stacks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">实战组合栈</span><span class="sb-count">8</span></a><a class="sb-item" href="/zh/explore/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">工具库</span><span class="sb-count">1747</span></a><a class="sb-item" href="/zh/online/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">在线工具</span><span class="sb-count">20</span></a><a class="sb-item" href="/zh/compare/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></span><span class="sb-txt">工具对比</span></a><a class="sb-item" href="/zh/news/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-news"/></svg></span><span class="sb-txt">新闻</span></a></nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="0">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="false">
+          <span><span class="mono-idx">[02]</span> 11 大 AI Agent 插件生态</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/zh/ai-agents/claude-code/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></span><span class="sb-txt">Claude Code</span><span class="sb-count">216</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/chatgpt/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg></span><span class="sb-txt">ChatGPT</span><span class="sb-count">173</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/deepseek/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg></span><span class="sb-txt">DeepSeek</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/gemini-qwen/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg></span><span class="sb-txt">Gemini / Qwen</span><span class="sb-count">59</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/mcp/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg></span><span class="sb-txt">MCP</span><span class="sb-count">79</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/coding-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">Coding Agents</span><span class="sb-count">138</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/openclaw/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-openclaw"/></svg></span><span class="sb-txt">OpenClaw</span><span class="sb-count">23</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/rag-memory/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg></span><span class="sb-txt">RAG &amp; Memory</span><span class="sb-count">65</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/workflows/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg></span><span class="sb-txt">Workflows</span><span class="sb-count">95</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/local-llm/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">Local LLM</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/browser-gui/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">Browser GUI</span><span class="sb-count">14</span></a></nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="1">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="true">
+          <span><span class="mono-idx">[03]</span> 全站 14 个功能领域</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/zh/category/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI 助手与智能体</span><span class="sb-count">424</span></a><a class="sb-item sb-sub" href="/zh/category/ai-models/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">大模型与推理引擎</span><span class="sb-count">78</span></a><a class="sb-item sb-sub" href="/zh/category/dev-tools/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">开发与命令行工具</span><span class="sb-count">467</span></a><a class="sb-item sb-sub" href="/zh/category/dev-frameworks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-grid"/></svg></span><span class="sb-txt">框架与组件库</span><span class="sb-count">73</span></a><a class="sb-item sb-sub" href="/zh/category/infra-security/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span><span class="sb-txt">基础设施与安全</span><span class="sb-count">106</span></a><a class="sb-item sb-sub" href="/zh/category/design-creativity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">创作与设计</span><span class="sb-count">76</span></a><a class="sb-item sb-sub" href="/zh/category/video-media/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">视频与媒体</span><span class="sb-count">51</span></a><a class="sb-item sb-sub" href="/zh/category/writing-knowledge/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-fileText"/></svg></span><span class="sb-txt">写作与知识</span><span class="sb-count">39</span></a><a class="sb-item sb-sub" href="/zh/category/productivity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">效率与协作</span><span class="sb-count">54</span></a><a class="sb-item sb-sub" href="/zh/category/marketing-growth/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-rss"/></svg></span><span class="sb-txt">营销与增长</span><span class="sb-count">68</span></a><a class="sb-item sb-sub" href="/zh/category/business-support/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span><span class="sb-txt">商业与客服</span><span class="sb-count">45</span></a><a class="sb-item sb-sub" href="/zh/category/mobile-iot/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">移动与物联</span><span class="sb-count">49</span></a><a class="sb-item sb-sub" href="/zh/category/fun-games/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></span><span class="sb-txt">娱乐与游戏</span><span class="sb-count">57</span></a><a class="sb-item sb-sub active" href="/zh/category/learning-lists/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></span><span class="sb-txt">学习与清单资源</span><span class="sb-count">160</span></a></nav>
+      </div>
+    </div>
+
+    <div class="sb-foot">
+      <a class="sb-item" href="/zh/explore/#fav">
+        <span class="sb-ico"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg></span>
+        <span class="sb-txt">我的收藏</span>
+        <span class="sb-count" id="sb-fav-count">0</span>
+      </a>
+      <a class="sb-item" href="/zh/submit/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg></span>
+        <span class="sb-txt">提交收录</span>
+      </a>
+      <a class="sb-item" href="/zh/partner/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span>
+        <span class="sb-txt">商务合作</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn mobile-only" id="sidebar-toggle" aria-label="筛选菜单"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <button type="button" class="icon-btn desktop-only" id="sidebar-collapse" aria-label="筛选菜单" title="筛选菜单"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <nav class="topbar-crumbs" aria-label="Breadcrumb"><a href="/zh/">首页</a><span class="crumb-sep">/</span><a href="/zh/category/learning-lists/">学习与清单资源</a><span class="crumb-sep">/</span><span class="crumb-cur">Tech Interview Handbook</span></nav>
+      </div>
+
+      <button type="button" class="cmdk-trigger" id="cmdk-open" aria-label="搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…">
+        <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+        <span class="cmdk-ph">搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…</span>
+        <span class="cmdk-kbd"><kbd>/</kbd><kbd>⌘K</kbd></span>
+      </button>
+
+      <div class="topbar-right">
+        <a class="ctrl-btn lang-btn" href="/tool/tech-interview-handbook/" hreflang="en">English</a>
+        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="切换主题" title="切换主题">
+          <span class="ico-sun"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-sun"/></svg></span>
+          <span class="ico-moon"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-moon"/></svg></span>
+        </button>
+        <a class="btn-primary topbar-submit" href="/zh/submit/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg><span>提交收录</span></a>
+      </div>
+    </header>
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+    <main class="page-body" id="main-content">
+<div class="detail-wrap">
   <div class="detail-layout">
-    <article class="detail detail-main" data-id="tech-interview-handbook">
+    <article class="detail-main fx-card" data-id="tech-interview-handbook" data-name="Tech Interview Handbook" data-repo="yangshun/tech-interview-handbook" data-cat="learning-lists">
       <header class="detail-head">
-        <img class="icon icon-lg" src="https://github.com/yangshun.png?size=160" alt="" data-initial="T" onerror="iconFail(this)">
-        <div>
-          <h1 class="detail-name">Tech Interview Handbook</h1>
+        <span class="icon-socket icon-socket-lg"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></span>
+        <div class="detail-head-info">
+          <div class="detail-title-row">
+            <h1 class="detail-name">Tech Interview Handbook</h1>
+            
+          </div>
           <div class="card-repo">yangshun/tech-interview-handbook</div>
-          <div class="card-meta"><span class="tag price-badge">开源免费</span></div>
+          <div class="card-meta"><span class="chip chip-price">开源免费</span></div>
         </div>
-        <button class="fav fav-lg" type="button" data-fav="tech-interview-handbook" title="收藏">☆</button>
+        <div class="detail-head-btns">
+          <button type="button" class="ctrl-btn" data-compare-toggle="tech-interview-handbook" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>对比</span></button>
+          <button type="button" class="icon-btn fav-lg" data-fav="tech-interview-handbook" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button>
+        </div>
       </header>
-      <div class="tier-banner tier-resource">
-        <strong>清单/资料</strong>
-        <span>清单、教程或资料集合，不用安装也不用部署，打开仓库直接查阅。</span>
-      </div>
-      <p class="detail-lead">为忙碌的软件工程师精心整理的编程面试准备材料。</p>
-      <p class="detail-desc">为忙碌的软件工程师精心整理的编程面试准备材料</p>
 
-      <div class="tags"><span class="tag">algorithm</span><span class="tag">algorithm-interview</span><span class="tag">algorithm-interview-questions</span><span class="tag">algorithms</span></div>
-      <figure class="repo-card-wrap"><img class="repo-card" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.techinterviewhandbook.org?w=1200" alt="Tech Interview Handbook 网站截图" width="1200" height="675" loading="lazy" referrerpolicy="no-referrer"></figure>
-
-
-
-
-    </article>
-    <aside class="detail-aside">
-      <div class="aside-card">
-        <div class="aside-actions">
-          <a class="btn-primary btn-lg btn-block" href="https://github.com/yangshun/tech-interview-handbook" target="_blank" rel="noopener">仓库</a>
-          <a class="btn-secondary btn-lg btn-block" href="https://github.com/yangshun/tech-interview-handbook" target="_blank" rel="noopener">仓库</a>
-          <button class="vote-btn vote-btn-lg" data-vote="tech-interview-handbook" type="button">点赞 ♡ <span class="vote-n">0</span></button>
+      <section class="detail-sec">
+        <h2 class="sr-only">核心定位与适用人群</h2>
+        <div class="tier-banner tier-resource">
+          <strong>清单/资料</strong>
+          <span>清单、教程或资料集合，不用安装也不用部署，打开仓库直接查阅。</span>
         </div>
-        <dl class="specs-list"><div class="spec-row"><dt>星数</dt><dd>★ 143.6k</dd></div><div class="spec-row"><dt>分类排名</dt><dd>第 26 名</dd></div><div class="spec-row"><dt>语言</dt><dd>TypeScript</dd></div><div class="spec-row"><dt>许可证</dt><dd>MIT</dd></div><div class="spec-row"><dt>价格说明</dt><dd>开源免费</dd></div><div class="spec-row"><dt>分类</dt><dd><a href="/zh/category/learning-lists/">学习与清单资源</a></dd></div><div class="spec-row"><dt>最近更新</dt><dd>2026-08-07</dd></div><div class="spec-row"><dt>收录时间</dt><dd>2026-10-23</dd></div></dl>
-        <div class="aside-author"><h3>作者</h3><p>yangshun</p></div>
-        <div class="aside-share"><div class="share-row"><span class="share-label">分享</span><a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Fzh%2Ftool%2Ftech-interview-handbook%2F&text=Tech%20Interview%20Handbook" target="_blank" rel="noopener" title="X" aria-label="X"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftools.lfun.cloud%2Fzh%2Ftool%2Ftech-interview-handbook%2F" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftools.lfun.cloud%2Fzh%2Ftool%2Ftech-interview-handbook%2F" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><button class="share-btn share-copy" type="button" data-share-copy="https://tools.lfun.cloud/zh/tool/tech-interview-handbook/">复制链接</button></div></div>
+        <p class="detail-lead">为忙碌的软件工程师精心整理的编程面试准备材料。</p>
+        <p class="detail-desc">为忙碌的软件工程师精心整理的编程面试准备材料</p>
+        
+        <div class="tags-row"><span class="chip">algorithm</span><span class="chip">algorithm-interview</span><span class="chip">algorithm-interview-questions</span><span class="chip">algorithms</span></div>
+        
+        
+        
+      </section>
+
+      
+      <section class="detail-sec deploy-block">
+      <div class="deploy-head">
+        <h2><span class="mono-idx">[03]</span> 快速上手与部署命令</h2>
+        <button class="ctrl-btn copy-btn" type="button" data-copy="git clone https://github.com/yangshun/tech-interview-handbook.git"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>复制</span></button>
+      </div>
+      <pre><code>git clone https://github.com/yangshun/tech-interview-handbook.git</code></pre>
+      <p class="deploy-note">官方 GitHub 仓库克隆命令，安装与配置步骤请查阅原仓库文档。</p>
+    </section>
+      
+      <section class="detail-sec">
+    <h2><span class="mono-idx">[05]</span> 常见问题与选型参考</h2>
+    <div class="faq-list"><article class="acc-item" data-open="true">
+      <button type="button" class="faq-btn" aria-expanded="true"><span>Tech Interview Handbook 的定价与开源许可证情况如何？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>Tech Interview Handbook 当前标注为「开源免费」，项目声明协议为 MIT。商用前建议核对原仓库 LICENSE 文件。</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>Tech Interview Handbook 的部署门槛与运行环境要求是什么？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>Tech Interview Handbook 属于「清单/资料」模式：清单、教程或资料集合，不用安装也不用部署，打开仓库直接查阅。</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>Tech Interview Handbook 属于哪个技术生态或适用领域？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>本项目归类在「学习与清单资源」，适合在对应技术栈中集成或对比选型。</p></div>
+    </article></div>
+  </section>
+    </article>
+
+    <aside class="detail-aside">
+      <div class="aside-card fx-card">
+        <div class="aside-actions">
+          <a class="btn-primary btn-block" href="https://github.com/yangshun/tech-interview-handbook" target="_blank" rel="noopener" data-try="tech-interview-handbook"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <a class="btn-secondary btn-block" href="https://github.com/yangshun/tech-interview-handbook" target="_blank" rel="noopener"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <button type="button" class="vote-btn vote-btn-lg" data-vote="tech-interview-handbook"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span>点赞</span><span class="vote-n" data-vote-n="tech-interview-handbook">0</span></button>
+        </div>
+        <dl class="specs-list"><div class="spec-row"><dt>星数</dt><dd>★ 143.6k</dd></div><div class="spec-row"><dt>分类排名</dt><dd>第 27 名</dd></div><div class="spec-row"><dt>语言</dt><dd>TypeScript</dd></div><div class="spec-row"><dt>许可证</dt><dd>MIT</dd></div><div class="spec-row"><dt>价格说明</dt><dd>开源免费</dd></div><div class="spec-row"><dt>分类</dt><dd><a href="/zh/category/learning-lists/">学习与清单资源</a></dd></div><div class="spec-row"><dt>最近更新</dt><dd>2026-08-07</dd></div><div class="spec-row"><dt>收录时间</dt><dd>2026-10-23</dd></div></dl>
+        <div class="aside-author">
+            <h3>作者</h3>
+            <p>yangshun</p>
+            
+          </div>
+        <div class="aside-share"><div class="share-row">
+  <span class="share-label">分享</span>
+  <button type="button" class="ctrl-btn share-btn" data-share-copy="https://tools.lfun.cloud/zh/tool/tech-interview-handbook/"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>复制链接</span></button>
+  <a class="ctrl-btn share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Fzh%2Ftool%2Ftech-interview-handbook%2F&amp;text=Tech%20Interview%20Handbook" target="_blank" rel="noopener"><span>X</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+</div></div>
       </div>
 
+      
     </aside>
   </div>
-  <section class="related"><h2>同类工具</h2><div class="grid">
-<article class="card" data-id="interviews" data-scene="general" data-category="learning-lists" data-stars="65576"><div class="card-head"><img class="icon" src="https://github.com/kdn251.png?size=96" alt="" loading="lazy" data-initial="I" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/interviews/">Interviews</a></h3><div class="card-repo">kdn251/interviews</div></div><button class="fav" type="button" data-fav="interviews" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">面向求职者的面试准备资源，提供拿到工作所需了解的内容。</p><div class="card-tags-row"><span class="tier tier-resource">清单/资料</span><span class="tag price-badge">开源免费</span><span class="tag">algorithm</span><span class="tag">algorithm-challenges</span><span class="tag">algorithm-competitions</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="interviews" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">65.6k</span></span><span class="stat"><i class="lang-dot" style="background:#b07219"></i>Java</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/kdn251/interviews" target="_blank" rel="noopener">仓库</a><a class="btn-secondary btn-sm" href="https://github.com/kdn251/interviews" target="_blank" rel="noopener">仓库</a></div></div></article>
-<article class="card" data-id="cs-notes" data-scene="general" data-category="learning-lists" data-stars="186576"><div class="card-head"><img class="icon" src="https://github.com/CyC2018.png?size=96" alt="" loading="lazy" data-initial="C" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/cs-notes/">CS Notes</a></h3><div class="card-repo">CyC2018/CS-Notes</div></div><button class="fav" type="button" data-fav="cs-notes" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">为技术面试准备者整理基础知识、Leetcode、操作系统、计算机网络与系统设计。</p><div class="card-tags-row"><span class="tier tier-resource">清单/资料</span><span class="tag price-badge">开源免费</span><span class="tag">algorithm</span><span class="tag">computer-science</span><span class="tag">cpp</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="cs-notes" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">186.6k</span></span><span class="stat"><i class="lang-dot" style="background:#f1e05a"></i>JavaScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/CyC2018/CS-Notes" target="_blank" rel="noopener">仓库</a><a class="btn-secondary btn-sm" href="https://github.com/CyC2018/CS-Notes" target="_blank" rel="noopener">仓库</a></div></div></article>
-<article class="card" data-id="fucking-algorithm" data-scene="general" data-category="learning-lists" data-stars="136088"><div class="card-head"><img class="icon" src="https://github.com/labuladong.png?size=96" alt="" loading="lazy" data-initial="F" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/fucking-algorithm/">Fucking Algorithm</a></h3><div class="card-repo">labuladong/fucking-algorithm</div></div><button class="fav" type="button" data-fav="fucking-algorithm" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">攻克 LeetCode，不仅讲怎么做，更讲为什么。</p><div class="card-tags-row"><span class="tier tier-resource">清单/资料</span><span class="tag price-badge">开源免费</span><span class="tag">algorithms</span><span class="tag">computer-science</span><span class="tag">data-structures</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="fucking-algorithm" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">136.1k</span></span><span class="stat"><i class="lang-dot" style="background:#083fa1"></i>Markdown</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/labuladong/fucking-algorithm" target="_blank" rel="noopener">仓库</a><a class="btn-secondary btn-sm" href="https://github.com/labuladong/fucking-algorithm" target="_blank" rel="noopener">仓库</a></div></div></article>
-<article class="card" data-id="cs-video-courses" data-scene="general" data-category="learning-lists" data-stars="84932"><div class="card-head"><img class="icon" src="https://github.com/Developer-Y.png?size=96" alt="" loading="lazy" data-initial="C" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/cs-video-courses/">Cs Video Courses</a></h3><div class="card-repo">Developer-Y/cs-video-courses</div></div><button class="fav" type="button" data-fav="cs-video-courses" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">包含视频讲座的计算机科学课程列表。</p><div class="card-tags-row"><span class="tier tier-resource">清单/资料</span><span class="tag price-badge">开源免费</span><span class="tag">algorithms</span><span class="tag">bioinformatics</span><span class="tag">computational-biology</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="cs-video-courses" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">84.9k</span></span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/Developer-Y/cs-video-courses" target="_blank" rel="noopener">仓库</a><a class="btn-secondary btn-sm" href="https://github.com/Developer-Y/cs-video-courses" target="_blank" rel="noopener">仓库</a></div></div></article>
-<article class="card" data-id="leetcode-master" data-scene="general" data-category="learning-lists" data-stars="62846"><div class="card-head"><img class="icon" src="https://github.com/youngyangyang04.png?size=96" alt="" loading="lazy" data-initial="L" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/leetcode-master/">Leetcode Master</a></h3><div class="card-repo">youngyangyang04/leetcode-master</div></div><button class="fav" type="button" data-fav="leetcode-master" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">面向算法学习者，提供200道经典题目的刷题顺序、详细图解、视频难点剖析、思维导图及多语言题解。</p><div class="card-tags-row"><span class="tier tier-resource">清单/资料</span><span class="tag price-badge">开源免费</span><span class="tag">algorithm</span><span class="tag">cpp</span><span class="tag">go</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="leetcode-master" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">62.8k</span></span><span class="stat"><i class="lang-dot" style="background:#89e051"></i>Shell</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/youngyangyang04/leetcode-master" target="_blank" rel="noopener">仓库</a><a class="btn-secondary btn-sm" href="https://github.com/youngyangyang04/leetcode-master" target="_blank" rel="noopener">仓库</a></div></div></article>
-  </div></section>
-  <section class="related"><h2>常搭配使用</h2><p class="combo-note">同场景、不同分类的工具，常在同一工作流里配合使用。</p><div class="grid">
-<article class="card" data-id="javascript-algorithms" data-scene="general" data-category="dev-tools" data-stars="196768"><div class="card-head"><img class="icon" src="https://github.com/trekhleb.png?size=96" alt="" loading="lazy" data-initial="J" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/javascript-algorithms/">Javascript Algorithms</a></h3><div class="card-repo">trekhleb/javascript-algorithms</div></div><button class="fav" type="button" data-fav="javascript-algorithms" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">📝 用 JavaScript 实现的算法与数据结构，附有讲解和延伸阅读链接</p><div class="card-tags-row"><span class="tier tier-library">开发库/框架</span><span class="tag price-badge">开源免费</span><span class="tag">algorithm</span><span class="tag">algorithms</span><span class="tag">computer-science</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="javascript-algorithms" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">196.8k</span></span><span class="stat"><i class="lang-dot" style="background:#f1e05a"></i>JavaScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/trekhleb/javascript-algorithms" target="_blank" rel="noopener">文档</a><a class="btn-secondary btn-sm" href="https://github.com/trekhleb/javascript-algorithms" target="_blank" rel="noopener">仓库</a></div></div></article>
-<article class="card" data-id="hello-algo" data-scene="general" data-category="dev-tools" data-stars="132667"><div class="card-head"><img class="icon" src="https://github.com/krahets.png?size=96" alt="" loading="lazy" data-initial="H" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/hello-algo/">Hello Algo</a></h3><div class="card-repo">krahets/hello-algo</div></div><button class="fav" type="button" data-fav="hello-algo" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">《Hello 算法》：动画图解、一键运行的数据结构与算法教程，支持简中、繁中、English、日本語，提供 Python、Java、C++、C、C#、JS、Go、Swift、Rust、Ruby、Kotlin、TS、Dart 等代码实现。</p><div class="card-tags-row"><span class="tier tier-library">开发库/框架</span><span class="tag price-badge">开源免费</span><span class="tag">algo</span><span class="tag">algorithm</span><span class="tag">algorithms</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="hello-algo" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">132.7k</span></span><span class="stat"><i class="lang-dot" style="background:#3572A5"></i>Python</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://www.hello-algo.com" target="_blank" rel="noopener">文档</a><a class="btn-secondary btn-sm" href="https://github.com/krahets/hello-algo" target="_blank" rel="noopener">仓库</a></div></div></article>
-<article class="card" data-id="java" data-scene="general" data-category="dev-tools" data-stars="67318"><div class="card-head"><img class="icon" src="https://github.com/TheAlgorithms.png?size=96" alt="" loading="lazy" data-initial="J" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/java/">Java</a></h3><div class="card-repo">TheAlgorithms/Java</div></div><button class="fav" type="button" data-fav="java" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">一个用 Java 实现常见算法的代码合集，适合想在学习或复习时参考实现的学习者与开发者。</p><div class="card-tags-row"><span class="tier tier-library">开发库/框架</span><span class="tag price-badge">开源免费</span><span class="tag">algorithm</span><span class="tag">algorithm-challenges</span><span class="tag">algorithms</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="java" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">67.3k</span></span><span class="stat"><i class="lang-dot" style="background:#b07219"></i>Java</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://github.com/TheAlgorithms/Java" target="_blank" rel="noopener">文档</a><a class="btn-secondary btn-sm" href="https://github.com/TheAlgorithms/Java" target="_blank" rel="noopener">仓库</a></div></div></article>
-<article class="card" data-id="leetcode" data-scene="general" data-category="dev-tools" data-stars="55703"><div class="card-head"><img class="icon" src="https://github.com/azl397985856.png?size=96" alt="" loading="lazy" data-initial="L" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/leetcode/">Leetcode</a></h3><div class="card-repo">azl397985856/leetcode</div></div><button class="fav" type="button" data-fav="leetcode" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">面向刷 LeetCode 的开发者，这个仓库记录个人的题解与解题过程。</p><div class="card-tags-row"><span class="tier tier-library">开发库/框架</span><span class="tag price-badge">开源免费</span><span class="tag">algo</span><span class="tag">algorithm</span><span class="tag">algorithms</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="leetcode" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">55.7k</span></span><span class="stat"><i class="lang-dot" style="background:#f1e05a"></i>JavaScript</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://leetcode-solution-leetcode-pp.gitbook.io/leetcode-solution/" target="_blank" rel="noopener">文档</a><a class="btn-secondary btn-sm" href="https://github.com/azl397985856/leetcode" target="_blank" rel="noopener">仓库</a></div></div></article>
-<article class="card" data-id="python" data-scene="general" data-category="dev-tools" data-stars="226420"><div class="card-head"><img class="icon" src="https://github.com/TheAlgorithms.png?size=96" alt="" loading="lazy" data-initial="P" onerror="iconFail(this)"><div class="card-titles"><h3 class="card-name"><a href="/zh/tool/python/">Python</a></h3><div class="card-repo">TheAlgorithms/Python</div></div><button class="fav" type="button" data-fav="python" title="收藏" aria-label="收藏">☆</button></div><p class="card-desc">用 Python 实现的所有算法</p><div class="card-tags-row"><span class="tier tier-library">开发库/框架</span><span class="tag price-badge">开源免费</span><span class="tag">algorithm</span><span class="tag">algorithm-competitions</span><span class="tag">algorithms-implemented</span></div><div class="card-foot"><div class="card-stats"><button class="vote-btn" data-vote="python" type="button" title="点赞">♡ <span class="vote-n">0</span></button><span class="stat" title="星数">★ <span class="star-n">226.4k</span></span><span class="stat"><i class="lang-dot" style="background:#3572A5"></i>Python</span></div><div class="actions"><a class="btn-primary btn-sm" href="https://thealgorithms.github.io/Python/" target="_blank" rel="noopener">文档</a><a class="btn-secondary btn-sm" href="https://github.com/TheAlgorithms/Python" target="_blank" rel="noopener">仓库</a></div></div></article>
-  </div></section>
-  <p class="back-link"><a href="/zh/category/learning-lists/">← 学习与清单资源</a></p>
+
+  
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[PEERS]</span> 同生态热门工具与插件</h2></div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="interviews"><div class="card-head"><a class="icon-socket" href="/zh/tool/interviews/" aria-label="Interviews"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/interviews/"><span>Interviews</span></a></h3></div><div class="card-repo">kdn251/interviews</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="interviews" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="interviews" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">面向求职者的面试准备资源，提供拿到工作所需了解的内容。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/learning-lists/">学习与清单资源</a><span class="chip chip-tier tier-resource">清单/资料</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="interviews" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>65.6k</span></span><span class="stat-lang"><i style="background:#b07219"></i><span>Java</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/kdn251/interviews" target="_blank" rel="noopener" data-try="interviews"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="cs-notes"><div class="card-head"><a class="icon-socket" href="/zh/tool/cs-notes/" aria-label="CS Notes"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/cs-notes/"><span>CS Notes</span></a></h3></div><div class="card-repo">CyC2018/CS-Notes</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="cs-notes" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="cs-notes" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">为技术面试准备者整理基础知识、Leetcode、操作系统、计算机网络与系统设计。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/learning-lists/">学习与清单资源</a><span class="chip chip-tier tier-resource">清单/资料</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="cs-notes" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>186.6k</span></span><span class="stat-lang"><i style="background:#f1e05a"></i><span>JavaScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/CyC2018/CS-Notes" target="_blank" rel="noopener" data-try="cs-notes"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="fucking-algorithm"><div class="card-head"><a class="icon-socket" href="/zh/tool/fucking-algorithm/" aria-label="Fucking Algorithm"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/fucking-algorithm/"><span>Fucking Algorithm</span></a></h3></div><div class="card-repo">labuladong/fucking-algorithm</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="fucking-algorithm" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="fucking-algorithm" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">攻克 LeetCode，不仅讲怎么做，更讲为什么。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/learning-lists/">学习与清单资源</a><span class="chip chip-tier tier-resource">清单/资料</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="fucking-algorithm" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>136.1k</span></span><span class="stat-lang"><i style="background:#083fa1"></i><span>Markdown</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/labuladong/fucking-algorithm" target="_blank" rel="noopener" data-try="fucking-algorithm"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="cs-video-courses"><div class="card-head"><a class="icon-socket" href="/zh/tool/cs-video-courses/" aria-label="Cs Video Courses"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/cs-video-courses/"><span>Cs Video Courses</span></a></h3></div><div class="card-repo">Developer-Y/cs-video-courses</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="cs-video-courses" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="cs-video-courses" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">包含视频讲座的计算机科学课程列表。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/learning-lists/">学习与清单资源</a><span class="chip chip-tier tier-resource">清单/资料</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="cs-video-courses" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>84.9k</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/Developer-Y/cs-video-courses" target="_blank" rel="noopener" data-try="cs-video-courses"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="mono-idx">[COMBO]</span> 常搭配使用</h2>
+          <p class="sec-sub">同场景、不同分类的工具，常在同一工作流里配合使用。</p>
+        </div>
+      </div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="javascript-algorithms"><div class="card-head"><a class="icon-socket" href="/zh/tool/javascript-algorithms/" aria-label="Javascript Algorithms"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/javascript-algorithms/"><span>Javascript Algorithms</span></a></h3></div><div class="card-repo">trekhleb/javascript-algorithms</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="javascript-algorithms" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="javascript-algorithms" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">📝 用 JavaScript 实现的算法与数据结构，附有讲解和延伸阅读链接</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="javascript-algorithms" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>196.8k</span></span><span class="stat-lang"><i style="background:#f1e05a"></i><span>JavaScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/trekhleb/javascript-algorithms" target="_blank" rel="noopener" data-try="javascript-algorithms"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="hello-algo"><div class="card-head"><a class="icon-socket" href="/zh/tool/hello-algo/" aria-label="Hello Algo"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/hello-algo/"><span>Hello Algo</span></a></h3></div><div class="card-repo">krahets/hello-algo</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="hello-algo" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="hello-algo" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">《Hello 算法》：动画图解、一键运行的数据结构与算法教程，支持简中、繁中、English、日本語，提供 Python、Java、C++、C、C#、JS、Go、Swift、Rust、Ruby、Kotlin、TS、Dart 等代码实现。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="hello-algo" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>132.7k</span></span><span class="stat-lang"><i style="background:#3572A5"></i><span>Python</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://www.hello-algo.com" target="_blank" rel="noopener" data-try="hello-algo"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="java"><div class="card-head"><a class="icon-socket" href="/zh/tool/java/" aria-label="Java"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/java/"><span>Java</span></a></h3></div><div class="card-repo">TheAlgorithms/Java</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="java" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="java" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">一个用 Java 实现常见算法的代码合集，适合想在学习或复习时参考实现的学习者与开发者。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="java" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>67.3k</span></span><span class="stat-lang"><i style="background:#b07219"></i><span>Java</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/TheAlgorithms/Java" target="_blank" rel="noopener" data-try="java"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="leetcode"><div class="card-head"><a class="icon-socket" href="/zh/tool/leetcode/" aria-label="Leetcode"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/leetcode/"><span>Leetcode</span></a></h3></div><div class="card-repo">azl397985856/leetcode</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="leetcode" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="leetcode" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">面向刷 LeetCode 的开发者，这个仓库记录个人的题解与解题过程。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="leetcode" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>55.7k</span></span><span class="stat-lang"><i style="background:#f1e05a"></i><span>JavaScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://leetcode-solution-leetcode-pp.gitbook.io/leetcode-solution/" target="_blank" rel="noopener" data-try="leetcode"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[ONLINE]</span> 即开即用 · 浏览器本地工具箱</h2></div>
+      <div class="online-grid"><a class="online-tile fx-card" href="/zh/online/json-format/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-json-format"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>JSON 格式化</span></h3><p class="online-tile-desc">格式化、压缩、校验 JSON，支持语法错误定位。数据不上传。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/zh/online/base64/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-base64"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>Base64 编解码</span></h3><p class="online-tile-desc">文本与 Base64 互转，正确处理中文和 Emoji。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/zh/online/timestamp/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-clock"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>时间戳转换</span></h3><p class="online-tile-desc">Unix 时间戳与日期互转，显示当前时间戳。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a></div>
+    </section>
+</div>
 </main>
-<footer class="footer">
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <a class="brand" href="/zh/"><span class="brand-mark">🧰</span><span class="brand-name">开源工具集</span></a>
-      <p class="footer-sub">在线即用 / 可自托管 / 桌面应用 / 命令行</p>
-      <p class="footer-note">星数会持续变化，由 GitHub Actions 每周自动同步。</p>
+    <footer class="site-footer">
+      <div class="ft-inner">
+        <div class="ft-brand">
+          <div class="ft-brand-top">
+            <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+            <div>
+              <strong>开源工具集</strong>
+              <p class="ft-sub">在线即用 / 可自托管 / 桌面应用 / 命令行</p>
+            </div>
+          </div>
+          <form class="nl-box" id="newsletter-form" data-news-form action="/api/subscribe.php" method="post">
+            <label for="nl-email" class="nl-label">订阅周报</label>
+            <p class="nl-desc">每周一期：新收录 Top 5 ＋ 涨星榜，随时可退订。</p>
+            <div class="nl-row">
+              <input type="text" name="_hp" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+              <input id="nl-email" type="email" name="email" required placeholder="you@domain.com" autocomplete="email">
+              <button type="submit" class="btn-primary">订阅</button>
+            </div>
+            <p class="nl-msg" id="nl-msg" data-news-msg aria-live="polite" hidden></p>
+          </form>
+        </div>
+        <div class="ft-col">
+        <h4>核心频道</h4>
+        <ul><li><a href="/zh/">首页</a></li><li><a href="/zh/ai-agents/">AI Agent 生态</a></li><li><a href="/zh/stacks/">实战组合栈</a></li><li><a href="/zh/explore/">工具库</a></li><li><a href="/zh/online/">在线工具</a></li></ul>
+      </div><div class="ft-col">
+        <h4>11 大 AI Agent 插件生态</h4>
+        <ul><li><a href="/zh/ai-agents/claude-code/">Claude Code &amp; Skills</a></li><li><a href="/zh/ai-agents/chatgpt/">ChatGPT / OpenAI</a></li><li><a href="/zh/ai-agents/deepseek/">DeepSeek</a></li><li><a href="/zh/ai-agents/gemini-qwen/">Gemini / Qwen</a></li><li><a href="/zh/ai-agents/mcp/">MCP Protocol</a></li><li><a href="/zh/ai-agents/openclaw/">OpenClaw</a></li></ul>
+      </div><div class="ft-col">
+        <h4>站务与合作</h4>
+        <ul><li><a href="/zh/compare/">工具对比</a></li><li><a href="/zh/categories/">分类总览</a></li><li><a href="/zh/news/">新闻</a></li><li><a href="/zh/news/rss.xml">RSS 订阅</a></li><li><a href="/zh/submit/">提交收录</a></li><li><a href="/zh/partner/">商务合作</a></li><li><a href="/zh/about/">关于本站</a></li><li><a href="/zh/disclaimer/">免责声明</a></li></ul>
+      </div>
+      </div>
+      <div class="ft-bottom">
+        <p>星数会持续变化，由 GitHub Actions 每周自动同步。 · Sync 2026-11-24</p>
+        <p>本站部分外链为联盟链接，不影响排序与收录。</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- ⌘K Global Command Palette -->
+<div class="modal-backdrop" id="cmdk-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cmdk-label">
+  <div class="modal-panel cmdk-panel">
+    <div class="cmdk-head">
+      <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+      <label id="cmdk-label" class="sr-only">搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…</label>
+      <input type="search" id="cmdk-input" placeholder="搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…" autocomplete="off" spellcheck="false">
+      <button type="button" class="icon-btn" id="cmdk-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
     </div>
-    <div class="footer-news">
-      <div class="news-text"><strong>订阅周报</strong><span>每周一期：新收录 Top 5 ＋ 涨星榜，随时可退订。</span></div>
-<form class="news-form" data-news-form data-ctx="footer" method="POST" action="/api/subscribe.php">
-  <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off">
-  <div class="news-row">
-    <input type="email" name="email" required placeholder="you@example.com" aria-label="订阅周报">
-    <button type="submit" class="btn-primary">订阅</button>
-  </div>
-  <p class="news-msg" data-news-msg aria-live="polite" hidden></p>
-</form>
+    <div class="cmdk-ecos"><a class="cmdk-chip" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="cmdk-chip" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><a class="cmdk-chip" href="/zh/ai-agents/deepseek/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg><span>DeepSeek</span></a><a class="cmdk-chip" href="/zh/ai-agents/gemini-qwen/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg><span>Gemini / Qwen</span></a><a class="cmdk-chip" href="/zh/ai-agents/mcp/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg><span>MCP</span></a><a class="cmdk-chip" href="/zh/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a></div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+    <div class="cmdk-foot">
+      <span>输入关键词检索全站 1,747 个项目、11 大 AI 生态、8 套组合栈与 20 个在线工具</span>
+      <a href="/zh/explore/">进入完整筛选工具库 →</a>
     </div>
   </div>
-  <div class="footer-bottom">
-    <p class="footer-links"><a href="/zh/explore/">工具库</a><a href="/zh/online/">在线工具</a><a href="/zh/categories/">分类总览</a><a href="/zh/compare/">热门工具对比</a><a href="/zh/news/">新闻</a><a href="/zh/news/rss.xml">RSS 订阅</a><a href="/zh/submit/">提交收录</a><a href="/zh/partner/">商务合作</a><a href="/zh/about/">关于本站</a><a href="/zh/disclaimer/">免责声明</a><a href="https://globalfacthub.com" target="_blank" rel="noopener">GlobalFactHub</a><a href="/tool/tech-interview-handbook/">English</a></p>
-    <p class="footer-disclosure">本站部分外链为联盟链接，不影响排序与收录。</p>
+</div>
+
+<!-- Floating Compare Tray -->
+<div class="compare-tray" id="compare-tray" hidden>
+  <div class="compare-tray-inner">
+    <div class="compare-tray-label"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>对比队列</span></div>
+    <div class="compare-chips" id="compare-chips"></div>
+    <div class="compare-tray-actions">
+      <button type="button" class="btn-primary" id="compare-open">并排对比</button>
+      <button type="button" class="btn-ghost" id="compare-clear">清空</button>
+    </div>
   </div>
-</footer>
-<script src="/app.js?v=1eb782c4"></script>
-</div></body></html>
+</div>
+
+<!-- Compare Matrix Modal -->
+<div class="modal-backdrop" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+  <div class="modal-panel compare-panel">
+    <div class="modal-head">
+      <h3 id="compare-modal-title"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>热门工具对比</span></h3>
+      <button type="button" class="icon-btn" id="compare-modal-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="modal-body" id="compare-body"></div>
+  </div>
+</div>
+
+<div class="toast-box" id="toast-box" aria-live="polite"></div>
+<script>window.__LANG__="zh";window.__ASSET_V__="a789cbf1";</script>
+<script src="/assets/i18n.zh.js?v=a789cbf1" defer></script>
+<script src="/app.js?v=a789cbf1" defer></script>
+
+</body>
+</html>

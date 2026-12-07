@@ -1,13 +1,17 @@
 #!/usr/bin/env node
-// SEO 自检：接入 Google Search Console 后最容易被报问题的几项
+// SEO 自检：V2 全站可索引性、双语纯度、内链完整与 Sitemap 聚焦检查
 // 用法: node scripts/seo-audit.mjs [域名]
-// 全部为构建产物检查，不联网，适合放进 CI
 import { readFile, readdir } from "node:fs/promises";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DOMAIN = (process.argv[2] || process.env.SITE_DOMAIN || "https://tools.lfun.cloud").replace(/[/]+$/, "");
+
+const AI_ECOS = [
+  "claude-code", "chatgpt", "deepseek", "gemini-qwen", "mcp",
+  "coding-agents", "openclaw", "rag-memory", "workflows", "local-llm", "browser-gui"
+];
 
 let pass = 0, fail = 0;
 const failures = [];
@@ -39,7 +43,6 @@ for (const f of htmlFiles) {
   const url = rel.endsWith("/index.html") ? rel.slice(0, -"index.html".length) : rel;
   pages.push({ file: f, rel, url, html: await readFile(f, "utf8") });
 }
-// /go/ 跳转器这类页面故意带 noindex，不该参与可索引性检查，也不该进 sitemap
 const isNoindex = (h) => /<meta name="robots"[^>]*noindex/i.test(h);
 const dirPages = pages.filter((p) => p.rel.endsWith("/index.html"));
 const indexPages = dirPages.filter((p) => !isNoindex(p.html));
@@ -70,8 +73,7 @@ check("标题重复", [...titles.values()].filter((n) => n > 1).length, 0);
 check("描述重复", [...descs.values()].filter((n) => n > 1).length, 0);
 
 console.log("\n[2] 内链完整性（指向不存在页面的链接会被 GSC 记为 404）");
-const exists = new Set(dirPages.map((p) => p.url));   // 内链检查要认 noindex 页（如 /go/）
-// /go/<id>/ 由 api/go.php 运行时处理，无静态页面；以 go/affiliates.json 为准
+const exists = new Set(dirPages.map((p) => p.url));
 let affIds = new Set();
 try { affIds = new Set(Object.keys(JSON.parse(await readFile(join(ROOT, "go", "affiliates.json"), "utf8")))); } catch (e) {}
 const assetExists = allFiles;
@@ -79,14 +81,14 @@ const broken = new Map();
 for (const p of pages) {
   for (const raw of p.html.match(/href="(\/[^"#]*)"/g) || []) {
     const target = raw.slice(6, -1).replace(/[?#].*$/, "");
-    if (target.startsWith("/scripts") || target.startsWith("/.git")) continue;
+    if (!target || target.startsWith("/scripts") || target.startsWith("/.git")) continue;
     if (target.startsWith("/go/")) {
       const id = target.slice(4).replace(/\/$/, "");
       if (!affIds.has(id)) broken.set(target, (broken.get(target) || 0) + 1);
       continue;
     }
     if (target.includes(".") && !target.endsWith("/")) {
-      if (!assetExists.has(target)) { broken.set(target, (broken.get(target) || 0) + 1); }
+      if (!assetExists.has(target)) broken.set(target, (broken.get(target) || 0) + 1);
       continue;
     }
     if (!exists.has(target)) broken.set(target, (broken.get(target) || 0) + 1);
@@ -116,6 +118,22 @@ check("404 页有 noindex", nf ? /<meta name="robots"[^>]*noindex/i.test(nf.html
 const ht = await readFile(join(ROOT, ".htaccess"), "utf8");
 check(".htaccess 有 www 收敛", /HTTP_HOST.*www\\./i.test(ht), true);
 check(".htaccess 有 index.html 去重", /index\\.html/.test(ht), true);
+
+console.log("\n[5] V2 收录质量与双语纯度");
+check("sitemap URL 总量聚焦 (< 1200)", locs.length < 1200, true);
+const zhIndexedTools = indexPages.filter((p) => p.url.startsWith("/zh/tool/"));
+let mixedZhReadme = 0;
+for (const p of zhIndexedTools) {
+  const m = /<section class="detail-sec readme">[\s\S]*?<p>([\s\S]*?)<\/p>/i.exec(p.html);
+  if (m && !/[\u4e00-\u9fff]/.test(m[1])) mixedZhReadme++;
+}
+check("中文可索引工具页含英文未译 README", mixedZhReadme, 0);
+const ecoIndexedOk = AI_ECOS.every((slug) =>
+  indexPages.some((p) => p.url === `/ai-agents/${slug}/`) &&
+  indexPages.some((p) => p.url === `/zh/ai-agents/${slug}/`)
+);
+check("11 大 AI Agent 生态中英页均已生成并可索引", ecoIndexedOk, true);
+check("重复条目 opencode-2 已彻底下线", !exists.has("/tool/opencode-2/") && !exists.has("/zh/tool/opencode-2/"), true);
 
 console.log("\n结果: " + pass + " 通过 / " + fail + " 失败");
 if (fail) { console.log("\n失败项:"); for (const f of failures) console.log("  - " + f); process.exit(1); }

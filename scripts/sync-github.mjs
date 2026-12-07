@@ -290,6 +290,8 @@ const outItems = items.map((it) => {
     ...(it.video_url ? { video_url: it.video_url } : {}),
     ...(it.price_model ? { price_model: it.price_model } : {}),
     ...(it.form ? { form: it.form } : {}),
+    ...(Array.isArray(it.ecosystems) ? { ecosystems: it.ecosystems } : (Array.isArray(p.ecosystems) ? { ecosystems: p.ecosystems } : {})),
+    ...(it.pluginRole ? { pluginRole: it.pluginRole } : (p.pluginRole ? { pluginRole: p.pluginRole } : {})),
     addedAt,
   };
   const d = fetched.get(it.id);

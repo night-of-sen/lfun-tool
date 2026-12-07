@@ -1,120 +1,320 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-573M99RHVE');</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-573M99RHVE');
+</script>
 <title>在线工具 · 开源工具集</title>
 <meta name="description" content="浏览器里直接可用的小工具，数据不上传服务器">
-<meta name="theme-color" content="#0b0b0b">
 <link rel="canonical" href="https://tools.lfun.cloud/zh/online/">
-<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/online/">
 <link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/online/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/online/">
 <link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/online/">
-<link rel="alternate" type="application/rss+xml" title="每日新闻 · 开源工具集" href="https://tools.lfun.cloud/zh/news/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="开源工具集 RSS" href="https://tools.lfun.cloud/zh/news/rss.xml">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="开源工具集">
 <meta property="og:title" content="在线工具 · 开源工具集">
 <meta property="og:description" content="浏览器里直接可用的小工具，数据不上传服务器">
 <meta property="og:url" content="https://tools.lfun.cloud/zh/online/">
-<meta property="og:image" content="https://tools.lfun.cloud/og.png">
-<meta property="og:site_name" content="开源工具集">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="在线工具 · 开源工具集">
+<meta name="twitter:description" content="浏览器里直接可用的小工具，数据不上传服务器">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<link rel="stylesheet" href="/styles.css?v=a789cbf1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"在线工具 · 开源工具集","url":"https://tools.lfun.cloud/zh/online/","inLanguage":"zh-CN","description":"浏览器里直接可用的小工具，数据不上传服务器"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","numberOfItems":20,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://tools.lfun.cloud/zh/online/json-format/","name":"JSON 格式化"},{"@type":"ListItem","position":2,"url":"https://tools.lfun.cloud/zh/online/base64/","name":"Base64 编解码"},{"@type":"ListItem","position":3,"url":"https://tools.lfun.cloud/zh/online/hash/","name":"哈希计算"},{"@type":"ListItem","position":4,"url":"https://tools.lfun.cloud/zh/online/timestamp/","name":"时间戳转换"},{"@type":"ListItem","position":5,"url":"https://tools.lfun.cloud/zh/online/image-compress/","name":"图片压缩"},{"@type":"ListItem","position":6,"url":"https://tools.lfun.cloud/zh/online/color/","name":"颜色格式转换"},{"@type":"ListItem","position":7,"url":"https://tools.lfun.cloud/zh/online/case-convert/","name":"命名风格转换"},{"@type":"ListItem","position":8,"url":"https://tools.lfun.cloud/zh/online/password/","name":"随机密码生成"},{"@type":"ListItem","position":9,"url":"https://tools.lfun.cloud/zh/online/url-encode/","name":"URL 编解码"},{"@type":"ListItem","position":10,"url":"https://tools.lfun.cloud/zh/online/diff/","name":"文本对比"},{"@type":"ListItem","position":11,"url":"https://tools.lfun.cloud/zh/online/markdown/","name":"Markdown 预览"},{"@type":"ListItem","position":12,"url":"https://tools.lfun.cloud/zh/online/regex/","name":"正则测试"},{"@type":"ListItem","position":13,"url":"https://tools.lfun.cloud/zh/online/word-count/","name":"字数统计"},{"@type":"ListItem","position":14,"url":"https://tools.lfun.cloud/zh/online/text-tools/","name":"文本批处理"},{"@type":"ListItem","position":15,"url":"https://tools.lfun.cloud/zh/online/jwt/","name":"JWT 解析"},{"@type":"ListItem","position":16,"url":"https://tools.lfun.cloud/zh/online/number-base/","name":"进制转换"},{"@type":"ListItem","position":17,"url":"https://tools.lfun.cloud/zh/online/escape/","name":"转义工具"},{"@type":"ListItem","position":18,"url":"https://tools.lfun.cloud/zh/online/csv-json/","name":"CSV ↔ JSON"},{"@type":"ListItem","position":19,"url":"https://tools.lfun.cloud/zh/online/image-convert/","name":"图片格式转换"},{"@type":"ListItem","position":20,"url":"https://tools.lfun.cloud/zh/online/cron/","name":"Cron 表达式解析"}]}</script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
-<link rel="stylesheet" href="/styles.css?v=1eb782c4">
-<script>window.__LANG__="zh";window.__ASSET_V__="1eb782c4";</script>
-<script src="/assets/i18n.zh.js?v=1eb782c4"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tools.lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"在线工具","item":"https://tools.lfun.cloud/zh/online/"}]}</script>
 </head>
-<body>
-<div class="app-frame">
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="/zh/">
-      <span class="brand-mark">🧰</span>
-      <span class="brand-name">开源工具集</span>
-    </a>
-    <nav class="topnav" aria-label="导航">
-      <a class="nav-item" href="/zh/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>首页</span></a>
-      <a class="nav-item" href="/zh/explore/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span>工具库</span></a>
-      <a class="nav-item active" href="/zh/online/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg><span>在线工具</span></a>
-      <a class="nav-item" href="/zh/categories/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>分类总览</span></a>
-      <a class="nav-item" href="/zh/news/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h4v4H7z"/><path d="M14 8h3"/><path d="M14 11h3"/><path d="M7 15h10"/></svg><span>新闻</span></a>
-    </nav>
-    <div class="topbar-actions">
-      <a class="btn-primary topbar-submit" href="/zh/submit/">提交收录</a>
-      <a class="btn-ghost lang-switch" href="/online/" hreflang="en">English</a>
-      <button id="theme-toggle" class="btn-ghost" type="button" title="切换主题">🌙</button>
+<body data-lang="zh" data-nav="online" data-rel="/zh/online/">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<div class="app-shell">
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+  <aside class="sidebar" id="app-sidebar" aria-label="导航">
+    <div class="sb-head">
+      <a class="sb-brand" href="/zh/">
+        <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+        <span class="brand-meta">
+          <strong>开源工具集</strong>
+          <small>tools.lfun.cloud</small>
+        </span>
+      </a>
+      <button type="button" class="icon-btn sb-close" id="sidebar-close" aria-label="筛选菜单"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
     </div>
+
+    <div class="sb-scroll">
+      <div class="sb-group">
+        <div class="sb-label"><span class="mono-idx">[01]</span> 核心频道</div>
+        <nav class="sb-list"><a class="sb-item" href="/zh/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-home"/></svg></span><span class="sb-txt">首页</span></a><a class="sb-item" href="/zh/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI Agent 生态</span><span class="sb-count">574</span></a><a class="sb-item" href="/zh/stacks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">实战组合栈</span><span class="sb-count">8</span></a><a class="sb-item" href="/zh/explore/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">工具库</span><span class="sb-count">1747</span></a><a class="sb-item active" href="/zh/online/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">在线工具</span><span class="sb-count">20</span></a><a class="sb-item" href="/zh/compare/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></span><span class="sb-txt">工具对比</span></a><a class="sb-item" href="/zh/news/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-news"/></svg></span><span class="sb-txt">新闻</span></a></nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="0">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="false">
+          <span><span class="mono-idx">[02]</span> 11 大 AI Agent 插件生态</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/zh/ai-agents/claude-code/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></span><span class="sb-txt">Claude Code</span><span class="sb-count">216</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/chatgpt/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg></span><span class="sb-txt">ChatGPT</span><span class="sb-count">173</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/deepseek/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg></span><span class="sb-txt">DeepSeek</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/gemini-qwen/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg></span><span class="sb-txt">Gemini / Qwen</span><span class="sb-count">59</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/mcp/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg></span><span class="sb-txt">MCP</span><span class="sb-count">79</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/coding-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">Coding Agents</span><span class="sb-count">138</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/openclaw/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-openclaw"/></svg></span><span class="sb-txt">OpenClaw</span><span class="sb-count">23</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/rag-memory/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg></span><span class="sb-txt">RAG &amp; Memory</span><span class="sb-count">65</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/workflows/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg></span><span class="sb-txt">Workflows</span><span class="sb-count">95</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/local-llm/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">Local LLM</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/browser-gui/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">Browser GUI</span><span class="sb-count">14</span></a></nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="0">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="false">
+          <span><span class="mono-idx">[03]</span> 全站 14 个功能领域</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/zh/category/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI 助手与智能体</span><span class="sb-count">424</span></a><a class="sb-item sb-sub" href="/zh/category/ai-models/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">大模型与推理引擎</span><span class="sb-count">78</span></a><a class="sb-item sb-sub" href="/zh/category/dev-tools/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">开发与命令行工具</span><span class="sb-count">467</span></a><a class="sb-item sb-sub" href="/zh/category/dev-frameworks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-grid"/></svg></span><span class="sb-txt">框架与组件库</span><span class="sb-count">73</span></a><a class="sb-item sb-sub" href="/zh/category/infra-security/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span><span class="sb-txt">基础设施与安全</span><span class="sb-count">106</span></a><a class="sb-item sb-sub" href="/zh/category/design-creativity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">创作与设计</span><span class="sb-count">76</span></a><a class="sb-item sb-sub" href="/zh/category/video-media/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">视频与媒体</span><span class="sb-count">51</span></a><a class="sb-item sb-sub" href="/zh/category/writing-knowledge/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-fileText"/></svg></span><span class="sb-txt">写作与知识</span><span class="sb-count">39</span></a><a class="sb-item sb-sub" href="/zh/category/productivity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">效率与协作</span><span class="sb-count">54</span></a><a class="sb-item sb-sub" href="/zh/category/marketing-growth/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-rss"/></svg></span><span class="sb-txt">营销与增长</span><span class="sb-count">68</span></a><a class="sb-item sb-sub" href="/zh/category/business-support/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span><span class="sb-txt">商业与客服</span><span class="sb-count">45</span></a><a class="sb-item sb-sub" href="/zh/category/mobile-iot/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">移动与物联</span><span class="sb-count">49</span></a><a class="sb-item sb-sub" href="/zh/category/fun-games/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></span><span class="sb-txt">娱乐与游戏</span><span class="sb-count">57</span></a><a class="sb-item sb-sub" href="/zh/category/learning-lists/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></span><span class="sb-txt">学习与清单资源</span><span class="sb-count">160</span></a></nav>
+      </div>
+    </div>
+
+    <div class="sb-foot">
+      <a class="sb-item" href="/zh/explore/#fav">
+        <span class="sb-ico"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg></span>
+        <span class="sb-txt">我的收藏</span>
+        <span class="sb-count" id="sb-fav-count">0</span>
+      </a>
+      <a class="sb-item" href="/zh/submit/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg></span>
+        <span class="sb-txt">提交收录</span>
+      </a>
+      <a class="sb-item" href="/zh/partner/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span>
+        <span class="sb-txt">商务合作</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn mobile-only" id="sidebar-toggle" aria-label="筛选菜单"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <button type="button" class="icon-btn desktop-only" id="sidebar-collapse" aria-label="筛选菜单" title="筛选菜单"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <nav class="topbar-crumbs" aria-label="Breadcrumb"><a href="/zh/">首页</a><span class="crumb-sep">/</span><span class="crumb-cur">在线工具</span></nav>
+      </div>
+
+      <button type="button" class="cmdk-trigger" id="cmdk-open" aria-label="搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…">
+        <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+        <span class="cmdk-ph">搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…</span>
+        <span class="cmdk-kbd"><kbd>/</kbd><kbd>⌘K</kbd></span>
+      </button>
+
+      <div class="topbar-right">
+        <a class="ctrl-btn lang-btn" href="/online/" hreflang="en">English</a>
+        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="切换主题" title="切换主题">
+          <span class="ico-sun"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-sun"/></svg></span>
+          <span class="ico-moon"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-moon"/></svg></span>
+        </button>
+        <a class="btn-primary topbar-submit" href="/zh/submit/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg><span>提交收录</span></a>
+      </div>
+    </header>
+    
+    <main class="page-body" id="main-content">
+<section class="hero-stage hero-compact fx-card">
+  <canvas class="matrix-canvas" id="hero-matrix" aria-hidden="true"></canvas>
+  <div class="hero-content">
+    <div class="hero-kicker"><span class="pulse-dot"></span><span>[LOCAL-WASM / ZERO-UPLOAD] · 20 款在线工具</span></div>
+    <h1 class="hero-h1">在线工具</h1>
+    <p class="hero-lead">浏览器里直接可用的小工具，数据不上传服务器</p>
   </div>
-</header>
-<nav class="mobile-nav" aria-label="Mobile navigation">
-  <a class="mobile-nav-item" href="/zh/">首页</a>
-  <a class="mobile-nav-item" href="/zh/explore/">工具库</a>
-  <a class="mobile-nav-item active" href="/zh/online/">在线工具</a>
-  <a class="mobile-nav-item" href="/zh/categories/">分类总览</a>
-  <a class="mobile-nav-item" href="/zh/news/">新闻</a>
-</nav>
-<main class="wrap">
-  <nav class="crumbs">
-    <a href="/zh/">首页</a>
-    <span>/</span><strong>在线工具</strong>
-  </nav>
-  <h1 class="hero-title">在线工具</h1>
-  <p class="hero-sub">浏览器里直接可用的小工具，数据不上传服务器</p>
+</section>
+
+<section class="section-block">
   <div class="tab-bar online-tabs" id="online-tabs"><button class="tab-btn active" type="button" data-online-group="all">全部工具</button><button class="tab-btn" type="button" data-online-group="dev">开发与数据</button><button class="tab-btn" type="button" data-online-group="crypto">编码与安全</button><button class="tab-btn" type="button" data-online-group="text">文本与写作</button><button class="tab-btn" type="button" data-online-group="media">图片与配色</button></div>
   <div class="app-grid" id="online-grid">
-<a class="app-card" data-group="dev" href="/zh/online/json-format/"><span class="app-card-icon">🧩</span><span class="app-card-name">JSON 格式化</span><span class="app-card-desc">格式化、压缩、校验 JSON，支持语法错误定位。数据不上传。</span></a>
-<a class="app-card" data-group="crypto" href="/zh/online/base64/"><span class="app-card-icon">🔐</span><span class="app-card-name">Base64 编解码</span><span class="app-card-desc">文本与 Base64 互转，正确处理中文和 Emoji。</span></a>
-<a class="app-card" data-group="crypto" href="/zh/online/hash/"><span class="app-card-icon">🔑</span><span class="app-card-name">哈希计算</span><span class="app-card-desc">计算 SHA-1 / SHA-256 / SHA-384 / SHA-512 哈希值。</span></a>
-<a class="app-card" data-group="dev" href="/zh/online/timestamp/"><span class="app-card-icon">⏱️</span><span class="app-card-name">时间戳转换</span><span class="app-card-desc">Unix 时间戳与日期互转，显示当前时间戳。</span></a>
-<a class="app-card" data-group="media" href="/zh/online/image-compress/"><span class="app-card-icon">🖼️</span><span class="app-card-name">图片压缩</span><span class="app-card-desc">在浏览器里压缩图片，可调质量和尺寸，文件不离开设备。</span></a>
-<a class="app-card" data-group="media" href="/zh/online/color/"><span class="app-card-icon">🎨</span><span class="app-card-name">颜色格式转换</span><span class="app-card-desc">HEX / RGB / HSL 互转，并生成深浅色阶。</span></a>
-<a class="app-card" data-group="text" href="/zh/online/case-convert/"><span class="app-card-icon">🔤</span><span class="app-card-name">命名风格转换</span><span class="app-card-desc">在 camelCase / snake_case / kebab-case 等命名风格间互转。</span></a>
-<a class="app-card" data-group="crypto" href="/zh/online/password/"><span class="app-card-icon">🔒</span><span class="app-card-name">随机密码生成</span><span class="app-card-desc">用系统级随机源生成强密码，可批量。</span></a>
-<a class="app-card" data-group="crypto" href="/zh/online/url-encode/"><span class="app-card-icon">🔗</span><span class="app-card-name">URL 编解码</span><span class="app-card-desc">URL 编码与解码，区分整条 URL 和参数值。</span></a>
-<a class="app-card" data-group="text" href="/zh/online/diff/"><span class="app-card-icon">📋</span><span class="app-card-name">文本对比</span><span class="app-card-desc">逐行对比两段文本，标出新增、删除和修改。</span></a>
-<a class="app-card" data-group="text" href="/zh/online/markdown/"><span class="app-card-icon">📝</span><span class="app-card-name">Markdown 预览</span><span class="app-card-desc">左边写 Markdown，右边实时渲染。支持表格、代码块、任务列表。</span></a>
-<a class="app-card" data-group="dev" href="/zh/online/regex/"><span class="app-card-icon">🎯</span><span class="app-card-name">正则测试</span><span class="app-card-desc">实时测试正则表达式，高亮匹配并列出捕获组。</span></a>
-<a class="app-card" data-group="text" href="/zh/online/word-count/"><span class="app-card-icon">🔢</span><span class="app-card-name">字数统计</span><span class="app-card-desc">统计字符、中文、英文单词、行数，并估算阅读时间。</span></a>
-<a class="app-card" data-group="text" href="/zh/online/text-tools/"><span class="app-card-icon">🧹</span><span class="app-card-name">文本批处理</span><span class="app-card-desc">去重、排序、去空行、去首尾空格、随机打乱。</span></a>
-<a class="app-card" data-group="crypto" href="/zh/online/jwt/"><span class="app-card-icon">🎫</span><span class="app-card-name">JWT 解析</span><span class="app-card-desc">解析 JWT 的头部和载荷，显示过期时间。</span></a>
-<a class="app-card" data-group="dev" href="/zh/online/number-base/"><span class="app-card-icon">🔟</span><span class="app-card-name">进制转换</span><span class="app-card-desc">二进制、八进制、十进制、十六进制互转。</span></a>
-<a class="app-card" data-group="crypto" href="/zh/online/escape/"><span class="app-card-icon">🔣</span><span class="app-card-name">转义工具</span><span class="app-card-desc">HTML、Unicode、JSON 字符串的转义与反转义。</span></a>
-<a class="app-card" data-group="dev" href="/zh/online/csv-json/"><span class="app-card-icon">📊</span><span class="app-card-name">CSV ↔ JSON</span><span class="app-card-desc">CSV 与 JSON 互转，支持带引号字段和换行。</span></a>
-<a class="app-card" data-group="media" href="/zh/online/image-convert/"><span class="app-card-icon">🔄</span><span class="app-card-name">图片格式转换</span><span class="app-card-desc">在浏览器里转 WebP / JPEG / PNG，可同时缩放。</span></a>
-<a class="app-card" data-group="dev" href="/zh/online/cron/"><span class="app-card-icon">⏰</span><span class="app-card-name">Cron 表达式解析</span><span class="app-card-desc">把 cron 表达式翻译成人话，并列出接下来几次执行时间。</span></a>
+    <a class="app-card fx-card" data-group="dev" href="/zh/online/json-format/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-json-format"/></svg></span>
+  <span class="app-card-name scramble-target"><span>JSON 格式化</span></span>
+  <span class="app-card-desc">格式化、压缩、校验 JSON，支持语法错误定位。数据不上传。</span>
+</a>
+<a class="app-card fx-card" data-group="crypto" href="/zh/online/base64/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-base64"/></svg></span>
+  <span class="app-card-name scramble-target"><span>Base64 编解码</span></span>
+  <span class="app-card-desc">文本与 Base64 互转，正确处理中文和 Emoji。</span>
+</a>
+<a class="app-card fx-card" data-group="crypto" href="/zh/online/hash/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-hash"/></svg></span>
+  <span class="app-card-name scramble-target"><span>哈希计算</span></span>
+  <span class="app-card-desc">计算 SHA-1 / SHA-256 / SHA-384 / SHA-512 哈希值。</span>
+</a>
+<a class="app-card fx-card" data-group="dev" href="/zh/online/timestamp/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-clock"/></svg></span>
+  <span class="app-card-name scramble-target"><span>时间戳转换</span></span>
+  <span class="app-card-desc">Unix 时间戳与日期互转，显示当前时间戳。</span>
+</a>
+<a class="app-card fx-card" data-group="media" href="/zh/online/image-compress/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-image-compress"/></svg></span>
+  <span class="app-card-name scramble-target"><span>图片压缩</span></span>
+  <span class="app-card-desc">在浏览器里压缩图片，可调质量和尺寸，文件不离开设备。</span>
+</a>
+<a class="app-card fx-card" data-group="media" href="/zh/online/color/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-color"/></svg></span>
+  <span class="app-card-name scramble-target"><span>颜色格式转换</span></span>
+  <span class="app-card-desc">HEX / RGB / HSL 互转，并生成深浅色阶。</span>
+</a>
+<a class="app-card fx-card" data-group="text" href="/zh/online/case-convert/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-case-convert"/></svg></span>
+  <span class="app-card-name scramble-target"><span>命名风格转换</span></span>
+  <span class="app-card-desc">在 camelCase / snake_case / kebab-case 等命名风格间互转。</span>
+</a>
+<a class="app-card fx-card" data-group="crypto" href="/zh/online/password/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-lock"/></svg></span>
+  <span class="app-card-name scramble-target"><span>随机密码生成</span></span>
+  <span class="app-card-desc">用系统级随机源生成强密码，可批量。</span>
+</a>
+<a class="app-card fx-card" data-group="crypto" href="/zh/online/url-encode/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-url-encode"/></svg></span>
+  <span class="app-card-name scramble-target"><span>URL 编解码</span></span>
+  <span class="app-card-desc">URL 编码与解码，区分整条 URL 和参数值。</span>
+</a>
+<a class="app-card fx-card" data-group="text" href="/zh/online/diff/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-diff"/></svg></span>
+  <span class="app-card-name scramble-target"><span>文本对比</span></span>
+  <span class="app-card-desc">逐行对比两段文本，标出新增、删除和修改。</span>
+</a>
+<a class="app-card fx-card" data-group="text" href="/zh/online/markdown/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-markdown"/></svg></span>
+  <span class="app-card-name scramble-target"><span>Markdown 预览</span></span>
+  <span class="app-card-desc">左边写 Markdown，右边实时渲染。支持表格、代码块、任务列表。</span>
+</a>
+<a class="app-card fx-card" data-group="dev" href="/zh/online/regex/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-regex"/></svg></span>
+  <span class="app-card-name scramble-target"><span>正则测试</span></span>
+  <span class="app-card-desc">实时测试正则表达式，高亮匹配并列出捕获组。</span>
+</a>
+<a class="app-card fx-card" data-group="text" href="/zh/online/word-count/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-word-count"/></svg></span>
+  <span class="app-card-name scramble-target"><span>字数统计</span></span>
+  <span class="app-card-desc">统计字符、中文、英文单词、行数，并估算阅读时间。</span>
+</a>
+<a class="app-card fx-card" data-group="text" href="/zh/online/text-tools/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-text-tools"/></svg></span>
+  <span class="app-card-name scramble-target"><span>文本批处理</span></span>
+  <span class="app-card-desc">去重、排序、去空行、去首尾空格、随机打乱。</span>
+</a>
+<a class="app-card fx-card" data-group="crypto" href="/zh/online/jwt/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-jwt"/></svg></span>
+  <span class="app-card-name scramble-target"><span>JWT 解析</span></span>
+  <span class="app-card-desc">解析 JWT 的头部和载荷，显示过期时间。</span>
+</a>
+<a class="app-card fx-card" data-group="dev" href="/zh/online/number-base/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-number-base"/></svg></span>
+  <span class="app-card-name scramble-target"><span>进制转换</span></span>
+  <span class="app-card-desc">二进制、八进制、十进制、十六进制互转。</span>
+</a>
+<a class="app-card fx-card" data-group="crypto" href="/zh/online/escape/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-escape"/></svg></span>
+  <span class="app-card-name scramble-target"><span>转义工具</span></span>
+  <span class="app-card-desc">HTML、Unicode、JSON 字符串的转义与反转义。</span>
+</a>
+<a class="app-card fx-card" data-group="dev" href="/zh/online/csv-json/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-csv-json"/></svg></span>
+  <span class="app-card-name scramble-target"><span>CSV ↔ JSON</span></span>
+  <span class="app-card-desc">CSV 与 JSON 互转，支持带引号字段和换行。</span>
+</a>
+<a class="app-card fx-card" data-group="media" href="/zh/online/image-convert/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-image-convert"/></svg></span>
+  <span class="app-card-name scramble-target"><span>图片格式转换</span></span>
+  <span class="app-card-desc">在浏览器里转 WebP / JPEG / PNG，可同时缩放。</span>
+</a>
+<a class="app-card fx-card" data-group="dev" href="/zh/online/cron/">
+  <span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-cron"/></svg></span>
+  <span class="app-card-name scramble-target"><span>Cron 表达式解析</span></span>
+  <span class="app-card-desc">把 cron 表达式翻译成人话，并列出接下来几次执行时间。</span>
+</a>
   </div>
-  <p class="privacy-note">🔒 全部在浏览器本地运行，文件和内容不会上传到任何服务器。</p>
-  <p class="back-link"><a href="/zh/">← 首页</a></p>
+  <p class="privacy-note"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-lock"/></svg><span>全部在浏览器本地运行，文件和内容不会上传到任何服务器。</span></p>
+</section>
 </main>
-<footer class="footer">
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <a class="brand" href="/zh/"><span class="brand-mark">🧰</span><span class="brand-name">开源工具集</span></a>
-      <p class="footer-sub">在线即用 / 可自托管 / 桌面应用 / 命令行</p>
-      <p class="footer-note">星数会持续变化，由 GitHub Actions 每周自动同步。</p>
-    </div>
-    <div class="footer-news">
-      <div class="news-text"><strong>订阅周报</strong><span>每周一期：新收录 Top 5 ＋ 涨星榜，随时可退订。</span></div>
-<form class="news-form" data-news-form data-ctx="footer" method="POST" action="/api/subscribe.php">
-  <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off">
-  <div class="news-row">
-    <input type="email" name="email" required placeholder="you@example.com" aria-label="订阅周报">
-    <button type="submit" class="btn-primary">订阅</button>
+    <footer class="site-footer">
+      <div class="ft-inner">
+        <div class="ft-brand">
+          <div class="ft-brand-top">
+            <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+            <div>
+              <strong>开源工具集</strong>
+              <p class="ft-sub">在线即用 / 可自托管 / 桌面应用 / 命令行</p>
+            </div>
+          </div>
+          <form class="nl-box" id="newsletter-form" data-news-form action="/api/subscribe.php" method="post">
+            <label for="nl-email" class="nl-label">订阅周报</label>
+            <p class="nl-desc">每周一期：新收录 Top 5 ＋ 涨星榜，随时可退订。</p>
+            <div class="nl-row">
+              <input type="text" name="_hp" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+              <input id="nl-email" type="email" name="email" required placeholder="you@domain.com" autocomplete="email">
+              <button type="submit" class="btn-primary">订阅</button>
+            </div>
+            <p class="nl-msg" id="nl-msg" data-news-msg aria-live="polite" hidden></p>
+          </form>
+        </div>
+        <div class="ft-col">
+        <h4>核心频道</h4>
+        <ul><li><a href="/zh/">首页</a></li><li><a href="/zh/ai-agents/">AI Agent 生态</a></li><li><a href="/zh/stacks/">实战组合栈</a></li><li><a href="/zh/explore/">工具库</a></li><li><a href="/zh/online/">在线工具</a></li></ul>
+      </div><div class="ft-col">
+        <h4>11 大 AI Agent 插件生态</h4>
+        <ul><li><a href="/zh/ai-agents/claude-code/">Claude Code &amp; Skills</a></li><li><a href="/zh/ai-agents/chatgpt/">ChatGPT / OpenAI</a></li><li><a href="/zh/ai-agents/deepseek/">DeepSeek</a></li><li><a href="/zh/ai-agents/gemini-qwen/">Gemini / Qwen</a></li><li><a href="/zh/ai-agents/mcp/">MCP Protocol</a></li><li><a href="/zh/ai-agents/openclaw/">OpenClaw</a></li></ul>
+      </div><div class="ft-col">
+        <h4>站务与合作</h4>
+        <ul><li><a href="/zh/compare/">工具对比</a></li><li><a href="/zh/categories/">分类总览</a></li><li><a href="/zh/news/">新闻</a></li><li><a href="/zh/news/rss.xml">RSS 订阅</a></li><li><a href="/zh/submit/">提交收录</a></li><li><a href="/zh/partner/">商务合作</a></li><li><a href="/zh/about/">关于本站</a></li><li><a href="/zh/disclaimer/">免责声明</a></li></ul>
+      </div>
+      </div>
+      <div class="ft-bottom">
+        <p>星数会持续变化，由 GitHub Actions 每周自动同步。 · Sync 2026-11-24</p>
+        <p>本站部分外链为联盟链接，不影响排序与收录。</p>
+      </div>
+    </footer>
   </div>
-  <p class="news-msg" data-news-msg aria-live="polite" hidden></p>
-</form>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p class="footer-links"><a href="/zh/explore/">工具库</a><a href="/zh/online/">在线工具</a><a href="/zh/categories/">分类总览</a><a href="/zh/compare/">热门工具对比</a><a href="/zh/news/">新闻</a><a href="/zh/news/rss.xml">RSS 订阅</a><a href="/zh/submit/">提交收录</a><a href="/zh/partner/">商务合作</a><a href="/zh/about/">关于本站</a><a href="/zh/disclaimer/">免责声明</a><a href="https://globalfacthub.com" target="_blank" rel="noopener">GlobalFactHub</a><a href="/online/">English</a></p>
-    <p class="footer-disclosure">本站部分外链为联盟链接，不影响排序与收录。</p>
-  </div>
-</footer>
-<script src="/app.js?v=1eb782c4"></script>
 </div>
+
+<!-- ⌘K Global Command Palette -->
+<div class="modal-backdrop" id="cmdk-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cmdk-label">
+  <div class="modal-panel cmdk-panel">
+    <div class="cmdk-head">
+      <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+      <label id="cmdk-label" class="sr-only">搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…</label>
+      <input type="search" id="cmdk-input" placeholder="搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…" autocomplete="off" spellcheck="false">
+      <button type="button" class="icon-btn" id="cmdk-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="cmdk-ecos"><a class="cmdk-chip" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="cmdk-chip" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><a class="cmdk-chip" href="/zh/ai-agents/deepseek/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg><span>DeepSeek</span></a><a class="cmdk-chip" href="/zh/ai-agents/gemini-qwen/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg><span>Gemini / Qwen</span></a><a class="cmdk-chip" href="/zh/ai-agents/mcp/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg><span>MCP</span></a><a class="cmdk-chip" href="/zh/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a></div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+    <div class="cmdk-foot">
+      <span>输入关键词检索全站 1,747 个项目、11 大 AI 生态、8 套组合栈与 20 个在线工具</span>
+      <a href="/zh/explore/">进入完整筛选工具库 →</a>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Compare Tray -->
+<div class="compare-tray" id="compare-tray" hidden>
+  <div class="compare-tray-inner">
+    <div class="compare-tray-label"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>对比队列</span></div>
+    <div class="compare-chips" id="compare-chips"></div>
+    <div class="compare-tray-actions">
+      <button type="button" class="btn-primary" id="compare-open">并排对比</button>
+      <button type="button" class="btn-ghost" id="compare-clear">清空</button>
+    </div>
+  </div>
+</div>
+
+<!-- Compare Matrix Modal -->
+<div class="modal-backdrop" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+  <div class="modal-panel compare-panel">
+    <div class="modal-head">
+      <h3 id="compare-modal-title"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>热门工具对比</span></h3>
+      <button type="button" class="icon-btn" id="compare-modal-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="modal-body" id="compare-body"></div>
+  </div>
+</div>
+
+<div class="toast-box" id="toast-box" aria-live="polite"></div>
+<script>window.__LANG__="zh";window.__ASSET_V__="a789cbf1";</script>
+<script src="/assets/i18n.zh.js?v=a789cbf1" defer></script>
+<script src="/app.js?v=a789cbf1" defer></script>
+
 </body>
 </html>
