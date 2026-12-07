@@ -6,6 +6,7 @@ require_once __DIR__ . '/config.php';
 function json_out($data, int $code = 200): void {
   http_response_code($code);
   header('Content-Type: application/json; charset=utf-8');
+  header('Cache-Control: no-store, no-cache, must-revalidate');
   header('X-Content-Type-Options: nosniff');
   echo json_encode($data, JSON_UNESCAPED_UNICODE);
   exit;

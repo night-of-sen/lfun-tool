@@ -11,8 +11,8 @@
   gtag('js', new Date());
   gtag('config', 'G-573M99RHVE');
 </script>
-<title>每日新闻 · 开源工具集</title>
-<meta name="description" content="AI 行业动态＋本站工具动态，每天更新。">
+<title>开源与 AI Agent 每日雷达 · 开源工具集</title>
+<meta name="description" content="每日同步 GitHub 高星新项目、星数飙升趋势与 Claude Code / DeepSeek / ChatGPT / MCP 生态动态。">
 <link rel="canonical" href="https://tools.lfun.cloud/zh/news/">
 <link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/news/">
 <link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/news/">
@@ -20,16 +20,16 @@
 <link rel="alternate" type="application/rss+xml" title="开源工具集 RSS" href="https://tools.lfun.cloud/zh/news/rss.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="开源工具集">
-<meta property="og:title" content="每日新闻 · 开源工具集">
-<meta property="og:description" content="AI 行业动态＋本站工具动态，每天更新。">
+<meta property="og:title" content="开源与 AI Agent 每日雷达 · 开源工具集">
+<meta property="og:description" content="每日同步 GitHub 高星新项目、星数飙升趋势与 Claude Code / DeepSeek / ChatGPT / MCP 生态动态。">
 <meta property="og:url" content="https://tools.lfun.cloud/zh/news/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="每日新闻 · 开源工具集">
-<meta name="twitter:description" content="AI 行业动态＋本站工具动态，每天更新。">
+<meta name="twitter:title" content="开源与 AI Agent 每日雷达 · 开源工具集">
+<meta name="twitter:description" content="每日同步 GitHub 高星新项目、星数飙升趋势与 Claude Code / DeepSeek / ChatGPT / MCP 生态动态。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
-<link rel="stylesheet" href="/styles.css?v=3adea165">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"每日新闻","url":"https://tools.lfun.cloud/zh/news/","inLanguage":"zh-CN","description":"AI 行业动态＋本站工具动态，每天更新。"}</script>
+<link rel="stylesheet" href="/styles.css?v=440fccd6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"开源与 AI Agent 每日雷达","url":"https://tools.lfun.cloud/zh/news/","inLanguage":"zh-CN","description":"每日同步 GitHub 高星新项目、星数飙升趋势与 Claude Code / DeepSeek / ChatGPT / MCP 生态动态。"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tools.lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"新闻","item":"https://tools.lfun.cloud/zh/news/"}]}</script>
 </head>
 <body data-lang="zh" data-nav="news" data-rel="/zh/news/">
@@ -114,103 +114,189 @@
     
     <main class="page-body" id="main-content">
 <section class="hero-stage hero-compact fx-card">
+  <canvas class="matrix-canvas" id="hero-matrix" aria-hidden="true"></canvas>
   <div class="hero-content">
-    <div class="hero-kicker"><span class="pulse-dot"></span><span>[DAILY-DIGEST] · 2026-12-06</span></div>
-    <h1 class="hero-h1">每日新闻</h1>
-    <p class="hero-lead">AI 行业动态＋本站工具动态，每天更新。</p>
+    <div class="hero-kicker"><span class="pulse-dot"></span><span>[DAILY-RADAR] · 2026-12-06 · 1747 个追踪项目</span></div>
+    <h1 class="hero-h1">开源与 AI Agent 每日雷达</h1>
+    <p class="hero-lead">每日同步 GitHub 高星新项目、星数飙升趋势与 Claude Code / DeepSeek / ChatGPT / MCP 生态动态。</p>
     <div class="hero-actions">
+      <a class="btn-primary" href="/zh/ai-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg><span>AI Agent 生态</span></a>
       <a class="btn-secondary" href="/zh/news/rss.xml"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-rss"/></svg><span>RSS 订阅</span></a>
       <div class="share-row">
   <span class="share-label">分享</span>
   <button type="button" class="ctrl-btn share-btn" data-share-copy="https://tools.lfun.cloud/zh/news/"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>复制链接</span></button>
-  <a class="ctrl-btn share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Fzh%2Fnews%2F&amp;text=%E6%AF%8F%E6%97%A5%E6%96%B0%E9%97%BB" target="_blank" rel="noopener"><span>X</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+  <a class="ctrl-btn share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Fzh%2Fnews%2F&amp;text=%E5%BC%80%E6%BA%90%E4%B8%8E%20AI%20Agent%20%E6%AF%8F%E6%97%A5%E9%9B%B7%E8%BE%BE" target="_blank" rel="noopener"><span>X</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
 </div>
     </div>
   </div>
 </section>
 <div class="eco-strip"><a class="eco-pill active" href="/zh/news/2026-12-06/"><span>2026-12-06</span><span class="mono-count">16</span></a><a class="eco-pill" href="/zh/news/2026-12-05/"><span>2026-12-05</span><span class="mono-count">15</span></a><a class="eco-pill" href="/zh/news/2026-12-04/"><span>2026-12-04</span><span class="mono-count">14</span></a><a class="eco-pill" href="/zh/news/2026-11-24/"><span>2026-11-24</span><span class="mono-count">13</span></a><a class="eco-pill" href="/zh/news/2026-11-23/"><span>2026-11-23</span><span class="mono-count">7</span></a><a class="eco-pill" href="/zh/news/2026-11-22/"><span>2026-11-22</span><span class="mono-count">10</span></a><a class="eco-pill" href="/zh/news/2026-11-21/"><span>2026-11-21</span><span class="mono-count">14</span></a><a class="eco-pill" href="/zh/news/2026-11-20/"><span>2026-11-20</span><span class="mono-count">16</span></a><a class="eco-pill" href="/zh/news/2026-11-19/"><span>2026-11-19</span><span class="mono-count">15</span></a><a class="eco-pill" href="/zh/news/2026-11-18/"><span>2026-11-18</span><span class="mono-count">15</span></a><a class="eco-pill" href="/zh/news/2026-11-17/"><span>2026-11-17</span><span class="mono-count">11</span></a><a class="eco-pill" href="/zh/news/2026-11-16/"><span>2026-11-16</span><span class="mono-count">8</span></a><a class="eco-pill" href="/zh/news/2026-11-15/"><span>2026-11-15</span><span class="mono-count">8</span></a><a class="eco-pill" href="/zh/news/2026-11-14/"><span>2026-11-14</span><span class="mono-count">11</span></a><a class="eco-pill" href="/zh/news/2026-11-13/"><span>2026-11-13</span><span class="mono-count">13</span></a><a class="eco-pill" href="/zh/news/2026-11-12/"><span>2026-11-12</span><span class="mono-count">15</span></a><a class="eco-pill" href="/zh/news/2026-11-11/"><span>2026-11-11</span><span class="mono-count">17</span></a><a class="eco-pill" href="/zh/news/2026-11-10/"><span>2026-11-10</span><span class="mono-count">16</span></a><a class="eco-pill" href="/zh/news/2026-11-09/"><span>2026-11-09</span><span class="mono-count">11</span></a><a class="eco-pill" href="/zh/news/2026-11-08/"><span>2026-11-08</span><span class="mono-count">12</span></a><a class="eco-pill" href="/zh/news/2026-11-07/"><span>2026-11-07</span><span class="mono-count">13</span></a><a class="eco-pill" href="/zh/news/2026-11-06/"><span>2026-11-06</span><span class="mono-count">16</span></a><a class="eco-pill" href="/zh/news/2026-11-05/"><span>2026-11-05</span><span class="mono-count">15</span></a><a class="eco-pill" href="/zh/news/2026-11-04/"><span>2026-11-04</span><span class="mono-count">14</span></a><a class="eco-pill" href="/zh/news/2026-11-03/"><span>2026-11-03</span><span class="mono-count">14</span></a><a class="eco-pill" href="/zh/news/2026-11-02/"><span>2026-11-02</span><span class="mono-count">8</span></a><a class="eco-pill" href="/zh/news/2026-11-01/"><span>2026-11-01</span><span class="mono-count">11</span></a><a class="eco-pill" href="/zh/news/2026-10-31/"><span>2026-10-31</span><span class="mono-count">16</span></a><a class="eco-pill" href="/zh/news/2026-10-30/"><span>2026-10-30</span><span class="mono-count">16</span></a><a class="eco-pill" href="/zh/news/2026-10-29/"><span>2026-10-29</span><span class="mono-count">16</span></a></div>
-<h2 class="sec-title"><span class="mono-idx">[2026-12-06]</span> 今日新品</h2>
-<section class="detail-main fx-card news-rollup"><h2>今日要闻</h2><p>今日，OpenAI与Anthropic罕见就密码学进展发表联合声明，OpenAI同时介绍了其对齐衡量方法并扩大加州政府的AI使用权限。产业侧，Sierra与Intuit分享了用Codex和定制系统提效与保障工作流的案例；GitHub则聚焦AI大量写代码时的安全构建与Copilot代码审查。研究社区热议智能体记忆的“苦涩教训”、LLM借鉴他人表征的方法，以及AI是否该取代管理者、能否在暗网购药等边界问题。</p></section>
-<section class="section-block"><h2 class="sec-title"><span class="mono-idx">[FEED]</span> 行业动态</h2><ul class="news-list"><li class="news-item fx-card">
+<section class="detail-main fx-card news-rollup">
+  <h2><span class="mono-idx">[BRIEF]</span> 今日要闻</h2>
+  <p>今日，OpenAI与Anthropic罕见就密码学进展发表联合声明，OpenAI同时介绍了其对齐衡量方法并扩大加州政府的AI使用权限。产业侧，Sierra与Intuit分享了用Codex和定制系统提效与保障工作流的案例；GitHub则聚焦AI大量写代码时的安全构建与Copilot代码审查。研究社区热议智能体记忆的“苦涩教训”、LLM借鉴他人表征的方法，以及AI是否该取代管理者、能否在暗网购药等边界问题。</p>
+</section>
+<section class="section-block">
+  <div class="sec-head">
+    <h2 class="sec-title"><span class="mono-idx">[NEW]</span> 最新入库精选工具</h2>
+    <a class="sec-more" href="/zh/ai-agents/">AI Agent 生态 →</a>
+  </div>
+  <div class="card-grid"><article class="tool-card fx-card" data-id="etcd"><div class="card-head"><a class="icon-socket" href="/zh/tool/etcd/" aria-label="Etcd"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/etcd/"><span>Etcd</span></a></h3></div><div class="card-repo">etcd-io/etcd</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="etcd" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="etcd" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Etcd 是分布式可靠的键值存储，适合运行分布式系统的团队保存最关键的数据。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/infra-security/">基础设施与安全</a><span class="chip chip-tier tier-setup">需要自己配置</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="etcd" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>52.6k</span></span><span class="stat-lang"><i style="background:#00ADD8"></i><span>Go</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://etcd.io" target="_blank" rel="noopener" data-try="etcd"><span>部署</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="react-bits"><div class="card-head"><a class="icon-socket" href="/zh/tool/react-bits/" aria-label="React Bits"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/react-bits/"><span>React Bits</span></a></h3></div><div class="card-repo">DavidHDev/react-bits</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="react-bits" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="react-bits" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">一个开源库，提供带动画、可交互、可自定义的 React 与 Next.js 组件，面向构建网页产品的开发者，适合人与 AI 代理使用。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/design-creativity/">创作与设计</a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="react-bits" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>52.6k</span></span><span class="stat-lang"><i style="background:#f1e05a"></i><span>JavaScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://reactbits.dev" target="_blank" rel="noopener" data-try="react-bits"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="new-api"><div class="card-head"><a class="icon-socket" href="/zh/tool/new-api/" aria-label="New Api"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/new-api/"><span>New Api</span></a></h3></div><div class="card-repo">QuantumNous/new-api</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="new-api" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="new-api" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">New Api 是开源自建 AI 网关，供团队统一接入模型，提供路由、访问控制与用量成本统计。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-models/">大模型与推理引擎</a><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><a class="chip chip-eco" href="/zh/ai-agents/deepseek/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg><span>DeepSeek</span></a><span class="chip chip-tier tier-ready">打开就能用</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="new-api" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>52.5k</span></span><span class="stat-lang"><i style="background:#00ADD8"></i><span>Go</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://www.newapi.ai" target="_blank" rel="noopener" data-try="new-api"><span>在线使用</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="prettier"><div class="card-head"><a class="icon-socket" href="/zh/tool/prettier/" aria-label="Prettier"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/prettier/"><span>Prettier</span></a></h3></div><div class="card-repo">prettier/prettier</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="prettier" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="prettier" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Prettier 是一款有固定风格取向的代码格式化工具，适合希望自动格式化代码的开发者。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/design-creativity/">创作与设计</a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="prettier" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>52.4k</span></span><span class="stat-lang"><i style="background:#f1e05a"></i><span>JavaScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://prettier.io" target="_blank" rel="noopener" data-try="prettier"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="grok-1"><div class="card-head"><a class="icon-socket" href="/zh/tool/grok-1/" aria-label="Grok 1"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/grok-1/"><span>Grok 1</span></a></h3></div><div class="card-repo">xai-org/grok-1</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="grok-1" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="grok-1" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Grok 开源发布：列在开发工具分类下的开源发布版本，以开源形式提供给开发者。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="grok-1" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>52.2k</span></span><span class="stat-lang"><i style="background:#3572A5"></i><span>Python</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/xai-org/grok-1" target="_blank" rel="noopener" data-try="grok-1"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="100-days-of-ml-code"><div class="card-head"><a class="icon-socket" href="/zh/tool/100-days-of-ml-code/" aria-label="100 Days Of ML Code"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/100-days-of-ml-code/"><span>100 Days Of ML Code</span></a></h3></div><div class="card-repo">Avik-Jain/100-Days-Of-ML-Code</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="100-days-of-ml-code" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="100-days-of-ml-code" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">一个为期 100 天的机器学习编程挑战，适合希望按每日计划坚持练习的学习者。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-models/">大模型与推理引擎</a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="100-days-of-ml-code" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>52.1k</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/Avik-Jain/100-Days-Of-ML-Code" target="_blank" rel="noopener" data-try="100-days-of-ml-code"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+</section>
+<section class="section-block">
+  <div class="sec-head">
+    <h2 class="sec-title"><span class="mono-idx">[HOT]</span> 近期高活跃 AI Agent 与模型项目</h2>
+    <span class="mono-count">6 款项目</span>
+  </div>
+  <div class="card-grid"><article class="tool-card fx-card" data-id="rea"><div class="card-head"><a class="icon-socket" href="/zh/tool/rea/" aria-label="Rea"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></a><div class="card-titles"><div class="card-title-row"><span class="rank-pill">#1</span><h3 class="card-title"><a class="scramble-target" href="/zh/tool/rea/"><span>Rea</span></a></h3></div><div class="card-repo">morluto/rea</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="rea" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="rea" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">借助智能体逆向分析任何东西，从应用行为直到原生二进制文件。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="rea" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>476.5k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://rea.tools" target="_blank" rel="noopener" data-try="rea"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="openclaw"><div class="card-head"><a class="icon-socket" href="/zh/tool/openclaw/" aria-label="Openclaw"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-openclaw"/></svg></a><div class="card-titles"><div class="card-title-row"><span class="rank-pill">#2</span><h3 class="card-title"><a class="scramble-target" href="/zh/tool/openclaw/"><span>Openclaw</span></a></h3></div><div class="card-repo">openclaw/openclaw</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="openclaw" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="openclaw" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">真正能动手做事的 AI，支持任意操作系统和平台，走龙虾风格。🦞</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/openclaw/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-openclaw"/></svg><span>OpenClaw</span></a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="openclaw" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>395.1k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://openclaw.ai" target="_blank" rel="noopener" data-try="openclaw"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="hermes-agent"><div class="card-head"><a class="icon-socket" href="/zh/tool/hermes-agent/" aria-label="Hermes Agent"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></a><div class="card-titles"><div class="card-title-row"><span class="rank-pill">#3</span><h3 class="card-title"><a class="scramble-target" href="/zh/tool/hermes-agent/"><span>Hermes Agent</span></a></h3></div><div class="card-repo">NousResearch/hermes-agent</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="hermes-agent" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="hermes-agent" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">与你一起成长的智能体</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="hermes-agent" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>265.8k</span></span><span class="stat-lang"><i style="background:#3572A5"></i><span>Python</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://hermes-agent.nousresearch.com" target="_blank" rel="noopener" data-try="hermes-agent"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="opencode"><div class="card-head"><a class="icon-socket" href="/zh/tool/opencode/" aria-label="OpenCode"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><span class="rank-pill">#4</span><h3 class="card-title"><a class="scramble-target" href="/zh/tool/opencode/"><span>OpenCode</span></a></h3></div><div class="card-repo">anomalyco/opencode</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="opencode" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="opencode" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">终端里的 AI 编码智能体，界面做得比多数同类舒服</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="opencode" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>228.9k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/anomalyco/opencode/releases" target="_blank" rel="noopener" data-try="opencode"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="n8n"><div class="card-head"><a class="icon-socket" href="/zh/tool/n8n/" aria-label="n8n"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg></a><div class="card-titles"><div class="card-title-row"><span class="rank-pill">#5</span><h3 class="card-title"><a class="scramble-target" href="/zh/tool/n8n/"><span>n8n</span></a></h3><span class="chip chip-warn">许可待确认</span></div><div class="card-repo">n8n-io/n8n</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="n8n" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="n8n" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">节点式工作流自动化，拖几十个节点接 API、数据库，也能挂 AI 节点做智能体</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/workflows/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg><span>Workflows</span></a><span class="chip chip-tier tier-cloud">官方云版</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="n8n" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>212.0k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://app.n8n.cloud" target="_blank" rel="noopener" data-try="n8n"><span>云版</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article>
+<article class="tool-card fx-card" data-id="firecrawl"><div class="card-head"><a class="icon-socket" href="/zh/tool/firecrawl/" aria-label="Firecrawl"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg></a><div class="card-titles"><div class="card-title-row"><span class="rank-pill">#6</span><h3 class="card-title"><a class="scramble-target" href="/zh/tool/firecrawl/"><span>Firecrawl</span></a></h3></div><div class="card-repo">firecrawl/firecrawl</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="firecrawl" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="firecrawl" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">把网页抓成干净的 Markdown 喂给大模型，省掉清洗环节</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/rag-memory/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg><span>RAG &amp; Memory</span></a><span class="chip chip-tier tier-cloud">官方云版</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="firecrawl" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>208.5k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://firecrawl.dev" target="_blank" rel="noopener" data-try="firecrawl"><span>云版</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+</section>
+<section class="section-block">
+  <div class="sec-head">
+    <h2 class="sec-title"><span class="mono-idx">[FEED]</span> 行业动态</h2>
+    <span class="mono-count">16 条动态</span>
+  </div>
+  <div class="pill-group news-filter-bar" id="news-eco-filter">
+        <button type="button" class="pill-btn active" data-news-eco="all">全部生态</button>
+        <button type="button" class="pill-btn" data-news-eco="claude-code">Claude Code</button><button type="button" class="pill-btn" data-news-eco="chatgpt">ChatGPT</button><button type="button" class="pill-btn" data-news-eco="coding-agents">Coding Agents</button><button type="button" class="pill-btn" data-news-eco="workflows">Workflows</button>
+      </div>
+  <ul class="news-list" id="news-feed-list"><li class="news-item fx-card" data-ecos="">
+  <div class="news-item-top">
+    <p class="news-meta">Hacker News · 2026-12-06</p>
+    
+  </div>
   <h3><a href="https://openexecutive.ai" target="_blank" rel="noopener">是时候用AI取代管理者了吗？</a></h3>
-  <p class="news-meta">Hacker News · 2026-12-06</p>
   <p class="news-sum">探讨是否应由AI取代管理岗位的讨论。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="">
+  <div class="news-item-top">
+    <p class="news-meta">Hacker News · 2026-12-06</p>
+    
+  </div>
   <h3><a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key" target="_blank" rel="noopener">柏拉图的钥匙——旋转与全局缩放让LLM使用他人的表征</a></h3>
-  <p class="news-meta">Hacker News · 2026-12-06</p>
   <p class="news-sum">一种旋转加全局缩放的方法让LLM借用他者表征。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="">
+  <div class="news-item-top">
+    <p class="news-meta">Hacker News · 2026-12-06</p>
+    
+  </div>
   <h3><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">智能体记忆的“苦涩教训”</a></h3>
-  <p class="news-meta">Hacker News · 2026-12-06</p>
   <p class="news-sum">探讨智能体记忆设计中的“苦涩教训”。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="claude-code">
+  <div class="news-item-top">
+    <p class="news-meta">Hacker News · 2026-12-06</p>
+    <div class="news-eco-tags"><a class="chip chip-eco" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a></div>
+  </div>
   <h3><a href="https://ghollbeck.github.io/claude-coke-blog/" target="_blank" rel="noopener">Claude可乐：AI智能体会从暗网购买可卡因吗？</a></h3>
-  <p class="news-meta">Hacker News · 2026-12-06</p>
   <p class="news-sum">一项测试AI智能体是否会在暗网购买毒品的实验。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="claude-code">
+  <div class="news-item-top">
+    <p class="news-meta">Hacker News · 2026-12-05</p>
+    <div class="news-eco-tags"><a class="chip chip-eco" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a></div>
+  </div>
   <h3><a href="https://oleksgorpynich.com/blog/claude-drone" target="_blank" rel="noopener">我给Claude一台100美元的无人机和一些指令</a></h3>
-  <p class="news-meta">Hacker News · 2026-12-05</p>
   <p class="news-sum">作者给Claude一台百元无人机并下达指令。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="claude-code,chatgpt">
+  <div class="news-item-top">
+    <p class="news-meta">OpenAI · 2026-12-05</p>
+    <div class="news-eco-tags"><a class="chip chip-eco" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a></div>
+  </div>
   <h3><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">OpenAI与Anthropic关于密码学最新进展的联合声明</a></h3>
-  <p class="news-meta">OpenAI · 2026-12-05</p>
   <p class="news-sum">两家公司就密码学近期进展发表联合声明。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="chatgpt">
+  <div class="news-item-top">
+    <p class="news-meta">OpenAI · 2026-12-04</p>
+    <div class="news-eco-tags"><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a></div>
+  </div>
   <h3><a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener">扩大加州公务员的AI使用权限</a></h3>
-  <p class="news-meta">OpenAI · 2026-12-04</p>
   <p class="news-sum">OpenAI扩大加州政府工作人员的AI使用权限。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="">
+  <div class="news-item-top">
+    <p class="news-meta">MIT Technology Review · 2026-12-04</p>
+    
+  </div>
   <h3><a href="https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/" target="_blank" rel="noopener">The Download：吸气式卫星与AI对制药业的接管</a></h3>
-  <p class="news-meta">MIT Technology Review · 2026-12-04</p>
   <p class="news-sum">今日要闻：吸气式卫星与AI接管制药业。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="">
+  <div class="news-item-top">
+    <p class="news-meta">MIT Technology Review · 2026-12-04</p>
+    
+  </div>
   <h3><a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener">AI如何从内部劫持制药业</a></h3>
-  <p class="news-meta">MIT Technology Review · 2026-12-04</p>
   <p class="news-sum">解析AI如何从内部重塑制药行业。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="chatgpt">
+  <div class="news-item-top">
+    <p class="news-meta">OpenAI · 2026-12-04</p>
+    <div class="news-eco-tags"><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a></div>
+  </div>
   <h3><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener">Sierra借助Codex两天完成三个月的工作</a></h3>
-  <p class="news-meta">OpenAI · 2026-12-04</p>
   <p class="news-sum">Sierra用Codex在两天内完成三个月的工作量。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="chatgpt,workflows">
+  <div class="news-item-top">
+    <p class="news-meta">OpenAI · 2026-12-03</p>
+    <div class="news-eco-tags"><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><a class="chip chip-eco" href="/zh/ai-agents/workflows/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg><span>Workflows</span></a></div>
+  </div>
   <h3><a href="https://openai.com/business/customer-stories/intuit" target="_blank" rel="noopener">Intuit与OpenAI打造NightFalcon保障复杂工作流安全</a></h3>
-  <p class="news-meta">OpenAI · 2026-12-03</p>
   <p class="news-sum">Intuit与OpenAI合作构建NightFalcon保障工作流安全。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="">
+  <div class="news-item-top">
+    <p class="news-meta">MIT Technology Review · 2026-12-03</p>
+    
+  </div>
   <h3><a href="https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/" target="_blank" rel="noopener">重新思考大规模AI的治理</a></h3>
-  <p class="news-meta">MIT Technology Review · 2026-12-03</p>
   <p class="news-sum">探讨大规模部署AI所需的治理新思路。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="">
+  <div class="news-item-top">
+    <p class="news-meta">MIT Technology Review · 2026-12-03</p>
+    
+  </div>
   <h3><a href="https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/" target="_blank" rel="noopener">为AI工作的两种互补模式而构建</a></h3>
-  <p class="news-meta">MIT Technology Review · 2026-12-03</p>
   <p class="news-sum">为AI两种互补工作模式进行产品构建。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="chatgpt">
+  <div class="news-item-top">
+    <p class="news-meta">OpenAI · 2026-12-03</p>
+    <div class="news-eco-tags"><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a></div>
+  </div>
   <h3><a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener">我们如何衡量对齐</a></h3>
-  <p class="news-meta">OpenAI · 2026-12-03</p>
   <p class="news-sum">OpenAI介绍其衡量模型对齐的方法。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="">
+  <div class="news-item-top">
+    <p class="news-meta">GitHub Blog · 2026-12-02</p>
+    
+  </div>
   <h3><a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" target="_blank" rel="noopener">当AI编写更多代码时，如何安全地构建？</a></h3>
-  <p class="news-meta">GitHub Blog · 2026-12-02</p>
   <p class="news-sum">探讨AI大量参与写代码时的安全开发方式。</p>
 </li>
-<li class="news-item fx-card">
+<li class="news-item fx-card" data-ecos="coding-agents">
+  <div class="news-item-top">
+    <p class="news-meta">GitHub Blog · 2026-11-30</p>
+    <div class="news-eco-tags"><a class="chip chip-eco" href="/zh/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a></div>
+  </div>
   <h3><a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener">更多智能体，更少盲区：深入GitHub Copilot代码审查</a></h3>
-  <p class="news-meta">GitHub Blog · 2026-11-30</p>
   <p class="news-sum">GitHub介绍Copilot代码审查的多智能体机制。</p>
-</li></ul></section>
+</li></ul>
+</section>
 </main>
     <footer class="site-footer">
       <div class="ft-inner">
@@ -294,9 +380,9 @@
 </div>
 
 <div class="toast-box" id="toast-box" aria-live="polite"></div>
-<script>window.__LANG__="zh";window.__ASSET_V__="3adea165";</script>
-<script src="/assets/i18n.zh.js?v=3adea165" defer></script>
-<script src="/app.js?v=3adea165" defer></script>
+<script>window.__LANG__="zh";window.__ASSET_V__="440fccd6";</script>
+<script src="/assets/i18n.zh.js?v=440fccd6" defer></script>
+<script src="/app.js?v=440fccd6" defer></script>
 
 </body>
 </html>

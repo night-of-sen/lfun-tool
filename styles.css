@@ -722,14 +722,17 @@ html[data-theme="dark"] .ico-moon { display: none; }
 
 .news-list { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 12px; }
 .news-item { padding: 16px; }
+.news-item-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+.news-eco-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.news-filter-bar { margin-bottom: 12px; }
 .news-item h3 { margin: 0 0 6px; font-size: 15.5px; }
 .news-item h3 a:hover { color: var(--accent); text-decoration: underline; }
-.news-meta { margin: 0 0 6px; font-size: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ink-muted); }
+.news-meta { margin: 0; font-size: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ink-muted); }
 .news-sum { margin: 0; font-size: 13.5px; color: var(--ink-sub); }
 .news-tools-box { margin-bottom: 18px; }
 .news-tools { margin: 8px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
 .news-tools a { font-weight: 700; color: var(--accent); }
-.news-rollup { margin-bottom: 18px; }
+.news-rollup { margin-bottom: 22px; }
 
 .ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-bottom: 18px; }
 .way { padding: 16px; }
@@ -749,6 +752,10 @@ html[data-theme="dark"] .ico-moon { display: none; }
 .inline-form { flex-direction: row; align-items: center; }
 .form-group { border: 1px solid var(--line-soft); border-radius: var(--radius-ctrl); padding: 14px; display: flex; flex-direction: column; gap: 12px; }
 .form-group legend { padding: 0 6px; font-weight: 800; font-size: 13px; color: var(--accent); }
+.form-more { border: 1.5px dashed var(--line-soft); border-radius: var(--radius-ctrl); padding: 10px 14px; background: var(--bg-subtle); }
+.form-more summary { cursor: pointer; font-size: 13px; font-weight: 800; color: var(--accent); user-select: none; }
+.form-more[open] summary { margin-bottom: 12px; }
+.form-more .form-group { background: var(--bg-card); }
 .tier-field { border: 1px solid var(--line-soft); border-radius: var(--radius-ctrl); padding: 12px; display: flex; flex-direction: column; gap: 8px; }
 .tier-opt { flex-direction: row !important; align-items: flex-start !important; gap: 10px !important; cursor: pointer; }
 .tier-opt strong { display: block; }

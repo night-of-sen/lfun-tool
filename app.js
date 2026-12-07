@@ -1186,6 +1186,24 @@
       }).catch(function () {});
   }
 
+  function bindNewsEcoFilter() {
+    var host = document.getElementById("news-eco-filter");
+    var list = document.getElementById("news-feed-list");
+    if (!host || !list) return;
+    Array.prototype.forEach.call(host.querySelectorAll("[data-news-eco]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var eco = btn.getAttribute("data-news-eco") || "all";
+        Array.prototype.forEach.call(host.querySelectorAll("[data-news-eco]"), function (b) {
+          b.classList.toggle("active", b === btn);
+        });
+        Array.prototype.forEach.call(list.querySelectorAll(".news-item"), function (li) {
+          var ecos = (li.getAttribute("data-ecos") || "").split(",").filter(Boolean);
+          li.hidden = eco !== "all" && ecos.indexOf(eco) === -1;
+        });
+      });
+    });
+  }
+
   initTheme();
   initSidebar();
   initHeroMatrix();
@@ -1194,6 +1212,7 @@
   bindGlobalDelegation();
   bindNewsletterForms();
   bindOnlineTabs();
+  bindNewsEcoFilter();
   initDetailEnhancements();
   initRecentStrip();
   refreshPricing();

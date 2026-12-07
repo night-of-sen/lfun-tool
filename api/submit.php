@@ -40,27 +40,30 @@ $form = post_str('form', 20);
 $highlights = post_str('highlights', 1000);
 $price_detail = post_str('price_detail', 300);
 
-// 必填校验（新投稿；老投稿记录不受影响，仍按旧字段展示）
+// 必填校验：大幅降低投稿门槛（截图/视频改为选填，仅填 GitHub 仓库亦可自动补全作品链接）
 if ($tool_name === '' || $oneliner === '' || $email === '' || $author_name === '') {
   fail('请填写工具名、一句话介绍、联系邮箱与作者名');
 }
-if (!valid_http_url($work_url)) { fail('作品链接不正确，应为 http/https 链接（官网 / Demo / 商店页）'); }
 if ($repo_url !== '' && !preg_match('#^(https?://github\.com/|github\.com/)?[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?$#i', $repo_url)) {
   fail('GitHub 仓库地址格式不正确（应为 GitHub 仓库链接或 owner/repo，选填）');
 }
+if ($work_url === '' && $repo_url !== '') {
+  $cleanRepo = preg_replace('#^(https?://github\.com/|github\.com/)#i', '', rtrim($repo_url, '/'));
+  $work_url = 'https://github.com/' . $cleanRepo;
+}
+if (!valid_http_url($work_url)) { fail('作品链接不正确，请填写官网 / Demo / GitHub 链接（需以 http:// 或 https:// 开头）'); }
 if (!valid_email($email)) { fail('邮箱格式不正确'); }
 if ($author_url !== '' && !valid_http_url($author_url)) { fail('作者主页链接不正确，应为 http/https 链接'); }
 $allowed_categories = ['ai-agents', 'ai-models', 'dev-tools', 'dev-frameworks', 'infra-security', 'marketing-growth', 'fun-games', 'productivity', 'design-creativity', 'writing-knowledge', 'video-media', 'business-support', 'mobile-iot', 'learning-lists'];
 if (!in_array($primary_category, $allowed_categories, true)) { fail('主分类不正确，请从 14 个主分类中选择'); }
-// 标签：中文逗号、英文逗号、顿号都按分隔符算，1 至 3 个
+// 标签：选填，中文逗号/英文逗号/顿号分隔，最多 3 个
 $tags_parts = array_values(array_filter(array_map('trim', preg_split('/[,，、]+/u', $tags_raw) ?: []), fn($x) => $x !== ''));
-if (count($tags_parts) < 1 || count($tags_parts) > 3) { fail('标签请填 1 至 3 个，用逗号分隔'); }
-$tags = implode(', ', $tags_parts);
-if ($screenshot_url === '' && $video_url === '') { fail('截图或演示视频至少填一个链接'); }
+if (count($tags_parts) > 3) { $tags_parts = array_slice($tags_parts, 0, 3); }
+$tags = $tags_parts ? implode(', ', $tags_parts) : $primary_category;
 if ($screenshot_url !== '' && !valid_http_url($screenshot_url)) { fail('截图链接不正确，应为 http/https 链接'); }
 if ($video_url !== '' && !valid_http_url($video_url)) { fail('演示视频链接不正确，应为 http/https 链接'); }
-if (!in_array($price_model, ['free', 'freemium', 'paid', 'opensource'], true)) { fail('价格模式不正确'); }
-if (!in_array($form, ['web', 'mobile', 'desktop', 'extension', 'plugin', 'api', 'template'], true)) { fail('形态不正确'); }
+if (!in_array($price_model, ['free', 'freemium', 'paid', 'opensource'], true)) { $price_model = 'opensource'; }
+if (!in_array($form, ['web', 'mobile', 'desktop', 'extension', 'plugin', 'api', 'template'], true)) { $form = 'web'; }
 $allowed = ['free', 'fast', 'featured'];
 if (!in_array($tier, $allowed, true)) { $tier = 'free'; }
 

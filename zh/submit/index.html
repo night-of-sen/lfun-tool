@@ -28,7 +28,7 @@
 <meta name="twitter:description" content="免费提交，或选择 48 小时快速审核、加精推荐。所有收录均经人工审核，自然排序不受付费影响。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
-<link rel="stylesheet" href="/styles.css?v=3adea165">
+<link rel="stylesheet" href="/styles.css?v=440fccd6">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"提交收录","url":"https://tools.lfun.cloud/zh/submit/","inLanguage":"zh-CN","description":"免费提交，或选择 48 小时快速审核、加精推荐。所有收录均经人工审核，自然排序不受付费影响。"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tools.lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"提交你的工具","item":"https://tools.lfun.cloud/zh/submit/"}]}</script>
 </head>
@@ -130,31 +130,31 @@
   <h2 class="sec-title"><span class="mono-idx">[FORM]</span> 提交你的工具</h2>
   <form id="submit-form" class="partner-form fx-card" method="POST" action="/api/submit.php">
     <input type="text" name="_hp" class="hp-field" tabindex="-1" autocomplete="off">
-    <fieldset class="form-group"><legend>1. 基础信息</legend>
-      <label>工具名<input name="tool_name" required maxlength="120" placeholder="例如：我的图片压缩工具"></label>
+    <fieldset class="form-group"><legend>1. 核心信息（30 秒快速提交）</legend>
+      <label>工具名<input name="tool_name" required maxlength="120" placeholder="例如：DeepSeek MCP Server"></label>
       <label>一句话介绍<input name="oneliner" required maxlength="200" placeholder="一句话说清它解决什么问题"></label>
       <label>作品链接（必填）<input name="work_url" required type="url" maxlength="500" placeholder="https://你的工具官网  /  在线 Demo  /  商店页"></label>
-      <label>GitHub 仓库地址（选填）<input name="repo_url" maxlength="300" placeholder="https://github.com/owner/repo（选填）"></label>
       <label>主分类<select name="primary_category" required><option value="ai-agents">AI 助手与智能体</option><option value="ai-models">大模型与推理引擎</option><option value="dev-tools">开发与命令行工具</option><option value="dev-frameworks">框架与组件库</option><option value="infra-security">基础设施与安全</option><option value="design-creativity">创作与设计</option><option value="video-media">视频与媒体</option><option value="writing-knowledge">写作与知识</option><option value="productivity">效率与协作</option><option value="marketing-growth">营销与增长</option><option value="business-support">商业与客服</option><option value="mobile-iot">移动与物联</option><option value="fun-games">娱乐与游戏</option><option value="learning-lists">学习与清单资源</option></select></label>
-      <label>标签（1 至 3 个，用逗号分隔）<input name="tags" required maxlength="300" placeholder="例如：图片, 压缩, 免费"></label>
-    </fieldset>
-    <fieldset class="form-group"><legend>2. 展示素材与属性</legend>
-      <label>截图链接<input name="screenshot_url" type="url" maxlength="500"></label>
-      <label>演示视频链接（选填）<input name="video_url" type="url" maxlength="500"></label>
-      <p class="partner-hint">截图或演示视频至少填一个，只填链接，不上传文件。</p>
-      <label>价格模式<select name="price_model" required><option value="free">免费</option><option value="freemium">免费增值</option><option value="paid">付费</option><option value="opensource">开源免费</option></select></label>
-      <label>形态<select name="form" required><option value="web">网页工具</option><option value="mobile">手机 App</option><option value="desktop">桌面软件</option><option value="extension">浏览器扩展</option><option value="plugin">平台插件</option><option value="api">API 与代码库</option><option value="template">模板 / 清单</option></select></label>
-      <label>功能亮点（选填，每行一条，最多 5 条）<textarea name="highlights" maxlength="1000" rows="3"></textarea></label>
-      <label>价格详情（选填）<input name="price_detail" maxlength="300"></label>
-    </fieldset>
-    <fieldset class="form-group"><legend>3. 创作者与审核档位</legend>
       <label>作者名<input name="author_name" required maxlength="120"></label>
-      <label>作者主页（选填）<input name="author_url" type="url" maxlength="500"></label>
       <label>联系邮箱<input type="email" name="email" required></label>
       <fieldset class="tier-field"><legend>选择档位</legend><label class="tier-opt"><input type="radio" name="tier" value="free" checked><span><strong>免费提交</strong><span>进入普通审核队列，按提交顺序人工审核。</span></span></label>
 <label class="tier-opt"><input type="radio" name="tier" value="fast"><span><strong>快速审核 · <span data-price-key="fast_review">$29</span></strong><span>48 小时内人工审核，结果邮件通知。</span></span></label>
 <label class="tier-opt"><input type="radio" name="tier" value="featured"><span><strong>加精推荐 · <span data-price-key="spotlight">$49</span></strong><span>含快速审核，通过后首页推荐位展示 7 天。</span></span></label></fieldset>
     </fieldset>
+    <details class="form-more">
+      <summary>+ 展开选填项（GitHub 仓库、标签、截图/视频、价格与形态）</summary>
+      <div class="form-group">
+        <label>GitHub 仓库地址（选填）<input name="repo_url" maxlength="300" placeholder="https://github.com/owner/repo（选填）"></label>
+        <label>标签（1 至 3 个，用逗号分隔）<input name="tags" maxlength="300" placeholder="选填，1-3 个，逗号分隔"></label>
+        <label>截图链接<input name="screenshot_url" type="url" maxlength="500" placeholder="选填：https://..."></label>
+        <label>演示视频链接（选填）<input name="video_url" type="url" maxlength="500" placeholder="选填：https://..."></label>
+        <label>价格模式<select name="price_model"><option value="opensource">开源免费</option><option value="free">免费</option><option value="freemium">免费增值</option><option value="paid">付费</option></select></label>
+        <label>形态<select name="form"><option value="web">网页工具</option><option value="plugin">平台插件</option><option value="desktop">桌面软件</option><option value="extension">浏览器扩展</option><option value="api">API 与代码库</option><option value="mobile">手机 App</option><option value="template">模板 / 清单</option></select></label>
+        <label>功能亮点（选填，每行一条，最多 5 条）<textarea name="highlights" maxlength="1000" rows="3"></textarea></label>
+        <label>价格详情（选填）<input name="price_detail" maxlength="300"></label>
+        <label>作者主页（选填）<input name="author_url" type="url" maxlength="500"></label>
+      </div>
+    </details>
     <button class="btn-primary" type="submit">提交</button>
   </form>
   <p id="submit-msg" class="form-msg" aria-live="polite"></p>
@@ -253,9 +253,9 @@
 </div>
 
 <div class="toast-box" id="toast-box" aria-live="polite"></div>
-<script>window.__LANG__="zh";window.__ASSET_V__="3adea165";</script>
-<script src="/assets/i18n.zh.js?v=3adea165" defer></script>
-<script src="/app.js?v=3adea165" defer></script>
+<script>window.__LANG__="zh";window.__ASSET_V__="440fccd6";</script>
+<script src="/assets/i18n.zh.js?v=440fccd6" defer></script>
+<script src="/app.js?v=440fccd6" defer></script>
 <script>(function(){
 var form=document.getElementById('submit-form');if(!form)return;
 var msg=document.getElementById('submit-msg');
@@ -269,9 +269,6 @@ PRICE={fast:29,featured:49};
 function px(t){var w=window.__PRICING__||{};return(w[t]!=null?w[t]:PRICE[t]);}
 form.addEventListener('submit',function(ev){
 ev.preventDefault();
-var shot=(form.querySelector('[name=screenshot_url]')||{}).value||'';
-var vid=(form.querySelector('[name=video_url]')||{}).value||'';
-if(!shot.trim()&&!vid.trim()){msg.textContent=ERR;msg.className='form-msg err';return;}
 msg.textContent=SENDING;msg.className='form-msg';
 fetch(form.action,{method:'POST',body:new FormData(form),credentials:'same-origin'})
 .then(function(r){return r.json().then(function(d){return{ok:r.ok&&d&&d.ok,d:d};});})

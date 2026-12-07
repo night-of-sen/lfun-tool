@@ -28,7 +28,7 @@
 <meta name="twitter:description" content="Free submission, or 48-hour fast review and featured placement. Every listing is human-reviewed; organic ranking is never for sale.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
-<link rel="stylesheet" href="/styles.css?v=3adea165">
+<link rel="stylesheet" href="/styles.css?v=440fccd6">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Submit a tool","url":"https://tools.lfun.cloud/submit/","inLanguage":"en","description":"Free submission, or 48-hour fast review and featured placement. Every listing is human-reviewed; organic ranking is never for sale."}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.lfun.cloud/"},{"@type":"ListItem","position":2,"name":"Submit your tool","item":"https://tools.lfun.cloud/submit/"}]}</script>
 </head>
@@ -130,31 +130,31 @@
   <h2 class="sec-title"><span class="mono-idx">[FORM]</span> Submit your tool</h2>
   <form id="submit-form" class="partner-form fx-card" method="POST" action="/api/submit.php">
     <input type="text" name="_hp" class="hp-field" tabindex="-1" autocomplete="off">
-    <fieldset class="form-group"><legend>1. Basic info</legend>
-      <label>Tool name<input name="tool_name" required maxlength="120" placeholder="e.g. My Image Compressor"></label>
+    <fieldset class="form-group"><legend>1. Essential info (30s quick submit)</legend>
+      <label>Tool name<input name="tool_name" required maxlength="120" placeholder="e.g. DeepSeek MCP Server"></label>
       <label>One-line description<input name="oneliner" required maxlength="200" placeholder="One sentence: what problem does it solve?"></label>
       <label>Work link (required)<input name="work_url" required type="url" maxlength="500" placeholder="https://your-tool.example.com  /  demo link  /  store page"></label>
-      <label>GitHub repository URL (optional)<input name="repo_url" maxlength="300" placeholder="https://github.com/owner/repo (optional)"></label>
       <label>Main category<select name="primary_category" required><option value="ai-agents">AI agents &amp; workflows</option><option value="ai-models">LLMs &amp; inference</option><option value="dev-tools">Developer &amp; CLI tools</option><option value="dev-frameworks">Frameworks &amp; UI kits</option><option value="infra-security">Infrastructure &amp; security</option><option value="design-creativity">Design &amp; creativity</option><option value="video-media">Video &amp; media</option><option value="writing-knowledge">Writing &amp; knowledge</option><option value="productivity">Productivity &amp; collaboration</option><option value="marketing-growth">Marketing &amp; growth</option><option value="business-support">Business &amp; support</option><option value="mobile-iot">Mobile &amp; IoT</option><option value="fun-games">Fun &amp; games</option><option value="learning-lists">Learning &amp; awesome lists</option></select></label>
-      <label>Tags (1 to 3, comma-separated)<input name="tags" required maxlength="300" placeholder="e.g. image, compress, free"></label>
-    </fieldset>
-    <fieldset class="form-group"><legend>2. Media &amp; details</legend>
-      <label>Screenshot link<input name="screenshot_url" type="url" maxlength="500"></label>
-      <label>Demo video link (optional)<input name="video_url" type="url" maxlength="500"></label>
-      <p class="partner-hint">Screenshot or demo video: fill at least one. Links only, no file upload.</p>
-      <label>Pricing<select name="price_model" required><option value="free">Free</option><option value="freemium">Freemium</option><option value="paid">Paid</option><option value="opensource">Open source (free)</option></select></label>
-      <label>Form<select name="form" required><option value="web">Web tool</option><option value="mobile">Mobile app</option><option value="desktop">Desktop app</option><option value="extension">Browser extension</option><option value="plugin">Platform plugin</option><option value="api">API / library</option><option value="template">Template / list</option></select></label>
-      <label>Highlights (optional, one per line, up to 5)<textarea name="highlights" maxlength="1000" rows="3"></textarea></label>
-      <label>Pricing detail (optional)<input name="price_detail" maxlength="300"></label>
-    </fieldset>
-    <fieldset class="form-group"><legend>3. Creator &amp; review tier</legend>
       <label>Author name<input name="author_name" required maxlength="120"></label>
-      <label>Author homepage (optional)<input name="author_url" type="url" maxlength="500"></label>
       <label>Contact email<input type="email" name="email" required></label>
       <fieldset class="tier-field"><legend>Choose a tier</legend><label class="tier-opt"><input type="radio" name="tier" value="free" checked><span><strong>Free</strong><span>Joins the regular review queue, reviewed in submission order.</span></span></label>
 <label class="tier-opt"><input type="radio" name="tier" value="fast"><span><strong>Fast review · <span data-price-key="fast_review">$29</span></strong><span>Human review within 48 hours, result by email.</span></span></label>
 <label class="tier-opt"><input type="radio" name="tier" value="featured"><span><strong>Featured · <span data-price-key="spotlight">$49</span></strong><span>Includes fast review; 7 days in the homepage featured block after approval.</span></span></label></fieldset>
     </fieldset>
+    <details class="form-more">
+      <summary>+ Optional details (GitHub repo, tags, screenshot/video, pricing &amp; form)</summary>
+      <div class="form-group">
+        <label>GitHub repository URL (optional)<input name="repo_url" maxlength="300" placeholder="https://github.com/owner/repo (optional)"></label>
+        <label>Tags (1 to 3, comma-separated)<input name="tags" maxlength="300" placeholder="Optional, 1-3 comma-separated tags"></label>
+        <label>Screenshot link<input name="screenshot_url" type="url" maxlength="500" placeholder="Optional: https://..."></label>
+        <label>Demo video link (optional)<input name="video_url" type="url" maxlength="500" placeholder="Optional: https://..."></label>
+        <label>Pricing<select name="price_model"><option value="opensource">Open source (free)</option><option value="free">Free</option><option value="freemium">Freemium</option><option value="paid">Paid</option></select></label>
+        <label>Form<select name="form"><option value="web">Web tool</option><option value="plugin">Platform plugin</option><option value="desktop">Desktop app</option><option value="extension">Browser extension</option><option value="api">API / library</option><option value="mobile">Mobile app</option><option value="template">Template / list</option></select></label>
+        <label>Highlights (optional, one per line, up to 5)<textarea name="highlights" maxlength="1000" rows="3"></textarea></label>
+        <label>Pricing detail (optional)<input name="price_detail" maxlength="300"></label>
+        <label>Author homepage (optional)<input name="author_url" type="url" maxlength="500"></label>
+      </div>
+    </details>
     <button class="btn-primary" type="submit">Submit</button>
   </form>
   <p id="submit-msg" class="form-msg" aria-live="polite"></p>
@@ -253,9 +253,9 @@
 </div>
 
 <div class="toast-box" id="toast-box" aria-live="polite"></div>
-<script>window.__LANG__="en";window.__ASSET_V__="3adea165";</script>
-<script src="/assets/i18n.en.js?v=3adea165" defer></script>
-<script src="/app.js?v=3adea165" defer></script>
+<script>window.__LANG__="en";window.__ASSET_V__="440fccd6";</script>
+<script src="/assets/i18n.en.js?v=440fccd6" defer></script>
+<script src="/app.js?v=440fccd6" defer></script>
 <script>(function(){
 var form=document.getElementById('submit-form');if(!form)return;
 var msg=document.getElementById('submit-msg');
@@ -269,9 +269,6 @@ PRICE={fast:29,featured:49};
 function px(t){var w=window.__PRICING__||{};return(w[t]!=null?w[t]:PRICE[t]);}
 form.addEventListener('submit',function(ev){
 ev.preventDefault();
-var shot=(form.querySelector('[name=screenshot_url]')||{}).value||'';
-var vid=(form.querySelector('[name=video_url]')||{}).value||'';
-if(!shot.trim()&&!vid.trim()){msg.textContent=ERR;msg.className='form-msg err';return;}
 msg.textContent=SENDING;msg.className='form-msg';
 fetch(form.action,{method:'POST',body:new FormData(form),credentials:'same-origin'})
 .then(function(r){return r.json().then(function(d){return{ok:r.ok&&d&&d.ok,d:d};});})

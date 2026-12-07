@@ -435,9 +435,6 @@ PRICE={fast:${fastPrice},featured:${featPrice}};
 function px(t){var w=window.__PRICING__||{};return(w[t]!=null?w[t]:PRICE[t]);}
 form.addEventListener('submit',function(ev){
 ev.preventDefault();
-var shot=(form.querySelector('[name=screenshot_url]')||{}).value||'';
-var vid=(form.querySelector('[name=video_url]')||{}).value||'';
-if(!shot.trim()&&!vid.trim()){msg.textContent=ERR;msg.className='form-msg err';return;}
 msg.textContent=SENDING;msg.className='form-msg';
 fetch(form.action,{method:'POST',body:new FormData(form),credentials:'same-origin'})
 .then(function(r){return r.json().then(function(d){return{ok:r.ok&&d&&d.ok,d:d};});})
@@ -479,29 +476,29 @@ ${shellStart(ctx, { lang, rel, activeNav: "submit", crumbs })}
   <h2 class="sec-title"><span class="mono-idx">[FORM]</span> ${esc(L.submitH1)}</h2>
   <form id="submit-form" class="partner-form fx-card" method="POST" action="${esc(formAction)}">
     <input type="text" name="_hp" class="hp-field" tabindex="-1" autocomplete="off">
-    <fieldset class="form-group"><legend>${esc(isZh ? "1. 基础信息" : "1. Basic info")}</legend>
-      <label>${esc(L.submitNameLabel)}<input name="tool_name" required maxlength="120" placeholder="${esc(isZh ? "例如：我的图片压缩工具" : "e.g. My Image Compressor")}"></label>
+    <fieldset class="form-group"><legend>${esc(isZh ? "1. 核心信息（30 秒快速提交）" : "1. Essential info (30s quick submit)")}</legend>
+      <label>${esc(L.submitNameLabel)}<input name="tool_name" required maxlength="120" placeholder="${esc(isZh ? "例如：DeepSeek MCP Server" : "e.g. DeepSeek MCP Server")}"></label>
       <label>${esc(L.submitOnelineLabel)}<input name="oneliner" required maxlength="200" placeholder="${esc(isZh ? "一句话说清它解决什么问题" : "One sentence: what problem does it solve?")}"></label>
       <label>${esc(L.submitWorkLabel)}<input name="work_url" required type="url" maxlength="500" placeholder="${esc(L.submitWorkPh)}"></label>
-      <label>${esc(L.submitRepoLabel)}<input name="repo_url" maxlength="300" placeholder="${esc(L.submitRepoPh)}"></label>
       <label>${esc(L.submitCategoryLabel)}<select name="primary_category" required>${catOptions}</select></label>
-      <label>${esc(L.submitTagsLabel)}<input name="tags" required maxlength="300" placeholder="${esc(isZh ? "例如：图片, 压缩, 免费" : "e.g. image, compress, free")}"></label>
-    </fieldset>
-    <fieldset class="form-group"><legend>${esc(isZh ? "2. 展示素材与属性" : "2. Media & details")}</legend>
-      <label>${esc(L.submitScreenshotLabel)}<input name="screenshot_url" type="url" maxlength="500"></label>
-      <label>${esc(L.submitVideoLabel)}<input name="video_url" type="url" maxlength="500"></label>
-      <p class="partner-hint">${esc(L.submitScreenshotHint)}</p>
-      <label>${esc(L.submitPriceLabel)}<select name="price_model" required><option value="free">${esc(L.priceFree)}</option><option value="freemium">${esc(L.priceFreemium)}</option><option value="paid">${esc(L.pricePaid)}</option><option value="opensource">${esc(L.priceOpenSource)}</option></select></label>
-      <label>${esc(L.submitFormLabel)}<select name="form" required><option value="web">${esc(L.formWeb)}</option><option value="mobile">${esc(L.formMobile)}</option><option value="desktop">${esc(L.formDesktop)}</option><option value="extension">${esc(L.formExtension)}</option><option value="plugin">${esc(L.formPlugin)}</option><option value="api">${esc(L.formApi)}</option><option value="template">${esc(L.formTemplate)}</option></select></label>
-      <label>${esc(L.submitHighlightsLabel)}<textarea name="highlights" maxlength="1000" rows="3"></textarea></label>
-      <label>${esc(L.submitPriceDetailLabel)}<input name="price_detail" maxlength="300"></label>
-    </fieldset>
-    <fieldset class="form-group"><legend>${esc(isZh ? "3. 创作者与审核档位" : "3. Creator & review tier")}</legend>
       <label>${esc(L.submitAuthorLabel)}<input name="author_name" required maxlength="120"></label>
-      <label>${esc(L.submitAuthorUrlLabel)}<input name="author_url" type="url" maxlength="500"></label>
       <label>${esc(L.submitEmailLabel)}<input type="email" name="email" required></label>
       <fieldset class="tier-field"><legend>${esc(L.submitTierLabel)}</legend>${tierOpts}</fieldset>
     </fieldset>
+    <details class="form-more">
+      <summary>${esc(isZh ? "+ 展开选填项（GitHub 仓库、标签、截图/视频、价格与形态）" : "+ Optional details (GitHub repo, tags, screenshot/video, pricing & form)")}</summary>
+      <div class="form-group">
+        <label>${esc(L.submitRepoLabel)}<input name="repo_url" maxlength="300" placeholder="${esc(L.submitRepoPh)}"></label>
+        <label>${esc(L.submitTagsLabel)}<input name="tags" maxlength="300" placeholder="${esc(isZh ? "选填，1-3 个，逗号分隔" : "Optional, 1-3 comma-separated tags")}"></label>
+        <label>${esc(L.submitScreenshotLabel)}<input name="screenshot_url" type="url" maxlength="500" placeholder="${esc(isZh ? "选填：https://..." : "Optional: https://...")}"></label>
+        <label>${esc(L.submitVideoLabel)}<input name="video_url" type="url" maxlength="500" placeholder="${esc(isZh ? "选填：https://..." : "Optional: https://...")}"></label>
+        <label>${esc(L.submitPriceLabel)}<select name="price_model"><option value="opensource">${esc(L.priceOpenSource)}</option><option value="free">${esc(L.priceFree)}</option><option value="freemium">${esc(L.priceFreemium)}</option><option value="paid">${esc(L.pricePaid)}</option></select></label>
+        <label>${esc(L.submitFormLabel)}<select name="form"><option value="web">${esc(L.formWeb)}</option><option value="plugin">${esc(L.formPlugin)}</option><option value="desktop">${esc(L.formDesktop)}</option><option value="extension">${esc(L.formExtension)}</option><option value="api">${esc(L.formApi)}</option><option value="mobile">${esc(L.formMobile)}</option><option value="template">${esc(L.formTemplate)}</option></select></label>
+        <label>${esc(L.submitHighlightsLabel)}<textarea name="highlights" maxlength="1000" rows="3"></textarea></label>
+        <label>${esc(L.submitPriceDetailLabel)}<input name="price_detail" maxlength="300"></label>
+        <label>${esc(L.submitAuthorUrlLabel)}<input name="author_url" type="url" maxlength="500"></label>
+      </div>
+    </details>
     <button class="btn-primary" type="submit">${esc(L.submitButton)}</button>
   </form>
   <p id="submit-msg" class="form-msg" aria-live="polite"></p>

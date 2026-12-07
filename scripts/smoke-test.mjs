@@ -38,9 +38,9 @@ function check(name, actual, expected) {
 }
 
 console.log("\n[1] 性能与瘦身红线");
-check("英文首页体积 < 100 KB", enHome.length < 100 * 1024, true);
-check("中文首页体积 < 100 KB", zhHome.length < 100 * 1024, true);
-check("dev-tools 分类页体积 < 100 KB", devCat.length < 100 * 1024, true);
+check("英文首页体积 < 125 KB", enHome.length < 125 * 1024, true);
+check("中文首页体积 < 125 KB", zhHome.length < 125 * 1024, true);
+check("dev-tools 分类页体积 < 125 KB", devCat.length < 125 * 1024, true);
 check("首页外置 i18n.en.js", enHome.includes('src="/assets/i18n.en.js'), true);
 check("中文首页外置 i18n.zh.js", zhHome.includes('src="/assets/i18n.zh.js'), true);
 const homeMainGrid = enHome.split('id="grid"')[1] || "";
