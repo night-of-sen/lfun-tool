@@ -28,7 +28,7 @@
 <meta name="twitter:description" content="LocalAI - 为本地部署模型的开发者提供开源引擎与 OpenAI 兼容 API，改地址即可用。 ★ 50.7k · Go · MIT">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
-<link rel="stylesheet" href="/styles.css?v=d578ea1b">
+<link rel="stylesheet" href="/styles.css?v=59c80af2">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LocalAI","description":"本地 OpenAI 兼容 API，把现有代码的地址一改就能用","url":"https://tools.lfun.cloud/zh/tool/localai/","inLanguage":"zh-CN","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","author":{"@type":"Organization","name":"mudler"},"keywords":"本地大模型, 可自托管","codeRepository":"https://github.com/mudler/LocalAI","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tools.lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"大模型与推理引擎","item":"https://tools.lfun.cloud/zh/category/ai-models/"},{"@type":"ListItem","position":3,"name":"LocalAI","item":"https://tools.lfun.cloud/zh/tool/localai/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"LocalAI 的定价与开源许可证情况如何？","acceptedAnswer":{"@type":"Answer","text":"LocalAI 当前标注为「开源免费」，项目声明协议为 MIT。商用前建议核对原仓库 LICENSE 文件。"}},{"@type":"Question","name":"LocalAI 的部署门槛与运行环境要求是什么？","acceptedAnswer":{"@type":"Answer","text":"LocalAI 属于「一条命令部署」模式：需要一台自己的服务器，但 README 里有可直接执行的 Docker 命令，复制粘贴就能跑起来。"}},{"@type":"Question","name":"LocalAI 属于哪个技术生态或适用领域？","acceptedAnswer":{"@type":"Answer","text":"本项目归类在「大模型与推理引擎」，并适配以下 AI Agent / 模型生态：ChatGPT / OpenAI、本地大模型推理底座，适合在对应技术栈中集成或对比选型。"}}]}</script>
@@ -116,7 +116,7 @@
     <main class="page-body" id="main-content">
 <div class="detail-wrap">
   <div class="detail-layout">
-    <article class="detail-main fx-card" data-id="localai" data-name="LocalAI" data-repo="mudler/LocalAI" data-cat="ai-models">
+    <article class="detail-main fx-card" data-id="localai" data-name="LocalAI" data-repo="mudler/LocalAI" data-cat="ai-models" data-stars="50733" data-desc="本地 OpenAI 兼容 API，把现有代码的地址一改就能用">
       <header class="detail-head">
         <span class="icon-socket icon-socket-lg"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg></span>
         <div class="detail-head-info">
@@ -129,6 +129,7 @@
         </div>
         <div class="detail-head-btns">
           <button type="button" class="ctrl-btn" data-compare-toggle="localai" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>对比</span></button>
+          <button type="button" class="ctrl-btn" data-share-open><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg><span>分享卡片</span></button>
           <button type="button" class="icon-btn fav-lg" data-fav="localai" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button>
         </div>
       </header>
@@ -315,9 +316,9 @@
 </div>
 
 <div class="toast-box" id="toast-box" aria-live="polite"></div>
-<script>window.__LANG__="zh";window.__ASSET_V__="d578ea1b";</script>
-<script src="/assets/i18n.zh.js?v=d578ea1b" defer></script>
-<script src="/app.js?v=d578ea1b" defer></script>
+<script>window.__LANG__="zh";window.__ASSET_V__="59c80af2";</script>
+<script src="/assets/i18n.zh.js?v=59c80af2" defer></script>
+<script src="/app.js?v=59c80af2" defer></script>
 
 </body>
 </html>

@@ -19,6 +19,8 @@ function cfg(?string $key = null) {
       // mail() | resend
       'mail_driver' => getenv('LFUN_MAIL_DRIVER') ?: 'mail',
       'resend_key'  => getenv('LFUN_RESEND_KEY') ?: '',
+      // DeepSeek：仅服务端使用（分享文案）。GitHub Secrets 只在 Actions 内可用，线上需在 config.local.php 单独配置
+      'deepseek_api_key' => getenv('LFUN_DEEPSEEK_API_KEY') ?: '',
       'selftest_token' => getenv('LFUN_SELFTEST_TOKEN') ?: '',
       'debug' => false,
     ];

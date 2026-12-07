@@ -277,7 +277,7 @@ export function toolPage(ctx, t, lang) {
 ${shellStart(ctx, { lang, rel, activeNav: "explore", activeCat: t.category, activeEco: ecos[0] || "", crumbs, readProgress: true })}
 <div class="detail-wrap">
   <div class="detail-layout">
-    <article class="detail-main fx-card" data-id="${esc(t.id)}" data-name="${esc(t.name)}" data-repo="${esc(t.repo || "")}" data-cat="${esc(t.category)}">
+    <article class="detail-main fx-card" data-id="${esc(t.id)}" data-name="${esc(t.name)}" data-repo="${esc(t.repo || "")}" data-cat="${esc(t.category)}" data-stars="${esc(String(t.stars || 0))}" data-desc="${esc(ctx.descOf(t, lang))}">
       <header class="detail-head">
         <span class="icon-socket icon-socket-lg">${toolIcon(t)}</span>
         <div class="detail-head-info">
@@ -290,6 +290,7 @@ ${shellStart(ctx, { lang, rel, activeNav: "explore", activeCat: t.category, acti
         </div>
         <div class="detail-head-btns">
           <button type="button" class="ctrl-btn" data-compare-toggle="${esc(t.id)}" aria-label="${esc(L.compareAdd)}">${ICONS.scale}<span>${esc(L.compareAdd)}</span></button>
+          <button type="button" class="ctrl-btn" data-share-open>${ICONS.arrowUpRight}<span>${esc(L.shareBtn)}</span></button>
           <button type="button" class="icon-btn fav-lg" data-fav="${esc(t.id)}" title="${esc(L.favTitle)}" aria-label="${esc(L.favTitle)}">${ICONS.star}</button>
         </div>
       </header>

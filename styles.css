@@ -896,3 +896,16 @@ html[data-theme="dark"] .diff-line.del { color: #fca5a5; }
 .rk-val { display: inline-flex; gap: 4px; align-items: center; font-family: ui-monospace, monospace; }
 .rk-empty { padding: 28px; text-align: center; opacity: .65; border: 1.5px dashed #18201b; border-radius: 6px; }
 @media (max-width: 560px) { .rk-row { grid-template-columns: 32px 1fr auto; } .rk-row .vote-btn { display: none; } }
+
+/* ===== Share studio ===== */
+.share-modal { position: fixed; inset: 0; background: rgba(24,32,27,.55); z-index: 200; display: grid; place-items: center; padding: 16px; }
+.share-modal[hidden] { display: none; }
+.share-box { background: #fff; border: 1.5px solid #18201b; border-radius: 8px; box-shadow: 5px 5px 0 #18201b; width: min(980px, 100%); max-height: 94vh; overflow: auto; padding: 18px; }
+.share-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.share-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+.share-preview canvas { width: 100%; height: auto; border: 1.5px solid #18201b; border-radius: 6px; background: #fafbfa; }
+.share-side { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.share-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.share-ta { width: 100%; font: inherit; border: 1.5px solid #18201b; border-radius: 6px; padding: 10px; resize: vertical; }
+.share-note, .share-src { font-size: 12px; margin: 0; }
+@media (max-width: 760px) { .share-body { grid-template-columns: 1fr; } }

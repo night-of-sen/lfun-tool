@@ -20,6 +20,9 @@ return [
   'notify_to'   => '你的收件邮箱',
   'resend_key'  => '',
 
+  // 分享文案（DeepSeek）。不填则使用固定模板文案
+  'deepseek_api_key' => '',
+
   // 自检接口的令牌：访问 /api/selftest.php?token=xxx 时用
   'selftest_token' => '',
 ];
