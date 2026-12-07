@@ -145,6 +145,29 @@ function ensure_submission_showcase_columns(): void {
   } catch (Throwable $e) { return; }
 }
 
+// SEO 文章表（/guides）：只新建表，不改旧表；接收接口写入前调用一次。
+// 与 ensure_tool_vote_tables() 同一模式；另有 api/migrations/2026-12-02-seo-articles.sql 可手工执行。
+function ensure_seo_articles_table(): void {
+  $pdo = db();
+  $mysql = !db_is_sqlite();
+  $id = $mysql ? 'INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY' : 'INTEGER PRIMARY KEY AUTOINCREMENT';
+  $ai = $mysql ? 'ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci' : '';
+  $ts = $mysql ? 'DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP' : "TEXT NOT NULL DEFAULT (datetime('now'))";
+  $tsUpd = $mysql ? 'DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP' : "TEXT NOT NULL DEFAULT (datetime('now'))";
+  $sqls = [
+    "CREATE TABLE IF NOT EXISTS seo_articles (id $id, slug VARCHAR(120) NOT NULL, site_id VARCHAR(40) NOT NULL DEFAULT 'tools', " .
+    "status VARCHAR(16) NOT NULL DEFAULT 'draft', title VARCHAR(200) NOT NULL, meta_title VARCHAR(200) NOT NULL DEFAULT '', " .
+    "meta_description VARCHAR(300) NOT NULL DEFAULT '', focus_keyword VARCHAR(120) NOT NULL DEFAULT '', " .
+    "featured_image_url VARCHAR(500) NOT NULL DEFAULT '', featured_image_alt VARCHAR(200) NOT NULL DEFAULT '', " .
+    "featured_image_credit VARCHAR(200) NOT NULL DEFAULT '', content_html MEDIUMTEXT NOT NULL, " .
+    "faq_json TEXT NOT NULL DEFAULT '[]', tags_json TEXT NOT NULL DEFAULT '[]', published_at DATETIME NULL, " .
+    "created_at $ts, updated_at $tsUpd) $ai",
+    'CREATE UNIQUE INDEX idx_seo_articles_slug ON seo_articles (slug)',
+    'CREATE INDEX idx_seo_articles_list ON seo_articles (site_id, status, published_at)',
+  ];
+  foreach ($sqls as $sql) { try { $pdo->exec($sql); } catch (Throwable $e) { /* 已存在时忽略 */ } }
+}
+
 // P6 点赞与浏览表：只新建表，不改旧表；调用方在写入前调用一次。
 function ensure_tool_vote_tables(): void {
   $pdo = db();

@@ -20,6 +20,10 @@ function cfg(?string $key = null) {
       'mail_driver' => getenv('LFUN_MAIL_DRIVER') ?: 'mail',
       'resend_key'  => getenv('LFUN_RESEND_KEY') ?: '',
       'selftest_token' => getenv('LFUN_SELFTEST_TOKEN') ?: '',
+      // SEO 文章接收接口令牌：POST /api/v1/seo/ingest 用 Bearer 校验；未设置时接口一律 401
+      'seo_ingest_token' => getenv('SEO_INGEST_TOKEN') ?: '',
+      // 本站的 site_id：/guides 与 sitemap-guides.xml 只展示与之匹配的文章
+      'site_id' => getenv('LFUN_SITE_ID') ?: 'tools',
       'debug' => false,
     ];
     $local = __DIR__ . '/../../config.local.php';
