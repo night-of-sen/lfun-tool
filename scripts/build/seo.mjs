@@ -92,6 +92,7 @@ export function robotsTxt() {
     "Disallow: /.git/",
     "",
     "Sitemap: " + DOMAIN + "/sitemap.xml",
+    "Sitemap: " + DOMAIN + "/sitemap-guides.xml",
     ""
   ].join("\n");
 }
