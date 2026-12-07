@@ -45,6 +45,7 @@ export function abs(p) { return DOMAIN + p; }
 export function homePath(lang) { return lang === DEFAULT_LANG ? "/" : "/" + lang + "/"; }
 export function aiHubPath(lang) { return langPrefix(lang) + "/ai-agents/"; }
 export function aiEcoPath(lang, slug) { return langPrefix(lang) + "/ai-agents/" + slug + "/"; }
+export function rankingsPath(lang) { return langPrefix(lang) + "/rankings/"; }
 export function stacksIndexPath(lang) { return langPrefix(lang) + "/stacks/"; }
 export function stackPath(lang, slug) { return langPrefix(lang) + "/stacks/" + slug + "/"; }
 export function explorePath(lang) { return langPrefix(lang) + "/explore/"; }

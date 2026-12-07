@@ -1204,6 +1204,57 @@
     });
   }
 
+  function initRankingsPage() {
+    var root = document.querySelector("[data-rankings]");
+    if (!root) return;
+    var lb = {};
+    try { lb = JSON.parse(root.getAttribute("data-labels") || "{}"); } catch (e) {}
+    var range = "30d", cur = "stars", loaded = {};
+    var rangeBar = root.querySelector("[data-rk-range]");
+    var note = root.querySelector("[data-rk-note]");
+    function panel(k) { return root.querySelector('[data-rk-panel="' + k + '"]'); }
+    function show(k) {
+      cur = k;
+      Array.prototype.forEach.call(root.querySelectorAll("[data-rk-tab]"), function (b) { b.classList.toggle("active", b.getAttribute("data-rk-tab") === k); });
+      ["stars", "usage", "votes"].forEach(function (x) { panel(x).hidden = x !== k; });
+      rangeBar.hidden = k === "stars";
+      if (k !== "stars") load(k);
+    }
+    function load(k) {
+      var key = k + range;
+      var p = panel(k);
+      if (loaded[key]) { p.innerHTML = loaded[key]; return; }
+      p.innerHTML = '<li class="rk-empty">' + esc(lb.loading || "") + "</li>";
+      Promise.all([
+        loadIndex(),
+        fetch("/api/rankings.php?type=" + k + "&range=" + range + "&limit=50", { credentials: "same-origin" }).then(function (r) { return r.json(); })
+      ]).then(function (res) {
+        var map = {};
+        res[0].forEach(function (it) { map[it.id] = it; });
+        var items = (res[1].items || []).filter(function (r) { return map[r.id]; });
+        var prefix = LANG === "zh" ? "/zh" : "";
+        var html = items.length ? items.map(function (r, i) {
+          var it = map[r.id];
+          var val = k === "usage" ? r.score + " " + (lb.usage || "") : r.votes + " " + (lb.votes || "");
+          return '<li class="rk-row' + (i < 3 ? " rk-top" : "") + '"><span class="rk-pos">' + (i + 1) + '</span><a class="rk-name" href="' + prefix + "/tool/" + esc(it.id) + '/">' + esc(it.n) + "<small>" + esc(it.r || "") + '</small></a><span class="rk-val"><b>' + esc(val) + '</b></span><button type="button" class="vote-btn" data-vote="' + esc(it.id) + '">' + SVG_HEART + '<span class="vote-n">' + (k === "votes" ? r.votes : 0) + '</span></button></li>';
+        }).join("") : '<li class="rk-empty">' + esc(lb.empty || "") + "</li>";
+        loaded[key] = html;
+        if (cur === k) p.innerHTML = html;
+      }).catch(function () { p.innerHTML = '<li class="rk-empty">' + esc(lb.empty || "") + "</li>"; });
+    }
+    root.addEventListener("click", function (e) {
+      var tb = e.target.closest("[data-rk-tab]");
+      if (tb) { show(tb.getAttribute("data-rk-tab")); return; }
+      var rb = e.target.closest("[data-range]");
+      if (rb) {
+        range = rb.getAttribute("data-range");
+        Array.prototype.forEach.call(rangeBar.querySelectorAll("[data-range]"), function (b) { b.classList.toggle("active", b === rb); });
+        load(cur);
+      }
+    });
+    if (note) note.textContent = "";
+  }
+
   initTheme();
   initSidebar();
   initHeroMatrix();
@@ -1222,4 +1273,5 @@
   initAiDirectoryPage();
   initExplorePage();
   initCategoryPage();
+  initRankingsPage();
 })();

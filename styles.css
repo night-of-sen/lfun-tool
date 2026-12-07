@@ -881,3 +881,18 @@ html[data-theme="dark"] .diff-line.del { color: #fca5a5; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ===== Leaderboards ===== */
+.rk-tabs { margin-bottom: 14px; }
+.rk-range { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+.rk-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.rk-list[hidden], .rk-range[hidden] { display: none; }
+.rk-row { display: grid; grid-template-columns: 40px 1fr auto auto; gap: 12px; align-items: center; padding: 10px 14px; background: #fff; border: 1.5px solid #18201b; border-radius: 6px; }
+.rk-row.rk-top { box-shadow: 3px 3px 0 #18201b; }
+.rk-row.rk-top .rk-pos { background: #00994d; color: #fff; }
+.rk-pos { width: 32px; height: 32px; display: grid; place-items: center; font: 700 14px/1 ui-monospace, monospace; border: 1.5px solid #18201b; border-radius: 4px; background: #f3f6f4; }
+.rk-name { display: flex; flex-direction: column; font-weight: 600; color: inherit; text-decoration: none; min-width: 0; }
+.rk-name small { font-weight: 400; opacity: .6; font-family: ui-monospace, monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rk-val { display: inline-flex; gap: 4px; align-items: center; font-family: ui-monospace, monospace; }
+.rk-empty { padding: 28px; text-align: center; opacity: .65; border: 1.5px dashed #18201b; border-radius: 6px; }
+@media (max-width: 560px) { .rk-row { grid-template-columns: 32px 1fr auto; } .rk-row .vote-btn { display: none; } }

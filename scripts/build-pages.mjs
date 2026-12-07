@@ -7,7 +7,7 @@ import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
 import { join } from "node:path";
 import {
   ROOT, DOMAIN, LANGS, DEFAULT_LANG, AI_ECOSYSTEM_ORDER,
-  homePath, aiHubPath, aiEcoPath, stacksIndexPath, stackPath,
+  homePath, aiHubPath, aiEcoPath, stacksIndexPath, stackPath, rankingsPath,
   explorePath, toolPath, catPath, categoriesPath,
   authorPath, onlinePath, onlineIndexPath, compareIndexPath, comparePath,
   newsPath, newsDayPath, newsRssPath, contentPath
@@ -16,6 +16,7 @@ import { loadSiteData } from "./build/data.mjs";
 import { buildIconSpriteSvg } from "./build/icons.mjs";
 import { homePage } from "./build/pages-home.mjs";
 import { aiHubPage, aiEcoPage } from "./build/pages-ai-hub.mjs";
+import { rankingsPage } from "./build/pages-rankings.mjs";
 import { stacksIndexPage, stackDetailPage } from "./build/pages-stacks.mjs";
 import { explorePage } from "./build/pages-explore.mjs";
 import { categoriesIndexPage, categoryPage } from "./build/pages-category.mjs";
@@ -54,7 +55,7 @@ if (NEWS_ONLY) {
 
 // 全量清理所有生成目录（含 ai-agents / stacks / news / partner / submit / explore / assets）
 const cleanDirs = [
-  "ai-agents", "stacks", "tool", "explore", "category", "categories", "compare", "online",
+  "ai-agents", "stacks", "rankings", "tool", "explore", "category", "categories", "compare", "online",
   "go", "about", "disclaimer", "author", "news", "partner", "submit", "assets"
 ];
 for (const d of cleanDirs) {
@@ -90,6 +91,9 @@ for (const lang of LANGS) {
     await writePage(aiEcoPath(lang, slug), aiEcoPage(ctx, lang, slug));
     written++;
   }
+
+  await writePage(rankingsPath(lang), rankingsPage(ctx, lang));
+  written++;
 
   // 8 套情景组合栈索引与详情页
   await writePage(stacksIndexPath(lang), stacksIndexPage(ctx, lang));

@@ -8,6 +8,7 @@ function sym(paths) {
 
 const SYMBOLS = {
   brandMark: '<rect x="3" y="3" width="7" height="7" rx="1" fill="currentColor" fill-opacity="0.22"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 17.5h7M17.5 14v7"/>',
+  trophy: '<path d="M7 4h10v5a5 5 0 0 1-10 0V4z" fill="currentColor" fill-opacity="0.14"/><path d="M7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 20h8"/>',
   home: '<path d="M3 10.5L12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M9.5 20v-5.5h5V20"/>',
   compass: '<circle cx="12" cy="12" r="9"/><polygon points="16.2 7.8 14 14 7.8 16.2 10 10 16.2 7.8" fill="currentColor" fill-opacity="0.14"/>',
   agentHub: '<circle cx="12" cy="12" r="3" fill="currentColor" fill-opacity="0.14"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.7 7.3L9.8 10M17.3 7.3L14.2 10M6.7 16.7L9.8 14M17.3 16.7L14.2 14"/>',
@@ -82,6 +83,7 @@ export const ICONS = {
   compass: useIcon("compass"),
   agentHub: useIcon("agentHub"),
   stacks: useIcon("stacks"),
+  trophy: useIcon("trophy"),
   bolt: useIcon("bolt"),
   grid: useIcon("grid"),
   scale: useIcon("scale", "ic-sm"),

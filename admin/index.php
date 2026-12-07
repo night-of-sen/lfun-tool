@@ -37,14 +37,16 @@ if (!$authed) {
   header('Content-Type: text/html; charset=utf-8');
   echo '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">';
   echo '<meta name="robots" content="noindex,nofollow"><title>后台登录</title>';
-  echo '<body style="font-family:system-ui;background:#141414;color:#e8e8e8;max-width:360px;margin:100px auto">';
-  echo '<h1 style="font-size:20px">后台登录</h1>';
-  if ($err !== '') { echo '<p style="color:#f88">' . h($err) . '</p>'; }
+  echo '<body style="font-family:system-ui;background:#fafbfa;color:#18201b;display:grid;place-items:center;min-height:100vh;margin:0">';
+  echo '<div style="width:340px;background:#fff;border:1.5px solid #18201b;border-radius:8px;box-shadow:4px 4px 0 #18201b;padding:28px">';
+  echo '<h1 style="font-size:18px;margin:0 0 16px"><span style="display:inline-block;width:14px;height:14px;background:#00994d;border:1.5px solid #18201b;margin-right:8px"></span>后台登录</h1>';
+  if ($err !== '') { echo '<p style="color:#d33">' . h($err) . '</p>'; }
+  $in = 'padding:10px;border-radius:6px;border:1.5px solid #18201b;background:#fff;color:#18201b';
   echo '<form method="post" style="display:flex;flex-direction:column;gap:10px">';
-  echo '<input name="user" placeholder="用户名" autocomplete="username" style="padding:10px;border-radius:8px;border:1px solid #333;background:#1b1b1b;color:#e8e8e8">';
-  echo '<input name="pass" type="password" placeholder="密码" autocomplete="current-password" style="padding:10px;border-radius:8px;border:1px solid #333;background:#1b1b1b;color:#e8e8e8">';
-  echo '<button name="do_login" value="1" style="padding:10px;border-radius:8px;border:0;background:#e8e8e8;color:#0b0b0b;font-weight:600">登录</button>';
-  echo '</form></body></html>';
+  echo '<input name="user" placeholder="用户名" autocomplete="username" style="' . $in . '">';
+  echo '<input name="pass" type="password" placeholder="密码" autocomplete="current-password" style="' . $in . '">';
+  echo '<button name="do_login" value="1" style="padding:10px;border-radius:6px;border:1.5px solid #18201b;background:#00994d;color:#fff;font-weight:700;box-shadow:2px 2px 0 #18201b">登录</button>';
+  echo '</form></div></body></html>';
   exit;
 }
 
@@ -184,45 +186,53 @@ header('Content-Type: text/html; charset=utf-8');
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>后台 · 开源工具集</title>
 <style>
-:root{--bg:#141414;--panel:#1b1b1b;--line:rgba(255,255,255,.1);--text:#e8e8e8;--muted:#7a7a7a}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
-header{display:flex;gap:16px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--line)}
-header b{font-size:15px}nav{display:flex;gap:4px;flex-wrap:wrap}nav a{padding:6px 11px;border-radius:9px;text-decoration:none;color:var(--muted)}
-nav a:hover{background:rgba(255,255,255,.06);color:var(--text)}nav a.on{background:rgba(255,255,255,.1);color:var(--text);font-weight:600}
-main{padding:20px;max-width:1100px}table{width:100%;border-collapse:collapse;font-size:13px}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px}
-input,select,textarea,button{font:inherit;background:#1f1f1f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 9px}
-button{background:#e8e8e8;color:#0b0b0b;border:0;font-weight:600;cursor:pointer}
-button.ghost{background:transparent;color:var(--text);border:1px solid var(--line);font-weight:400}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:18px}
-.msg{padding:10px 14px;background:#242424;border-radius:9px;margin-bottom:14px}
-.kpi{display:flex;gap:22px;flex-wrap:wrap}.kpi div b{font-size:22px;display:block}
+:root{--bg:#fafbfa;--panel:#fff;--sub:#f3f6f4;--ink:#18201b;--line:#18201b;--soft:#dfe5e1;--muted:#6b7670;--g:#00994d;--red:#d33}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;min-height:100vh}
+aside{width:220px;flex:none;background:var(--panel);border-right:1.5px solid var(--line);padding:18px 14px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;margin-bottom:14px}.brand i{width:14px;height:14px;background:var(--g);border:1.5px solid var(--line);display:inline-block;box-shadow:2px 2px 0 var(--line)}
+aside a{padding:8px 11px;border:1.5px solid transparent;border-radius:6px;text-decoration:none;color:var(--ink);font-weight:500}
+aside a:hover{background:var(--sub)}aside a.on{border-color:var(--line);background:var(--sub);box-shadow:3px 3px 0 var(--line);font-weight:700}
+aside form{margin-top:auto}
+.wrap{flex:1;min-width:0}.top{padding:14px 28px;border-bottom:1.5px solid var(--line);background:var(--panel);display:flex;gap:10px;align-items:center;font-weight:700}
+.top span{color:var(--muted);font-weight:400;font-family:ui-monospace,monospace;font-size:12px}
+main{padding:24px 28px;max-width:1180px}table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--soft);vertical-align:top}
+th{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;background:var(--sub)}
+tr:hover td{background:#fbfdfc}
+input,select,textarea,button{font:inherit;background:#fff;color:var(--ink);border:1.5px solid var(--line);border-radius:6px;padding:7px 10px}
+button{background:var(--g);color:#fff;font-weight:700;cursor:pointer;box-shadow:2px 2px 0 var(--line)}button:active{transform:translate(2px,2px);box-shadow:none}
+button.ghost{background:#fff;color:var(--ink);font-weight:500;box-shadow:none}
+.card{background:var(--panel);border:1.5px solid var(--line);border-radius:8px;padding:18px;margin-bottom:20px;box-shadow:3px 3px 0 var(--line);overflow-x:auto}
+.card h3{margin:0 0 12px;font-size:15px}
+.msg{padding:10px 14px;background:#e9f7ef;border:1.5px solid var(--g);border-radius:6px;margin-bottom:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:20px}
+.kpi{background:var(--panel);border:1.5px solid var(--line);border-radius:8px;padding:14px 16px;box-shadow:3px 3px 0 var(--line)}
+.kpi span{color:var(--muted);font-size:12px}.kpi b{font-size:28px;display:block;font-family:ui-monospace,monospace;color:var(--g)}
 .muted{color:var(--muted)}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 form.inline{display:contents}
-/* 提交队列：15 列塞不进 1100px 容器时横向滚动，不再把工具名压成一竖排单字 */
-.subs-wrap{overflow-x:auto}
-.subs-wrap table{min-width:1560px}
-.subs-wrap th{white-space:nowrap}
-.subs-wrap td.tool{min-width:280px;word-break:normal;overflow-wrap:break-word}
-.subs-wrap td.repo{min-width:200px;word-break:normal;overflow-wrap:break-word}
-.subs-wrap td.nowrap{white-space:nowrap}
-.subs-wrap td.action{min-width:200px;white-space:nowrap}
-.subs-wrap td.action form{white-space:nowrap}
+.subs-wrap{overflow-x:auto}.subs-wrap table{min-width:1560px}.subs-wrap th{white-space:nowrap}
+.subs-wrap td.tool{min-width:280px;overflow-wrap:break-word}.subs-wrap td.repo{min-width:200px;overflow-wrap:break-word}
+.subs-wrap td.nowrap{white-space:nowrap}.subs-wrap td.action{min-width:200px;white-space:nowrap}.subs-wrap td.action form{white-space:nowrap}
+@media(max-width:800px){body{flex-direction:column}aside{width:auto;height:auto;position:static;flex-direction:row;flex-wrap:wrap}aside form{margin:0}}
 </style></head><body>
-<header><b>开源工具集后台</b>
-<nav><?php foreach ($nav as $k => $label): ?><a class="<?= $p === $k ? 'on' : '' ?>" href="?p=<?= h($k) ?>"><?= h($label) ?></a><?php endforeach; ?></nav>
-<form method="post" style="margin-left:auto"><input type="hidden" name="csrf" value="<?= h($csrf) ?>"><input type="hidden" name="action" value="logout"><button class="ghost" type="submit">退出</button></form></header>
+<aside><div class="brand"><i></i>开源工具集后台</div>
+<?php foreach ($nav as $k => $label): ?><a class="<?= $p === $k ? 'on' : '' ?>" href="?p=<?= h($k) ?>"><?= h($label) ?></a><?php endforeach; ?>
+<a href="/rankings/" target="_blank" rel="noopener">前台排行榜 ↗</a>
+<form method="post"><input type="hidden" name="csrf" value="<?= h($csrf) ?>"><input type="hidden" name="action" value="logout"><button class="ghost" type="submit">退出登录</button></form></aside>
+<div class="wrap"><div class="top"><?= h($nav[$p] ?? '概览') ?> <span>/admin · tools.lfun.cloud</span></div>
 <main>
 <?php if ($msg !== ''): ?><div class="msg"><?= h($msg) ?></div><?php endif; ?>
 
 <?php if ($p === 'dash'): ?>
-<div class="card"><div class="kpi">
-<div><span class="muted">总点击</span><b><?= (int) ($clickTotal[0]['n'] ?? 0) ?></b></div>
-<div><span class="muted">生效赞助</span><b><?= count($activeSponsors) ?></b></div>
-<div><span class="muted">活跃订阅</span><b><?= (int) ($subscribers[0]['n'] ?? 0) ?></b></div>
-<div><span class="muted">合作咨询</span><b><?= count($inquiries) ?></b></div>
-</div></div>
+<div class="kpis">
+<div class="kpi"><span>总点击</span><b><?= (int) ($clickTotal[0]['n'] ?? 0) ?></b></div>
+<div class="kpi"><span>详情页浏览（Top20 合计）</span><b><?= array_sum(array_map(fn($r) => (int) $r['n'], $viewRows)) ?></b></div>
+<div class="kpi"><span>点赞（Top20 合计）</span><b><?= array_sum(array_map(fn($r) => (int) $r['n'], $voteRows)) ?></b></div>
+<div class="kpi"><span>待审核提交</span><b><?= count(array_filter($subs, fn($r) => in_array($r['status'], ['pending', 'paid_pending'], true))) ?></b></div>
+<div class="kpi"><span>生效赞助</span><b><?= count($activeSponsors) ?></b></div>
+<div class="kpi"><span>活跃订阅</span><b><?= (int) ($subscribers[0]['n'] ?? 0) ?></b></div>
+<div class="kpi"><span>合作咨询</span><b><?= count($inquiries) ?></b></div>
+</div>
 <div class="card"><h3>点击 Top 20</h3><table><tr><th>工具</th><th>点击</th></tr>
 <?php foreach ($clickRows as $r): ?><tr><td><?= h($r['tool_id']) ?></td><td><?= (int) $r['n'] ?></td></tr><?php endforeach; ?>
 <?php if (!$clickRows): ?><tr><td colspan="2" class="muted">暂无数据</td></tr><?php endif; ?></table></div>
@@ -231,7 +241,7 @@ form.inline{display:contents}
 <?php if (!$voteRows): ?><tr><td colspan="2" class="muted">暂无数据（点赞表为空或未建表）</td></tr><?php endif; ?></table>
 <p class="muted">点赞异常（近 1 小时 &gt; 50 票）人工复核：先在数据库核对 voter_hash 分布，确认刷票后再手动删除该时段记录（DELETE FROM tool_votes WHERE tool_id = ? AND created_at &gt; ?），不要直接改计数——计数由行数算出。</p>
 <?php if ($voteSpikes): ?><table><tr><th>疑似异常工具</th><th>近 1 小时票数</th></tr>
-<?php foreach ($voteSpikes as $r): ?><tr><td><?= h($r['tool_id']) ?></td><td style="color:#f66;font-weight:bold"><?= (int) $r['n'] ?></td></tr><?php endforeach; ?></table>
+<?php foreach ($voteSpikes as $r): ?><tr><td><?= h($r['tool_id']) ?></td><td style="color:var(--red);font-weight:bold"><?= (int) $r['n'] ?></td></tr><?php endforeach; ?></table>
 <?php else: ?><p class="muted">近 1 小时无异常点赞。</p><?php endif; ?></div>
 <div class="card"><h3>试用点击 Top 20（作品链接，P6）</h3><table><tr><th>工具</th><th>试用点击</th></tr>
 <?php foreach ($tryRows as $r): ?><tr><td><?= h($r['tool_id']) ?></td><td><?= (int) $r['n'] ?></td></tr><?php endforeach; ?>
@@ -300,7 +310,7 @@ form.inline{display:contents}
 <tr><th>id</th><th>工具 / 作品链接</th><th>仓库</th><th>主分类</th><th>形态</th><th>价格</th><th>作者</th><th>档位</th><th>联系</th><th>SLA</th><th>状态</th><th>查询码</th><th>提交时间</th><th>IP 国家</th><th></th></tr>
 <?php foreach ($subs as $r): ?><?php $slaOver = !empty($r['sla_deadline']) && $r['sla_deadline'] < date('Y-m-d H:i:s') && in_array($r['status'], ['pending', 'paid_pending'], true); ?><?php $sc = (string) ($r['submitter_country'] ?? ''); ?><tr>
 <td><?= (int) $r['id'] ?></td><td class="tool"><?php if (($r['tool_name'] ?? '') !== ''): ?><?= h((string) $r['tool_name']) ?><?php if (($r['oneliner'] ?? '') !== ''): ?><br><span class="muted"><?= h((string) $r['oneliner']) ?></span><?php endif; ?><?php if (($r['work_url'] ?? '') !== ''): ?><br><a class="muted" href="<?= h((string) $r['work_url']) ?>" target="_blank" rel="noopener">作品链接</a><?php endif; ?><?php if (($r['screenshot_url'] ?? '') !== ''): ?><br><a class="muted" href="<?= h((string) $r['screenshot_url']) ?>" target="_blank" rel="noopener">截图</a><?php endif; ?><?php else: ?><span class="muted">老投稿（仅仓库）</span><?php endif; ?></td><td class="repo"><?= h($r['repo_url']) ?></td><td><?= h((string) ($r['primary_category'] ?? '')) ?></td><td><?= h((string) ($r['form'] ?? '')) ?></td><td><?= h((string) ($r['price_model'] ?? '')) ?></td><td><?= h((string) ($r['author_name'] ?? '')) ?></td><td><?= h($r['tier']) ?></td>
-<td class="nowrap"><?= h($r['contact_email']) ?></td><td<?= $slaOver ? ' class="nowrap" style="color:#f66;font-weight:bold" title="SLA 已超时"' : ' class="muted nowrap"' ?>><?= h((string) $r['sla_deadline']) ?></td>
+<td class="nowrap"><?= h($r['contact_email']) ?></td><td<?= $slaOver ? ' class="nowrap" style="color:var(--red);font-weight:bold" title="SLA 已超时"' : ' class="muted nowrap"' ?>><?= h((string) $r['sla_deadline']) ?></td>
 <td class="nowrap"><?= h($r['status']) ?></td><td class="muted nowrap"><?= h($r['query_code']) ?></td>
 <td class="muted nowrap"><?= h((string) ($r['created_at'] ?? '')) ?></td>
 <td class="nowrap"><?= $sc !== '' ? h($sc) : '<span class="muted">未记录</span>' ?></td>
@@ -315,4 +325,4 @@ form.inline{display:contents}
 <p>活跃订阅：<b><?= (int) ($subscribers[0]['n'] ?? 0) ?></b></p>
 <p class="muted">订阅入口已上线（页脚订阅框 / 首页弹窗 + 双重确认）；周报定时发送尚未接入。</p></div>
 <?php endif; ?>
-</main></body></html>
+</main></div></body></html>

@@ -1,6 +1,6 @@
 import {
   DOMAIN, LANGS, DEFAULT_LANG, AI_ECOSYSTEM_ORDER, esc, abs,
-  homePath, aiHubPath, aiEcoPath, stacksIndexPath, stackPath,
+  homePath, aiHubPath, aiEcoPath, stacksIndexPath, stackPath, rankingsPath,
   explorePath, toolPath, catPath, categoriesPath,
   authorPath, onlinePath, onlineIndexPath, compareIndexPath, comparePath,
   newsPath, newsDayPath, newsRssPath, contentPath
@@ -41,6 +41,7 @@ export function sitemapXml(ctx) {
     add((l) => aiEcoPath(l, slug), "0.9", "weekly", newestDate(ctx.byEco[slug] || [], codeMod));
   }
   add(stacksIndexPath, "0.9", "weekly", siteMod);
+  add(rankingsPath, "0.9", "daily", siteMod);
   for (const st of ctx.stacks) {
     const stackTools = (st.resolvedTools || []).map((x) => x.tool);
     add((l) => stackPath(l, st.slug), "0.8", "weekly", newestDate(stackTools, codeMod));
