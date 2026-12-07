@@ -5,24 +5,24 @@
 
 :root,
 html[data-theme="light"] {
-  --bg-canvas: #f4f5f0;
-  --bg-shell: #f8f9f5;
+  --bg-canvas: #fafbfa;
+  --bg-shell: #ffffff;
   --bg-card: #ffffff;
-  --bg-subtle: #ebede5;
-  --bg-hover: #e2f5ea;
-  --ink-main: #121714;
+  --bg-subtle: #f3f6f4;
+  --bg-hover: #ecfdf3;
+  --ink-main: #111613;
   --ink-sub: #2d3832;
-  --ink-muted: #526158;
-  --line-base: #161c19;
-  --line-soft: #cfd5cb;
+  --ink-muted: #55645c;
+  --line-base: #18201b;
+  --line-soft: #dfe5e1;
   --line-strong: #00994d;
   --accent: #00994d;
   --accent-hover: #007d3f;
   --accent-ink: #ffffff;
-  --accent-soft: #dcfce7;
+  --accent-soft: #e6f9ee;
   --accent-soft-ink: #065f46;
-  --icon-tint: rgba(0, 153, 77, 0.14);
-  --glass-bg: rgba(248, 249, 245, 0.94);
+  --icon-tint: rgba(0, 153, 77, 0.12);
+  --glass-bg: rgba(255, 255, 255, 0.94);
   --code-bg: #121714;
   --code-ink: #86efac;
   --warn-bg: #fef3c7;

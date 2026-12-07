@@ -215,6 +215,21 @@ function inferPluginRole(t, ecosystems) {
   return "";
 }
 
+const CAT_ZH_FALLBACK = {
+  "ai-agents": "AI 智能体与插件", "ai-models": "AI 模型与推理", "dev-tools": "开发工具",
+  "dev-frameworks": "开发框架与组件", "infra-security": "运维安全与自托管", "design-creativity": "设计与图形",
+  "video-media": "音视频处理", "writing-knowledge": "写作与知识库", "productivity": "效率工具",
+  "marketing-growth": "增长与营销", "business-support": "商业与团队协作", "mobile-iot": "移动与物联网",
+  "fun-games": "游戏与趣味", "learning-lists": "学习资料与清单"
+};
+const CAT_EN_FALLBACK = {
+  "ai-agents": "AI agent & plugin", "ai-models": "AI model & inference", "dev-tools": "developer",
+  "dev-frameworks": "framework & library", "infra-security": "infrastructure & security", "design-creativity": "design & visual",
+  "video-media": "video & audio", "writing-knowledge": "writing & knowledge", "productivity": "productivity",
+  "marketing-growth": "marketing & growth", "business-support": "business & support", "mobile-iot": "mobile & IoT",
+  "fun-games": "game & creative", "learning-lists": "curated learning resource"
+};
+
 function cleanBilingualDesc(t) {
   const lead = leads[t.id];
   const hasGoodZh = t.desc && CJK_RE.test(t.desc);
@@ -224,6 +239,15 @@ function cleanBilingualDesc(t) {
     } else if (lead && lead.zh && CJK_RE.test(lead.zh)) {
       t.desc = lead.zh;
       descZh[t.id] = lead.zh;
+    } else if (t.descEn && CJK_RE.test(t.descEn)) {
+      t.desc = t.descEn.slice(0, 160);
+      descZh[t.id] = t.desc;
+    } else {
+      const catZh = CAT_ZH_FALLBACK[t.category] || "开源工具";
+      t.desc = t.descEn
+        ? `开源${catZh}项目：${t.descEn.slice(0, 120)}`
+        : `${t.name} 开源${catZh}项目（${t.repo || t.id}）`;
+      descZh[t.id] = t.desc;
     }
   }
   if (!t.descEn || CJK_RE.test(t.descEn)) {
@@ -236,7 +260,15 @@ function cleanBilingualDesc(t) {
         .replace(/\s+/g, " ")
         .replace(/^[\s\-—–|·:,./]+|[\s\-—–|·:,./]+$/g, "")
         .trim();
-      if (stripped.length >= 20) t.descEn = stripped;
+      if (stripped.length >= 20) {
+        t.descEn = stripped;
+      } else {
+        const catEn = CAT_EN_FALLBACK[t.category] || "open-source";
+        t.descEn = `Open-source ${catEn} project (${t.repo || t.name}).`;
+      }
+    } else {
+      const catEn = CAT_EN_FALLBACK[t.category] || "open-source";
+      t.descEn = `Open-source ${catEn} project (${t.repo || t.name}).`;
     }
   }
   if (t.descEn) {

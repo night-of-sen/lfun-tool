@@ -298,8 +298,8 @@
       for (var y = 12; y < h; y += gap) {
         for (var x = 12; x < w; x += gap) {
           var rad = 1.1;
-          var alpha = dark ? 0.18 : 0.20;
-          var rgb = dark ? "138, 155, 144" : "82, 97, 88";
+          var alpha = dark ? 0.18 : 0.13;
+          var rgb = dark ? "138, 155, 144" : "120, 136, 127";
           if (pointer.active) {
             var dx = x - pointer.x, dy = y - pointer.y;
             var dist = Math.sqrt(dx * dx + dy * dy);
