@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-07 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-12-07/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-07/</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Simon Willison published several posts on LLM UI anti-patterns, the new Datasette Agent and datasette-llm release, and quotes from an OpenAI–Anthropic joint statement. On security and governance, CNAS examined risks of sovereign agents while Reuters reported the NSA weighing limits on AI-powered cryptography. Open source saw new MT7601U WiFi firmware and the edge-focused physical AI model Ash.
+
+- LLM UI Smells &amp; How to Avoid Them (Simon Willison)
+- Sovereign Agents: The Pathway to Irreversible Loss of Control (Hacker News)
+- Claude now burns your own tokens preparing bug reports for Anthropic (Hacker News)
+- Open source firmware for MediaTek MT7601U USB WiFi cards (Hacker News)
+- NSA weighing restrictions on AI-powered cryptography work (Hacker News)
+- Learnings from running an LLM honeypot network (Hacker News)
+- Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) (Simon Willison)
+- datasette-llm 0.2a0 (Simon Willison)</description>
+    </item>
+    <item>
       <title>2026-12-06 · Daily News</title>
       <link>https://tools.lfun.cloud/news/2026-12-06/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-06/</guid>
@@ -212,22 +228,6 @@
 - Gondola doubles revenue as its team builds more with Codex (OpenAI)
 - The Download: preserving minds and weighing open AI risks (MIT Technology Review)
 - The Download: Pelosi’s successor targets AI and data centers face power woes (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-11-14 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-14/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-14/</guid>
-      <pubDate>Sat, 14 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights center on Hacker News: a thread asks which concrete AI skills to learn independently, while a report alleges Nvidia funded AI startups to buy its GPUs and engineer scarcity. On the product side, OpenAI launched ChatGPT Wallet, GitHub published a guide to portable agent skills, and several firms shared how Codex speeds their work.
-
-- Ask HN: What are the most useful, concrete AI skills to independently learn? (Hacker News)
-- Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs (Hacker News)
-- After 600 experiments, here&#39;s what I discovered about JEPA world models (Hacker News)
-- Jonathan Blow – If AI solved coding, why is my software still the same? [video] (Hacker News)
-- Introducing ChatGPT Wallet (OpenAI)
-- Shield helps technicians hand off legacy portal work with OpenAI (OpenAI)
-- Build once, run on any agent: A practical guide to agent skills (GitHub Blog)
-- How Amplitude ships product improvements in 1–2 days with OpenAI (OpenAI)</description>
     </item>
   </channel>
 </rss>

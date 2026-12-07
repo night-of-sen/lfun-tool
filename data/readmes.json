@@ -12233,5 +12233,215 @@
     "source": "README.md",
     "rawLength": 10556,
     "fetchedAt": "2026-11-24T13:32:46.491Z"
+  },
+  "phonebox": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 22507,
+    "fetchedAt": "2026-12-07T08:48:23.472Z"
+  },
+  "forma": {
+    "summary": "Forma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language (Forma-Pipe), semantic edge/face selectors, strict-by-default manif…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 20543,
+    "fetchedAt": "2026-12-07T08:48:24.069Z"
+  },
+  "open-seo-mcp-claude-skills": {
+    "summary": "\"Open source SEO tools\" are having a moment. Look closer and most are a UI over the DataForSEO API: you either bring your own key and pay per request, or pay a hosted subscription plus a 28% markup on every data call. The code is free; the data never was.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10163,
+    "fetchedAt": "2026-12-07T08:48:24.069Z"
+  },
+  "app-store-compliance": {
+    "summary": "Apple and Android logos in this README are by Flaticon under the Flaticon free license. The Apple logo and the Android robot are trademarks of their respective owners and are used here only to indicate the platforms this playbook covers.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 48092,
+    "fetchedAt": "2026-12-07T08:48:24.069Z"
+  },
+  "google-qr-sms-helper": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5362,
+    "fetchedAt": "2026-12-07T08:48:24.069Z"
+  },
+  "openshorts": {
+    "summary": "",
+    "docker": "docker compose up --build",
+    "source": "README.md",
+    "rawLength": 27809,
+    "fetchedAt": "2026-12-07T08:48:24.069Z"
+  },
+  "stickman-video-director": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 62886,
+    "fetchedAt": "2026-12-07T08:48:24.069Z"
+  },
+  "soduwork": {
+    "summary": "SoduWork doesn't replace agent harnesses — it runs them inside a team workspace and adds the layer they don't have: one shared issue pool from request to sign-off, acceptance criteria built into every issue, an independent AI review step, plugin review with scoped grants, and an audit trail. People…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 25537,
+    "fetchedAt": "2026-12-07T08:48:24.648Z"
+  },
+  "rune": {
+    "summary": "Rune is pre-release. Pin a rev of dev; dev is never rewritten. Cargo does not inherit [patch.crates-io] from a dependency, so put those patches in your workspace root Cargo.toml at the same rev. When pinning or bumping rev, check Rune's Cargo.toml for the current [patch.crates-io] list and see Depen…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5886,
+    "fetchedAt": "2026-12-07T08:48:24.648Z"
+  },
+  "leak-check": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1350,
+    "fetchedAt": "2026-12-07T08:48:24.648Z"
+  },
+  "yunx-desktop": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9075,
+    "fetchedAt": "2026-12-07T08:48:24.648Z"
+  },
+  "youtube-agent-skill": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5292,
+    "fetchedAt": "2026-12-07T08:48:24.648Z"
+  },
+  "openscreen": {
+    "summary": "OpenScreen ships a CLI for scripts, CI, and AI coding agents: record the screen headlessly, edit the .openscreen project JSON programmatically (zooms, annotations, trims), and render MP4/GIF with the full export pipeline — no visible windows, NDJSON output with --json.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 17471,
+    "fetchedAt": "2026-12-07T08:48:24.648Z"
+  },
+  "social-media-research-skills": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5711,
+    "fetchedAt": "2026-12-07T08:48:25.215Z"
+  },
+  "nectarlink": {
+    "summary": "NectarLink came out of my own frustration. I kept juggling Phone Link for notifications and messages, KDE Connect for the clipboard and LocalSend for files, and always wanted one app that did all of it. So I made one.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21205,
+    "fetchedAt": "2026-12-07T08:48:25.215Z"
+  },
+  "skills-11": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3734,
+    "fetchedAt": "2026-12-07T08:48:25.215Z"
+  },
+  "sellbird": {
+    "summary": "Sellbird thinks through the Claude Code CLI on your Claude Pro or Max plan, or through Codex on a ChatGPT plan. There's no API key and no per-token billing, and Sellbird throttles itself to leave room for your own work.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 17705,
+    "fetchedAt": "2026-12-07T08:48:25.215Z"
+  },
+  "mailflare": {
+    "summary": "",
+    "docker": "git clone https://github.com/hieunc229/mailflare && cd mailflare\ncp .env.docker.example .env.docker\ndocker compose up -d --build",
+    "source": "README.md",
+    "rawLength": 9513,
+    "fetchedAt": "2026-12-07T08:48:25.215Z"
+  },
+  "portwatch-vi": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9048,
+    "fetchedAt": "2026-12-07T08:48:25.215Z"
+  },
+  "ui": {
+    "summary": "UI SDK is currently in beta and subject to the Vercel beta terms; the framework, APIs, documentation, and behavior may change before general availability.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6234,
+    "fetchedAt": "2026-12-07T08:48:33.827Z"
+  },
+  "logo-design-skill": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 32263,
+    "fetchedAt": "2026-12-07T08:48:33.827Z"
+  },
+  "bla": {
+    "summary": "BLA raises analysis cost. It does not encrypt an application or guarantee secrecy from a determined analyst. Keep private API keys, signing keys, and master secrets on a server. Use code signing, authorization, and server-side validation where they belong.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 37448,
+    "fetchedAt": "2026-12-07T08:48:33.827Z"
+  },
+  "huashu-art-motion": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12529,
+    "fetchedAt": "2026-12-07T08:48:33.827Z"
+  },
+  "snow-shot": {
+    "summary": "Snow Shot includes the full toolkit. Snow Shot Mini keeps capture, annotation, pinning, recording, and manual text recognition, with OCR models downloaded on demand. Mini omits QR, table, Markdown, HTML, LaTeX, translation, Extended Features, and API Configuration.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7123,
+    "fetchedAt": "2026-12-07T08:48:33.827Z"
+  },
+  "geo-sleuth": {
+    "summary": "geo-sleuth is a standard Agent Skill: one folder holding SKILL.md, scripts/, references/ and data/. Install it with the skills CLI, or copy the folder yourself.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 36072,
+    "fetchedAt": "2026-12-07T08:48:34.449Z"
+  },
+  "puremac": {
+    "summary": "PureMac needs Full Disk Access to read the locations macOS hides from every app by default - Mail downloads, Safari data, the TCC database, protected app containers. Without it, some cleanup categories and app-container scans will be incomplete. The locations available depend on your macOS version a…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 23966,
+    "fetchedAt": "2026-12-07T08:48:34.449Z"
+  },
+  "vllm-omni": {
+    "summary": "vLLM was originally designed to support large language models for text-based autoregressive generation tasks. vLLM-Omni is a framework that extends its support for omni-modality model inference and serving:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10293,
+    "fetchedAt": "2026-12-07T08:48:34.449Z"
+  },
+  "ods": {
+    "summary": "ODS (Osmantic Deployment System) sets up a local AI stack with one command. The installer detects your GPU, picks a model that fits it, generates credentials, and starts services that are already wired to each other, so you do not have to assemble model serving, chat, workflows, and search by hand.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 20969,
+    "fetchedAt": "2026-12-07T08:48:34.449Z"
+  },
+  "bitchord": {
+    "summary": "BitChord is an independent, community-driven third-party audio player and client. It is not associated with Google LLC, YouTube Music, Deezer, Telegram, or any of their parent companies.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7555,
+    "fetchedAt": "2026-12-07T08:48:34.449Z"
+  },
+  "decepticon": {
+    "summary": "Decepticon is a professional autonomous Red Team agent. It executes realistic attack chains — reconnaissance, exploitation, privilege escalation, lateral movement, C2 — the way a real adversary would, not the way a scanner does.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16495,
+    "fetchedAt": "2026-12-07T08:48:34.449Z"
   }
 }

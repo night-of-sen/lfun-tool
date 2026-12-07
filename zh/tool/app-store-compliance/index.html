@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-573M99RHVE');
+</script>
+<title>App Store Compliance · AI 助手与智能体 · 开源工具集</title>
+<meta name="description" content="App Store Compliance - 面向应用商店上架团队：开源手册与提交前检查，含128种被拒模式与117项法规期限。 ★ 11.4k · Shell · ">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://tools.lfun.cloud/zh/tool/app-store-compliance/">
+<link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/tool/app-store-compliance/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/tool/app-store-compliance/">
+<link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/tool/app-store-compliance/">
+<link rel="alternate" type="application/rss+xml" title="开源工具集 RSS" href="https://tools.lfun.cloud/zh/news/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="开源工具集">
+<meta property="og:title" content="App Store Compliance · AI 助手与智能体 · 开源工具集">
+<meta property="og:description" content="App Store Compliance - 面向应用商店上架团队：开源手册与提交前检查，含128种被拒模式与117项法规期限。 ★ 11.4k · Shell · ">
+<meta property="og:url" content="https://tools.lfun.cloud/zh/tool/app-store-compliance/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="App Store Compliance · AI 助手与智能体 · 开源工具集">
+<meta name="twitter:description" content="App Store Compliance - 面向应用商店上架团队：开源手册与提交前检查，含128种被拒模式与117项法规期限。 ★ 11.4k · Shell · ">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<link rel="stylesheet" href="/styles.css?v=440fccd6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"App Store Compliance","description":"面向应用商店上架团队：开源手册与提交前检查，含128种被拒模式与117项法规期限。","url":"https://tools.lfun.cloud/zh/tool/app-store-compliance/","inLanguage":"zh-CN","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","author":{"@type":"Organization","name":"mjmirza"},"keywords":"accessibility, ai-agents, android, app-review-guidelines","codeRepository":"https://github.com/mjmirza/app-store-compliance","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tools.lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"AI 助手与智能体","item":"https://tools.lfun.cloud/zh/category/ai-agents/"},{"@type":"ListItem","position":3,"name":"App Store Compliance","item":"https://tools.lfun.cloud/zh/tool/app-store-compliance/"}]}</script>
+</head>
+<body data-lang="zh" data-nav="explore" data-rel="/zh/tool/app-store-compliance/">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<div class="app-shell">
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+  <aside class="sidebar" id="app-sidebar" aria-label="导航">
+    <div class="sb-head">
+      <a class="sb-brand" href="/zh/">
+        <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+        <span class="brand-meta">
+          <strong>开源工具集</strong>
+          <small>tools.lfun.cloud</small>
+        </span>
+      </a>
+      <button type="button" class="icon-btn sb-close" id="sidebar-close" aria-label="筛选菜单"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+
+    <div class="sb-scroll">
+      <div class="sb-group">
+        <div class="sb-label"><span class="mono-idx">[01]</span> 核心频道</div>
+        <nav class="sb-list"><a class="sb-item" href="/zh/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-home"/></svg></span><span class="sb-txt">首页</span></a><a class="sb-item" href="/zh/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI Agent 生态</span><span class="sb-count">592</span></a><a class="sb-item" href="/zh/stacks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">实战组合栈</span><span class="sb-count">8</span></a><a class="sb-item" href="/zh/explore/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">工具库</span><span class="sb-count">1777</span></a><a class="sb-item" href="/zh/online/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">在线工具</span><span class="sb-count">20</span></a><a class="sb-item" href="/zh/compare/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></span><span class="sb-txt">工具对比</span></a><a class="sb-item" href="/zh/news/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-news"/></svg></span><span class="sb-txt">新闻</span></a></nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="1">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="true">
+          <span><span class="mono-idx">[02]</span> 11 大 AI Agent 插件生态</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/zh/ai-agents/claude-code/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></span><span class="sb-txt">Claude Code</span><span class="sb-count">225</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/chatgpt/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg></span><span class="sb-txt">ChatGPT</span><span class="sb-count">179</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/deepseek/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg></span><span class="sb-txt">DeepSeek</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/gemini-qwen/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg></span><span class="sb-txt">Gemini / Qwen</span><span class="sb-count">61</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/mcp/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg></span><span class="sb-txt">MCP</span><span class="sb-count">85</span></a><a class="sb-item sb-sub active" href="/zh/ai-agents/coding-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">Coding Agents</span><span class="sb-count">145</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/openclaw/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-openclaw"/></svg></span><span class="sb-txt">OpenClaw</span><span class="sb-count">23</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/rag-memory/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg></span><span class="sb-txt">RAG &amp; Memory</span><span class="sb-count">66</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/workflows/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg></span><span class="sb-txt">Workflows</span><span class="sb-count">97</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/local-llm/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">Local LLM</span><span class="sb-count">48</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/browser-gui/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">Browser GUI</span><span class="sb-count">14</span></a></nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="1">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="true">
+          <span><span class="mono-idx">[03]</span> 全站 14 个功能领域</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub active" href="/zh/category/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI 助手与智能体</span><span class="sb-count">438</span></a><a class="sb-item sb-sub" href="/zh/category/ai-models/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">大模型与推理引擎</span><span class="sb-count">82</span></a><a class="sb-item sb-sub" href="/zh/category/dev-tools/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">开发与命令行工具</span><span class="sb-count">474</span></a><a class="sb-item sb-sub" href="/zh/category/dev-frameworks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-grid"/></svg></span><span class="sb-txt">框架与组件库</span><span class="sb-count">74</span></a><a class="sb-item sb-sub" href="/zh/category/infra-security/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span><span class="sb-txt">基础设施与安全</span><span class="sb-count">106</span></a><a class="sb-item sb-sub" href="/zh/category/design-creativity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">创作与设计</span><span class="sb-count">76</span></a><a class="sb-item sb-sub" href="/zh/category/video-media/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">视频与媒体</span><span class="sb-count">52</span></a><a class="sb-item sb-sub" href="/zh/category/writing-knowledge/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-fileText"/></svg></span><span class="sb-txt">写作与知识</span><span class="sb-count">39</span></a><a class="sb-item sb-sub" href="/zh/category/productivity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">效率与协作</span><span class="sb-count">55</span></a><a class="sb-item sb-sub" href="/zh/category/marketing-growth/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-rss"/></svg></span><span class="sb-txt">营销与增长</span><span class="sb-count">69</span></a><a class="sb-item sb-sub" href="/zh/category/business-support/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span><span class="sb-txt">商业与客服</span><span class="sb-count">45</span></a><a class="sb-item sb-sub" href="/zh/category/mobile-iot/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">移动与物联</span><span class="sb-count">50</span></a><a class="sb-item sb-sub" href="/zh/category/fun-games/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></span><span class="sb-txt">娱乐与游戏</span><span class="sb-count">57</span></a><a class="sb-item sb-sub" href="/zh/category/learning-lists/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></span><span class="sb-txt">学习与清单资源</span><span class="sb-count">160</span></a></nav>
+      </div>
+    </div>
+
+    <div class="sb-foot">
+      <a class="sb-item" href="/zh/explore/#fav">
+        <span class="sb-ico"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg></span>
+        <span class="sb-txt">我的收藏</span>
+        <span class="sb-count" id="sb-fav-count">0</span>
+      </a>
+      <a class="sb-item" href="/zh/submit/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg></span>
+        <span class="sb-txt">提交收录</span>
+      </a>
+      <a class="sb-item" href="/zh/partner/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span>
+        <span class="sb-txt">商务合作</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn mobile-only" id="sidebar-toggle" aria-label="筛选菜单"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <button type="button" class="icon-btn desktop-only" id="sidebar-collapse" aria-label="筛选菜单" title="筛选菜单"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <nav class="topbar-crumbs" aria-label="Breadcrumb"><a href="/zh/">首页</a><span class="crumb-sep">/</span><a href="/zh/category/ai-agents/">AI 助手与智能体</a><span class="crumb-sep">/</span><span class="crumb-cur">App Store Compliance</span></nav>
+      </div>
+
+      <button type="button" class="cmdk-trigger" id="cmdk-open" aria-label="搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…">
+        <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+        <span class="cmdk-ph">搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…</span>
+        <span class="cmdk-kbd"><kbd>/</kbd><kbd>⌘K</kbd></span>
+      </button>
+
+      <div class="topbar-right">
+        <a class="ctrl-btn lang-btn" href="/tool/app-store-compliance/" hreflang="en">English</a>
+        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="切换主题" title="切换主题">
+          <span class="ico-sun"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-sun"/></svg></span>
+          <span class="ico-moon"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-moon"/></svg></span>
+        </button>
+        <a class="btn-primary topbar-submit" href="/zh/submit/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg><span>提交收录</span></a>
+      </div>
+    </header>
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+    <main class="page-body" id="main-content">
+<div class="detail-wrap">
+  <div class="detail-layout">
+    <article class="detail-main fx-card" data-id="app-store-compliance" data-name="App Store Compliance" data-repo="mjmirza/app-store-compliance" data-cat="ai-agents">
+      <header class="detail-head">
+        <span class="icon-socket icon-socket-lg"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span>
+        <div class="detail-head-info">
+          <div class="detail-title-row">
+            <h1 class="detail-name">App Store Compliance</h1>
+            
+          </div>
+          <div class="card-repo">mjmirza/app-store-compliance</div>
+          <div class="card-meta"><span class="chip chip-price">开源免费</span></div>
+        </div>
+        <div class="detail-head-btns">
+          <button type="button" class="ctrl-btn" data-compare-toggle="app-store-compliance" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>对比</span></button>
+          <button type="button" class="icon-btn fav-lg" data-fav="app-store-compliance" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button>
+        </div>
+      </header>
+
+      <section class="detail-sec">
+        <h2 class="sr-only">核心定位与适用人群</h2>
+        <div class="tier-banner tier-install">
+          <strong>需下载安装</strong>
+          <span>下载安装到本机或命令行使用，不需要服务器。</span>
+        </div>
+        
+        <p class="detail-desc">面向应用商店上架团队：开源手册与提交前检查，含128种被拒模式与117项法规期限。</p>
+        
+        <div class="tags-row"><span class="chip">accessibility</span><span class="chip">ai-agents</span><span class="chip">android</span><span class="chip">app-review-guidelines</span></div>
+        
+        
+        
+      </section>
+
+      <section class="detail-sec compat-box">
+      <h2><span class="mono-idx">[02]</span> 生态兼容与能力矩阵</h2>
+      <div class="compat-grid">
+        <div class="compat-row">
+          <span class="compat-k">11 大 AI Agent 插件生态</span>
+          <div class="compat-vals"><a class="chip chip-eco" href="/zh/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Cursor / OpenCode 代理</span></a></div>
+        </div>
+        <div class="compat-row"><span class="compat-k">插件角色</span><div class="compat-vals"><span class="chip chip-tier">SKILL</span></div></div>
+        
+      </div>
+    </section>
+      <section class="detail-sec deploy-block">
+      <div class="deploy-head">
+        <h2><span class="mono-idx">[03]</span> 快速上手与部署命令</h2>
+        <button class="ctrl-btn copy-btn" type="button" data-copy="git clone https://github.com/mjmirza/app-store-compliance.git"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>复制</span></button>
+      </div>
+      <pre><code>git clone https://github.com/mjmirza/app-store-compliance.git</code></pre>
+      <p class="deploy-note">官方 GitHub 仓库克隆命令，安装与配置步骤请查阅原仓库文档。</p>
+    </section>
+      
+      <section class="detail-sec">
+    <h2><span class="mono-idx">[05]</span> 常见问题与选型参考</h2>
+    <div class="faq-list"><article class="acc-item" data-open="true">
+      <button type="button" class="faq-btn" aria-expanded="true"><span>App Store Compliance 的定价与开源许可证情况如何？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>App Store Compliance 当前标注为「开源免费」，项目声明协议为 未单独声明 SPDX 协议。商用前建议核对原仓库 LICENSE 文件。</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>App Store Compliance 的部署门槛与运行环境要求是什么？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>App Store Compliance 属于「需下载安装」模式：下载安装到本机或命令行使用，不需要服务器。</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>App Store Compliance 属于哪个技术生态或适用领域？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>本项目归类在「AI 助手与智能体」，并适配以下 AI Agent / 模型生态：Cursor / OpenCode 代理，适合在对应技术栈中集成或对比选型。</p></div>
+    </article></div>
+  </section>
+    </article>
+
+    <aside class="detail-aside">
+      <div class="aside-card fx-card">
+        <div class="aside-actions">
+          <a class="btn-primary btn-block" href="https://mjmirza.github.io/app-store-compliance/" target="_blank" rel="noopener" data-try="app-store-compliance"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <a class="btn-secondary btn-block" href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <button type="button" class="vote-btn vote-btn-lg" data-vote="app-store-compliance"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span>点赞</span><span class="vote-n" data-vote-n="app-store-compliance">0</span></button>
+        </div>
+        <dl class="specs-list"><div class="spec-row"><dt>星数</dt><dd>★ 11.4k</dd></div><div class="spec-row"><dt>分类排名</dt><dd>第 332 名</dd></div><div class="spec-row"><dt>语言</dt><dd>Shell</dd></div><div class="spec-row"><dt>许可证</dt><dd>未标注</dd></div><div class="spec-row"><dt>价格说明</dt><dd>开源免费</dd></div><div class="spec-row"><dt>分类</dt><dd><a href="/zh/category/ai-agents/">AI 助手与智能体</a></dd></div><div class="spec-row"><dt>最近更新</dt><dd>2026-12-05</dd></div><div class="spec-row"><dt>收录时间</dt><dd>2026-12-07</dd></div></dl>
+        <div class="aside-author">
+            <h3>作者</h3>
+            <p>mjmirza</p>
+            
+          </div>
+        <div class="aside-share"><div class="share-row">
+  <span class="share-label">分享</span>
+  <button type="button" class="ctrl-btn share-btn" data-share-copy="https://tools.lfun.cloud/zh/tool/app-store-compliance/"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>复制链接</span></button>
+  <a class="ctrl-btn share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Fzh%2Ftool%2Fapp-store-compliance%2F&amp;text=App%20Store%20Compliance" target="_blank" rel="noopener"><span>X</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+</div></div>
+      </div>
+
+      
+    </aside>
+  </div>
+
+  
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[PEERS]</span> 同生态热门工具与插件</h2></div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="anti-slop"><div class="card-head"><a class="icon-socket" href="/zh/tool/anti-slop/" aria-label="Anti Slop"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/anti-slop/"><span>Anti Slop</span></a></h3></div><div class="card-repo">miqdadbadjuber/anti-slop</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="anti-slop" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="anti-slop" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">为 AI 编程代理提供规则，用于过滤通用的 AI 生成 UI 设计、文本和代码。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="anti-slop" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>11.0k</span></span><span class="stat-lang"><i style="background:#3572A5"></i><span>Python</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/miqdadbadjuber/anti-slop/releases" target="_blank" rel="noopener" data-try="anti-slop"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="layoza"><div class="card-head"><a class="icon-socket" href="/zh/tool/layoza/" aria-label="Layoza"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/layoza/"><span>Layoza</span></a></h3><span class="chip chip-comm">开发者投稿</span></div><div class="card-repo">layoza/layoza</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="layoza" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="layoza" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">面向 Claude Code、Cursor、Codex 与 OpenCode 的 UI/UX 设计与无障碍自动化检测 MCP 工具集。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><span class="chip chip-tier tier-ready">打开就能用</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="layoza" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>4</span></span><span class="stat-lang"><i style="background:#dea584"></i><span>Rust</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://www.npmjs.com/package/layoza" target="_blank" rel="noopener" data-try="layoza"><span>在线使用</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="ecc"><div class="card-head"><a class="icon-socket" href="/zh/tool/ecc/" aria-label="ECC"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/ecc/"><span>ECC</span></a></h3></div><div class="card-repo">affaan-m/ECC</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="ecc" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="ecc" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">智能体运行框架性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全和研究先行的开发支持。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="ecc" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>317.9k</span></span><span class="stat-lang"><i style="background:#f1e05a"></i><span>JavaScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/affaan-m/ECC/releases" target="_blank" rel="noopener" data-try="ecc"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="graphify"><div class="card-head"><a class="icon-socket" href="/zh/tool/graphify/" aria-label="Graphify"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/graphify/"><span>Graphify</span></a></h3></div><div class="card-repo">Graphify-Labs/graphify</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="graphify" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="graphify" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">把任何代码库连同其文档、SQL schema、配置和 PDF 变成可查询知识图谱的 /graphify 技能，适用于 Claude Code、Cursor、Codex 和 Gemini CLI，采用本地确定性 AST 解析、解释每条边且无需向量库。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="chip chip-eco" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="graphify" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>158.0k</span></span><span class="stat-lang"><i style="background:#3572A5"></i><span>Python</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/Graphify-Labs/graphify/releases" target="_blank" rel="noopener" data-try="graphify"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="mono-idx">[COMBO]</span> 常搭配使用</h2>
+          <p class="sec-sub">同场景、不同分类的工具，常在同一工作流里配合使用。</p>
+        </div>
+      </div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="deepseek-harness"><div class="card-head"><a class="icon-socket" href="/zh/tool/deepseek-harness/" aria-label="Deepseek Harness"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/deepseek-harness/"><span>Deepseek Harness</span></a></h3></div><div class="card-repo">deepseek-ai/deepseek-harness</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="deepseek-harness" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="deepseek-harness" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">DeepSeek Harness：一切皆插件。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-models/">大模型与推理引擎</a><a class="chip chip-eco" href="/zh/ai-agents/deepseek/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg><span>DeepSeek</span></a><span class="chip chip-tier tier-library">开发库/框架</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="deepseek-harness" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>291.7k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://deepseek.com/harness" target="_blank" rel="noopener" data-try="deepseek-harness"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="flutter"><div class="card-head"><a class="icon-socket" href="/zh/tool/flutter/" aria-label="Flutter"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/flutter/"><span>Flutter</span></a></h3></div><div class="card-repo">flutter/flutter</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="flutter" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="flutter" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Flutter 让为移动端及其他平台构建精美应用变得轻松快速</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/mobile-iot/">移动与物联</a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="flutter" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>181.7k</span></span><span class="stat-lang"><i style="background:#00B4AB"></i><span>Dart</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://flutter.dev" target="_blank" rel="noopener" data-try="flutter"><span>文档</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="rustdesk"><div class="card-head"><a class="icon-socket" href="/zh/tool/rustdesk/" aria-label="Rustdesk"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/rustdesk/"><span>Rustdesk</span></a></h3></div><div class="card-repo">rustdesk/rustdesk</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="rustdesk" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="rustdesk" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">专为自托管设计的开源远程桌面应用，可替代 TeamViewer。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/mobile-iot/">移动与物联</a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="rustdesk" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>133.7k</span></span><span class="stat-lang"><i style="background:#dea584"></i><span>Rust</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://rustdesk.com" target="_blank" rel="noopener" data-try="rustdesk"><span>部署</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="awesome-hacking"><div class="card-head"><a class="icon-socket" href="/zh/tool/awesome-hacking/" aria-label="Awesome Hacking"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/awesome-hacking/"><span>Awesome Hacking</span></a></h3></div><div class="card-repo">Hack-with-Github/Awesome-Hacking</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="awesome-hacking" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="awesome-hacking" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">为黑客、渗透测试人员和安全研究人员收集的各类优质列表合集。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/learning-lists/">学习与清单资源</a><span class="chip chip-tier tier-resource">清单/资料</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="awesome-hacking" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>127.5k</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/Hack-with-Github/Awesome-Hacking" target="_blank" rel="noopener" data-try="awesome-hacking"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[ONLINE]</span> 即开即用 · 浏览器本地工具箱</h2></div>
+      <div class="online-grid"><a class="online-tile fx-card" href="/zh/online/json-format/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-json-format"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>JSON 格式化</span></h3><p class="online-tile-desc">格式化、压缩、校验 JSON，支持语法错误定位。数据不上传。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/zh/online/base64/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-base64"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>Base64 编解码</span></h3><p class="online-tile-desc">文本与 Base64 互转，正确处理中文和 Emoji。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/zh/online/timestamp/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-clock"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>时间戳转换</span></h3><p class="online-tile-desc">Unix 时间戳与日期互转，显示当前时间戳。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a></div>
+    </section>
+</div>
+</main>
+    <footer class="site-footer">
+      <div class="ft-inner">
+        <div class="ft-brand">
+          <div class="ft-brand-top">
+            <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+            <div>
+              <strong>开源工具集</strong>
+              <p class="ft-sub">在线即用 / 可自托管 / 桌面应用 / 命令行</p>
+            </div>
+          </div>
+          <form class="nl-box" id="newsletter-form" data-news-form action="/api/subscribe.php" method="post">
+            <label for="nl-email" class="nl-label">订阅周报</label>
+            <p class="nl-desc">每周一期：新收录 Top 5 ＋ 涨星榜，随时可退订。</p>
+            <div class="nl-row">
+              <input type="text" name="_hp" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+              <input id="nl-email" type="email" name="email" required placeholder="you@domain.com" autocomplete="email">
+              <button type="submit" class="btn-primary">订阅</button>
+            </div>
+            <p class="nl-msg" id="nl-msg" data-news-msg aria-live="polite" hidden></p>
+          </form>
+        </div>
+        <div class="ft-col">
+        <h4>核心频道</h4>
+        <ul><li><a href="/zh/">首页</a></li><li><a href="/zh/ai-agents/">AI Agent 生态</a></li><li><a href="/zh/stacks/">实战组合栈</a></li><li><a href="/zh/explore/">工具库</a></li><li><a href="/zh/online/">在线工具</a></li></ul>
+      </div><div class="ft-col">
+        <h4>11 大 AI Agent 插件生态</h4>
+        <ul><li><a href="/zh/ai-agents/claude-code/">Claude Code &amp; Skills</a></li><li><a href="/zh/ai-agents/chatgpt/">ChatGPT / OpenAI</a></li><li><a href="/zh/ai-agents/deepseek/">DeepSeek</a></li><li><a href="/zh/ai-agents/gemini-qwen/">Gemini / Qwen</a></li><li><a href="/zh/ai-agents/mcp/">MCP Protocol</a></li><li><a href="/zh/ai-agents/openclaw/">OpenClaw</a></li></ul>
+      </div><div class="ft-col">
+        <h4>站务与合作</h4>
+        <ul><li><a href="/zh/compare/">工具对比</a></li><li><a href="/zh/categories/">分类总览</a></li><li><a href="/zh/news/">新闻</a></li><li><a href="/zh/news/rss.xml">RSS 订阅</a></li><li><a href="/zh/submit/">提交收录</a></li><li><a href="/zh/partner/">商务合作</a></li><li><a href="/zh/about/">关于本站</a></li><li><a href="/zh/disclaimer/">免责声明</a></li></ul>
+      </div>
+      </div>
+      <div class="ft-bottom">
+        <p>星数会持续变化，由 GitHub Actions 每周自动同步。 · Sync 2026-12-07</p>
+        <p>本站部分外链为联盟链接，不影响排序与收录。</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- ⌘K Global Command Palette -->
+<div class="modal-backdrop" id="cmdk-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cmdk-label">
+  <div class="modal-panel cmdk-panel">
+    <div class="cmdk-head">
+      <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+      <label id="cmdk-label" class="sr-only">搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…</label>
+      <input type="search" id="cmdk-input" placeholder="搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…" autocomplete="off" spellcheck="false">
+      <button type="button" class="icon-btn" id="cmdk-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="cmdk-ecos"><a class="cmdk-chip" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="cmdk-chip" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><a class="cmdk-chip" href="/zh/ai-agents/deepseek/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg><span>DeepSeek</span></a><a class="cmdk-chip" href="/zh/ai-agents/gemini-qwen/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg><span>Gemini / Qwen</span></a><a class="cmdk-chip" href="/zh/ai-agents/mcp/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg><span>MCP</span></a><a class="cmdk-chip" href="/zh/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a></div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+    <div class="cmdk-foot">
+      <span>输入关键词检索全站 1,747 个项目、11 大 AI 生态、8 套组合栈与 20 个在线工具</span>
+      <a href="/zh/explore/">进入完整筛选工具库 →</a>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Compare Tray -->
+<div class="compare-tray" id="compare-tray" hidden>
+  <div class="compare-tray-inner">
+    <div class="compare-tray-label"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>对比队列</span></div>
+    <div class="compare-chips" id="compare-chips"></div>
+    <div class="compare-tray-actions">
+      <button type="button" class="btn-primary" id="compare-open">并排对比</button>
+      <button type="button" class="btn-ghost" id="compare-clear">清空</button>
+    </div>
+  </div>
+</div>
+
+<!-- Compare Matrix Modal -->
+<div class="modal-backdrop" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+  <div class="modal-panel compare-panel">
+    <div class="modal-head">
+      <h3 id="compare-modal-title"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>热门工具对比</span></h3>
+      <button type="button" class="icon-btn" id="compare-modal-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="modal-body" id="compare-body"></div>
+  </div>
+</div>
+
+<div class="toast-box" id="toast-box" aria-live="polite"></div>
+<script>window.__LANG__="zh";window.__ASSET_V__="440fccd6";</script>
+<script src="/assets/i18n.zh.js?v=440fccd6" defer></script>
+<script src="/app.js?v=440fccd6" defer></script>
+
+</body>
+</html>

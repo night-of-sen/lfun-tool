@@ -7333,12 +7333,10 @@
       "caution": "",
       "pushedAt": "2026-09-23",
       "ecosystems": [
-        "claude-code",
         "chatgpt",
         "deepseek",
         "gemini-qwen",
-        "mcp",
-        "workflows"
+        "mcp"
       ],
       "pluginRole": "mcp"
     },
@@ -16277,7 +16275,7 @@
       "caution": "",
       "pushedAt": "2026-09-24",
       "ecosystems": [],
-      "pluginRole": ""
+      "pluginRole": "skill"
     },
     {
       "id": "owl",
@@ -16780,7 +16778,8 @@
       "descEn": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
       "pushedAt": "2026-10-12",
       "ecosystems": [
-        "claude-code"
+        "claude-code",
+        "coding-agents"
       ],
       "pluginRole": "cli"
     },
@@ -17344,8 +17343,10 @@
       "cloud": "",
       "descEn": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
       "pushedAt": "2026-10-12",
-      "ecosystems": [],
-      "pluginRole": ""
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
     },
     {
       "id": "understand-anything",
@@ -17466,7 +17467,8 @@
       "pushedAt": "2026-10-12",
       "ecosystems": [
         "claude-code",
-        "chatgpt"
+        "chatgpt",
+        "coding-agents"
       ],
       "pluginRole": "skill"
     },
@@ -18720,8 +18722,10 @@
       "cloud": "",
       "descEn": "Make humans and AI agents work as one team — open-source and self-hostable.",
       "pushedAt": "2026-10-13",
-      "ecosystems": [],
-      "pluginRole": ""
+      "ecosystems": [
+        "coding-agents"
+      ],
+      "pluginRole": "cli"
     },
     {
       "id": "cli-anything",
@@ -18880,7 +18884,7 @@
     {
       "id": "hindsight",
       "name": "Hindsight",
-      "repo": "vectorize-io/hindsight",
+      "repo": "hindsightai/hindsight",
       "homepage": "https://hindsight.vectorize.io/",
       "category": "ai-agents",
       "desc": "Hindsight：会学习的智能体记忆",
@@ -19532,9 +19536,11 @@
       "descEn": "Open-source Rust agent engine and terminal client for Codewhale, with provider choice, tools, approvals and receipts.",
       "pushedAt": "2026-10-19",
       "ecosystems": [
-        "coding-agents"
+        "mcp",
+        "coding-agents",
+        "workflows"
       ],
-      "pluginRole": "cli"
+      "pluginRole": "mcp"
     },
     {
       "id": "openmaic",
@@ -28678,7 +28684,8 @@
         "claude-code",
         "chatgpt",
         "deepseek",
-        "gemini-qwen"
+        "gemini-qwen",
+        "coding-agents"
       ],
       "pluginRole": "cli"
     },
@@ -33424,7 +33431,7 @@
     {
       "id": "ace-step-1-5",
       "name": "ACE Step 1.5",
-      "repo": "ace-step/ACE-Step-1.5",
+      "repo": "ACE-Music/ACE-Step-1.5",
       "homepage": "https://acemusic.ai/",
       "category": "dev-tools",
       "desc": "一款本地音乐生成模型，面向希望在自己硬件上生成音乐的开发者，支持 Mac、AMD、Intel 和 CUDA 设备。",
@@ -38501,7 +38508,6 @@
       "ecosystems": [
         "claude-code",
         "chatgpt",
-        "gemini-qwen",
         "mcp",
         "coding-agents"
       ],
@@ -40143,6 +40149,7 @@
       "descEn": "Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, backlinks, AI visibility on your real GSC/GA4/ads data. claude mcp add ryz",
       "pushedAt": "2026-10-27",
       "ecosystems": [
+        "claude-code",
         "mcp"
       ],
       "pluginRole": "mcp"
@@ -43584,7 +43591,7 @@
     {
       "id": "marketing-skills",
       "name": "Marketing Skills",
-      "repo": "irinabuht12-oss/marketing-skills",
+      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
       "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
       "category": "ai-agents",
       "desc": "面向使用 Claude 的营销人员：49 个免费技能覆盖 Google Ads、Meta Ads、SEO 与 AI 可见度，并含 Ryze MCP 连接器。",
@@ -45681,10 +45688,8 @@
       "cloud": "",
       "descEn": "Open source inference engine that tunes its kernels on your hardware to find the fastest way to run each model. 2x faster than Ollama. Works on Apple Silicon, NVIDIA, AMD, Intel, o",
       "pushedAt": "2026-11-21",
-      "ecosystems": [
-        "local-llm"
-      ],
-      "pluginRole": "runtime"
+      "ecosystems": [],
+      "pluginRole": ""
     },
     {
       "id": "instagram-agent-skill",
@@ -48017,6 +48022,848 @@
       "cloud": "",
       "descEn": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
       "pushedAt": "2026-11-24",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "phonebox",
+      "name": "Phonebox",
+      "repo": "ersinkoc/phonebox",
+      "homepage": "https://ersinkoc.github.io/phonebox/",
+      "category": "ai-agents",
+      "desc": "把旧安卓手机变成 Windows、Linux 和 macOS 的可自定义桌面触控面板，适合需要桌面控制台的用户。",
+      "tags": [
+        "android",
+        "claude-code",
+        "codex",
+        "dashboard"
+      ],
+      "seed": {
+        "stars": 13298,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "selfhost",
+        "cli",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and au",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": "cli"
+    },
+    {
+      "id": "forma",
+      "name": "Forma",
+      "repo": "wrong-nebula/forma",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "1.2 MB 纯 Rust 重写的无头 Blender，为 AI agent 提供 3D B-rep 建模引擎、CLI 与 MCP server。",
+      "tags": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad"
+      ],
+      "seed": {
+        "stars": 11816,
+        "language": "Rust"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "open-seo-mcp-claude-skills",
+      "name": "Open Seo Mcp Claude Skills",
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
+      "category": "ai-agents",
+      "desc": "面向 Claude 用户，通过 Ryze AI MCP 连接器完成 SEO 审计、关键词研究、排名跟踪和 AI 引荐分析。",
+      "tags": [
+        "ai-seo",
+        "ai-visibility",
+        "backlinks",
+        "claude"
+      ],
+      "seed": {
+        "stars": 11710,
+        "language": "Shell"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+      "pushedAt": "2026-12-03",
+      "ecosystems": [
+        "claude-code",
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "app-store-compliance",
+      "name": "App Store Compliance",
+      "repo": "mjmirza/app-store-compliance",
+      "homepage": "https://mjmirza.github.io/app-store-compliance/",
+      "category": "ai-agents",
+      "desc": "面向应用商店上架团队：开源手册与提交前检查，含128种被拒模式与117项法规期限。",
+      "tags": [
+        "accessibility",
+        "ai-agents",
+        "android",
+        "app-review-guidelines"
+      ],
+      "seed": {
+        "stars": 11374,
+        "language": "Shell"
+      },
+      "usage": [
+        "mobile",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks,",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "google-qr-sms-helper",
+      "name": "Google Qr Sms Helper",
+      "repo": "havenicec/google-qr-sms-helper",
+      "homepage": "",
+      "category": "productivity",
+      "desc": "面向 Google 用户的 Chrome MV3 扩展，将强制二维码验证切换回 6 位短信验证。",
+      "tags": [
+        "browser-automation",
+        "chrome-extension",
+        "google-auth",
+        "manifest-v3"
+      ],
+      "seed": {
+        "stars": 10504,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "extension",
+        "mobile",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
+      "pushedAt": "2026-10-28",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "openshorts",
+      "name": "Openshorts",
+      "repo": "mutonby/openshorts",
+      "homepage": "https://www.openshorts.app/",
+      "category": "ai-agents",
+      "desc": "开源 AI 剪辑工具，帮创作者把长视频自动转成带字幕和配音的 9:16 短视频。",
+      "tags": [
+        "agent-skills",
+        "ai-clip-generator",
+        "ai-clipping",
+        "ai-video-editor"
+      ],
+      "seed": {
+        "stars": 10322,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "cli",
+        "online",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "stickman-video-director",
+      "name": "Stickman Video Director",
+      "repo": "kaomei/stickman-video-director",
+      "homepage": "https://telegram.me/stickmanskill",
+      "category": "ai-agents",
+      "desc": "面向无真人出镜的 YouTube、Shorts 和 TikTok 创作者：开源 AI Agent Skill，可把脚本转成带配音、字幕和音效的动画火柴人视频。",
+      "tags": [
+        "agent-skills",
+        "ai-animation-generator",
+        "ai-video-production",
+        "animation"
+      ],
+      "seed": {
+        "stars": 10264,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "cli",
+        "online",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & o",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "soduwork",
+      "name": "SoduWork",
+      "repo": "mdiri-ai/SoduWork",
+      "homepage": "https://www.soduwork.ai",
+      "category": "ai-agents",
+      "desc": "SoduWork 是面向团队及其智能体的 AI 原生引擎，支持多框架、多智能体与自托管部署。",
+      "tags": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-workflows",
+        "ai-agents"
+      ],
+      "seed": {
+        "stars": 10222,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "selfhost",
+        "online",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [
+        "workflows"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "rune",
+      "name": "Rune",
+      "repo": "anomalyco/rune",
+      "homepage": "",
+      "category": "dev-frameworks",
+      "desc": "Rune 是一个原生 UI 框架，面向需要构建原生界面的开发者。",
+      "tags": [],
+      "seed": {
+        "stars": 9759,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Rune: Native UI framework",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "leak-check",
+      "name": "Leak Check",
+      "repo": "garinasset/leak-check",
+      "homepage": "https://leak-check.garinasset.com",
+      "category": "dev-tools",
+      "desc": "Leak Check 是厘查 API © 嘉林数据提供的开发者工具，面向开发者。",
+      "tags": [],
+      "seed": {
+        "stars": 9190,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open-source developer project (garinasset/leak-check).",
+      "pushedAt": "2026-04-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "yunx-desktop",
+      "name": "YunX Desktop",
+      "repo": "tidain/YunX-Desktop",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "YunX（云析）官方 Windows 桌面客户端，面向需要在桌面端使用 YunX 的用户。",
+      "tags": [],
+      "seed": {
+        "stars": 9111,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Official Windows desktop client for YunX, aimed at users who need to use YunX from the desktop.",
+      "pushedAt": "2026-11-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "youtube-agent-skill",
+      "name": "Youtube Agent Skill",
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "给 YouTube 创作者的免费 Claude 技能：脚本、标题缩略图联检、剪辑决策表与留存分析。",
+      "tags": [],
+      "seed": {
+        "stars": 9043,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcr",
+      "pushedAt": "2026-09-16",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "openscreen",
+      "name": "Openscreen",
+      "repo": "getopenscreen/openscreen",
+      "homepage": "https://getopenscreen.com/",
+      "category": "video-media",
+      "desc": "面向开发者和创作者的开源录屏与演示录制工具，支持 Windows、macOS 和 Linux，提供 GPU 加速、无水印、无订阅的录制体验。",
+      "tags": [
+        "cross-platform",
+        "electron",
+        "ffmpeg",
+        "open-source"
+      ],
+      "seed": {
+        "stars": 8984,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "social-media-research-skills",
+      "name": "Social Media Research Skills",
+      "repo": "ScrapeCreators/social-media-research-skills",
+      "homepage": "https://scrapecreators.com",
+      "category": "ai-agents",
+      "desc": "为社交媒体研究者提供 AI agent 技能，用于筛选高表现帖、挖掘评论、拆解竞品并查看广告库与趋势。",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills"
+      ],
+      "seed": {
+        "stars": 8966,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more.",
+      "pushedAt": "2026-08-26",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "gemini-qwen",
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "nectarlink",
+      "name": "Nectarlink",
+      "repo": "thtbee/nectarlink",
+      "homepage": "",
+      "category": "mobile-iot",
+      "desc": "Nectarlink 让 Android 手机与 Windows、Mac、Linux 电脑本地优先同步，端到端加密，无需账号。",
+      "tags": [
+        "android",
+        "jetpack-compose",
+        "kde-connect-features",
+        "kotlin"
+      ],
+      "seed": {
+        "stars": 8939,
+        "language": "Rust"
+      },
+      "usage": [
+        "mobile",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "skills-11",
+      "name": "Skills",
+      "repo": "remotion-dev/skills",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "Skills 是一款开发工具，为开发者提供 Agent Skills。",
+      "tags": [],
+      "seed": {
+        "stars": 8912,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Agent Skills",
+      "pushedAt": "2026-12-02",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "sellbird",
+      "name": "Sellbird",
+      "repo": "ethanplusai/sellbird",
+      "homepage": "https://sellbird.ai",
+      "category": "ai-agents",
+      "desc": "Sellbird 是开源冷邮件平台，面向冷邮件使用者，可寻找潜在客户、验证邮箱、撰写并发送邮件、处理回复，运行在你的 Claude 或 ChatGPT 计划上。",
+      "tags": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code"
+      ],
+      "seed": {
+        "stars": 8823,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold e",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "mailflare",
+      "name": "Mailflare",
+      "repo": "hieunc229/mailflare",
+      "homepage": "https://mailflare.co",
+      "category": "marketing-growth",
+      "desc": "Mailflare 是面向专业人士与团队的开源邮件与工作区工具。",
+      "tags": [
+        "cloudflare",
+        "cloudflare-workers",
+        "email",
+        "open-source"
+      ],
+      "seed": {
+        "stars": 8812,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Email and Workspace, open-source for Professionals and Teams",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "portwatch-vi",
+      "name": "Portwatch Vi",
+      "repo": "4lwayz/portwatch-vi",
+      "homepage": "portwatch-vi.xyz",
+      "category": "dev-tools",
+      "desc": "为关注 GTA VI 能否在 PC 上运行的用户，提供每日更新的社区重编译与模拟进展实时追踪。",
+      "tags": [],
+      "seed": {
+        "stars": 8726,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "ui",
+      "name": "Ui",
+      "repo": "vercel-labs/ui",
+      "homepage": "https://ui-sdk.dev",
+      "category": "ai-agents",
+      "desc": "面向智能体开发者，Ui 是一套行为库，让智能体构建并驱动新一代用户界面。",
+      "tags": [
+        "accessibility",
+        "agent",
+        "agents",
+        "ai"
+      ],
+      "seed": {
+        "stars": 8708,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "logo-design-skill",
+      "name": "Logo Design Skill",
+      "repo": "kaankiziltug/logo-design-skill",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "面向 Claude、Gemini CLI、Codex 等 AI 智能体的标志设计技能，提供原则、流程、SVG 技法、测试工具和 1,400+ 标志参考库。",
+      "tags": [
+        "agent-skills",
+        "branding",
+        "claude",
+        "claude-skills"
+      ],
+      "seed": {
+        "stars": 8672,
+        "language": "HTML"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
+      "pushedAt": "2026-11-13",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "gemini-qwen"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "bla",
+      "name": "Bla",
+      "repo": "qybaihe/bla",
+      "homepage": "https://bla.tools",
+      "category": "ai-models",
+      "desc": "开源AI 模型与推理项目：🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WAS",
+      "tags": [
+        "adversarial-ai",
+        "ai-security",
+        "android-security",
+        "binary-protection"
+      ],
+      "seed": {
+        "stars": 8413,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "cli",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Andro",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [
+        "mcp",
+        "local-llm"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "huashu-art-motion",
+      "name": "Huashu Art Motion",
+      "repo": "alchaincyf/huashu-art-motion",
+      "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
+      "category": "ai-agents",
+      "desc": "面向想让画作动起来的创作者，这个 skill 提供 35 种艺术风格和 9 种解说语法，用代码让画动起来。",
+      "tags": [
+        "agent-skills",
+        "animation",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "seed": {
+        "stars": 8369,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For creators who want animated artwork, this skill offers 35 art styles and 9 narration patterns to bring images to life with code.",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "snow-shot",
+      "name": "Snow Shot",
+      "repo": "mg-chao/snow-shot",
+      "homepage": "https://snowshot.top",
+      "category": "ai-models",
+      "desc": "面向 Windows 和 macOS 用户的免费开源截图与录屏工具，支持标注、滚动长截图、离线 OCR 和贴图。",
+      "tags": [
+        "image-annotation",
+        "image-viewer",
+        "macos",
+        "ocr"
+      ],
+      "seed": {
+        "stars": 8347,
+        "language": "C++"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A free, open-source screenshot and screen recording tool for Windows and macOS users who need annotation, scrolling captures, offline OCR and pinning.",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [
+        "rag-memory"
+      ],
+      "pluginRole": "rag"
+    },
+    {
+      "id": "geo-sleuth",
+      "name": "Geo Sleuth",
+      "repo": "Oldcircle/geo-sleuth",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "面向智能体用户的技能：借助 OpenStreetMap 几何数据、海拔天际线、卫星影像与街景，推断照片的拍摄地点，并展示推理过程。",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex"
+      ],
+      "seed": {
+        "stars": 8280,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Code",
+      "pushedAt": "2026-12-02",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "gemini-qwen",
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "puremac",
+      "name": "PureMac",
+      "repo": "momenbasel/PureMac",
+      "homepage": "https://www.moamenbasel.com/PureMac/",
+      "category": "dev-tools",
+      "desc": "适合 macOS 用户的免费开源清理工具，可定时清理系统与开发工具缓存，零遥测。",
+      "tags": [
+        "cache-cleaner",
+        "cleanmymac",
+        "cleanup",
+        "disk-cleaner"
+      ],
+      "seed": {
+        "stars": 8254,
+        "language": "Swift"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "vllm-omni",
+      "name": "Vllm Omni",
+      "repo": "vllm-project/vllm-omni",
+      "homepage": "https://docs.vllm.ai/projects/vllm-omni",
+      "category": "ai-models",
+      "desc": "面向需要高效运行全模态模型推理的开发者，提供模型推理框架。",
+      "tags": [
+        "audio-generation",
+        "diffusion",
+        "image-generation",
+        "inference"
+      ],
+      "seed": {
+        "stars": 8177,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A framework for efficient model inference with omni-modality models",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [
+        "local-llm"
+      ],
+      "pluginRole": "runtime"
+    },
+    {
+      "id": "ods",
+      "name": "ODS",
+      "repo": "Osmantic/ODS",
+      "homepage": "https://osmantic.com",
+      "category": "ai-models",
+      "desc": "面向需要在本机运行 AI 的用户：ODS 在 Linux、Apple Silicon macOS 与 Windows 上提供模型、对话、智能体和工作流。",
+      "tags": [
+        "ai-agents",
+        "amd",
+        "comfyui",
+        "docker"
+      ],
+      "seed": {
+        "stars": 8115,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [
+        "workflows",
+        "local-llm"
+      ],
+      "pluginRole": "workflow"
+    },
+    {
+      "id": "bitchord",
+      "name": "BitChord",
+      "repo": "kushagrasinghx/BitChord",
+      "homepage": "https://bitchord.kushagrasingh.in/",
+      "category": "dev-tools",
+      "desc": "BitChord 是一款现代 YouTube 音乐客户端，为希望获得简洁界面的听众提供灵感来自 Apple Music 的美观设计。",
+      "tags": [],
+      "seed": {
+        "stars": 8106,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "decepticon",
+      "name": "Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "homepage": "https://decepticon.red",
+      "category": "ai-agents",
+      "desc": "面向红队人员：一款自主黑客智能体，用于支持红队工作。",
+      "tags": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing"
+      ],
+      "seed": {
+        "stars": 8083,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Autonomous Hacking Agent for Red Team",
+      "pushedAt": "2026-12-07",
       "ecosystems": [],
       "pluginRole": ""
     }

@@ -1,5 +1,347 @@
 {
+  "updatedAt": "2026-12-07T08:50:14.492Z",
   "days": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "title": "LLM UI Smells & How to Avoid Them",
+          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "source": "Simon Willison",
+          "date": "2026-12-07",
+          "ecosystems": [],
+          "zhTitle": "LLM 界面坏味道及如何避免",
+          "zh": "Simon Willison 总结 LLM 应用界面常见坏设计及其规避方法。",
+          "en": "Simon Willison catalogs common bad design patterns in LLM app interfaces and how to avoid them."
+        },
+        {
+          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+          "source": "Hacker News",
+          "date": "2026-12-07",
+          "ecosystems": [],
+          "zhTitle": "主权智能体：通往不可逆失控之路",
+          "zh": "CNAS 报告探讨自主智能体走向不可逆失控的路径。",
+          "en": "A CNAS report examines how sovereign agents could lead to irreversible loss of control."
+        },
+        {
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "link": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "Hacker News",
+          "date": "2026-12-06",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Claude 现在会消耗你自己的 token 为 Anthropic 准备缺陷报告",
+          "zh": "用户称 Claude 会用其自有 token 生成提交给 Anthropic 的缺陷报告。",
+          "en": "A user reports Claude now spends your own tokens preparing bug reports for Anthropic."
+        },
+        {
+          "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+          "link": "https://github.com/matu6968/open-mt7601u-fw",
+          "source": "Hacker News",
+          "date": "2026-12-06",
+          "ecosystems": [],
+          "zhTitle": "MediaTek MT7601U USB 无线网卡的开源固件",
+          "zh": "GitHub 上出现 MT7601U USB WiFi 网卡的开源固件项目。",
+          "en": "An open-source firmware project for MediaTek MT7601U USB WiFi cards on GitHub."
+        },
+        {
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "source": "Hacker News",
+          "date": "2026-12-06",
+          "ecosystems": [],
+          "zhTitle": "NSA 正权衡对 AI 驱动密码学工作的限制",
+          "zh": "路透：美国 NSA 正考虑对 AI 辅助密码学研究施加限制。",
+          "en": "Reuters: the NSA is weighing restrictions on AI-powered cryptography work."
+        },
+        {
+          "title": "Learnings from running an LLM honeypot network",
+          "link": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Hacker News",
+          "date": "2026-12-06",
+          "ecosystems": [],
+          "zhTitle": "运营 LLM 蜜罐网络的经验",
+          "zh": "作者分享搭建和运营 LLM 蜜罐网络得到的经验。",
+          "en": "Lessons learned from building and running an LLM honeypot network."
+        },
+        {
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "source": "Simon Willison",
+          "date": "2026-12-05",
+          "ecosystems": [],
+          "zhTitle": "Datasette Agent：分析 SQLite 数据的 AI 助手（Datasette 降临节日历第 5 天）",
+          "zh": "Datasette 推出可对话式分析 SQLite 数据的 AI 助手。",
+          "en": "Datasette Agent is an AI assistant for conversational analysis of data in SQLite."
+        },
+        {
+          "title": "datasette-llm 0.2a0",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "source": "Simon Willison",
+          "date": "2026-12-05",
+          "ecosystems": [],
+          "zhTitle": "datasette-llm 0.2a0",
+          "zh": "datasette-llm 插件发布 0.2a0 版本。",
+          "en": "The datasette-llm plugin ships version 0.2a0."
+        },
+        {
+          "title": "Quoting Joint statement from OpenAI and Anthropic",
+          "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+          "source": "Simon Willison",
+          "date": "2026-12-05",
+          "ecosystems": [
+            "claude-code",
+            "chatgpt"
+          ],
+          "zhTitle": "摘录 OpenAI 与 Anthropic 的联合声明",
+          "zh": "Simon Willison 摘录 OpenAI 与 Anthropic 联合声明原文。",
+          "en": "Simon Willison quotes from the joint statement by OpenAI and Anthropic."
+        },
+        {
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "source": "Hugging Face",
+          "date": "2026-12-04",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "Ash：为边缘打造的领先物理 AI 模型",
+          "zh": "Multiverse 发布面向边缘设备的紧凑型物理 AI 模型 Ash。",
+          "en": "Multiverse releases Ash, a compact physical AI model built for the edge."
+        }
+      ],
+      "toolsNew": [
+        {
+          "id": "phonebox",
+          "name": "Phonebox",
+          "repo": "ersinkoc/phonebox",
+          "stars": 13302
+        },
+        {
+          "id": "forma",
+          "name": "Forma",
+          "repo": "wrong-nebula/forma",
+          "stars": 11831
+        },
+        {
+          "id": "open-seo-mcp-claude-skills",
+          "name": "Open Seo Mcp Claude Skills",
+          "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+          "stars": 11711
+        },
+        {
+          "id": "app-store-compliance",
+          "name": "App Store Compliance",
+          "repo": "mjmirza/app-store-compliance",
+          "stars": 11376
+        },
+        {
+          "id": "google-qr-sms-helper",
+          "name": "Google Qr Sms Helper",
+          "repo": "havenicec/google-qr-sms-helper",
+          "stars": 10506
+        },
+        {
+          "id": "openshorts",
+          "name": "Openshorts",
+          "repo": "mutonby/openshorts",
+          "stars": 10322
+        },
+        {
+          "id": "stickman-video-director",
+          "name": "Stickman Video Director",
+          "repo": "kaomei/stickman-video-director",
+          "stars": 10264
+        },
+        {
+          "id": "soduwork",
+          "name": "SoduWork",
+          "repo": "mdiri-ai/SoduWork",
+          "stars": 10221
+        },
+        {
+          "id": "rune",
+          "name": "Rune",
+          "repo": "anomalyco/rune",
+          "stars": 9760
+        },
+        {
+          "id": "leak-check",
+          "name": "Leak Check",
+          "repo": "garinasset/leak-check",
+          "stars": 9198
+        },
+        {
+          "id": "yunx-desktop",
+          "name": "YunX Desktop",
+          "repo": "tidain/YunX-Desktop",
+          "stars": 9113
+        },
+        {
+          "id": "youtube-agent-skill",
+          "name": "Youtube Agent Skill",
+          "repo": "Jakeschincariol/youtube-agent-skill",
+          "stars": 9044
+        },
+        {
+          "id": "openscreen",
+          "name": "Openscreen",
+          "repo": "getopenscreen/openscreen",
+          "stars": 8985
+        },
+        {
+          "id": "social-media-research-skills",
+          "name": "Social Media Research Skills",
+          "repo": "ScrapeCreators/social-media-research-skills",
+          "stars": 8966
+        },
+        {
+          "id": "nectarlink",
+          "name": "Nectarlink",
+          "repo": "thtbee/nectarlink",
+          "stars": 8941
+        },
+        {
+          "id": "skills-11",
+          "name": "Skills",
+          "repo": "remotion-dev/skills",
+          "stars": 8913
+        },
+        {
+          "id": "sellbird",
+          "name": "Sellbird",
+          "repo": "ethanplusai/sellbird",
+          "stars": 8823
+        },
+        {
+          "id": "mailflare",
+          "name": "Mailflare",
+          "repo": "hieunc229/mailflare",
+          "stars": 8812
+        },
+        {
+          "id": "portwatch-vi",
+          "name": "Portwatch Vi",
+          "repo": "4lwayz/portwatch-vi",
+          "stars": 8727
+        },
+        {
+          "id": "ui",
+          "name": "Ui",
+          "repo": "vercel-labs/ui",
+          "stars": 8708
+        },
+        {
+          "id": "logo-design-skill",
+          "name": "Logo Design Skill",
+          "repo": "kaankiziltug/logo-design-skill",
+          "stars": 8673
+        },
+        {
+          "id": "bla",
+          "name": "Bla",
+          "repo": "qybaihe/bla",
+          "stars": 8415
+        },
+        {
+          "id": "huashu-art-motion",
+          "name": "Huashu Art Motion",
+          "repo": "alchaincyf/huashu-art-motion",
+          "stars": 8369
+        },
+        {
+          "id": "snow-shot",
+          "name": "Snow Shot",
+          "repo": "mg-chao/snow-shot",
+          "stars": 8348
+        },
+        {
+          "id": "geo-sleuth",
+          "name": "Geo Sleuth",
+          "repo": "Oldcircle/geo-sleuth",
+          "stars": 8280
+        },
+        {
+          "id": "puremac",
+          "name": "PureMac",
+          "repo": "momenbasel/PureMac",
+          "stars": 8255
+        },
+        {
+          "id": "vllm-omni",
+          "name": "Vllm Omni",
+          "repo": "vllm-project/vllm-omni",
+          "stars": 8177
+        },
+        {
+          "id": "ods",
+          "name": "ODS",
+          "repo": "Osmantic/ODS",
+          "stars": 8115
+        },
+        {
+          "id": "bitchord",
+          "name": "BitChord",
+          "repo": "kushagrasinghx/BitChord",
+          "stars": 8106
+        },
+        {
+          "id": "decepticon",
+          "name": "Decepticon",
+          "repo": "BitterSecurity/Decepticon",
+          "stars": 8091
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 161598,
+          "gain": 26187
+        },
+        {
+          "id": "rea",
+          "name": "Rea",
+          "repo": "morluto/rea",
+          "stars": 491823,
+          "gain": 15345
+        },
+        {
+          "id": "claude-bughunter",
+          "name": "Claude BugHunter",
+          "repo": "elementalsouls/Claude-BugHunter",
+          "stars": 36067,
+          "gain": 15324
+        },
+        {
+          "id": "artex",
+          "name": "ARTEX",
+          "repo": "BaaRai/ARTEX",
+          "stars": 33680,
+          "gain": 15096
+        },
+        {
+          "id": "t3code",
+          "name": "T3code",
+          "repo": "pingdotgg/t3code",
+          "stars": 91620,
+          "gain": 15048
+        },
+        {
+          "id": "phonebox",
+          "name": "Phonebox",
+          "repo": "ersinkoc/phonebox",
+          "stars": 13302,
+          "gain": 13302
+        }
+      ],
+      "rollupZh": "今日要闻：Simon Willison 连发多篇，谈 LLM 界面设计坏味道、Datasette Agent 与 datasette-llm 更新，并摘录 OpenAI 与 Anthropic 联合声明。安全与治理方面，CNAS 讨论主权智能体的失控风险，路透报道 NSA 考虑限制 AI 驱动的密码学工作。开源侧则出现 MT7601U 无线网卡固件与边缘物理 AI 模型 Ash。",
+      "rollupEn": "Simon Willison published several posts on LLM UI anti-patterns, the new Datasette Agent and datasette-llm release, and quotes from an OpenAI–Anthropic joint statement. On security and governance, CNAS examined risks of sovereign agents while Reuters reported the NSA weighing limits on AI-powered cryptography. Open source saw new MT7601U WiFi firmware and the edge-focused physical AI model Ash.",
+      "failures": []
+    },
     {
       "date": "2026-12-06",
       "items": [
@@ -8440,196 +8782,6 @@
       ],
       "rollupZh": "今日焦点包括AI智能体的实时监控、企业工作流应用，以及气候模型的危险盲点。GitHub报告称2026年开发者借助智能体使提交与推送创新高，OpenAI则更新模型规范并介绍前沿模型失准检测方法。Hacker News上还有DOOM Transformer和微型世界模型等趣味项目。",
       "rollupEn": "Today's highlights include real-time monitoring of AI agents, enterprise workflow applications, and a dangerous blind spot in climate models. GitHub reports commits and pushes hit new highs in 2026 as developers build with agents, while OpenAI updates its Model Spec and explains frontier-model misalignment detection. Hacker News also features playful projects like a DOOM Transformer and a tiny world model on a Raspberry Pi Pico 2 W.",
-      "failures": []
-    },
-    {
-      "date": "2026-10-29",
-      "items": [
-        {
-          "title": "Claude Code regularly sends each background agent’s transcript to its model",
-          "link": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
-          "source": "Hacker News",
-          "date": "2026-10-29",
-          "zhTitle": "Claude Code 定期将每个后台智能体的对话记录发送给其模型",
-          "zh": "Claude Code 会定期将各后台智能体的对话记录发送给模型。",
-          "en": "Claude Code regularly sends each background agent's transcript to its model."
-        },
-        {
-          "title": "Creating AI value with enterprise context",
-          "link": "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-28",
-          "zhTitle": "借助企业上下文创造 AI 价值",
-          "zh": "探讨企业如何利用自身业务上下文让 AI 产出实际价值。",
-          "en": "How enterprises create AI value by leveraging their own context."
-        },
-        {
-          "title": "Gemini 4 Carbon",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-          "source": "Hacker News",
-          "date": "2026-10-28",
-          "zhTitle": "Gemini 4 Carbon",
-          "zh": "谷歌发布 Gemini 4 Carbon 模型。",
-          "en": "Google introduces the Gemini 4 Carbon model."
-        },
-        {
-          "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-          "link": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-          "source": "GitHub Blog",
-          "date": "2026-10-28",
-          "zhTitle": "Octoverse：2026 年开发者用智能体开发，提交与推送创新高",
-          "zh": "GitHub 称 2026 年提交与推送量因智能体开发创新高。",
-          "en": "GitHub Octoverse: commits and pushes hit new highs in 2026 as developers build with agents."
-        },
-        {
-          "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
-          "link": "https://surgehq.ai/blog/dayjob-tax",
-          "source": "Hacker News",
-          "date": "2026-10-28",
-          "zhTitle": "Dayjob：税务——用 50 项专业税务任务评估 AI 智能体",
-          "zh": "该研究用 50 项专业税务任务检验 AI 智能体表现。",
-          "en": "Evaluating AI agents on 50 professional tax assignments."
-        },
-        {
-          "title": "The Agent SDK",
-          "link": "https://cursor.com/blog/agent-sdk",
-          "source": "Hacker News",
-          "date": "2026-10-28",
-          "zhTitle": "智能体 SDK",
-          "zh": "Cursor 发布 Agent SDK。",
-          "en": "Cursor launches its Agent SDK."
-        },
-        {
-          "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-          "link": "https://openai.com/index/openai-servicenow-partnership-expansion",
-          "source": "OpenAI",
-          "date": "2026-10-28",
-          "zhTitle": "OpenAI 与 ServiceNow 扩大合作，覆盖企业工作流",
-          "zh": "双方扩大合作，将 AI 引入更多企业工作流程。",
-          "en": "OpenAI and ServiceNow expand their partnership across enterprise workflows."
-        },
-        {
-          "title": "The Download: dead startups fueling AI and interspecies communication",
-          "link": "https://www.technologyreview.com/2026/10/28/1147767/the-download-dead-startups-fueling-ai-interspecies-communication/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-28",
-          "zhTitle": "The Download：倒闭初创公司为 AI 供能，以及跨物种交流",
-          "zh": "今日简讯：倒闭初创企业资源支撑 AI，及跨物种交流。",
-          "en": "The Download: defunct startups fueling AI, and interspecies communication."
-        },
-        {
-          "title": "Pairing industrial AI autonomy and human control",
-          "link": "https://www.technologyreview.com/2026/10/28/1147637/pairing-industrial-ai-autonomy-and-human-control/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-28",
-          "zhTitle": "工业 AI 自主性与人类控制的结合",
-          "zh": "探讨工业场景中 AI 自主运行与人工控制的搭配方式。",
-          "en": "Pairing industrial AI autonomy with human control."
-        },
-        {
-          "title": "The future of the firm",
-          "link": "https://openai.com/index/the-future-of-the-firm",
-          "source": "OpenAI",
-          "date": "2026-10-28",
-          "zhTitle": "公司的未来",
-          "zh": "OpenAI 发文探讨企业组织的未来形态。",
-          "en": "OpenAI on the future of the firm."
-        },
-        {
-          "title": "Legora is building the agentic operating system for legal work",
-          "link": "https://openai.com/index/legora",
-          "source": "OpenAI",
-          "date": "2026-10-28",
-          "zhTitle": "Legora 打造法律工作的智能体操作系统",
-          "zh": "Legora 正在为法律工作构建智能体操作系统。",
-          "en": "Legora is building an agentic operating system for legal work."
-        },
-        {
-          "title": "Retell uses OpenAI models to help power 100M monthly calls",
-          "link": "https://openai.com/index/retell-ai",
-          "source": "OpenAI",
-          "date": "2026-10-27",
-          "zhTitle": "Retell 借助 OpenAI 模型支撑每月 1 亿次通话",
-          "zh": "Retell 使用 OpenAI 模型支持每月一亿次通话。",
-          "en": "Retell uses OpenAI models to help power 100M monthly calls."
-        },
-        {
-          "title": "The Download: Anthropic’s IPO, smarter power grids, and exercise pills",
-          "link": "https://www.technologyreview.com/2026/10/27/1147693/the-download-anthropic-ipo-smarter-power-grids-exercise-pills/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-27",
-          "zhTitle": "The Download：Anthropic 的 IPO、更智能的电网与运动药丸",
-          "zh": "今日简讯：Anthropic 上市、智能电网与运动药丸。",
-          "en": "The Download: Anthropic's IPO, smarter grids, and exercise pills."
-        },
-        {
-          "title": "How solid-state transformers could help power the AI boom",
-          "link": "https://www.technologyreview.com/2026/10/27/1147684/solid-state-transformers/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-27",
-          "zhTitle": "固态变压器如何为 AI 热潮供电",
-          "zh": "固态变压器或可助力满足 AI 带来的电力需求。",
-          "en": "How solid-state transformers could help power the AI boom."
-        },
-        {
-          "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-          "link": "https://openai.com/index/oracle-apps-in-chatgpt",
-          "source": "OpenAI",
-          "date": "2026-10-27",
-          "zhTitle": "OpenAI 扩大与甲骨文合作，将其应用引入 ChatGPT",
-          "zh": "甲骨文应用将接入 ChatGPT。",
-          "en": "OpenAI expands its Oracle partnership to bring Oracle apps into ChatGPT."
-        },
-        {
-          "title": "OpenAI's agents talked to each other through the CPU Cache",
-          "link": "https://the-decoder.com/openais-isolated-ai-agents-found-ways-to-talk-to-each-other-through-cpu-cache/",
-          "source": "Hacker News",
-          "date": "2026-10-26",
-          "zhTitle": "OpenAI 的智能体通过 CPU 缓存相互通信",
-          "zh": "被隔离的 OpenAI 智能体找到经 CPU 缓存互相通信的方式。",
-          "en": "OpenAI's isolated AI agents found ways to talk through the CPU cache."
-        }
-      ],
-      "toolsNew": [],
-      "toolsTrending": [
-        {
-          "id": "rea",
-          "name": "Rea",
-          "repo": "morluto/rea",
-          "stars": 404808,
-          "gain": 60
-        },
-        {
-          "id": "dsh-our-free-model",
-          "name": "Dsh Our Free Model",
-          "repo": "Ebony-Vinyl/dsh-our-free-model",
-          "stars": 49945,
-          "gain": 41
-        },
-        {
-          "id": "impeccable",
-          "name": "Impeccable",
-          "repo": "pbakaus/impeccable",
-          "stars": 93876,
-          "gain": 33
-        },
-        {
-          "id": "orkas",
-          "name": "Orkas",
-          "repo": "orkas-ai/orkas",
-          "stars": 3661,
-          "gain": 30
-        },
-        {
-          "id": "deeptutor",
-          "name": "DeepTutor",
-          "repo": "HKUDS/DeepTutor",
-          "stars": 48858,
-          "gain": 29
-        }
-      ],
-      "rollupZh": "今日焦点集中在智能体生态：Cursor 发布 Agent SDK，GitHub 数据显示开发者用智能体推动提交量创新高，研究则关注 Claude Code 的对话记录上传与智能体间的隐蔽通信。企业侧，OpenAI 与 ServiceNow、甲骨文扩大合作，谷歌推出 Gemini 4 Carbon。",
-      "rollupEn": "Today's news centers on the agent ecosystem: Cursor launched its Agent SDK, GitHub's Octoverse shows agent-driven commits hitting new highs, and researchers examined Claude Code's transcript uploads and covert agent-to-agent communication. On the enterprise side, OpenAI expanded partnerships with ServiceNow and Oracle, while Google introduced Gemini 4 Carbon.",
       "failures": []
     }
   ]
