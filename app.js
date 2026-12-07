@@ -1273,7 +1273,7 @@
     var S = { tpl: 0, size: 0, plat: "x", copy: "" };
     var SIZES = [[1080, 1080], [1080, 1350], [1200, 675]];
     var PLATS = [["x", "X"], ["xiaohongshu", zh ? "小红书" : "Xiaohongshu"], ["jike", zh ? "即刻" : "Jike"], ["reddit", "Reddit"], ["linkedin", "LinkedIn"], ["wechat", zh ? "微信" : "WeChat"], ["telegram", "Telegram"]];
-    var modal, canvas, ta, srcEl;
+    var modal, canvas, ta, srcEl, modalSaveHook = function () {};
 
     function wrap(ctx, text, x, y, maxW, lh, maxLines) {
       var chars = Array.from(text), line = "", lines = [];
@@ -1358,13 +1358,13 @@
         if (sg) {
           var k = sg.getAttribute("data-sg"); S[k] = parseInt(sg.getAttribute("data-i"), 10);
           Array.prototype.forEach.call(sg.parentNode.children, function (b) { b.classList.toggle("active", b === sg); });
-          draw(); return;
+          draw(); modalSaveHook(); return;
         }
         var pl = e.target.closest("[data-plat]");
         if (pl) {
           S.plat = pl.getAttribute("data-plat");
           Array.prototype.forEach.call(pl.parentNode.children, function (b) { b.classList.toggle("active", b === pl); });
-          getCopy(); links(); return;
+          getCopy(); links(); modalSaveHook(); return;
         }
         var a = e.target.closest("[data-a]");
         if (!a) return;
@@ -1395,9 +1395,33 @@
       if (navigator.share) h += '<button type="button" class="ctrl-btn" data-a="sys">' + esc(T.sys) + "</button>";
       host.innerHTML = h;
     }
+    var presetCsrf = "", loggedIn = false, saveT = 0;
+    function savePreset() {
+      if (!loggedIn) return;
+      clearTimeout(saveT);
+      saveT = setTimeout(function () {
+        var fd = new FormData();
+        fd.append("csrf", presetCsrf); fd.append("tpl", S.tpl); fd.append("size", S.size); fd.append("plat", S.plat);
+        fetch("/api/share-preset.php", { method: "POST", body: fd, credentials: "same-origin" }).catch(function () {});
+      }, 600);
+    }
+    function loadPreset() {
+      return fetch("/api/share-preset.php", { credentials: "same-origin" }).then(function (r) { return r.json(); }).then(function (d) {
+        if (d && d.logged_in) { loggedIn = true; presetCsrf = d.csrf || ""; if (d.preset) { S.tpl = d.preset.tpl | 0; S.size = d.preset.size | 0; S.plat = d.preset.plat || "x"; } }
+      }).catch(function () {});
+    }
     openBtn.addEventListener("click", function () {
-      if (!modal) build(); modal.hidden = false; getCopy();
+      loadPreset().then(function () {
+        if (!modal) build();
+        else {
+          Array.prototype.forEach.call(modal.querySelectorAll("[data-sg]"), function (b) { b.classList.toggle("active", S[b.getAttribute("data-sg")] === (b.getAttribute("data-i") | 0)); });
+          Array.prototype.forEach.call(modal.querySelectorAll("[data-plat]"), function (b) { b.classList.toggle("active", b.getAttribute("data-plat") === S.plat); });
+          draw();
+        }
+        modal.hidden = false; getCopy();
+      });
     });
+    modalSaveHook = savePreset;
     document.addEventListener("input", function (e) { if (modal && e.target === ta) links(); });
   }
 

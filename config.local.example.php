@@ -23,6 +23,11 @@ return [
   // 分享文案（DeepSeek）。不填则使用固定模板文案
   'deepseek_api_key' => '',
 
+  // GitHub 登录（可选）：在 GitHub → Settings → Developer settings → OAuth Apps 创建，
+  // Authorization callback URL 填 https://tools.lfun.cloud/api/github-oauth.php
+  'github_client_id' => '',
+  'github_client_secret' => '',
+
   // 自检接口的令牌：访问 /api/selftest.php?token=xxx 时用
   'selftest_token' => '',
 ];

@@ -21,6 +21,9 @@ function cfg(?string $key = null) {
       'resend_key'  => getenv('LFUN_RESEND_KEY') ?: '',
       // DeepSeek：仅服务端使用（分享文案）。GitHub Secrets 只在 Actions 内可用，线上需在 config.local.php 单独配置
       'deepseek_api_key' => getenv('LFUN_DEEPSEEK_API_KEY') ?: '',
+      // GitHub OAuth App（可选）：回调地址 https://tools.lfun.cloud/api/github-oauth.php
+      'github_client_id' => getenv('LFUN_GITHUB_CLIENT_ID') ?: '',
+      'github_client_secret' => getenv('LFUN_GITHUB_CLIENT_SECRET') ?: '',
       'selftest_token' => getenv('LFUN_SELFTEST_TOKEN') ?: '',
       'debug' => false,
     ];

@@ -142,7 +142,8 @@ button{background:var(--g);color:#fff;font-weight:700;cursor:pointer;box-shadow:
 <form method="post"><input type="hidden" name="csrf" value="<?= h($csrf) ?>"><input type="hidden" name="action" value="login_request">
 <input name="_hp" style="display:none" tabindex="-1" autocomplete="off">
 <label>邮箱</label><input name="email" type="email" required autocomplete="email" placeholder="you@example.com">
-<p><button type="submit">发送登录链接</button></p></form></div>
+<p><button type="submit">发送登录链接</button></p></form>
+<?php if ((string) cfg('github_client_id') !== ''): ?><p style="text-align:center" class="muted">或</p><p><a href="/api/github-oauth.php"><button type="button" class="ghost" style="width:100%">使用 GitHub 登录（自动验证仓库归属）</button></a></p><?php endif; ?></div>
 <?php else: ?>
 <h1 style="margin:0 0 18px">我的工具</h1>
 <?php if (!$subs): ?><div class="card"><p>还没有关联到你的提交。用同一个邮箱在 <a href="/zh/submit/">提交页</a> 投稿后，下次登录会自动出现在这里。</p></div><?php endif; ?>
@@ -150,6 +151,7 @@ button{background:var(--g);color:#fff;font-weight:700;cursor:pointer;box-shadow:
 <div class="card">
   <h3><?= h(($r['tool_name'] ?? '') !== '' ? (string) $r['tool_name'] : (string) $r['repo_url']) ?>
     <span class="tag"><?= h($stLabel[$r['status']] ?? (string) $r['status']) ?></span>
+    <?php if (!empty($r['repo_verified'])): ?><span class="tag" style="background:#e9f7ef">仓库归属已验证</span><?php endif; ?>
     <?php if (!empty($pendingEdits[$sid])): ?><span class="tag">修改待复审</span><?php endif; ?></h3>
   <div class="muted"><?= h((string) $r['repo_url']) ?></div>
   <?php if ($r['status'] === 'approved' && $s): ?>
