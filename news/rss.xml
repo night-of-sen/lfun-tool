@@ -7,6 +7,21 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-08 · Daily News</title>
+      <link>https://tools.lfun.cloud/news/2026-12-08/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-08/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <description>GitHub dominates today&#39;s news: GitHub Actions suffered a disruption, while its blog claims Copilot Fusion ranks first among coding agents at one-third the cost. Simon Willison updated the LLM CLI with reasoning, OpenAI endpoints, and Datasette integration, and Hugging Face released harness adapters for everyone. Meanwhile, Hacker News debated whether AI-era skill is irrelevant, and OpenRouter&#39;s older model endpoints were reported to route to newer models.
+
+- The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) (Simon Willison)
+- Disruption with GitHub Actions (Hacker News)
+- Copilot Fusion: #1 among coding agents, at one-third the cost (GitHub Blog)
+- GitHub needs collective moderation primitives (Hacker News)
+- Ask HN: Is AI &quot;Skill&quot; Irrelevant? (Hacker News)
+- Harness Adapters for All, Now! (Hugging Face)
+- OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-07 · Daily News</title>
       <link>https://tools.lfun.cloud/news/2026-12-07/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-07/</guid>
@@ -212,22 +227,6 @@
 - The Download: preserving minds and weighing open AI risks (MIT Technology Review)
 - The Download: Pelosi’s successor targets AI and data centers face power woes (MIT Technology Review)
 - Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents (GitHub Blog)</description>
-    </item>
-    <item>
-      <title>2026-11-15 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-15/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-15/</guid>
-      <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights include a roughly 200-line pure Jax reimplementation of DeepSeek V3 and OpenAI&#39;s launch of ChatGPT Wallet alongside several enterprise customer stories. GitHub shared a guide to portable agent skills, while MIT Technology Review covered mind preservation, open AI risks and data-center power constraints.
-
-- Show HN: DeepSeek V3 in ~200 lines of pure Jax (Hacker News)
-- Introducing ChatGPT Wallet (OpenAI)
-- Shield helps technicians hand off legacy portal work with OpenAI (OpenAI)
-- Build once, run on any agent: A practical guide to agent skills (GitHub Blog)
-- How Amplitude ships product improvements in 1–2 days with OpenAI (OpenAI)
-- Gondola doubles revenue as its team builds more with Codex (OpenAI)
-- The Download: preserving minds and weighing open AI risks (MIT Technology Review)
-- The Download: Pelosi’s successor targets AI and data centers face power woes (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

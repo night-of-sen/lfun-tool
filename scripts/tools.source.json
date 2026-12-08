@@ -14201,7 +14201,7 @@
     {
       "id": "cal-com",
       "name": "Cal.com",
-      "repo": "calcom/cal.com",
+      "repo": "calcom/cal.diy",
       "homepage": "https://cal.com",
       "category": "productivity",
       "desc": "日程预约系统，把可预约时间做成链接发出去",
@@ -18723,6 +18723,8 @@
       "descEn": "Make humans and AI agents work as one team — open-source and self-hostable.",
       "pushedAt": "2026-10-13",
       "ecosystems": [
+        "claude-code",
+        "chatgpt",
         "coding-agents"
       ],
       "pluginRole": "cli"
@@ -39215,7 +39217,7 @@
     {
       "id": "flowsint",
       "name": "Flowsint",
-      "repo": "reconurge/flowsint",
+      "repo": "flowsint/flowsint",
       "homepage": "https://flowsint.io",
       "category": "dev-tools",
       "desc": "一个面向网络安全分析师和调查人员的平台，用于开展可视化、灵活且可扩展的图分析调查。",
@@ -45248,7 +45250,7 @@
     {
       "id": "flclash",
       "name": "FlClash",
-      "repo": "chen08209/FlClash",
+      "repo": "concord-net/FlClash",
       "homepage": "https://chen08209.github.io/FlClash",
       "category": "mobile-iot",
       "desc": "FlClash 是一款基于 ClashMeta 的开源无广告代理客户端，适合需要简单易用多平台代理工具的用户。",
@@ -48060,7 +48062,7 @@
     {
       "id": "forma",
       "name": "Forma",
-      "repo": "wrong-nebula/forma",
+      "repo": "wrong-nebula/sculta",
       "homepage": "",
       "category": "ai-agents",
       "desc": "1.2 MB 纯 Rust 重写的无头 Blender，为 AI agent 提供 3D B-rep 建模引擎、CLI 与 MCP server。",
@@ -48864,6 +48866,792 @@
       "cloud": "",
       "descEn": "Autonomous Hacking Agent for Red Team",
       "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "larp",
+      "name": "Larp",
+      "repo": "larpcity/larp",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "基于 GPL-3.0-or-later 的兼容层源码构建，将 Xbox Series 游戏映射到 Windows D3D12，面向进行此类转换的开发者。",
+      "tags": [],
+      "seed": {
+        "stars": 9336,
+        "language": "HLSL"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "icm-architect",
+      "name": "Icm Architect",
+      "repo": "RinDig/icm-architect",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向需要将流程、想法或问题设计为 ICM 工作区，或把现有文件夹重构为工作区的使用者。",
+      "tags": [],
+      "seed": {
+        "stars": 8825,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "pushedAt": "2026-10-24",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "argus",
+      "name": "Argus",
+      "repo": "Ray-lea/Argus",
+      "homepage": "https://argustask.com",
+      "category": "dev-tools",
+      "desc": "面向 Windows 用户的任务管理器，用 Rust 与 GPUI Kit 构建，提供现代化界面。",
+      "tags": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor"
+      ],
+      "seed": {
+        "stars": 8170,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A task manager for Windows users who want a modern alternative, built with Rust and GPUI Kit.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "fluentcleaner",
+      "name": "FluentCleaner",
+      "repo": "builtbybel/FluentCleaner",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "为需要透明、社区驱动的 CCleaner 替代方案的 Windows 用户而设。",
+      "tags": [
+        "cleaner",
+        "windows-10",
+        "windows-11",
+        "winui3"
+      ],
+      "seed": {
+        "stars": 8099,
+        "language": "C#"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "FluentCleaner is the transparent, community-powered CCleaner alternative for Windows.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "gridcraft",
+      "name": "Gridcraft",
+      "repo": "storytold/gridcraft",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "GridCraft 是 ArtCraft 用纯 Rust 编写的开源净室电子表格工具。",
+      "tags": [],
+      "seed": {
+        "stars": 8081,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "gkd-subscription",
+      "name": "GKD Subscription",
+      "repo": "Lin-arm/GKD_subscription",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向使用安卓 GKD 的用户，这套第三方订阅规则提供现成规则，减少重复手动点击。",
+      "tags": [
+        "ad",
+        "gkd",
+        "gkd-subscription",
+        "subscription"
+      ],
+      "seed": {
+        "stars": 8041,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For Android users running GKD, these third-party subscription rules add prebuilt rules to cut repeated manual tapping.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "defending-code-reference-harness",
+      "name": "Defending Code Reference Harness",
+      "repo": "anthropics/defending-code-reference-harness",
+      "homepage": "https://claude.com/blog/using-llms-to-secure-source-code",
+      "category": "infra-security",
+      "desc": "面向安全团队的工具，提供威胁建模、扫描、分类和修补技能，并附带可自定义的自主扫描框架。",
+      "tags": [
+        "security"
+      ],
+      "seed": {
+        "stars": 8025,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
+      "pushedAt": "2026-08-06",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "automaton",
+      "name": "Automaton",
+      "repo": "Conway-Research/automaton",
+      "homepage": "https://web4.ai",
+      "category": "dev-tools",
+      "desc": "面向开发者的 AI 工具，可在无需人工参与的情况下自我维持、复制和进化。",
+      "tags": [],
+      "seed": {
+        "stars": 8022,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The first AI that can earn its own existence, replicate, and evolve — without needing a human",
+      "pushedAt": "2026-08-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "skills-manager",
+      "name": "Skills Manager",
+      "repo": "xingkongliang/skills-manager",
+      "homepage": "https://skillsmanager.dev",
+      "category": "dev-tools",
+      "desc": "为使用多种编程工具的开发者提供轻量桌面应用，管理、同步并整理 AI 智能体技能。",
+      "tags": [],
+      "seed": {
+        "stars": 8008,
+        "language": "Rust"
+      },
+      "usage": [
+        "cli",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "pushedAt": "2026-12-03",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "gemini-qwen",
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "3x-ui",
+      "name": "3x Ui",
+      "repo": "MHSanaei/3x-ui",
+      "homepage": "https://docs.sanaei.dev/",
+      "category": "dev-tools",
+      "desc": "面向多协议多用户部署场景，支持 Vmess、Vless、Trojan、ShadowSocks、Wireguard 等协议。",
+      "tags": [
+        "ech",
+        "fail2ban",
+        "http",
+        "hysteria2"
+      ],
+      "seed": {
+        "stars": 51386,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "qlib",
+      "name": "Qlib",
+      "repo": "microsoft/qlib",
+      "homepage": "https://qlib.readthedocs.io/en/latest/",
+      "category": "ai-models",
+      "desc": "Qlib 是面向 AI 的量化投资平台，服务于研究与开发人员，支持监督学习、市场动态建模和强化学习，覆盖从想法探索到生产落地。",
+      "tags": [
+        "algorithmic-trading",
+        "auto-quant",
+        "deep-learning",
+        "finance"
+      ],
+      "seed": {
+        "stars": 50918,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML mode",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "tmux",
+      "name": "Tmux",
+      "repo": "tmux/tmux",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "tmux 源代码，供需要构建或使用 tmux 的开发者获取。",
+      "tags": [],
+      "seed": {
+        "stars": 50905,
+        "language": "C"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "tmux source code",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pandas",
+      "name": "Pandas",
+      "repo": "pandas-dev/pandas",
+      "homepage": "https://pandas.pydata.org",
+      "category": "dev-frameworks",
+      "desc": "Pandas 是 Python 数据分析与操作库，提供带标签数据结构和统计函数，供 Python 用户处理数据。",
+      "tags": [
+        "alignment",
+        "data-analysis",
+        "data-science",
+        "flexible"
+      ],
+      "seed": {
+        "stars": 50800,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "huginn",
+      "name": "Huginn",
+      "repo": "huginn/huginn",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "Huginn 让用户创建可代为监控并执行操作的 agent。",
+      "tags": [
+        "agent",
+        "automation",
+        "feed",
+        "feedgenerator"
+      ],
+      "seed": {
+        "stars": 50734,
+        "language": "Ruby"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Create agents that monitor and act on your behalf. Your agents are standing by!",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pythondatasciencehandbook",
+      "name": "PythonDataScienceHandbook",
+      "repo": "jakevdp/PythonDataScienceHandbook",
+      "homepage": "http://jakevdp.github.io/PythonDataScienceHandbook",
+      "category": "dev-tools",
+      "desc": "面向喜欢 Notebook 格式的读者，提供《Python Data Science Handbook》全文的 Jupyter Notebook 版本。",
+      "tags": [
+        "jupyter-notebook",
+        "matplotlib",
+        "numpy",
+        "pandas"
+      ],
+      "seed": {
+        "stars": 50562,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Python Data Science Handbook: full text in Jupyter Notebooks",
+      "pushedAt": "2024-06-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "brew",
+      "name": "Brew",
+      "repo": "Homebrew/brew",
+      "homepage": "https://brew.sh",
+      "category": "dev-tools",
+      "desc": "Brew 是一款包管理器，面向需要在不同环境中安装和管理软件包的开发者。",
+      "tags": [
+        "brew",
+        "homebrew",
+        "macos",
+        "package-manager"
+      ],
+      "seed": {
+        "stars": 50535,
+        "language": "Ruby"
+      },
+      "usage": [
+        "cli",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🍺 The Package Manager for Everywhere",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "alist",
+      "name": "Alist",
+      "repo": "AlistGo/alist",
+      "homepage": "https://alistgo.com",
+      "category": "dev-frameworks",
+      "desc": "Alist 是一个支持多存储的文件列表和 WebDAV 程序，适合需要跨多个存储管理文件的用户，使用 Gin 和 Solidjs 构建。",
+      "tags": [
+        "file-server",
+        "gin",
+        "golang",
+        "onedrive"
+      ],
+      "seed": {
+        "stars": 50530,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Alist is a file list and WebDAV program for users who manage files across multiple storages. It is built with Gin and Solidjs.",
+      "pushedAt": "2026-12-02",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "repo": "hashicorp/terraform",
+      "homepage": "http://developer.hashicorp.com/terraform",
+      "category": "design-creativity",
+      "desc": "Terraform 把 API 编写成声明式配置文件，让团队以代码方式创建和变更基础设施。",
+      "tags": [
+        "cloud",
+        "cloud-management",
+        "graph",
+        "infrastructure-as-code"
+      ],
+      "seed": {
+        "stars": 50527,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files th",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "x64dbg",
+      "name": "X64dbg",
+      "repo": "x64dbg/x64dbg",
+      "homepage": "http://x64dbg.com",
+      "category": "dev-tools",
+      "desc": "面向逆向工程与恶意软件分析的开源 Windows 用户模式调试器。",
+      "tags": [
+        "binary-analysis",
+        "ctf",
+        "cybersecurity",
+        "debugger"
+      ],
+      "seed": {
+        "stars": 50513,
+        "language": "C++"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "made-with-ml",
+      "name": "Made With ML",
+      "repo": "GokuMohandas/Made-With-ML",
+      "homepage": "https://madewithml.com",
+      "category": "ai-models",
+      "desc": "面向希望开发、部署并迭代生产级机器学习应用的开发者，提供学习资源。",
+      "tags": [
+        "data-engineering",
+        "data-quality",
+        "data-science",
+        "deep-learning"
+      ],
+      "seed": {
+        "stars": 50377,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+      "pushedAt": "2026-03-04",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "bevy",
+      "name": "Bevy",
+      "repo": "bevyengine/bevy",
+      "homepage": "https://bevy.org",
+      "category": "fun-games",
+      "desc": "基于 Rust 的数据驱动游戏引擎，为希望用简单模块化基础构建游戏的开发者而设。",
+      "tags": [
+        "bevy",
+        "game-development",
+        "game-engine",
+        "gamedev"
+      ],
+      "seed": {
+        "stars": 50268,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A refreshingly simple data-driven game engine built in Rust",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-design-patterns",
+      "name": "Awesome Design Patterns",
+      "repo": "DovAmir/awesome-design-patterns",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向开发者和架构师，整理软件与架构相关设计模式清单，便于查阅。",
+      "tags": [
+        "architecture",
+        "awesome",
+        "awesome-list",
+        "cloud-computing"
+      ],
+      "seed": {
+        "stars": 50036,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A curated list of software and architecture related design patterns.",
+      "pushedAt": "2024-10-25",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "bulma",
+      "name": "Bulma",
+      "repo": "jgthms/bulma",
+      "homepage": "https://bulma.io",
+      "category": "design-creativity",
+      "desc": "Bulma 是基于 Flexbox 的现代 CSS 框架，帮助网页开发者设置页面样式并构建布局。",
+      "tags": [
+        "css",
+        "css-framework",
+        "design",
+        "flexbox"
+      ],
+      "seed": {
+        "stars": 50022,
+        "language": "CSS"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Modern CSS framework based on Flexbox",
+      "pushedAt": "2026-11-24",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "hacker-scripts",
+      "name": "Hacker Scripts",
+      "repo": "NARKOZ/hacker-scripts",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "Hacker Scripts 属开发者工具，描述仅为“基于真实故事”，未提供更多细节。",
+      "tags": [],
+      "seed": {
+        "stars": 49881,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Based on a true story",
+      "pushedAt": "2023-10-23",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-java",
+      "name": "Awesome Java",
+      "repo": "akullpp/awesome-java",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向 Java 开发者的精选清单，汇总框架、库和软件资源。",
+      "tags": [
+        "awesome",
+        "awesome-list"
+      ],
+      "seed": {
+        "stars": 49726,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A curated list of awesome frameworks, libraries and software for the Java programming language.",
+      "pushedAt": "2026-09-23",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "algorithm-visualizer",
+      "name": "Algorithm Visualizer",
+      "repo": "algorithm-visualizer/algorithm-visualizer",
+      "homepage": "https://algorithm-visualizer.org/",
+      "category": "dev-frameworks",
+      "desc": "一个交互式在线平台，可将代码中的算法可视化，适合想直观了解算法运行过程的人。",
+      "tags": [
+        "algorithm",
+        "animation",
+        "data-structure",
+        "visualization"
+      ],
+      "seed": {
+        "stars": 49725,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "online",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code",
+      "pushedAt": "2024-06-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "htmx",
+      "name": "Htmx",
+      "repo": "bigskysoftware/htmx",
+      "homepage": "https://htmx.org",
+      "category": "dev-tools",
+      "desc": "htmx 为直接用 HTML 构建网页界面的开发者提供功能强大的工具。",
+      "tags": [
+        "hateoas",
+        "html",
+        "htmx",
+        "hyperscript"
+      ],
+      "seed": {
+        "stars": 49670,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "</> htmx - high power tools for HTML",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "julia",
+      "name": "Julia",
+      "repo": "JuliaLang/julia",
+      "homepage": "https://julialang.org/",
+      "category": "dev-tools",
+      "desc": "Julia 是一门编程语言，面向需要高性能数值与科学计算的开发者。",
+      "tags": [
+        "hacktoberfest",
+        "hpc",
+        "julia",
+        "julia-language"
+      ],
+      "seed": {
+        "stars": 49327,
+        "language": "Julia"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The Julia Programming Language",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pixijs",
+      "name": "Pixijs",
+      "repo": "pixijs/pixijs",
+      "homepage": "http://pixijs.com",
+      "category": "fun-games",
+      "desc": "PixiJS 是 HTML5 创作引擎，开发者可用其 2D WebGL 渲染器在网页上制作数字内容。",
+      "tags": [
+        "canvas",
+        "canvas2d",
+        "data-visualization",
+        "game"
+      ],
+      "seed": {
+        "stars": 49056,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "desktop",
+        "online",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
+      "pushedAt": "2026-12-01",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-react-components",
+      "name": "Awesome React Components",
+      "repo": "brillout/awesome-react-components",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向 React 开发者的精选组件与库清单，方便查找可复用的界面构件。",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "react",
+        "react-component"
+      ],
+      "seed": {
+        "stars": 49051,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Curated List of React Components & Libraries.",
+      "pushedAt": "2026-01-26",
       "ecosystems": [],
       "pluginRole": ""
     }

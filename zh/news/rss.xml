@@ -7,6 +7,21 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-08 · 每日新闻</title>
+      <link>https://tools.lfun.cloud/zh/news/2026-12-08/</link>
+      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-08/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日 GitHub 成为焦点：Actions 出现服务中断，同时其博客宣称 Copilot Fusion 以三分之一成本位居编程智能体第一。Simon Willison 更新 LLM CLI，加入推理、OpenAI 端点与 Datasette 集成；Hugging Face 推出面向所有人的 harness 适配器。社区方面，Hacker News 讨论 AI 时代技能是否已无关紧要，并有人指出 OpenRouter 旧模型端点实际指向新模型。
+
+- 支持推理、OpenAI 端点并集成 Datasette 的 LLM 命令行工具（Datasette 降临节第 7 天） (Simon Willison)
+- GitHub Actions 出现服务中断 (Hacker News)
+- Copilot Fusion：成本仅三分之一，位居编程智能体第一 (GitHub Blog)
+- GitHub 需要集体审核基础机制 (Hacker News)
+- Ask HN：AI“技能”是否已无关紧要？ (Hacker News)
+- 面向所有人的 Harness 适配器，现已推出 (Hugging Face)
+- OpenRouter 的 GPT-4 与 GPT-3.5 端点实际指向 GPT-4.1 mini 或 4o (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-07 · 每日新闻</title>
       <link>https://tools.lfun.cloud/zh/news/2026-12-07/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-07/</guid>
@@ -212,22 +227,6 @@
 - The Download：保存心智与权衡开放AI风险 (MIT Technology Review)
 - The Download：佩洛西继任者瞄准AI，数据中心面临电力困境 (MIT Technology Review)
 - Octoverse：2026年开发者用智能体构建，提交与推送量创新高 (GitHub Blog)</description>
-    </item>
-    <item>
-      <title>2026-11-15 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-15/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-15/</guid>
-      <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今日焦点包括用约200行纯 Jax 复现 DeepSeek V3 的开源尝试，以及 OpenAI 推出 ChatGPT 钱包并连发多份企业客户案例。GitHub 发布跨智能体技能指南，MIT 科技评论则关注心智保存、开放 AI 风险与数据中心电力瓶颈。
-
-- Show HN：用约200行纯 Jax 实现 DeepSeek V3 (Hacker News)
-- OpenAI 推出 ChatGPT 钱包 (OpenAI)
-- Shield 借助 OpenAI 接手技术人员遗留门户工作 (OpenAI)
-- 一次构建，随处运行：智能体技能实用指南 (GitHub Blog)
-- Amplitude 如何借助 OpenAI 在1–2天内交付产品改进 (OpenAI)
-- Gondola 团队借助 Codex 加强开发，营收翻倍 (OpenAI)
-- The Download：保存心智与权衡开放 AI 风险 (MIT Technology Review)
-- The Download：佩洛西继任者瞄准 AI，数据中心面临电力困境 (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

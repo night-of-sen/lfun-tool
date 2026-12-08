@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:50:07.072Z",
+  "generatedAt": "2026-12-08T01:11:01.056Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -7108,6 +7108,130 @@
     "sellbird": {
       "en": "Sellbird is an open-source cold email platform that finds prospects, verifies emails, writes and sends messages, and handles replies on your Claude or ChatGPT plan.",
       "zh": "Sellbird 是开源冷邮件平台，面向冷邮件使用者，可寻找潜在客户、验证邮箱、撰写并发送邮件、处理回复，运行在你的 Claude 或 ChatGPT 计划上。"
+    },
+    "qlib": {
+      "en": "Qlib is an AI-oriented quant investment platform for researchers and developers, supporting supervised learning, market dynamics modeling, and RL from idea exploration to production.",
+      "zh": "Qlib 是面向 AI 的量化投资平台，服务于研究与开发人员，支持监督学习、市场动态建模和强化学习，覆盖从想法探索到生产落地。"
+    },
+    "tmux": {
+      "en": "Source code for tmux, aimed at developers who want to build or work with tmux.",
+      "zh": "tmux 源代码，供需要构建或使用 tmux 的开发者获取。"
+    },
+    "3x-ui": {
+      "en": "For multi-protocol, multi-user deployments, it supports Vmess, Vless, Trojan, ShadowSocks, Wireguard and more.",
+      "zh": "面向多协议多用户部署场景，支持 Vmess、Vless、Trojan、ShadowSocks、Wireguard 等协议。"
+    },
+    "pandas": {
+      "en": "Pandas is a Python library for data analysis and manipulation, offering labeled data structures and statistical functions for Python users.",
+      "zh": "Pandas 是 Python 数据分析与操作库，提供带标签数据结构和统计函数，供 Python 用户处理数据。"
+    },
+    "huginn": {
+      "en": "Huginn lets users create agents that monitor and act on their behalf.",
+      "zh": "Huginn 让用户创建可代为监控并执行操作的 agent。"
+    },
+    "brew": {
+      "en": "Brew is a package manager for developers who need to install and manage software packages across environments.",
+      "zh": "Brew 是一款包管理器，面向需要在不同环境中安装和管理软件包的开发者。"
+    },
+    "alist": {
+      "en": "Alist is a file list and WebDAV program for users who manage files across multiple storages. It is built with Gin and Solidjs.",
+      "zh": "Alist 是一个支持多存储的文件列表和 WebDAV 程序，适合需要跨多个存储管理文件的用户，使用 Gin 和 Solidjs 构建。"
+    },
+    "pythondatasciencehandbook": {
+      "en": "Provides the full text of the Python Data Science Handbook in Jupyter Notebooks for readers who prefer notebook format.",
+      "zh": "面向喜欢 Notebook 格式的读者，提供《Python Data Science Handbook》全文的 Jupyter Notebook 版本。"
+    },
+    "terraform": {
+      "en": "Terraform lets teams safely and predictably create and change infrastructure by codifying APIs into declarative configuration files treated as code.",
+      "zh": "Terraform 把 API 编写成声明式配置文件，让团队以代码方式创建和变更基础设施。"
+    },
+    "x64dbg": {
+      "en": "An open-source user mode debugger for Windows, optimized for reverse engineering and malware analysis.",
+      "zh": "面向逆向工程与恶意软件分析的开源 Windows 用户模式调试器。"
+    },
+    "made-with-ml": {
+      "en": "A learning resource for developers who want to build, deploy and iterate on production-grade ML applications.",
+      "zh": "面向希望开发、部署并迭代生产级机器学习应用的开发者，提供学习资源。"
+    },
+    "bulma": {
+      "en": "Bulma is a modern CSS framework based on Flexbox that helps web developers style pages and build layouts.",
+      "zh": "Bulma 是基于 Flexbox 的现代 CSS 框架，帮助网页开发者设置页面样式并构建布局。"
+    },
+    "bevy": {
+      "en": "A data-driven game engine in Rust for developers who want a simple, modular foundation for building games.",
+      "zh": "基于 Rust 的数据驱动游戏引擎，为希望用简单模块化基础构建游戏的开发者而设。"
+    },
+    "awesome-design-patterns": {
+      "en": "For developers and architects, a curated list of software and architecture design patterns to consult.",
+      "zh": "面向开发者和架构师，整理软件与架构相关设计模式清单，便于查阅。"
+    },
+    "hacker-scripts": {
+      "en": "Hacker Scripts is a developer tool described only as 'based on a true story'; no further details are provided.",
+      "zh": "Hacker Scripts 属开发者工具，描述仅为“基于真实故事”，未提供更多细节。"
+    },
+    "awesome-java": {
+      "en": "A curated list of Java frameworks, libraries and software for developers seeking resources.",
+      "zh": "面向 Java 开发者的精选清单，汇总框架、库和软件资源。"
+    },
+    "htmx": {
+      "en": "htmx offers high-power tools for developers who build web interfaces directly with HTML.",
+      "zh": "htmx 为直接用 HTML 构建网页界面的开发者提供功能强大的工具。"
+    },
+    "julia": {
+      "en": "Julia is a programming language for developers who need high-performance numerical and scientific computing.",
+      "zh": "Julia 是一门编程语言，面向需要高性能数值与科学计算的开发者。"
+    },
+    "algorithm-visualizer": {
+      "en": "An interactive online platform that visualizes algorithms from code for anyone who wants to see how algorithms work.",
+      "zh": "一个交互式在线平台，可将代码中的算法可视化，适合想直观了解算法运行过程的人。"
+    },
+    "awesome-react-components": {
+      "en": "A curated list of React components and libraries for developers seeking reusable UI building blocks.",
+      "zh": "面向 React 开发者的精选组件与库清单，方便查找可复用的界面构件。"
+    },
+    "argus": {
+      "en": "A task manager for Windows users who want a modern alternative, built with Rust and GPUI Kit.",
+      "zh": "面向 Windows 用户的任务管理器，用 Rust 与 GPUI Kit 构建，提供现代化界面。"
+    },
+    "icm-architect": {
+      "en": "For builders who need to turn a process, idea, or problem into an ICM workspace, or restructure an existing folder into one.",
+      "zh": "面向需要将流程、想法或问题设计为 ICM 工作区，或把现有文件夹重构为工作区的使用者。"
+    },
+    "pixijs": {
+      "en": "PixiJS is an HTML5 creation engine that developers can use to build 2D digital content for the web with a WebGL renderer.",
+      "zh": "PixiJS 是 HTML5 创作引擎，开发者可用其 2D WebGL 渲染器在网页上制作数字内容。"
+    },
+    "fluentcleaner": {
+      "en": "For Windows users who want a transparent, community-powered alternative to CCleaner.",
+      "zh": "为需要透明、社区驱动的 CCleaner 替代方案的 Windows 用户而设。"
+    },
+    "gridcraft": {
+      "en": "GridCraft is an open-source, clean-room spreadsheet written in pure Rust by ArtCraft.",
+      "zh": "GridCraft 是 ArtCraft 用纯 Rust 编写的开源净室电子表格工具。"
+    },
+    "gkd-subscription": {
+      "en": "For Android users running GKD, these third-party subscription rules add prebuilt rules to cut repeated manual tapping.",
+      "zh": "面向使用安卓 GKD 的用户，这套第三方订阅规则提供现成规则，减少重复手动点击。"
+    },
+    "bla": {
+      "en": "Open-source Blue Defense MCP server and CLI that protects JS/TS, Electron ASAR, WASM, Python, binaries, SQLite, GGUF/Safetensors and Android DEX from AI reverse-engineering agents.",
+      "zh": "开源 Blue Defense MCP 服务器与 CLI，帮开发者保护代码免受 AI 逆向工程智能体攻击。"
+    },
+    "defending-code-reference-harness": {
+      "en": "A harness for security teams that provides skills for threat modeling, scanning, triage, and patching, with a customizable autonomous scanning harness.",
+      "zh": "面向安全团队的工具，提供威胁建模、扫描、分类和修补技能，并附带可自定义的自主扫描框架。"
+    },
+    "automaton": {
+      "en": "An AI tool for developers that can sustain itself, replicate, and evolve without human involvement.",
+      "zh": "面向开发者的 AI 工具，可在无需人工参与的情况下自我维持、复制和进化。"
+    },
+    "skills-manager": {
+      "en": "A lightweight desktop app for developers to manage, sync, and organize AI agent skills across 50+ coding tools.",
+      "zh": "为使用多种编程工具的开发者提供轻量桌面应用，管理、同步并整理 AI 智能体技能。"
+    },
+    "larp": {
+      "en": "A GPL-3.0-or-later source build of a compatibility layer that maps Xbox Series titles to Windows D3D12, for developers working on such translations.",
+      "zh": "基于 GPL-3.0-or-later 的兼容层源码构建，将 Xbox Series 游戏映射到 Windows D3D12，面向进行此类转换的开发者。"
     }
   }
 }

@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-573M99RHVE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-573M99RHVE');
+</script>
+<title>Brew · 开发与命令行工具 · 开源工具集</title>
+<meta name="description" content="Brew - Brew 是一款包管理器，面向需要在不同环境中安装和管理软件包的开发者。 ★ 50.5k · Ruby · BSD-2-Clause">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://tools.lfun.cloud/zh/tool/brew/">
+<link rel="alternate" hreflang="en" href="https://tools.lfun.cloud/tool/brew/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.lfun.cloud/zh/tool/brew/">
+<link rel="alternate" hreflang="x-default" href="https://tools.lfun.cloud/tool/brew/">
+<link rel="alternate" type="application/rss+xml" title="开源工具集 RSS" href="https://tools.lfun.cloud/zh/news/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="开源工具集">
+<meta property="og:title" content="Brew · 开发与命令行工具 · 开源工具集">
+<meta property="og:description" content="Brew - Brew 是一款包管理器，面向需要在不同环境中安装和管理软件包的开发者。 ★ 50.5k · Ruby · BSD-2-Clause">
+<meta property="og:url" content="https://tools.lfun.cloud/zh/tool/brew/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Brew · 开发与命令行工具 · 开源工具集">
+<meta name="twitter:description" content="Brew - Brew 是一款包管理器，面向需要在不同环境中安装和管理软件包的开发者。 ★ 50.5k · Ruby · BSD-2-Clause">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<link rel="stylesheet" href="/styles.css?v=66ccd64f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Brew","description":"Brew 是一款包管理器，面向需要在不同环境中安装和管理软件包的开发者。","url":"https://tools.lfun.cloud/zh/tool/brew/","inLanguage":"zh-CN","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","author":{"@type":"Organization","name":"Homebrew"},"keywords":"brew, homebrew, macos, package-manager","codeRepository":"https://github.com/Homebrew/brew","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tools.lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"开发与命令行工具","item":"https://tools.lfun.cloud/zh/category/dev-tools/"},{"@type":"ListItem","position":3,"name":"Brew","item":"https://tools.lfun.cloud/zh/tool/brew/"}]}</script>
+</head>
+<body data-lang="zh" data-nav="explore" data-rel="/zh/tool/brew/">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<div class="app-shell">
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+  <aside class="sidebar" id="app-sidebar" aria-label="导航">
+    <div class="sb-head">
+      <a class="sb-brand" href="/zh/">
+        <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+        <span class="brand-meta">
+          <strong>开源工具集</strong>
+          <small>tools.lfun.cloud</small>
+        </span>
+      </a>
+      <button type="button" class="icon-btn sb-close" id="sidebar-close" aria-label="筛选菜单"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+
+    <div class="sb-scroll">
+      <div class="sb-group">
+        <div class="sb-label"><span class="mono-idx">[01]</span> 核心频道</div>
+        <nav class="sb-list"><a class="sb-item" href="/zh/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-home"/></svg></span><span class="sb-txt">首页</span></a><a class="sb-item" href="/zh/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI Agent 生态</span><span class="sb-count">594</span></a><a class="sb-item" href="/zh/stacks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">实战组合栈</span><span class="sb-count">8</span></a><a class="sb-item" href="/zh/rankings/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-trophy"/></svg></span><span class="sb-txt">排行榜</span></a><a class="sb-item" href="/zh/explore/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">工具库</span><span class="sb-count">1807</span></a><a class="sb-item" href="/zh/online/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">在线工具</span><span class="sb-count">20</span></a><a class="sb-item" href="/zh/compare/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></span><span class="sb-txt">工具对比</span></a><a class="sb-item" href="/zh/news/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-news"/></svg></span><span class="sb-txt">新闻</span></a></nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="0">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="false">
+          <span><span class="mono-idx">[02]</span> 11 大 AI Agent 插件生态</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/zh/ai-agents/claude-code/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg></span><span class="sb-txt">Claude Code</span><span class="sb-count">228</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/chatgpt/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg></span><span class="sb-txt">ChatGPT</span><span class="sb-count">181</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/deepseek/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg></span><span class="sb-txt">DeepSeek</span><span class="sb-count">46</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/gemini-qwen/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg></span><span class="sb-txt">Gemini / Qwen</span><span class="sb-count">62</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/mcp/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg></span><span class="sb-txt">MCP</span><span class="sb-count">85</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/coding-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">Coding Agents</span><span class="sb-count">146</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/openclaw/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-openclaw"/></svg></span><span class="sb-txt">OpenClaw</span><span class="sb-count">23</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/rag-memory/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-rag-memory"/></svg></span><span class="sb-txt">RAG &amp; Memory</span><span class="sb-count">66</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/workflows/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-workflows"/></svg></span><span class="sb-txt">Workflows</span><span class="sb-count">97</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/local-llm/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">Local LLM</span><span class="sb-count">48</span></a><a class="sb-item sb-sub" href="/zh/ai-agents/browser-gui/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">Browser GUI</span><span class="sb-count">14</span></a></nav>
+      </div>
+
+      <div class="sb-group sb-acc" data-open="1">
+        <button type="button" class="sb-label sb-acc-btn" aria-expanded="true">
+          <span><span class="mono-idx">[03]</span> 全站 14 个功能领域</span>
+          <span class="sb-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span>
+        </button>
+        <nav class="sb-list sb-acc-body"><a class="sb-item sb-sub" href="/zh/category/ai-agents/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-agentHub"/></svg></span><span class="sb-txt">AI 助手与智能体</span><span class="sb-count">439</span></a><a class="sb-item sb-sub" href="/zh/category/ai-models/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></span><span class="sb-txt">大模型与推理引擎</span><span class="sb-count">84</span></a><a class="sb-item sb-sub active" href="/zh/category/dev-tools/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span><span class="sb-txt">开发与命令行工具</span><span class="sb-count">490</span></a><a class="sb-item sb-sub" href="/zh/category/dev-frameworks/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-grid"/></svg></span><span class="sb-txt">框架与组件库</span><span class="sb-count">77</span></a><a class="sb-item sb-sub" href="/zh/category/infra-security/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span><span class="sb-txt">基础设施与安全</span><span class="sb-count">107</span></a><a class="sb-item sb-sub" href="/zh/category/design-creativity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-compass"/></svg></span><span class="sb-txt">创作与设计</span><span class="sb-count">78</span></a><a class="sb-item sb-sub" href="/zh/category/video-media/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="sb-txt">视频与媒体</span><span class="sb-count">52</span></a><a class="sb-item sb-sub" href="/zh/category/writing-knowledge/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-fileText"/></svg></span><span class="sb-txt">写作与知识</span><span class="sb-count">39</span></a><a class="sb-item sb-sub" href="/zh/category/productivity/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-stacks"/></svg></span><span class="sb-txt">效率与协作</span><span class="sb-count">55</span></a><a class="sb-item sb-sub" href="/zh/category/marketing-growth/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-rss"/></svg></span><span class="sb-txt">营销与增长</span><span class="sb-count">69</span></a><a class="sb-item sb-sub" href="/zh/category/business-support/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span><span class="sb-txt">商业与客服</span><span class="sb-count">45</span></a><a class="sb-item sb-sub" href="/zh/category/mobile-iot/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></span><span class="sb-txt">移动与物联</span><span class="sb-count">50</span></a><a class="sb-item sb-sub" href="/zh/category/fun-games/"><span class="sb-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></span><span class="sb-txt">娱乐与游戏</span><span class="sb-count">59</span></a><a class="sb-item sb-sub" href="/zh/category/learning-lists/"><span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></span><span class="sb-txt">学习与清单资源</span><span class="sb-count">163</span></a></nav>
+      </div>
+    </div>
+
+    <div class="sb-foot">
+      <a class="sb-item" href="/zh/explore/#fav">
+        <span class="sb-ico"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg></span>
+        <span class="sb-txt">我的收藏</span>
+        <span class="sb-count" id="sb-fav-count">0</span>
+      </a>
+      <a class="sb-item" href="/zh/submit/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg></span>
+        <span class="sb-txt">提交收录</span>
+      </a>
+      <a class="sb-item" href="/account/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span>
+        <span class="sb-txt">创作者账号</span>
+      </a>
+      <a class="sb-item" href="/zh/partner/">
+        <span class="sb-ico"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-briefcase"/></svg></span>
+        <span class="sb-txt">商务合作</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn mobile-only" id="sidebar-toggle" aria-label="筛选菜单"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <button type="button" class="icon-btn desktop-only" id="sidebar-collapse" aria-label="筛选菜单" title="筛选菜单"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-menu"/></svg></button>
+        <nav class="topbar-crumbs" aria-label="Breadcrumb"><a href="/zh/">首页</a><span class="crumb-sep">/</span><a href="/zh/category/dev-tools/">开发与命令行工具</a><span class="crumb-sep">/</span><span class="crumb-cur">Brew</span></nav>
+      </div>
+
+      <button type="button" class="cmdk-trigger" id="cmdk-open" aria-label="搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…">
+        <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+        <span class="cmdk-ph">搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…</span>
+        <span class="cmdk-kbd"><kbd>/</kbd><kbd>⌘K</kbd></span>
+      </button>
+
+      <div class="topbar-right">
+        <a class="ctrl-btn lang-btn" href="/tool/brew/" hreflang="en">English</a>
+        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="切换主题" title="切换主题">
+          <span class="ico-sun"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-sun"/></svg></span>
+          <span class="ico-moon"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-moon"/></svg></span>
+        </button>
+        <a class="btn-primary topbar-submit" href="/zh/submit/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg><span>提交收录</span></a>
+      </div>
+    </header>
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+    <main class="page-body" id="main-content">
+<div class="detail-wrap">
+  <div class="detail-layout">
+    <article class="detail-main fx-card" data-id="brew" data-name="Brew" data-repo="Homebrew/brew" data-cat="dev-tools" data-stars="50535" data-desc="Brew 是一款包管理器，面向需要在不同环境中安装和管理软件包的开发者。">
+      <header class="detail-head">
+        <span class="icon-socket icon-socket-lg"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></span>
+        <div class="detail-head-info">
+          <div class="detail-title-row">
+            <h1 class="detail-name">Brew</h1>
+            
+          </div>
+          <div class="card-repo">Homebrew/brew</div>
+          <div class="card-meta"><span class="chip chip-price">开源免费</span></div>
+        </div>
+        <div class="detail-head-btns">
+          <button type="button" class="ctrl-btn" data-compare-toggle="brew" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>对比</span></button>
+          <button type="button" class="ctrl-btn" data-share-open><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg><span>分享卡片</span></button>
+          <button type="button" class="icon-btn fav-lg" data-fav="brew" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button>
+        </div>
+      </header>
+
+      <section class="detail-sec">
+        <h2 class="sr-only">核心定位与适用人群</h2>
+        <div class="tier-banner tier-install">
+          <strong>需下载安装</strong>
+          <span>下载安装到本机或命令行使用，不需要服务器。</span>
+        </div>
+        
+        <p class="detail-desc">Brew 是一款包管理器，面向需要在不同环境中安装和管理软件包的开发者。</p>
+        
+        <div class="tags-row"><span class="chip">brew</span><span class="chip">homebrew</span><span class="chip">macos</span><span class="chip">package-manager</span></div>
+        
+        
+        
+      </section>
+
+      
+      <section class="detail-sec deploy-block">
+      <div class="deploy-head">
+        <h2><span class="mono-idx">[03]</span> 快速上手与部署命令</h2>
+        <button class="ctrl-btn copy-btn" type="button" data-copy="git clone https://github.com/Homebrew/brew.git"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>复制</span></button>
+      </div>
+      <pre><code>git clone https://github.com/Homebrew/brew.git</code></pre>
+      <p class="deploy-note">官方 GitHub 仓库克隆命令，安装与配置步骤请查阅原仓库文档。</p>
+    </section>
+      
+      <section class="detail-sec">
+    <h2><span class="mono-idx">[05]</span> 常见问题与选型参考</h2>
+    <div class="faq-list"><article class="acc-item" data-open="true">
+      <button type="button" class="faq-btn" aria-expanded="true"><span>Brew 的定价与开源许可证情况如何？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>Brew 当前标注为「开源免费」，项目声明协议为 BSD-2-Clause。商用前建议核对原仓库 LICENSE 文件。</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>Brew 的部署门槛与运行环境要求是什么？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>Brew 属于「需下载安装」模式：下载安装到本机或命令行使用，不需要服务器。</p></div>
+    </article><article class="acc-item" data-open="false">
+      <button type="button" class="faq-btn" aria-expanded="false"><span>Brew 属于哪个技术生态或适用领域？</span><span class="faq-chev"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-chevronRight"/></svg></span></button>
+      <div class="faq-body"><p>本项目归类在「开发与命令行工具」，适合在对应技术栈中集成或对比选型。</p></div>
+    </article></div>
+  </section>
+    </article>
+
+    <aside class="detail-aside">
+      <div class="aside-card fx-card">
+        <div class="aside-actions">
+          <a class="btn-primary btn-block" href="https://github.com/Homebrew/brew/releases" target="_blank" rel="noopener" data-try="brew"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <a class="btn-secondary btn-block" href="https://github.com/Homebrew/brew" target="_blank" rel="noopener"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+          <button type="button" class="vote-btn vote-btn-lg" data-vote="brew"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span>点赞</span><span class="vote-n" data-vote-n="brew">0</span></button>
+        </div>
+        <dl class="specs-list"><div class="spec-row"><dt>星数</dt><dd>★ 50.5k</dd></div><div class="spec-row"><dt>分类排名</dt><dd>第 134 名</dd></div><div class="spec-row"><dt>语言</dt><dd>Ruby</dd></div><div class="spec-row"><dt>许可证</dt><dd>BSD-2-Clause</dd></div><div class="spec-row"><dt>价格说明</dt><dd>开源免费</dd></div><div class="spec-row"><dt>分类</dt><dd><a href="/zh/category/dev-tools/">开发与命令行工具</a></dd></div><div class="spec-row"><dt>最近更新</dt><dd>2026-12-07</dd></div><div class="spec-row"><dt>收录时间</dt><dd>2026-12-08</dd></div></dl>
+        <div class="aside-author">
+            <h3>作者</h3>
+            <p>Homebrew</p>
+            
+          </div>
+        <div class="aside-share"><div class="share-row">
+  <span class="share-label">分享</span>
+  <button type="button" class="ctrl-btn share-btn" data-share-copy="https://tools.lfun.cloud/zh/tool/brew/"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span>复制链接</span></button>
+  <a class="ctrl-btn share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftools.lfun.cloud%2Fzh%2Ftool%2Fbrew%2F&amp;text=Brew" target="_blank" rel="noopener"><span>X</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
+</div></div>
+      </div>
+
+      
+    </aside>
+  </div>
+
+  
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[PEERS]</span> 同生态热门工具与插件</h2></div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="node"><div class="card-head"><a class="icon-socket" href="/zh/tool/node/" aria-label="Node"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/node/"><span>Node</span></a></h3></div><div class="card-repo">nodejs/node</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="node" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="node" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Node.js JavaScript 运行时。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="node" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>123.7k</span></span><span class="stat-lang"><i style="background:#f1e05a"></i><span>JavaScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/nodejs/node/releases" target="_blank" rel="noopener" data-try="node"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="warp"><div class="card-head"><a class="icon-socket" href="/zh/tool/warp/" aria-label="Warp"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/warp/"><span>Warp</span></a></h3></div><div class="card-repo">warpdotdev/warp</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="warp" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="warp" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Warp 是源自终端的智能体开发环境，面向在命令行中工作的开发者。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="warp" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>66.2k</span></span><span class="stat-lang"><i style="background:#dea584"></i><span>Rust</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/warpdotdev/warp/releases" target="_blank" rel="noopener" data-try="warp"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="powershell"><div class="card-head"><a class="icon-socket" href="/zh/tool/powershell/" aria-label="PowerShell"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/powershell/"><span>PowerShell</span></a></h3></div><div class="card-repo">PowerShell/PowerShell</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="powershell" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="powershell" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">PowerShell 面向需要在不同系统上工作的用户，被描述为适用于每个系统的工具。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="powershell" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>56.4k</span></span><span class="stat-lang"><i style="background:#178600"></i><span>C#</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/PowerShell/PowerShell/releases" target="_blank" rel="noopener" data-try="powershell"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="recordly"><div class="card-head"><a class="icon-socket" href="/zh/tool/recordly/" aria-label="Recordly"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/recordly/"><span>Recordly</span></a></h3></div><div class="card-repo">webadderallorg/Recordly</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="recordly" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="recordly" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">无需剪辑技能即可制作精美的演示视频，支持 Mac/Windows/Linux。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/dev-tools/">开发与命令行工具</a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="recordly" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>38.1k</span></span><span class="stat-lang"><i style="background:#3178c6"></i><span>TypeScript</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/webadderallorg/Recordly/releases" target="_blank" rel="noopener" data-try="recordly"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="mono-idx">[COMBO]</span> 常搭配使用</h2>
+          <p class="sec-sub">同场景、不同分类的工具，常在同一工作流里配合使用。</p>
+        </div>
+      </div>
+      <div class="card-grid"><article class="tool-card fx-card" data-id="the-art-of-command-line"><div class="card-head"><a class="icon-socket" href="/zh/tool/the-art-of-command-line/" aria-label="The Art Of Command Line"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/the-art-of-command-line/"><span>The Art Of Command Line</span></a></h3></div><div class="card-repo">jlevy/the-art-of-command-line</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="the-art-of-command-line" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="the-art-of-command-line" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">用一页纸掌握命令行</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/learning-lists/">学习与清单资源</a><span class="chip chip-tier tier-resource">清单/资料</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="the-art-of-command-line" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>162.9k</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/jlevy/the-art-of-command-line" target="_blank" rel="noopener" data-try="the-art-of-command-line"><span>仓库</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="omlx"><div class="card-head"><a class="icon-socket" href="/zh/tool/omlx/" aria-label="Omlx"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/omlx/"><span>Omlx</span></a></h3></div><div class="card-repo">jundot/omlx</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="omlx" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="omlx" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存，可从 macOS 菜单栏管理</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-models/">大模型与推理引擎</a><a class="chip chip-eco" href="/zh/ai-agents/local-llm/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-local-llm"/></svg><span>Local LLM</span></a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="omlx" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>25.0k</span></span><span class="stat-lang"><i style="background:#3572A5"></i><span>Python</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/jundot/omlx/releases" target="_blank" rel="noopener" data-try="omlx"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="palmier-pro"><div class="card-head"><a class="icon-socket" href="/zh/tool/palmier-pro/" aria-label="Palmier Pro"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/palmier-pro/"><span>Palmier Pro</span></a></h3></div><div class="card-repo">palmier-io/palmier-pro</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="palmier-pro" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="palmier-pro" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">Palmier Pro 是一款为 AI 打造的 macOS 视频编辑器，面向处理 AI 生成内容的剪辑者。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/ai-agents/">AI 助手与智能体</a><a class="chip chip-eco" href="/zh/ai-agents/mcp/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg><span>MCP</span></a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="palmier-pro" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>14.8k</span></span><span class="stat-lang"><i style="background:#F05138"></i><span>Swift</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/palmier-io/palmier-pro/releases" target="_blank" rel="noopener" data-try="palmier-pro"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article><article class="tool-card fx-card" data-id="nx2apple"><div class="card-head"><a class="icon-socket" href="/zh/tool/nx2apple/" aria-label="NX2Apple"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-browser-gui"/></svg></a><div class="card-titles"><div class="card-title-row"><h3 class="card-title"><a class="scramble-target" href="/zh/tool/nx2apple/"><span>NX2Apple</span></a></h3></div><div class="card-repo">LNPANDY/NX2Apple</div></div><div class="card-quick"><button type="button" class="icon-btn" data-compare-toggle="nx2apple" title="对比" aria-label="对比"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg></button><button type="button" class="icon-btn" data-fav="nx2apple" title="收藏" aria-label="收藏"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-star"/></svg></button></div></div><p class="card-desc">面向想在 iPhone 或 iPad 上玩自己 Switch 游戏的人，提供一键式 macOS 应用，无需命令行。</p><div class="card-meta"><a class="chip chip-cat" href="/zh/category/mobile-iot/">移动与物联</a><span class="chip chip-tier tier-install">需下载安装</span></div><div class="card-foot"><div class="card-stats"><button type="button" class="vote-btn" data-vote="nx2apple" aria-label="点赞"><svg class="ic-xs" aria-hidden="true"><use href="/assets/icons.svg#i-heart"/></svg><span class="vote-n">0</span></button><span class="stat-stars"><svg class="ic-sm ic-fill" aria-hidden="true"><use href="/assets/icons.svg#i-starFill"/></svg><span>9.5k</span></span><span class="stat-lang"><i style="background:#F05138"></i><span>Swift</span></span></div><div class="card-actions"><a class="btn-card-go" href="https://github.com/LNPANDY/NX2Apple/releases" target="_blank" rel="noopener" data-try="nx2apple"><span>下载</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a></div></div></article></div>
+    </section>
+
+  <section class="section-block">
+      <div class="sec-head"><h2 class="sec-title"><span class="mono-idx">[ONLINE]</span> 即开即用 · 浏览器本地工具箱</h2></div>
+      <div class="online-grid"><a class="online-tile fx-card" href="/zh/online/json-format/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-json-format"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>JSON 格式化</span></h3><p class="online-tile-desc">格式化、压缩、校验 JSON，支持语法错误定位。数据不上传。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/zh/online/timestamp/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-clock"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>时间戳转换</span></h3><p class="online-tile-desc">Unix 时间戳与日期互转，显示当前时间戳。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a><a class="online-tile fx-card" href="/zh/online/case-convert/"><span class="icon-socket"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-on-case-convert"/></svg></span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>命名风格转换</span></h3><p class="online-tile-desc">在 camelCase / snake_case / kebab-case 等命名风格间互转。</p></div><span class="online-tile-go"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span></a></div>
+    </section>
+</div>
+</main>
+    <footer class="site-footer">
+      <div class="ft-inner">
+        <div class="ft-brand">
+          <div class="ft-brand-top">
+            <span class="brand-logo"><svg class="ic-lg" aria-hidden="true"><use href="/assets/icons.svg#i-brandMark"/></svg></span>
+            <div>
+              <strong>开源工具集</strong>
+              <p class="ft-sub">在线即用 / 可自托管 / 桌面应用 / 命令行</p>
+            </div>
+          </div>
+          <form class="nl-box" id="newsletter-form" data-news-form action="/api/subscribe.php" method="post">
+            <label for="nl-email" class="nl-label">订阅周报</label>
+            <p class="nl-desc">每周一期：新收录 Top 5 ＋ 涨星榜，随时可退订。</p>
+            <div class="nl-row">
+              <input type="text" name="_hp" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+              <input id="nl-email" type="email" name="email" required placeholder="you@domain.com" autocomplete="email">
+              <button type="submit" class="btn-primary">订阅</button>
+            </div>
+            <p class="nl-msg" id="nl-msg" data-news-msg aria-live="polite" hidden></p>
+          </form>
+        </div>
+        <div class="ft-col">
+        <h4>核心频道</h4>
+        <ul><li><a href="/zh/">首页</a></li><li><a href="/zh/ai-agents/">AI Agent 生态</a></li><li><a href="/zh/stacks/">实战组合栈</a></li><li><a href="/zh/rankings/">排行榜</a></li><li><a href="/zh/explore/">工具库</a></li><li><a href="/zh/online/">在线工具</a></li></ul>
+      </div><div class="ft-col">
+        <h4>11 大 AI Agent 插件生态</h4>
+        <ul><li><a href="/zh/ai-agents/claude-code/">Claude Code &amp; Skills</a></li><li><a href="/zh/ai-agents/chatgpt/">ChatGPT / OpenAI</a></li><li><a href="/zh/ai-agents/deepseek/">DeepSeek</a></li><li><a href="/zh/ai-agents/gemini-qwen/">Gemini / Qwen</a></li><li><a href="/zh/ai-agents/mcp/">MCP Protocol</a></li><li><a href="/zh/ai-agents/openclaw/">OpenClaw</a></li></ul>
+      </div><div class="ft-col">
+        <h4>站务与合作</h4>
+        <ul><li><a href="/zh/compare/">工具对比</a></li><li><a href="/zh/categories/">分类总览</a></li><li><a href="/zh/news/">新闻</a></li><li><a href="/zh/news/rss.xml">RSS 订阅</a></li><li><a href="/zh/submit/">提交收录</a></li><li><a href="/account/">创作者账号</a></li><li><a href="/zh/partner/">商务合作</a></li><li><a href="/zh/about/">关于本站</a></li><li><a href="/zh/disclaimer/">免责声明</a></li></ul>
+      </div>
+      </div>
+      <div class="ft-bottom">
+        <p>星数会持续变化，由 GitHub Actions 每周自动同步。 · Sync 2026-12-08</p>
+        <p>本站部分外链为联盟链接，不影响排序与收录。</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- ⌘K Global Command Palette -->
+<div class="modal-backdrop" id="cmdk-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cmdk-label">
+  <div class="modal-panel cmdk-panel">
+    <div class="cmdk-head">
+      <span class="cmdk-ico"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></span>
+      <label id="cmdk-label" class="sr-only">搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…</label>
+      <input type="search" id="cmdk-input" placeholder="搜索工具、DeepSeek/Claude 插件、组合栈或在线工具…" autocomplete="off" spellcheck="false">
+      <button type="button" class="icon-btn" id="cmdk-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="cmdk-ecos"><a class="cmdk-chip" href="/zh/ai-agents/claude-code/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-claude-code"/></svg><span>Claude Code</span></a><a class="cmdk-chip" href="/zh/ai-agents/chatgpt/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chatgpt"/></svg><span>ChatGPT</span></a><a class="cmdk-chip" href="/zh/ai-agents/deepseek/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-deepseek"/></svg><span>DeepSeek</span></a><a class="cmdk-chip" href="/zh/ai-agents/gemini-qwen/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-gemini-qwen"/></svg><span>Gemini / Qwen</span></a><a class="cmdk-chip" href="/zh/ai-agents/mcp/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mcp"/></svg><span>MCP</span></a><a class="cmdk-chip" href="/zh/ai-agents/coding-agents/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-coding-agents"/></svg><span>Coding Agents</span></a></div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+    <div class="cmdk-foot">
+      <span>输入关键词检索全站 1,747 个项目、11 大 AI 生态、8 套组合栈与 20 个在线工具</span>
+      <a href="/zh/explore/">进入完整筛选工具库 →</a>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Compare Tray -->
+<div class="compare-tray" id="compare-tray" hidden>
+  <div class="compare-tray-inner">
+    <div class="compare-tray-label"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>对比队列</span></div>
+    <div class="compare-chips" id="compare-chips"></div>
+    <div class="compare-tray-actions">
+      <button type="button" class="btn-primary" id="compare-open">并排对比</button>
+      <button type="button" class="btn-ghost" id="compare-clear">清空</button>
+    </div>
+  </div>
+</div>
+
+<!-- Compare Matrix Modal -->
+<div class="modal-backdrop" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+  <div class="modal-panel compare-panel">
+    <div class="modal-head">
+      <h3 id="compare-modal-title"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg><span>热门工具对比</span></h3>
+      <button type="button" class="icon-btn" id="compare-modal-close" aria-label="Close"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button>
+    </div>
+    <div class="modal-body" id="compare-body"></div>
+  </div>
+</div>
+
+<div class="toast-box" id="toast-box" aria-live="polite"></div>
+<script>window.__LANG__="zh";window.__ASSET_V__="66ccd64f";</script>
+<script src="/assets/i18n.zh.js?v=66ccd64f" defer></script>
+<script src="/app.js?v=66ccd64f" defer></script>
+
+</body>
+</html>

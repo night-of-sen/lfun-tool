@@ -12443,5 +12443,215 @@
     "source": "README.md",
     "rawLength": 16495,
     "fetchedAt": "2026-12-07T08:48:34.449Z"
+  },
+  "3x-ui": {
+    "summary": "3X-UI is an advanced, open-source web control panel for managing Xray-core servers. It provides a clean, multi-language interface for deploying, configuring, and monitoring a wide range of proxy and VPN protocols — from a single VPS to multi-node deployments.",
+    "docker": "docker compose --profile postgres up -d",
+    "source": "README.md",
+    "rawLength": 14209,
+    "fetchedAt": "2026-12-08T01:09:17.485Z"
+  },
+  "qlib": {
+    "summary": "Qlib is an open-source, AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms, i…",
+    "docker": "docker run -it --name <container name> -v <Mounted local directory>:/app pyqlib/qlib_image_stable:stable",
+    "source": "README.md",
+    "rawLength": 44170,
+    "fetchedAt": "2026-12-08T01:09:17.486Z"
+  },
+  "tmux": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-08T01:09:17.486Z",
+    "missing": true
+  },
+  "pandas": {
+    "summary": "pandas is a Python package that provides fast, flexible, and expressive data structures designed to make working with \"relational\" or \"labeled\" data both easy and intuitive. It aims to be the fundamental high-level building block for doing practical, real-world data analysis in Python. Additionally…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9911,
+    "fetchedAt": "2026-12-08T01:09:17.486Z"
+  },
+  "huginn": {
+    "summary": "Huginn is a system for building agents that perform automated tasks for you online. They can read the web, watch for events, and take actions on your behalf. Huginn's Agents create and consume events, propagating them along a directed graph. Think of it as a hackable version of IFTTT or Zapier on yo…",
+    "docker": "docker run -it -p 3000:3000 ghcr.io/huginn/huginn",
+    "source": "README.md",
+    "rawLength": 11291,
+    "fetchedAt": "2026-12-08T01:09:18.028Z"
+  },
+  "pythondatasciencehandbook": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3699,
+    "fetchedAt": "2026-12-08T01:09:18.028Z"
+  },
+  "brew": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8181,
+    "fetchedAt": "2026-12-08T01:09:18.028Z"
+  },
+  "alist": {
+    "summary": "AList is an open-source software, if you happen to like this project and want me to keep going, please consider sponsoring me or providing a single donation! Thanks for all the love and support: https://alistgo.com/guide/sponsor.html",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6832,
+    "fetchedAt": "2026-12-08T01:09:18.028Z"
+  },
+  "terraform": {
+    "summary": "Terraform is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing and popular service providers as well as custom in-house solutions.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3935,
+    "fetchedAt": "2026-12-08T01:09:18.028Z"
+  },
+  "x64dbg": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8920,
+    "fetchedAt": "2026-12-08T01:09:18.028Z"
+  },
+  "made-with-ml": {
+    "summary": "With our CI/CD workflow in place to deploy our application, we can now focus on continually improving our model. It becomes really easy to extend on this foundation to connect to scheduled runs (cron), data pipelines, drift detected through monitoring, online evaluation, etc. And we can easily add a…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 23446,
+    "fetchedAt": "2026-12-08T01:09:18.681Z"
+  },
+  "bevy": {
+    "summary": "Bevy is a refreshingly simple data-driven game engine built in Rust. It is free and open-source forever!",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7650,
+    "fetchedAt": "2026-12-08T01:09:18.681Z"
+  },
+  "awesome-design-patterns": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 17202,
+    "fetchedAt": "2026-12-08T01:09:18.681Z"
+  },
+  "bulma": {
+    "summary": "Bulma is a CSS framework. As such, the sole output is a single CSS file: bulma.css",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14240,
+    "fetchedAt": "2026-12-08T01:09:18.681Z"
+  },
+  "hacker-scripts": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3437,
+    "fetchedAt": "2026-12-08T01:09:18.681Z"
+  },
+  "awesome-java": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 180361,
+    "fetchedAt": "2026-12-08T01:09:18.681Z"
+  },
+  "algorithm-visualizer": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3280,
+    "fetchedAt": "2026-12-08T01:09:24.069Z"
+  },
+  "htmx": {
+    "summary": "htmx allows you to access AJAX, CSS Transitions, WebSockets and Server Sent Events directly in HTML, using attributes, so you can build modern user interfaces with the simplicity and power of hypertext",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3934,
+    "fetchedAt": "2026-12-08T01:09:24.069Z"
+  },
+  "julia": {
+    "summary": "Julia is a high-level, high-performance dynamic language for technical computing. The main homepage for Julia can be found at julialang.org. This is the GitHub repository of Julia source code, including instructions for compiling and installing Julia, below.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8301,
+    "fetchedAt": "2026-12-08T01:09:24.069Z"
+  },
+  "pixijs": {
+    "summary": "PixiJS is the fastest, most lightweight 2D library available for the web, working across all devices and allowing you to create rich, interactive graphics and cross-platform applications using WebGL and WebGPU.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5271,
+    "fetchedAt": "2026-12-08T01:09:24.069Z"
+  },
+  "awesome-react-components": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 90789,
+    "fetchedAt": "2026-12-08T01:09:24.069Z"
+  },
+  "larp": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 19311,
+    "fetchedAt": "2026-12-08T01:09:31.587Z"
+  },
+  "icm-architect": {
+    "summary": "ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person c…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3995,
+    "fetchedAt": "2026-12-08T01:09:31.587Z"
+  },
+  "argus": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12632,
+    "fetchedAt": "2026-12-08T01:09:31.587Z"
+  },
+  "fluentcleaner": {
+    "summary": "FluentCleaner doesn't guess what to delete. every rule comes from one of these files, all plain text, all readable before anything runs.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 17467,
+    "fetchedAt": "2026-12-08T01:09:32.293Z"
+  },
+  "gridcraft": {
+    "summary": "GridCraft is an engine-first Cargo workspace with enforced layering (cargo xtask layers). The egui frontend is a separate crate, so the UI can be swapped without touching the engine.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 27702,
+    "fetchedAt": "2026-12-08T01:09:32.293Z"
+  },
+  "gkd-subscription": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3717,
+    "fetchedAt": "2026-12-08T01:09:32.293Z"
+  },
+  "defending-code-reference-harness": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 18739,
+    "fetchedAt": "2026-12-08T01:09:32.293Z"
+  },
+  "automaton": {
+    "summary": "Automatons run on Conway Cloud — infrastructure where the customer is AI. Through the Conway Terminal , any agent can spin up Linux VMs, run frontier models (Claude Opus 4.6, GPT-5.2, Gemini 3, Kimi K2.5), register domains, and pay with stablecoins. No human account setup required.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7548,
+    "fetchedAt": "2026-12-08T01:09:32.293Z"
+  },
+  "skills-manager": {
+    "summary": "Skills, tags, presets, and per-agent skill toggles are backed up. Secrets (API keys, tokens, proxy settings) and machine-specific wiring never leave the machine. Skills over 100 MB stay local and are excluded from backup automatically (labeled on the Backup page). The SQLite database is not in Git —…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 18241,
+    "fetchedAt": "2026-12-08T01:09:32.293Z"
   }
 }

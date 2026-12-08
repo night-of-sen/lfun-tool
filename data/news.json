@@ -1,6 +1,320 @@
 {
-  "updatedAt": "2026-12-07T08:50:14.492Z",
+  "updatedAt": "2026-12-08T01:15:15.941Z",
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "link": "https://simonwillison.net/2026/Dec/7/llm/",
+          "source": "Simon Willison",
+          "date": "2026-12-07",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "支持推理、OpenAI 端点并集成 Datasette 的 LLM 命令行工具（Datasette 降临节第 7 天）",
+          "zh": "LLM CLI 新增推理能力、OpenAI 端点支持与 Datasette 集成。",
+          "en": "The LLM CLI adds reasoning, OpenAI endpoint support, and Datasette integration."
+        },
+        {
+          "title": "Disruption with GitHub Actions",
+          "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+          "source": "Hacker News",
+          "date": "2026-12-07",
+          "ecosystems": [],
+          "zhTitle": "GitHub Actions 出现服务中断",
+          "zh": "GitHub 状态页通报 GitHub Actions 发生故障。",
+          "en": "GitHub's status page reports a disruption affecting GitHub Actions."
+        },
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "source": "GitHub Blog",
+          "date": "2026-12-07",
+          "ecosystems": [
+            "coding-agents"
+          ],
+          "zhTitle": "Copilot Fusion：成本仅三分之一，位居编程智能体第一",
+          "zh": "GitHub 称 Copilot Fusion 以三分之一成本在编程智能体中排名第一。",
+          "en": "GitHub says Copilot Fusion ranks first among coding agents at one-third the cost."
+        },
+        {
+          "title": "GitHub needs collective moderation primitives",
+          "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "source": "Hacker News",
+          "date": "2026-12-07",
+          "ecosystems": [],
+          "zhTitle": "GitHub 需要集体审核基础机制",
+          "zh": "文章主张 GitHub 应提供集体审核的基础机制。",
+          "en": "The post argues GitHub needs collective moderation primitives."
+        },
+        {
+          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "link": "https://news.ycombinator.com/item?id=50796504",
+          "source": "Hacker News",
+          "date": "2026-12-07",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Ask HN：AI“技能”是否已无关紧要？",
+          "zh": "Hacker News 讨论 AI 时代个人技能是否已不再重要。",
+          "en": "Hacker News asks whether AI \"skill\" has become irrelevant."
+        },
+        {
+          "title": "Harness Adapters for All, Now!",
+          "link": "https://huggingface.co/blog/harness-adapters-for-all",
+          "source": "Hugging Face",
+          "date": "2026-12-07",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "面向所有人的 Harness 适配器，现已推出",
+          "zh": "Hugging Face 发文介绍面向各方的 harness 适配器。",
+          "en": "Hugging Face announces harness adapters available for everyone."
+        },
+        {
+          "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+          "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+          "source": "Hacker News",
+          "date": "2026-12-06",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "OpenRouter 的 GPT-4 与 GPT-3.5 端点实际指向 GPT-4.1 mini 或 4o",
+          "zh": "有人指出 OpenRouter 旧模型端点实际路由到较新的模型。",
+          "en": "OpenRouter's GPT-4 and GPT-3.5 endpoints reportedly route to GPT-4.1 mini or 4o."
+        }
+      ],
+      "toolsNew": [
+        {
+          "id": "larp",
+          "name": "Larp",
+          "repo": "larpcity/larp",
+          "stars": 9344
+        },
+        {
+          "id": "icm-architect",
+          "name": "Icm Architect",
+          "repo": "RinDig/icm-architect",
+          "stars": 8834
+        },
+        {
+          "id": "argus",
+          "name": "Argus",
+          "repo": "Ray-lea/Argus",
+          "stars": 8180
+        },
+        {
+          "id": "fluentcleaner",
+          "name": "FluentCleaner",
+          "repo": "builtbybel/FluentCleaner",
+          "stars": 8099
+        },
+        {
+          "id": "gridcraft",
+          "name": "Gridcraft",
+          "repo": "storytold/gridcraft",
+          "stars": 8081
+        },
+        {
+          "id": "gkd-subscription",
+          "name": "GKD Subscription",
+          "repo": "Lin-arm/GKD_subscription",
+          "stars": 8041
+        },
+        {
+          "id": "defending-code-reference-harness",
+          "name": "Defending Code Reference Harness",
+          "repo": "anthropics/defending-code-reference-harness",
+          "stars": 8025
+        },
+        {
+          "id": "automaton",
+          "name": "Automaton",
+          "repo": "Conway-Research/automaton",
+          "stars": 8022
+        },
+        {
+          "id": "skills-manager",
+          "name": "Skills Manager",
+          "repo": "xingkongliang/skills-manager",
+          "stars": 8008
+        },
+        {
+          "id": "3x-ui",
+          "name": "3x Ui",
+          "repo": "MHSanaei/3x-ui",
+          "stars": 51386
+        },
+        {
+          "id": "qlib",
+          "name": "Qlib",
+          "repo": "microsoft/qlib",
+          "stars": 50918
+        },
+        {
+          "id": "tmux",
+          "name": "Tmux",
+          "repo": "tmux/tmux",
+          "stars": 50905
+        },
+        {
+          "id": "pandas",
+          "name": "Pandas",
+          "repo": "pandas-dev/pandas",
+          "stars": 50800
+        },
+        {
+          "id": "huginn",
+          "name": "Huginn",
+          "repo": "huginn/huginn",
+          "stars": 50734
+        },
+        {
+          "id": "pythondatasciencehandbook",
+          "name": "PythonDataScienceHandbook",
+          "repo": "jakevdp/PythonDataScienceHandbook",
+          "stars": 50562
+        },
+        {
+          "id": "brew",
+          "name": "Brew",
+          "repo": "Homebrew/brew",
+          "stars": 50535
+        },
+        {
+          "id": "alist",
+          "name": "Alist",
+          "repo": "AlistGo/alist",
+          "stars": 50530
+        },
+        {
+          "id": "terraform",
+          "name": "Terraform",
+          "repo": "hashicorp/terraform",
+          "stars": 50527
+        },
+        {
+          "id": "x64dbg",
+          "name": "X64dbg",
+          "repo": "x64dbg/x64dbg",
+          "stars": 50513
+        },
+        {
+          "id": "made-with-ml",
+          "name": "Made With ML",
+          "repo": "GokuMohandas/Made-With-ML",
+          "stars": 50377
+        },
+        {
+          "id": "bevy",
+          "name": "Bevy",
+          "repo": "bevyengine/bevy",
+          "stars": 50268
+        },
+        {
+          "id": "awesome-design-patterns",
+          "name": "Awesome Design Patterns",
+          "repo": "DovAmir/awesome-design-patterns",
+          "stars": 50036
+        },
+        {
+          "id": "bulma",
+          "name": "Bulma",
+          "repo": "jgthms/bulma",
+          "stars": 50022
+        },
+        {
+          "id": "hacker-scripts",
+          "name": "Hacker Scripts",
+          "repo": "NARKOZ/hacker-scripts",
+          "stars": 49881
+        },
+        {
+          "id": "awesome-java",
+          "name": "Awesome Java",
+          "repo": "akullpp/awesome-java",
+          "stars": 49726
+        },
+        {
+          "id": "algorithm-visualizer",
+          "name": "Algorithm Visualizer",
+          "repo": "algorithm-visualizer/algorithm-visualizer",
+          "stars": 49725
+        },
+        {
+          "id": "htmx",
+          "name": "Htmx",
+          "repo": "bigskysoftware/htmx",
+          "stars": 49670
+        },
+        {
+          "id": "julia",
+          "name": "Julia",
+          "repo": "JuliaLang/julia",
+          "stars": 49327
+        },
+        {
+          "id": "pixijs",
+          "name": "Pixijs",
+          "repo": "pixijs/pixijs",
+          "stars": 49056
+        },
+        {
+          "id": "awesome-react-components",
+          "name": "Awesome React Components",
+          "repo": "brillout/awesome-react-components",
+          "stars": 49051
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "3x-ui",
+          "name": "3x Ui",
+          "repo": "MHSanaei/3x-ui",
+          "stars": 51386,
+          "gain": 51386
+        },
+        {
+          "id": "qlib",
+          "name": "Qlib",
+          "repo": "microsoft/qlib",
+          "stars": 50918,
+          "gain": 50918
+        },
+        {
+          "id": "tmux",
+          "name": "Tmux",
+          "repo": "tmux/tmux",
+          "stars": 50905,
+          "gain": 50905
+        },
+        {
+          "id": "pandas",
+          "name": "Pandas",
+          "repo": "pandas-dev/pandas",
+          "stars": 50800,
+          "gain": 50800
+        },
+        {
+          "id": "huginn",
+          "name": "Huginn",
+          "repo": "huginn/huginn",
+          "stars": 50734,
+          "gain": 50734
+        },
+        {
+          "id": "pythondatasciencehandbook",
+          "name": "PythonDataScienceHandbook",
+          "repo": "jakevdp/PythonDataScienceHandbook",
+          "stars": 50562,
+          "gain": 50562
+        }
+      ],
+      "rollupZh": "今日 GitHub 成为焦点：Actions 出现服务中断，同时其博客宣称 Copilot Fusion 以三分之一成本位居编程智能体第一。Simon Willison 更新 LLM CLI，加入推理、OpenAI 端点与 Datasette 集成；Hugging Face 推出面向所有人的 harness 适配器。社区方面，Hacker News 讨论 AI 时代技能是否已无关紧要，并有人指出 OpenRouter 旧模型端点实际指向新模型。",
+      "rollupEn": "GitHub dominates today's news: GitHub Actions suffered a disruption, while its blog claims Copilot Fusion ranks first among coding agents at one-third the cost. Simon Willison updated the LLM CLI with reasoning, OpenAI endpoints, and Datasette integration, and Hugging Face released harness adapters for everyone. Meanwhile, Hacker News debated whether AI-era skill is irrelevant, and OpenRouter's older model endpoints were reported to route to newer models.",
+      "failures": []
+    },
     {
       "date": "2026-12-07",
       "items": [
@@ -8592,196 +8906,6 @@
       ],
       "rollupZh": "今日OpenAI连发多条公告：更新Model Spec、推出网站AI训练偏好表达机制、发布社区安全报告与青少年保护，并主张合理使用惠及所有人。安全议题同样突出：有报告称Cursor市场上的Claude Code扩展存在后门，MIT科技评论呼吁实时监控AI代理行为。开发者生态方面，GitHub Octoverse显示2026年提交与推送创新高，思科则让工程师无限量使用AI token重写遗留代码。",
       "rollupEn": "OpenAI published a batch of updates: a revised Model Spec, easier ways for websites to express AI training preferences, a community safety report with new teen protections, and an argument that fair use benefits everyone. Security concerns also stood out, with a reported backdoor in the Claude Code VS Code extension on the Cursor Marketplace and MIT Technology Review calling for real-time monitoring of AI agents. On the developer side, GitHub's Octoverse reported record commits and pushes in 2026, while Cisco granted an engineer unlimited AI tokens to rewrite legacy code.",
-      "failures": []
-    },
-    {
-      "date": "2026-10-30",
-      "items": [
-        {
-          "title": "Ask HN: Are you tired too in this AI era?",
-          "link": "https://news.ycombinator.com/item?id=50301479",
-          "source": "Hacker News",
-          "date": "2026-10-30",
-          "zhTitle": "Ask HN：在这个AI时代，你也累了吗？",
-          "zh": "Hacker News讨论人们在AI时代是否也感到疲惫。",
-          "en": "Hacker News discussion asks whether people are tired too in the AI era."
-        },
-        {
-          "title": "Show HN: I Turned DOOM into a Transformer",
-          "link": "https://github.com/mottopanikeiku/doomformer",
-          "source": "Hacker News",
-          "date": "2026-10-29",
-          "zhTitle": "展示HN：我把DOOM变成了Transformer",
-          "zh": "项目把DOOM游戏改造成Transformer模型。",
-          "en": "A project turns the game DOOM into a Transformer."
-        },
-        {
-          "title": "We ran AI agent swarms in Minecraft and Mindustry",
-          "link": "https://labs.ycombinator.com/projects/games/index.html",
-          "source": "Hacker News",
-          "date": "2026-10-29",
-          "zhTitle": "我们在《我的世界》和《Mindustry》中运行AI智能体集群",
-          "zh": "YC实验室在Minecraft和Mindustry运行AI智能体集群。",
-          "en": "YC Labs ran AI agent swarms in Minecraft and Mindustry."
-        },
-        {
-          "title": "A tiny world model running games on a Raspberry Pi Pico 2 W",
-          "link": "https://github.com/SheepSeb/tinyworldformer",
-          "source": "Hacker News",
-          "date": "2026-10-29",
-          "zhTitle": "在Raspberry Pi Pico 2 W上运行游戏的微型世界模型",
-          "zh": "一个微型世界模型可在Raspberry Pi Pico 2 W上运行游戏。",
-          "en": "A tiny world model runs games on a Raspberry Pi Pico 2 W."
-        },
-        {
-          "title": "An updated Model Spec for more capable and beneficial AI",
-          "link": "https://openai.com/index/updated-model-spec",
-          "source": "OpenAI",
-          "date": "2026-10-29",
-          "zhTitle": "更新后的模型规范：打造更有能力且更有益的AI",
-          "zh": "OpenAI发布更新版Model Spec，旨在让AI更有能力且更有益。",
-          "en": "OpenAI releases an updated Model Spec for more capable and beneficial AI."
-        },
-        {
-          "title": "Launch HN: Simantic (YC F26) – Firmware Simulation for AI Agents",
-          "link": "https://news.ycombinator.com/item?id=50291116",
-          "source": "Hacker News",
-          "date": "2026-10-29",
-          "zhTitle": "Launch HN：Simantic（YC F26）——面向AI智能体的固件仿真",
-          "zh": "Simantic为AI智能体提供固件仿真。",
-          "en": "Simantic offers firmware simulation for AI agents."
-        },
-        {
-          "title": "The Download: AI agent tracking and climate feedback loops",
-          "link": "https://www.technologyreview.com/2026/10/29/1147830/the-download-monitoring-ai-agents-climate-feedback-loops/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-29",
-          "zhTitle": "The Download：AI智能体追踪与气候反馈循环",
-          "zh": "今日关注AI智能体追踪和气候反馈循环。",
-          "en": "Today's briefing covers AI agent tracking and climate feedback loops."
-        },
-        {
-          "title": "We urgently need to monitor AI agents’ actions in real time",
-          "link": "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-29",
-          "zhTitle": "我们亟需实时监控AI智能体的行动",
-          "zh": "文章呼吁亟需实时监控AI智能体的行动。",
-          "en": "We urgently need real-time monitoring of AI agents' actions."
-        },
-        {
-          "title": "Our climate models have a big, dangerous blind spot",
-          "link": "https://www.technologyreview.com/2026/10/29/1147735/climate-models-blind-spot/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-29",
-          "zhTitle": "我们的气候模型存在巨大而危险的盲点",
-          "zh": "文章指出气候模型存在巨大且危险的盲点。",
-          "en": "The article says climate models have a big, dangerous blind spot."
-        },
-        {
-          "title": "How we detect frontier model misalignment",
-          "link": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-          "source": "OpenAI",
-          "date": "2026-10-29",
-          "zhTitle": "我们如何检测前沿模型失准",
-          "zh": "OpenAI介绍检测前沿模型失准的方法。",
-          "en": "OpenAI explains how it detects frontier model misalignment."
-        },
-        {
-          "title": "How Ropes & Gray is developing AI for transactional diligence",
-          "link": "https://openai.com/index/ropes-gray-ai-diligence",
-          "source": "OpenAI",
-          "date": "2026-10-29",
-          "zhTitle": "Ropes & Gray如何为交易尽职调查开发AI",
-          "zh": "Ropes & Gray介绍其用于交易尽职调查的AI开发。",
-          "en": "Ropes & Gray is developing AI for transactional diligence."
-        },
-        {
-          "title": "Creating AI value with enterprise context",
-          "link": "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-28",
-          "zhTitle": "借助企业上下文创造AI价值",
-          "zh": "文章探讨如何利用企业上下文创造AI价值。",
-          "en": "The article explores creating AI value with enterprise context."
-        },
-        {
-          "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-          "link": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-          "source": "GitHub Blog",
-          "date": "2026-10-28",
-          "zhTitle": "Octoverse：2026年开发者用智能体构建，提交与推送创新高",
-          "zh": "GitHub报告称2026年开发者借助智能体使提交和推送创新高。",
-          "en": "GitHub Octoverse reports commits and pushes hit new highs in 2026 as developers build with agents."
-        },
-        {
-          "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-          "link": "https://openai.com/index/openai-servicenow-partnership-expansion",
-          "source": "OpenAI",
-          "date": "2026-10-28",
-          "zhTitle": "OpenAI与ServiceNow扩大合作，覆盖企业工作流",
-          "zh": "OpenAI与ServiceNow扩大合作，覆盖企业工作流。",
-          "en": "OpenAI and ServiceNow expand their partnership across enterprise workflows."
-        },
-        {
-          "title": "The Download: dead startups fueling AI and interspecies communication",
-          "link": "https://www.technologyreview.com/2026/10/28/1147767/the-download-dead-startups-fueling-ai-interspecies-communication/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-28",
-          "zhTitle": "The Download：已倒闭初创公司推动AI，以及跨物种交流",
-          "zh": "今日关注倒闭初创公司如何助推AI，以及跨物种交流。",
-          "en": "Today's briefing covers dead startups fueling AI and interspecies communication."
-        },
-        {
-          "title": "The future of the firm",
-          "link": "https://openai.com/index/the-future-of-the-firm",
-          "source": "OpenAI",
-          "date": "2026-10-28",
-          "zhTitle": "公司的未来",
-          "zh": "OpenAI探讨公司的未来。",
-          "en": "OpenAI discusses the future of the firm."
-        }
-      ],
-      "toolsNew": [],
-      "toolsTrending": [
-        {
-          "id": "rea",
-          "name": "Rea",
-          "repo": "morluto/rea",
-          "stars": 409804,
-          "gain": 1332
-        },
-        {
-          "id": "dsh-our-free-model",
-          "name": "Dsh Our Free Model",
-          "repo": "Ebony-Vinyl/dsh-our-free-model",
-          "stars": 51878,
-          "gain": 679
-        },
-        {
-          "id": "deeptutor",
-          "name": "DeepTutor",
-          "repo": "HKUDS/DeepTutor",
-          "stars": 51119,
-          "gain": 673
-        },
-        {
-          "id": "impeccable",
-          "name": "Impeccable",
-          "repo": "pbakaus/impeccable",
-          "stars": 96213,
-          "gain": 576
-        },
-        {
-          "id": "orkas",
-          "name": "Orkas",
-          "repo": "orkas-ai/orkas",
-          "stars": 4689,
-          "gain": 474
-        }
-      ],
-      "rollupZh": "今日焦点包括AI智能体的实时监控、企业工作流应用，以及气候模型的危险盲点。GitHub报告称2026年开发者借助智能体使提交与推送创新高，OpenAI则更新模型规范并介绍前沿模型失准检测方法。Hacker News上还有DOOM Transformer和微型世界模型等趣味项目。",
-      "rollupEn": "Today's highlights include real-time monitoring of AI agents, enterprise workflow applications, and a dangerous blind spot in climate models. GitHub reports commits and pushes hit new highs in 2026 as developers build with agents, while OpenAI updates its Model Spec and explains frontier-model misalignment detection. Hacker News also features playful projects like a DOOM Transformer and a tiny world model on a Raspberry Pi Pico 2 W.",
       "failures": []
     }
   ]
