@@ -12653,5 +12653,215 @@
     "source": "README.md",
     "rawLength": 18241,
     "fetchedAt": "2026-12-08T01:09:32.293Z"
+  },
+  "design-patterns-for-humans": {
+    "summary": "Design patterns are solutions to recurring problems; guidelines on how to tackle certain problems. They are not classes, packages or libraries that you can plug into your application and wait for the magic to happen. These are, rather, guidelines on how to tackle certain problems in certain situatio…",
+    "docker": "",
+    "source": "readme.md",
+    "rawLength": 66888,
+    "fetchedAt": "2026-12-08T13:41:17.051Z"
+  },
+  "jeecgboot": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21933,
+    "fetchedAt": "2026-12-08T13:41:17.051Z"
+  },
+  "exo": {
+    "summary": "exo connects all your devices into an AI cluster. Not only does exo enable running models larger than would fit on a single device, but with day-0 support for RDMA over Thunderbolt, makes models run faster as you add more devices.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 29056,
+    "fetchedAt": "2026-12-08T13:41:17.051Z"
+  },
+  "githubdaily": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 231662,
+    "fetchedAt": "2026-12-08T13:41:17.740Z"
+  },
+  "dayjs": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7525,
+    "fetchedAt": "2026-12-08T13:41:17.740Z"
+  },
+  "summer2027-internships": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 774208,
+    "fetchedAt": "2026-12-08T13:41:17.740Z"
+  },
+  "type-challenges": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 109734,
+    "fetchedAt": "2026-12-08T13:41:17.740Z"
+  },
+  "nvm-2": {
+    "summary": "NVM for Windows was created by and is still actively maintained by Corey Butler.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6267,
+    "fetchedAt": "2026-12-08T13:41:17.740Z"
+  },
+  "cowagent": {
+    "summary": "CowAgent is your own open-source personal AI agent. It plans tasks proactively, uses tools, skills and MCP, and gets to know you over time through long-term memory, a knowledge base and self-evolution. It's also an open, extensible Agent Harness.",
+    "docker": "curl -O https://cdn.link-ai.tech/code/cow/docker-compose.yml\ndocker compose up -d",
+    "source": "README.md",
+    "rawLength": 22387,
+    "fetchedAt": "2026-12-08T13:41:17.740Z"
+  },
+  "rxjava": {
+    "summary": "RxJava is a Java VM implementation of Reactive Extensions: a library for composing asynchronous and event-based programs by using observable sequences.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 36953,
+    "fetchedAt": "2026-12-08T13:41:18.339Z"
+  },
+  "astrbot": {
+    "summary": "AstrBot is an open-source all-in-one Agent chatbot platform that integrates with mainstream instant messaging apps. It provides reliable and scalable conversational AI infrastructure for individuals, developers, and teams. Whether you're building a personal AI companion, intelligent customer service…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13221,
+    "fetchedAt": "2026-12-08T13:41:18.339Z"
+  },
+  "gogs": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4987,
+    "fetchedAt": "2026-12-08T13:41:18.339Z"
+  },
+  "acme-sh": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 33840,
+    "fetchedAt": "2026-12-08T13:41:18.339Z"
+  },
+  "frontend-dev-bookmarks": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12760,
+    "fetchedAt": "2026-12-08T13:41:18.339Z"
+  },
+  "airflow": {
+    "summary": "Airflow works best with workflows that are mostly static and slowly changing. When the Dag structure is similar from one run to the next, it clarifies the unit of work and continuity. Other similar projects include Luigi, Oozie and Azkaban.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 39605,
+    "fetchedAt": "2026-12-08T13:41:18.339Z"
+  },
+  "moment": {
+    "summary": "Moment.js is a project of the OpenJS Foundation, which is part of the Linux Foundation.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3715,
+    "fetchedAt": "2026-12-08T13:41:18.939Z"
+  },
+  "orm": {
+    "summary": "orm init writes prisma.config.ts, scaffolds a starter contract and db.ts under src/prisma/, installs the runtime, and emits the contract. It does not touch your framework or build setup. Then install the agent skills:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8464,
+    "fetchedAt": "2026-12-08T13:41:18.939Z"
+  },
+  "cobalt": {
+    "summary": "cobalt is a media downloader that doesn't piss you off. it's friendly, efficient, and doesn't have ads, trackers, paywalls or other nonsense.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2426,
+    "fetchedAt": "2026-12-08T13:41:18.939Z"
+  },
+  "textgen": {
+    "summary": "",
+    "docker": "For NVIDIA GPU:\nln -s docker/{nvidia/Dockerfile,nvidia/docker-compose.yml,.dockerignore} .\nFor AMD GPU:\nln -s docker/{amd/Dockerfile,amd/docker-compose.yml,.dockerignore} .\nFor Intel GPU:\nln -s docker/{intel/Dockerfile,intel/docker-compose.yml,.dockerignore} .\nFor CPU only\nln -s docker/{cpu/Dockerfile,cpu/docker-compose.yml,.dockerignore} .\ncp docker/.env.example .env\n#Create logs/cache dir :\nmkdir -p user_data/logs user_data/cache\n# Edit .env and set:\n#   TORCH_CUDA_ARCH_LIST based on your GPU model\n#   APP_RUNTIME_GID      your host user's group id (run `id -g` in a terminal)\n#   BUILD_EXTENIONS      optionally add comma separated list of extensions to build\n# Edit user_data/CMD_FLAGS.txt and add in it the options you want to execute (like --listen --cpu)\n#\ndocker compose up --build",
+    "source": "README.md",
+    "rawLength": 30539,
+    "fetchedAt": "2026-12-08T13:41:18.940Z"
+  },
+  "big-list-of-naughty-strings": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4526,
+    "fetchedAt": "2026-12-08T13:41:18.940Z"
+  },
+  "cli-3": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6282,
+    "fetchedAt": "2026-12-08T13:41:18.940Z"
+  },
+  "copyparty": {
+    "summary": "copyparty creates a subfolder named .hist inside each volume where it stores the database, thumbnails, and some other stuff",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 203186,
+    "fetchedAt": "2026-12-08T13:41:19.552Z"
+  },
+  "iina": {
+    "summary": "IINA uses mpv for media playback. To build IINA, you can either fetch copies of these libraries we have already built (using the instructions below) or build them yourself by skipping to these instructions.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6963,
+    "fetchedAt": "2026-12-08T13:41:19.552Z"
+  },
+  "quill": {
+    "summary": "Quill is a modern rich text editor built for compatibility and extensibility. It was created by Jason Chen and Byron Milligan and actively maintained by Slab.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3493,
+    "fetchedAt": "2026-12-08T13:41:19.552Z"
+  },
+  "gpt-api-free": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 27481,
+    "fetchedAt": "2026-12-08T13:41:19.552Z"
+  },
+  "legado": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 353,
+    "fetchedAt": "2026-12-08T13:41:19.552Z"
+  },
+  "data-engineering-zoomcamp": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13106,
+    "fetchedAt": "2026-12-08T13:41:19.552Z"
+  },
+  "system-design": {
+    "summary": "System design helps us define a solution that meets the business requirements. It is one of the earliest decisions we can make when building a system. Often it is essential to think from a high level as these decisions are very difficult to correct later. It also makes it easier to reason about and…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 316636,
+    "fetchedAt": "2026-12-08T13:41:29.001Z"
+  },
+  "trafficmonitor": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6036,
+    "fetchedAt": "2026-12-08T13:41:29.001Z"
+  },
+  "okhttp": {
+    "summary": "OkHttp perseveres when the network is troublesome: it will silently recover from common connection problems. If your service has multiple IP addresses, OkHttp will attempt alternate addresses if the first connect fails. This is necessary for IPv4+IPv6 and services hosted in redundant data centers. O…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9686,
+    "fetchedAt": "2026-12-08T13:41:29.001Z"
   }
 }

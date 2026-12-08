@@ -7310,7 +7310,7 @@
     {
       "id": "librechat",
       "name": "LibreChat",
-      "repo": "danny-avila/LibreChat",
+      "repo": "LibreChat-AI/LibreChat",
       "homepage": "https://librechat.ai",
       "category": "ai-models",
       "desc": "多模型聊天平台，能同时接 OpenAI、Claude 和本地模型",
@@ -21318,8 +21318,12 @@
       "cloud": "",
       "descEn": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
       "pushedAt": "2026-10-19",
-      "ecosystems": [],
-      "pluginRole": "cli"
+      "ecosystems": [
+        "claude-code",
+        "mcp",
+        "coding-agents"
+      ],
+      "pluginRole": "mcp"
     },
     {
       "id": "deepagents",
@@ -49652,6 +49656,809 @@
       "cloud": "",
       "descEn": "Curated List of React Components & Libraries.",
       "pushedAt": "2026-01-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "design-patterns-for-humans",
+      "name": "Design Patterns For Humans",
+      "repo": "nilbuild/design-patterns-for-humans",
+      "homepage": "",
+      "category": "design-creativity",
+      "desc": "面向想轻松入门设计模式的人，提供对设计模式的极简解释。",
+      "tags": [
+        "architecture",
+        "computer-science",
+        "design-patterns",
+        "engineering"
+      ],
+      "seed": {
+        "stars": 48991,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An ultra-simplified explanation to design patterns",
+      "pushedAt": "2024-12-02",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "jeecgboot",
+      "name": "JeecgBoot",
+      "repo": "jeecgboot/JeecgBoot",
+      "homepage": "https://jeecg.com",
+      "category": "ai-agents",
+      "desc": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程",
+      "tags": [
+        "activiti",
+        "agent",
+        "ai",
+        "antd"
+      ],
+      "seed": {
+        "stars": 48756,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "AI AI AI AI AI Skills —— BPM AI MCP",
+      "pushedAt": "2026-12-02",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "exo",
+      "name": "Exo",
+      "repo": "exo-explore/exo",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "Exo 让用户在自己的硬件上本地运行前沿 AI 模型。",
+      "tags": [],
+      "seed": {
+        "stars": 48734,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Run frontier AI locally.",
+      "pushedAt": "2026-11-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "githubdaily",
+      "name": "GitHubDaily",
+      "repo": "GitHubDaily/GitHubDaily",
+      "homepage": "https://githubdaily.com",
+      "category": "learning-lists",
+      "desc": "为开发者分享 GitHub 上高质量、有趣实用的开源教程、开发者工具、编程网站与技术资讯。",
+      "tags": [
+        "ai",
+        "algorithms-and-data-structures",
+        "backend",
+        "developer-tools"
+      ],
+      "seed": {
+        "stars": 48651,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For developers seeking curated GitHub resources, it shares quality open source tutorials, developer tools, programming sites, and tech news.",
+      "pushedAt": "2025-12-31",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "dayjs",
+      "name": "Dayjs",
+      "repo": "iamkun/dayjs",
+      "homepage": "https://day.js.org",
+      "category": "dev-frameworks",
+      "desc": "Day.js 是 2kB 的不可变日期时间库，面向需要与 Moment.js 相同现代 API 的开发者。",
+      "tags": [
+        "date",
+        "date-formatting",
+        "datetime",
+        "dayjs"
+      ],
+      "seed": {
+        "stars": 48626,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API",
+      "pushedAt": "2026-11-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "summer2027-internships",
+      "name": "Summer2027 Internships",
+      "repo": "SimplifyJobs/Summer2027-Internships",
+      "homepage": "https://swelist.com/",
+      "category": "dev-tools",
+      "desc": "每日更新的 2027 年暑期实习岗位列表，涵盖软件工程、数据科学、AI、量化、产品管理和硬件。",
+      "tags": [
+        "data-science",
+        "fall-2026",
+        "github",
+        "internship"
+      ],
+      "seed": {
+        "stars": 48578,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "type-challenges",
+      "name": "Type Challenges",
+      "repo": "type-challenges/type-challenges",
+      "homepage": "https://tsch.js.org/",
+      "category": "dev-tools",
+      "desc": "面向 TypeScript 开发者，提供在线判题的类型挑战集合，用于练习类型技能。",
+      "tags": [
+        "challenges",
+        "type",
+        "type-system",
+        "typescript"
+      ],
+      "seed": {
+        "stars": 48576,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "online"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Collection of TypeScript type challenges with online judge",
+      "pushedAt": "2026-10-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "nvm-2",
+      "name": "Nvm",
+      "repo": "nvm-windows/nvm",
+      "homepage": "https://nvm-windows.com",
+      "category": "dev-tools",
+      "desc": "Nvm 是 Windows 上的 Node.js 版本管理器，帮助开发者在不同 Node.js 版本之间切换。",
+      "tags": [
+        "install",
+        "node",
+        "node-js",
+        "nodejs"
+      ],
+      "seed": {
+        "stars": 48315,
+        "language": "Inno Setup"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The Node.js version manager for Windows.",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "cowagent",
+      "name": "CowAgent",
+      "repo": "zhayujie/CowAgent",
+      "homepage": "https://cowagent.ai",
+      "category": "ai-agents",
+      "desc": "CowAgent 是开源的个人 AI 助手与 Agent Harness，适合需要任务规划、工具调用与记忆能力的用户，轻量、可扩展。",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "chatgpt-on-wechat"
+      ],
+      "seed": {
+        "stars": 48278,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight,",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [
+        "chatgpt",
+        "workflows"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "rxjava",
+      "name": "RxJava",
+      "repo": "ReactiveX/RxJava",
+      "homepage": "https://dsc.gg/rxjava",
+      "category": "dev-frameworks",
+      "desc": "面向 Java VM 开发者，RxJava 用可观察序列组合异步与事件驱动的程序。",
+      "tags": [
+        "flow",
+        "java",
+        "reactive-streams",
+        "rxjava"
+      ],
+      "seed": {
+        "stars": 48143,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "astrbot",
+      "name": "AstrBot",
+      "repo": "AstrBotDevs/AstrBot",
+      "homepage": "https://astrbot.app",
+      "category": "ai-agents",
+      "desc": "AstrBot 是面向开发者的 AI Agent 助手与开发框架，用于接入多种 IM 平台、LLM 与插件。",
+      "tags": [
+        "agent",
+        "ai",
+        "astrbot",
+        "chatbot"
+      ],
+      "seed": {
+        "stars": 48126,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [
+        "openclaw"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "gogs",
+      "name": "Gogs",
+      "repo": "gogs/gogs",
+      "homepage": "https://gogs.io",
+      "category": "ai-agents",
+      "desc": "面向想自建 Git 服务的用户，Gogs 提供省心的托管方式。",
+      "tags": [
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "docker"
+      ],
+      "seed": {
+        "stars": 48038,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost",
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The painless way to host your own Git service",
+      "pushedAt": "2026-12-01",
+      "ecosystems": [
+        "workflows"
+      ],
+      "pluginRole": "workflow"
+    },
+    {
+      "id": "acme-sh",
+      "name": "Acme.sh",
+      "repo": "acmesh-official/acme.sh",
+      "homepage": "https://acme.sh",
+      "category": "dev-tools",
+      "desc": "面向需要自动化申请和续期 SSL/TLS 证书的管理员和开发者，基于纯 Unix shell 脚本实现。",
+      "tags": [
+        "acme",
+        "acme-challenge",
+        "acme-protocol",
+        "acme-v2"
+      ],
+      "seed": {
+        "stars": 48036,
+        "language": "Shell"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A pure Unix shell script ACME client for SSL / TLS certificate automation",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "frontend-dev-bookmarks",
+      "name": "Frontend Dev Bookmarks",
+      "repo": "dypsilon/frontend-dev-bookmarks",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向前端开发者的精选书签合集，帮助找到整理好的学习资源。",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "frontend",
+        "list"
+      ],
+      "seed": {
+        "stars": 48018,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Manually curated collection of resources for frontend web developers.",
+      "pushedAt": "2024-05-21",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "airflow",
+      "name": "Airflow",
+      "repo": "apache/airflow",
+      "homepage": "https://airflow.apache.org/",
+      "category": "ai-agents",
+      "desc": "Apache Airflow 让数据与 AI 团队以编程方式编写、调度和监控工作流。",
+      "tags": [
+        "airflow",
+        "apache",
+        "apache-airflow",
+        "automation"
+      ],
+      "seed": {
+        "stars": 47870,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [
+        "workflows"
+      ],
+      "pluginRole": "workflow"
+    },
+    {
+      "id": "moment",
+      "name": "Moment",
+      "repo": "moment/moment",
+      "homepage": "https://momentjs.com",
+      "category": "dev-tools",
+      "desc": "JavaScript 开发者可用 Moment 在代码中解析、校验、处理和显示日期。",
+      "tags": [],
+      "seed": {
+        "stars": 47855,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Parse, validate, manipulate, and display dates in javascript.",
+      "pushedAt": "2026-10-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "orm",
+      "name": "Orm",
+      "repo": "prisma/orm",
+      "homepage": "https://www.prisma.io",
+      "category": "infra-security",
+      "desc": "面向 TypeScript 开发者，Prisma ORM 用可读查询替代 SQL，并提供数据库与应用托管。",
+      "tags": [
+        "cockroachdb",
+        "database",
+        "javascript",
+        "loggy-core"
+      ],
+      "seed": {
+        "stars": 47851,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt",
+      "repo": "imputnet/cobalt",
+      "homepage": "https://cobalt.tools",
+      "category": "productivity",
+      "desc": "Cobalt 帮助想保存所爱之物的人将其保存下来。",
+      "tags": [
+        "collaboration",
+        "downloader",
+        "instagram",
+        "javascript"
+      ],
+      "seed": {
+        "stars": 47803,
+        "language": "Svelte"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "best way to save what you love",
+      "pushedAt": "2026-04-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "textgen",
+      "name": "Textgen",
+      "repo": "oobabooga/textgen",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "开源桌面应用，帮助开发者在本地运行大模型，支持文本、视觉与工具调用，提供兼容 OpenAI/Anthropic 的 API，注重隐私。",
+      "tags": [],
+      "seed": {
+        "stars": 47754,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private.",
+      "pushedAt": "2026-08-17",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "big-list-of-naughty-strings",
+      "name": "Big List Of Naughty Strings",
+      "repo": "minimaxir/big-list-of-naughty-strings",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向开发者的字符串清单，用于测试应用如何处理可能引发问题的用户输入。",
+      "tags": [],
+      "seed": {
+        "stars": 47713,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The Big List of Naughty Strings is a list of strings which have a high probability of causing issues when used as user-input data.",
+      "pushedAt": "2024-04-18",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "cli-3",
+      "name": "Cli",
+      "repo": "cli/cli",
+      "homepage": "https://cli.github.com",
+      "category": "dev-tools",
+      "desc": "面向使用 GitHub 的开发者，提供官方命令行工具。",
+      "tags": [
+        "cli",
+        "git",
+        "github-api-v4",
+        "golang"
+      ],
+      "seed": {
+        "stars": 47605,
+        "language": "Go"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "GitHub’s official command line tool",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "copyparty",
+      "name": "Copyparty",
+      "repo": "9001/copyparty",
+      "homepage": "https://copyparty.eu/",
+      "category": "dev-tools",
+      "desc": "适合需要便携文件服务器的人，单文件内含断点续传、去重与多协议访问。",
+      "tags": [
+        "copyparty",
+        "file-server",
+        "file-sharing",
+        "file-upload-server"
+      ],
+      "seed": {
+        "stars": 47584,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "iina",
+      "name": "Iina",
+      "repo": "iina/iina",
+      "homepage": "https://iina.io",
+      "category": "dev-tools",
+      "desc": "Iina 是一款面向 macOS 用户的现代视频播放器，用于在 Mac 上播放视频文件。",
+      "tags": [
+        "hacktoberfest",
+        "macos",
+        "mpv",
+        "swift"
+      ],
+      "seed": {
+        "stars": 47474,
+        "language": "Swift"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The modern video player for macOS.",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "quill",
+      "name": "Quill",
+      "repo": "slab/quill",
+      "homepage": "https://quilljs.com",
+      "category": "dev-tools",
+      "desc": "Quill 是一款现代所见即所得编辑器，面向需要兼容性和可扩展性的开发者。",
+      "tags": [
+        "editor",
+        "quill",
+        "rich-text-editor",
+        "wysiwyg"
+      ],
+      "seed": {
+        "stars": 47378,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Quill is a modern WYSIWYG editor built for compatibility and extensibility",
+      "pushedAt": "2025-07-25",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "gpt-api-free",
+      "name": "GPT API Free",
+      "repo": "chatanywhere/GPT_API_free",
+      "homepage": "https://chatanywhere.tech",
+      "category": "ai-models",
+      "desc": "为开发者提供每日刷新的免费额度，可免费调用GPT、DeepSeek等主流模型。",
+      "tags": [
+        "api",
+        "chatgpt",
+        "claude",
+        "deepseek"
+      ],
+      "seed": {
+        "stars": 47369,
+        "language": ""
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For developers needing low-cost model access, it offers a daily-refreshed 10,000-point free quota to call GPT, DeepSeek and other mainstream models.",
+      "pushedAt": "2026-10-30",
+      "ecosystems": [
+        "chatgpt",
+        "deepseek"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "legado",
+      "name": "Legado",
+      "repo": "gedoor/legado",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "Legado 是一款可自定义来源的阅读工具，为网络文学爱好者提供便捷舒适的试读体验。",
+      "tags": [],
+      "seed": {
+        "stars": 47362,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Legado is a customizable-source book reader for web literature fans seeking a convenient, quick reading experience.",
+      "pushedAt": "2026-05-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "data-engineering-zoomcamp",
+      "name": "Data Engineering Zoomcamp",
+      "repo": "DataTalksClub/data-engineering-zoomcamp",
+      "homepage": "https://datatalks.club/courses/de-zoomcamp",
+      "category": "learning-lists",
+      "desc": "面向想学习构建生产级数据管道的人，这是一门为期 9 周的免费课程。",
+      "tags": [
+        "course",
+        "data-engineering",
+        "dbt",
+        "docker"
+      ],
+      "seed": {
+        "stars": 47340,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "system-design",
+      "name": "System Design",
+      "repo": "karanpratapsingh/system-design",
+      "homepage": "https://leanpub.com/systemdesign",
+      "category": "learning-lists",
+      "desc": "面向希望学习大规模系统设计并准备系统设计面试的工程师的学习清单。",
+      "tags": [
+        "architecture",
+        "distributed-systems",
+        "engineering",
+        "interview"
+      ],
+      "seed": {
+        "stars": 47290,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Learn how to design systems at scale and prepare for system design interviews",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "trafficmonitor",
+      "name": "TrafficMonitor",
+      "repo": "zhongyang219/TrafficMonitor",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "为需要查看网速、CPU 与内存占用的用户提供桌面悬浮窗显示，并支持任务栏显示与换肤。",
+      "tags": [],
+      "seed": {
+        "stars": 47260,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For users monitoring network speed, CPU and memory usage, this desktop floating window tool displays them and supports taskbar display and skin changes.",
+      "pushedAt": "2026-09-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "okhttp",
+      "name": "Okhttp",
+      "repo": "lysine-dev/okhttp",
+      "homepage": "https://lysine.dev/okhttp/",
+      "category": "mobile-iot",
+      "desc": "Okhttp 是一款 HTTP 客户端，面向开发 JVM、Android 和 GraalVM 应用的开发者。",
+      "tags": [
+        "android",
+        "graalvm",
+        "java",
+        "kotlin"
+      ],
+      "seed": {
+        "stars": 47130,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "mobile"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A meticulous HTTP client for the JVM, Android, and GraalVM.",
+      "pushedAt": "2026-12-07",
       "ecosystems": [],
       "pluginRole": ""
     }

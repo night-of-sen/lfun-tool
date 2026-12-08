@@ -1,18 +1,30 @@
 {
-  "updatedAt": "2026-12-08T11:51:41.142Z",
+  "updatedAt": "2026-12-08T13:44:40.650Z",
   "days": [
     {
       "date": "2026-12-08",
       "items": [
+        {
+          "title": "Local LLM Development is here?",
+          "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "本地 LLM 开发时代已到来？",
+          "zh": "一篇探讨本地大模型开发是否已成熟的博客文章。",
+          "en": "A blog post asking whether local LLM development has truly arrived."
+        },
         {
           "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
           "link": "https://carol-lyh.github.io/Jeveration/",
           "source": "Hacker News",
           "date": "2026-12-08",
           "ecosystems": [],
-          "zhTitle": "Jeveration：一个冻结的视觉语言模型——把 512 像素图像作为一次决策",
-          "zh": "该项目展示冻结视觉语言模型将 512 像素图像视为单次决策。",
-          "en": "A project shows a frozen vision-language model treating a 512-pixel image as one decision."
+          "zhTitle": "Jeveration：冻结的视觉语言模型——把 512 像素图像作为一次决策",
+          "zh": "介绍将 512px 图像直接作为单次决策输入的冻结视觉语言模型项目。",
+          "en": "A project page on a frozen vision-language model treating a 512px image as one decision."
         },
         {
           "title": "Asked coding agents to record the problems while working, they recorded nothing",
@@ -22,19 +34,21 @@
           "ecosystems": [
             "coding-agents"
           ],
-          "zhTitle": "让编码智能体边工作边记录问题，结果它们什么都没记下",
-          "zh": "智能体被要求记录问题却毫无产出，文章据此提出九种 harness 工程模式。",
-          "en": "Coding agents asked to log problems logged nothing; the post offers nine harness engineering patterns."
+          "zhTitle": "让编码智能体记录工作问题，它们什么也没记录",
+          "zh": "deepsense 总结提升编码智能体可靠性的 9 种 harness 工程模式。",
+          "en": "deepsense shares nine harness-engineering patterns for more reliable coding agents."
         },
         {
-          "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-          "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-          "source": "Hacker News",
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "link": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI",
           "date": "2026-12-08",
-          "ecosystems": [],
-          "zhTitle": "Zeit AI（YC S24）正在伦敦招聘产品工程师",
-          "zh": "Zeit AI 在伦敦招聘产品工程师。",
-          "en": "Zeit AI (YC S24) is hiring a product engineer in London."
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "Millennium 扩大对 OpenAI 模型与专业能力的获取",
+          "zh": "OpenAI 宣布 Millennium 扩大使用其模型与专业知识的范围。",
+          "en": "OpenAI announces Millennium is expanding access to its models and expertise."
         },
         {
           "title": "Post-quantum SSH on the Hub",
@@ -45,8 +59,8 @@
             "local-llm"
           ],
           "zhTitle": "Hub 上的后量子 SSH",
-          "zh": "Hugging Face 介绍在 Hub 上部署后量子 SSH。",
-          "en": "Hugging Face explains post-quantum SSH on the Hub."
+          "zh": "Hugging Face 介绍其 Hub 采用后量子 SSH 的相关进展。",
+          "en": "Hugging Face explains post-quantum SSH support on the Hub."
         },
         {
           "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -56,9 +70,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "支持推理、OpenAI 端点和 Datasette 集成的 LLM 命令行工具（Datasette 降临节日历第 7 天）",
-          "zh": "Simon Willison 介绍具备推理能力、可接 OpenAI 端点并集成 Datasette 的 LLM 命令行工具。",
-          "en": "Simon Willison covers the LLM CLI tool with reasoning, OpenAI endpoints and Datasette integration."
+          "zhTitle": "支持推理、OpenAI 端点与 Datasette 集成的 LLM 命令行工具",
+          "zh": "Simon Willison 介绍 LLM CLI 的推理、OpenAI 端点与 Datasette 集成。",
+          "en": "Simon Willison covers the LLM CLI's reasoning, OpenAI endpoints, and Datasette integration."
         },
         {
           "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -68,8 +82,8 @@
           "ecosystems": [
             "coding-agents"
           ],
-          "zhTitle": "Copilot Fusion：在编码智能体中排名第一，成本仅三分之一",
-          "zh": "GitHub 称 Copilot Fusion 在编码智能体中位列第一，成本为三分之一。",
+          "zhTitle": "Copilot Fusion：编码智能体排名第一，成本仅三分之一",
+          "zh": "GitHub 称 Copilot Fusion 在编码智能体中排名第一且成本更低。",
           "en": "GitHub says Copilot Fusion ranks first among coding agents at one-third the cost."
         },
         {
@@ -80,9 +94,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Ask HN：AI「技能」是否已无关紧要？",
-          "zh": "Hacker News 上讨论 AI 时代技能是否已无关紧要。",
-          "en": "A Hacker News thread asks whether AI skill is now irrelevant."
+          "zhTitle": "Ask HN：AI“技能”是否已无关紧要？",
+          "zh": "Hacker News 讨论在 AI 时代所谓技能是否已不重要。",
+          "en": "A Hacker News discussion asks whether AI skill is now irrelevant."
         },
         {
           "title": "datasette-llm 0.3a0",
@@ -91,7 +105,7 @@
           "date": "2026-12-07",
           "ecosystems": [],
           "zhTitle": "datasette-llm 0.3a0",
-          "zh": "Simon Willison 发布 datasette-llm 0.3a0。",
+          "zh": "Simon Willison 发布 datasette-llm 0.3a0 版本。",
           "en": "Simon Willison releases datasette-llm 0.3a0."
         },
         {
@@ -102,15 +116,239 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "人人可用的 Harness 适配器，现在就来！",
-          "zh": "Hugging Face 介绍面向所有人开放的 harness 适配器。",
-          "en": "Hugging Face announces harness adapters now available for everyone."
+          "zhTitle": "现在人人都有 Harness 适配器！",
+          "zh": "Hugging Face 介绍面向所有人的 harness 适配器方案。",
+          "en": "Hugging Face introduces harness adapters available for everyone."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日看点集中在编码智能体的工程实践与商业化：GitHub 宣称 Copilot Fusion 以三分之一成本在编码智能体中排名第一，也有作者反思智能体自我记录问题的不可靠并给出九种 harness 工程模式。开源侧，Hugging Face 推进 Hub 上的后量子 SSH 并开放 harness 适配器，Simon Willison 则更新 LLM 命令行工具与 datasette-llm。",
-      "rollupEn": "Today's highlights center on coding-agent engineering and economics: GitHub claims Copilot Fusion ranks first among coding agents at one-third the cost, while one author reports agents failing to log their own problems and proposes nine harness patterns. On the open-source side, Hugging Face rolls out post-quantum SSH on the Hub and opens harness adapters, and Simon Willison updates his LLM CLI tool and datasette-llm.",
+      "toolsNew": [
+        {
+          "id": "design-patterns-for-humans",
+          "name": "Design Patterns For Humans",
+          "repo": "nilbuild/design-patterns-for-humans",
+          "stars": 48991
+        },
+        {
+          "id": "jeecgboot",
+          "name": "JeecgBoot",
+          "repo": "jeecgboot/JeecgBoot",
+          "stars": 48756
+        },
+        {
+          "id": "exo",
+          "name": "Exo",
+          "repo": "exo-explore/exo",
+          "stars": 48734
+        },
+        {
+          "id": "githubdaily",
+          "name": "GitHubDaily",
+          "repo": "GitHubDaily/GitHubDaily",
+          "stars": 48651
+        },
+        {
+          "id": "dayjs",
+          "name": "Dayjs",
+          "repo": "iamkun/dayjs",
+          "stars": 48626
+        },
+        {
+          "id": "summer2027-internships",
+          "name": "Summer2027 Internships",
+          "repo": "SimplifyJobs/Summer2027-Internships",
+          "stars": 48578
+        },
+        {
+          "id": "type-challenges",
+          "name": "Type Challenges",
+          "repo": "type-challenges/type-challenges",
+          "stars": 48576
+        },
+        {
+          "id": "nvm-2",
+          "name": "Nvm",
+          "repo": "nvm-windows/nvm",
+          "stars": 48315
+        },
+        {
+          "id": "cowagent",
+          "name": "CowAgent",
+          "repo": "zhayujie/CowAgent",
+          "stars": 48278
+        },
+        {
+          "id": "rxjava",
+          "name": "RxJava",
+          "repo": "ReactiveX/RxJava",
+          "stars": 48143
+        },
+        {
+          "id": "astrbot",
+          "name": "AstrBot",
+          "repo": "AstrBotDevs/AstrBot",
+          "stars": 48129
+        },
+        {
+          "id": "gogs",
+          "name": "Gogs",
+          "repo": "gogs/gogs",
+          "stars": 48038
+        },
+        {
+          "id": "acme-sh",
+          "name": "Acme.sh",
+          "repo": "acmesh-official/acme.sh",
+          "stars": 48036
+        },
+        {
+          "id": "frontend-dev-bookmarks",
+          "name": "Frontend Dev Bookmarks",
+          "repo": "dypsilon/frontend-dev-bookmarks",
+          "stars": 48018
+        },
+        {
+          "id": "airflow",
+          "name": "Airflow",
+          "repo": "apache/airflow",
+          "stars": 47871
+        },
+        {
+          "id": "moment",
+          "name": "Moment",
+          "repo": "moment/moment",
+          "stars": 47855
+        },
+        {
+          "id": "orm",
+          "name": "Orm",
+          "repo": "prisma/orm",
+          "stars": 47851
+        },
+        {
+          "id": "cobalt",
+          "name": "Cobalt",
+          "repo": "imputnet/cobalt",
+          "stars": 47804
+        },
+        {
+          "id": "textgen",
+          "name": "Textgen",
+          "repo": "oobabooga/textgen",
+          "stars": 47754
+        },
+        {
+          "id": "big-list-of-naughty-strings",
+          "name": "Big List Of Naughty Strings",
+          "repo": "minimaxir/big-list-of-naughty-strings",
+          "stars": 47713
+        },
+        {
+          "id": "cli-3",
+          "name": "Cli",
+          "repo": "cli/cli",
+          "stars": 47605
+        },
+        {
+          "id": "copyparty",
+          "name": "Copyparty",
+          "repo": "9001/copyparty",
+          "stars": 47585
+        },
+        {
+          "id": "iina",
+          "name": "Iina",
+          "repo": "iina/iina",
+          "stars": 47474
+        },
+        {
+          "id": "quill",
+          "name": "Quill",
+          "repo": "slab/quill",
+          "stars": 47378
+        },
+        {
+          "id": "gpt-api-free",
+          "name": "GPT API Free",
+          "repo": "chatanywhere/GPT_API_free",
+          "stars": 47370
+        },
+        {
+          "id": "legado",
+          "name": "Legado",
+          "repo": "gedoor/legado",
+          "stars": 47362
+        },
+        {
+          "id": "data-engineering-zoomcamp",
+          "name": "Data Engineering Zoomcamp",
+          "repo": "DataTalksClub/data-engineering-zoomcamp",
+          "stars": 47340
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "repo": "karanpratapsingh/system-design",
+          "stars": 47290
+        },
+        {
+          "id": "trafficmonitor",
+          "name": "TrafficMonitor",
+          "repo": "zhongyang219/TrafficMonitor",
+          "stars": 47260
+        },
+        {
+          "id": "okhttp",
+          "name": "Okhttp",
+          "repo": "lysine-dev/okhttp",
+          "stars": 47130
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "design-patterns-for-humans",
+          "name": "Design Patterns For Humans",
+          "repo": "nilbuild/design-patterns-for-humans",
+          "stars": 48991,
+          "gain": 48991
+        },
+        {
+          "id": "jeecgboot",
+          "name": "JeecgBoot",
+          "repo": "jeecgboot/JeecgBoot",
+          "stars": 48756,
+          "gain": 48756
+        },
+        {
+          "id": "exo",
+          "name": "Exo",
+          "repo": "exo-explore/exo",
+          "stars": 48734,
+          "gain": 48734
+        },
+        {
+          "id": "githubdaily",
+          "name": "GitHubDaily",
+          "repo": "GitHubDaily/GitHubDaily",
+          "stars": 48651,
+          "gain": 48651
+        },
+        {
+          "id": "dayjs",
+          "name": "Dayjs",
+          "repo": "iamkun/dayjs",
+          "stars": 48626,
+          "gain": 48626
+        },
+        {
+          "id": "summer2027-internships",
+          "name": "Summer2027 Internships",
+          "repo": "SimplifyJobs/Summer2027-Internships",
+          "stars": 48578,
+          "gain": 48578
+        }
+      ],
+      "rollupZh": "今日看点：本地 LLM 开发是否成熟引发讨论，GitHub 称 Copilot Fusion 在编码智能体中以三分之一的成本排名第一。Hugging Face 推进 Hub 的后量子 SSH 与通用 harness 适配器，Simon Willison 则发布 LLM CLI 集成与 datasette-llm 0.3a0。",
+      "rollupEn": "Today: debate continues over whether local LLM development has arrived, while GitHub claims Copilot Fusion ranks first among coding agents at one-third the cost. Hugging Face advances post-quantum SSH and universal harness adapters, and Simon Willison ships LLM CLI integrations plus datasette-llm 0.3a0.",
       "failures": []
     },
     {

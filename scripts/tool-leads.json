@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:11:01.056Z",
+  "generatedAt": "2026-12-08T13:42:45.162Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -7232,6 +7232,122 @@
     "larp": {
       "en": "A GPL-3.0-or-later source build of a compatibility layer that maps Xbox Series titles to Windows D3D12, for developers working on such translations.",
       "zh": "基于 GPL-3.0-or-later 的兼容层源码构建，将 Xbox Series 游戏映射到 Windows D3D12，面向进行此类转换的开发者。"
+    },
+    "exo": {
+      "en": "Exo lets users run frontier AI models locally on their own hardware.",
+      "zh": "Exo 让用户在自己的硬件上本地运行前沿 AI 模型。"
+    },
+    "githubdaily": {
+      "en": "For developers seeking curated GitHub resources, it shares quality open source tutorials, developer tools, programming sites, and tech news.",
+      "zh": "为开发者分享 GitHub 上高质量、有趣实用的开源教程、开发者工具、编程网站与技术资讯。"
+    },
+    "summer2027-internships": {
+      "en": "A daily-updated list of Summer 2027 internship postings in software engineering, data science, AI, quant, product management, and hardware.",
+      "zh": "每日更新的 2027 年暑期实习岗位列表，涵盖软件工程、数据科学、AI、量化、产品管理和硬件。"
+    },
+    "design-patterns-for-humans": {
+      "en": "A simplified explanation of design patterns for people who want an easy introduction to the topic.",
+      "zh": "面向想轻松入门设计模式的人，提供对设计模式的极简解释。"
+    },
+    "dayjs": {
+      "en": "Day.js is a 2kB immutable date-time library for developers who need a Moment.js-like modern API in a lightweight package.",
+      "zh": "Day.js 是 2kB 的不可变日期时间库，面向需要与 Moment.js 相同现代 API 的开发者。"
+    },
+    "nvm-2": {
+      "en": "Nvm is a Node.js version manager for Windows, helping developers switch between Node.js versions.",
+      "zh": "Nvm 是 Windows 上的 Node.js 版本管理器，帮助开发者在不同 Node.js 版本之间切换。"
+    },
+    "cowagent": {
+      "en": "CowAgent is an open-source personal AI assistant and agent harness for users who need task planning, tool use, and memory in one lightweight, extensible package.",
+      "zh": "CowAgent 是开源的个人 AI 助手与 Agent Harness，适合需要任务规划、工具调用与记忆能力的用户，轻量、可扩展。"
+    },
+    "rxjava": {
+      "en": "For Java VM developers, RxJava composes asynchronous and event-based programs using observable sequences.",
+      "zh": "面向 Java VM 开发者，RxJava 用可观察序列组合异步与事件驱动的程序。"
+    },
+    "astrbot": {
+      "en": "AstrBot is an AI agent assistant and development framework for developers who need to connect many IM platforms, LLMs and plugins.",
+      "zh": "AstrBot 是面向开发者的 AI Agent 助手与开发框架，用于接入多种 IM 平台、LLM 与插件。"
+    },
+    "type-challenges": {
+      "en": "For TypeScript developers and learners, it offers a collection of type challenges with an online judge to practice type skills.",
+      "zh": "面向 TypeScript 开发者，提供在线判题的类型挑战集合，用于练习类型技能。"
+    },
+    "acme-sh": {
+      "en": "For admins and developers who need to automate SSL/TLS certificate issuance and renewal with a pure Unix shell script.",
+      "zh": "面向需要自动化申请和续期 SSL/TLS 证书的管理员和开发者，基于纯 Unix shell 脚本实现。"
+    },
+    "gogs": {
+      "en": "For users who want to host their own Git service, Gogs provides a painless way.",
+      "zh": "面向想自建 Git 服务的用户，Gogs 提供省心的托管方式。"
+    },
+    "frontend-dev-bookmarks": {
+      "en": "A curated bookmark collection for frontend web developers looking for organized learning resources.",
+      "zh": "面向前端开发者的精选书签合集，帮助找到整理好的学习资源。"
+    },
+    "moment": {
+      "en": "JavaScript developers use Moment to parse, validate, manipulate, and display dates in their code.",
+      "zh": "JavaScript 开发者可用 Moment 在代码中解析、校验、处理和显示日期。"
+    },
+    "airflow": {
+      "en": "Apache Airflow lets data and AI teams programmatically author, schedule, and monitor workflows.",
+      "zh": "Apache Airflow 让数据与 AI 团队以编程方式编写、调度和监控工作流。"
+    },
+    "big-list-of-naughty-strings": {
+      "en": "A list of strings for developers to test how applications handle user input likely to cause issues.",
+      "zh": "面向开发者的字符串清单，用于测试应用如何处理可能引发问题的用户输入。"
+    },
+    "textgen": {
+      "en": "Open-source desktop app that helps developers run local LLMs with text, vision and tool-calling, via an OpenAI/Anthropic-compatible API for private use.",
+      "zh": "开源桌面应用，帮助开发者在本地运行大模型，支持文本、视觉与工具调用，提供兼容 OpenAI/Anthropic 的 API，注重隐私。"
+    },
+    "cobalt": {
+      "en": "Cobalt helps people who want to save what they love.",
+      "zh": "Cobalt 帮助想保存所爱之物的人将其保存下来。"
+    },
+    "orm": {
+      "en": "For TypeScript developers, Prisma ORM lets you write human-readable queries instead of SQL, with hosting on Prisma Postgres and Prisma Compute.",
+      "zh": "面向 TypeScript 开发者，Prisma ORM 用可读查询替代 SQL，并提供数据库与应用托管。"
+    },
+    "cli-3": {
+      "en": "For developers who use GitHub, it provides an official command line tool.",
+      "zh": "面向使用 GitHub 的开发者，提供官方命令行工具。"
+    },
+    "quill": {
+      "en": "Quill is a modern WYSIWYG editor for developers who need a compatible and extensible rich text editing component.",
+      "zh": "Quill 是一款现代所见即所得编辑器，面向需要兼容性和可扩展性的开发者。"
+    },
+    "iina": {
+      "en": "Iina is a modern video player for macOS users who want to play video files on their Mac.",
+      "zh": "Iina 是一款面向 macOS 用户的现代视频播放器，用于在 Mac 上播放视频文件。"
+    },
+    "legado": {
+      "en": "Legado is a customizable-source book reader for web literature fans seeking a convenient, quick reading experience.",
+      "zh": "Legado 是一款可自定义来源的阅读工具，为网络文学爱好者提供便捷舒适的试读体验。"
+    },
+    "data-engineering-zoomcamp": {
+      "en": "A free 9-week course for people who want to learn how to build production-ready data pipelines.",
+      "zh": "面向想学习构建生产级数据管道的人，这是一门为期 9 周的免费课程。"
+    },
+    "system-design": {
+      "en": "A learning list for engineers who want to learn large-scale system design and prepare for system design interviews.",
+      "zh": "面向希望学习大规模系统设计并准备系统设计面试的工程师的学习清单。"
+    },
+    "copyparty": {
+      "en": "For anyone needing a portable file server, Copyparty bundles resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexing and thumbnails in one file.",
+      "zh": "适合需要便携文件服务器的人，单文件内含断点续传、去重与多协议访问。"
+    },
+    "okhttp": {
+      "en": "Okhttp is an HTTP client for developers building JVM, Android, and GraalVM applications.",
+      "zh": "Okhttp 是一款 HTTP 客户端，面向开发 JVM、Android 和 GraalVM 应用的开发者。"
+    },
+    "gpt-api-free": {
+      "en": "For developers needing low-cost model access, it offers a daily-refreshed 10,000-point free quota to call GPT, DeepSeek and other mainstream models.",
+      "zh": "为开发者提供每日刷新的免费额度，可免费调用GPT、DeepSeek等主流模型。"
+    },
+    "trafficmonitor": {
+      "en": "For users monitoring network speed, CPU and memory usage, this desktop floating window tool displays them and supports taskbar display and skin changes.",
+      "zh": "为需要查看网速、CPU 与内存占用的用户提供桌面悬浮窗显示，并支持任务栏显示与换肤。"
     }
   }
 }
