@@ -37,7 +37,7 @@ ErrorDocument 404 /404.html
   RedirectMatch 404 ^/scripts(/|$)
   RedirectMatch 404 ^/\.git(/|$)
   RedirectMatch 404 ^/(config\.local[^/]*|api/lib/|api/migrations/)
-  RedirectMatch 404 ^/data/(tools|tools-lookup|readmes|readmes-zh|desc-zh|news|news-tools-snapshot|cloud-audit|link-report)\.json$
+  RedirectMatch 404 ^/data/(tools|tools-lookup|readmes|readmes-zh|desc-zh|share-copy|news|news-tools-snapshot|cloud-audit|link-report)\.json$
   RedirectMatch 404 \.(md|mjs|ya?ml|zip|cmd|bat|sh|sql|bak)$
 </IfModule>
 

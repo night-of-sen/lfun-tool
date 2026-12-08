@@ -1,12 +1,15 @@
 <?php
-// POST /api/share-copy.php  tool_id,name,desc,repo,stars,platform,lang
-// 生成分享文案：有 deepseek_api_key 时调用 DeepSeek，否则（或失败时）返回固定模板。
+// POST /api/share-copy.php  tool_id,name,desc,repo,stars,platform,lang[,refresh=1]
+// 优先级：
+// 1. 若未强制刷新且 data/share-copy.json 中存在 GitHub Actions 用 DeepSeek 预制的文案 → 直接返回（source=deepseek_preset）
+// 2. 若服务器 config.local.php 也配置了 deepseek_api_key → 实时调用 DeepSeek（source=deepseek）
+// 3. 否则退回预制文案或固定模板（source=template）
 declare(strict_types=1);
 require_once __DIR__ . '/lib/config.php';
 require_once __DIR__ . '/lib/util.php';
 
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { fail('仅支持 POST', 405); }
-rate_limit('share_copy', 12, 3600);
+rate_limit('share_copy', 30, 3600);
 
 $platforms = ['x', 'xiaohongshu', 'jike', 'reddit', 'linkedin', 'wechat', 'telegram'];
 $platform = (string) ($_POST['platform'] ?? 'x');
@@ -17,10 +20,30 @@ $name = post_str('name', 80);
 $desc = post_str('desc', 300);
 $repo = post_str('repo', 120);
 $stars = max(0, (int) ($_POST['stars'] ?? 0));
+$refresh = (string) ($_POST['refresh'] ?? '') === '1';
 if ($toolId === '' || $name === '') { fail('缺少工具信息', 400); }
 
 $site = rtrim((string) cfg('site_url'), '/');
 $url = $site . ($lang === 'zh' ? '/zh' : '') . '/tool/' . $toolId . '/';
+
+function preset_copy(string $toolId, string $lang, string $platform, string $url): ?string {
+  static $cache = null;
+  if ($cache === null) {
+    $file = __DIR__ . '/../data/share-copy.json';
+    $raw = is_file($file) ? @file_get_contents($file) : false;
+    $dec = $raw !== false ? json_decode($raw, true) : null;
+    $cache = is_array($dec['items'] ?? null) ? $dec['items'] : [];
+  }
+  $bucket = $cache[$toolId][$lang] ?? null;
+  if (!is_array($bucket)) { return null; }
+  $slot = $platform;
+  if (!isset($bucket[$slot])) {
+    $slot = $lang === 'zh' ? 'pro' : 'casual';
+  }
+  $txt = trim((string) ($bucket[$slot] ?? ''));
+  if ($txt === '') { return null; }
+  return strpos($txt, $url) === false ? $txt . "\n" . $url : $txt;
+}
 
 function fallback_copy(string $p, string $lang, string $name, string $desc, int $stars, string $url): string {
   $s = $stars > 0 ? ($lang === 'zh' ? "（GitHub {$stars} Stars）" : " ({$stars} GitHub stars)") : '';
@@ -39,10 +62,12 @@ function fallback_copy(string $p, string $lang, string $name, string $desc, int 
   };
 }
 
-$copy = fallback_copy($platform, $lang, $name, $desc, $stars, $url);
-$source = 'template';
+$preset = preset_copy($toolId, $lang, $platform, $url);
+$copy = $preset ?? fallback_copy($platform, $lang, $name, $desc, $stars, $url);
+$source = $preset !== null ? 'deepseek_preset' : 'template';
+
 $key = (string) cfg('deepseek_api_key');
-if ($key !== '' && function_exists('curl_init')) {
+if ($key !== '' && function_exists('curl_init') && ($refresh || $preset === null)) {
   $styles = [
     'x' => 'X/Twitter, under 230 characters, punchy, max 2 hashtags',
     'xiaohongshu' => '小红书 post: catchy title line, short bullet highlights, 3-5 hashtags, friendly tone',

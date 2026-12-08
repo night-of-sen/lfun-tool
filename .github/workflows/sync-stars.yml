@@ -36,6 +36,11 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: node scripts/gen-leads.mjs
 
+      - name: 预制多平台 DeepSeek 分享文案（按星数增量生成，失败不阻塞）
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: node scripts/gen-share-copy.mjs --limit 150
+
       - name: 数据清洗、AI 生态标注与双语简介回填
         run: node scripts/enrich-data.mjs
 
