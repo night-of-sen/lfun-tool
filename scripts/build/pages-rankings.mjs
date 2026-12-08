@@ -17,10 +17,13 @@ export function rankingsPage(ctx, lang) {
     .sort((a, b) => b.stars - a.stars)
     .slice(0, 50);
 
+  const maxStars = top.length ? Math.max(1, top[0].stars) : 1;
   const rows = top
     .map(
-      (x, i) =>
-        `<li class="rk-row${i < 3 ? " rk-top" : ""}"><span class="rk-pos">${i + 1}</span><a class="rk-name" href="${esc(toolPath(lang, x.id))}">${esc(x.name)}<small>${esc(x.repo || "")}</small></a><span class="rk-val">${ICONS.starFill}<b>${esc(fmtStars(x.stars))}</b></span><button type="button" class="vote-btn" data-vote="${esc(x.id)}">${ICONS.heart}<span class="vote-n">0</span></button></li>`
+      (x, i) => {
+        const pct = Math.max(8, Math.round((x.stars / maxStars) * 100));
+        return `<li class="rk-row spotlight-card${i < 3 ? " rk-top" : ""}"><span class="rk-pos">${i + 1}</span><a class="rk-name" href="${esc(toolPath(lang, x.id))}">${esc(x.name)}<small>${esc(x.repo || "")}</small><span class="lb-bar-track"><span class="lb-bar-pulse" style="width:${pct}%"></span></span></a><span class="rk-val">${ICONS.starFill}<b>${esc(fmtStars(x.stars))}</b></span><button type="button" class="vote-btn" data-vote="${esc(x.id)}">${ICONS.heart}<span class="vote-n">0</span></button></li>`;
+      }
     )
     .join("");
 

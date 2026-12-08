@@ -123,29 +123,65 @@ export function homePage(ctx, lang) {
   const syncLabel = isZh
     ? `共 ${ctx.items.length} 个项目 · 数据同步于 ${ctx.syncedAt}`
     : `${ctx.items.length} indexed tools · synced ${ctx.syncedAt}`;
+  const aiTotalCount = new Set(
+    AI_ECOSYSTEM_ORDER.flatMap((slug) => (ctx.byEco[slug] || []).map((x) => x.id))
+  ).size;
+  const heroPrefix = isZh ? "发现顶级 " : "Discover Top ";
+  const heroPhrases = isZh
+    ? "开源与 AI 创作者工具|11 大 AI Agent 插件生态|零上传浏览器即时神器|GitHub 高星开源宝库"
+    : `Creator & AI Open-Source Tools|11 AI Agent Plugin Ecosystems|Zero-Upload Browser Utilities|${ctx.items.length} Curated GitHub Gems`;
+  const heroFirstPhrase = heroPhrases.split("|")[0];
 
   return `${head(ctx, { lang, title: L.homeTitle, desc: L.homeDesc, rel, jsonLd })}
 ${shellStart(ctx, { lang, rel, activeNav: "home", crumbs: [{ name: L.navHome, url: rel }] })}
 <div class="home-page" data-page="home">
-  <section class="hero-stage fx-card">
-    <canvas class="matrix-canvas" id="hero-matrix" aria-hidden="true"></canvas>
+  <section class="hero-stage hero-panoramic glass-strong" id="heroPanoramicCard">
+    <div class="liquid-sphere sphere-1" data-parallax-depth="0.42" data-float-phase="0.7" aria-hidden="true"></div>
+    <div class="liquid-sphere sphere-2" data-parallax-depth="-0.38" data-float-phase="2.9" aria-hidden="true"></div>
+    <div class="hero-beam hero-beam-1" aria-hidden="true"></div>
+    <div class="hero-beam hero-beam-2" aria-hidden="true"></div>
+    <div class="hero-beam hero-beam-3" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-tr" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-bl" aria-hidden="true"></div>
     <div class="hero-content">
       <div class="hero-kicker">
         <span class="pulse-dot"></span>
-        <span>[HARDWARE-CURATED] · ${esc(ctx.items.length)} ${esc(isZh ? "开源项目" : "TOOLS")} · ${official} ${esc(isZh ? "在线可用" : "LIVE WEB/CLOUD")} · 20 ${esc(isZh ? "本地在线工具" : "LOCAL UTILITIES")}</span>
+        <span>${esc(L.siteName)} · ${esc(ctx.items.length)} ${esc(isZh ? "精选开源项目" : "CURATED TOOLS")} · ${esc(ctx.syncedAt)}</span>
       </div>
-      <h1 class="hero-h1">${esc(L.homeTitle)}</h1>
+      <h1 class="hero-h1">${esc(heroPrefix)}<span id="heroMorphWord" class="text-aurora-gradient hero-morph-word" data-phrases="${esc(heroPhrases)}">${esc(heroFirstPhrase)}</span></h1>
       <p class="hero-lead">${esc(L.heroTagline)}</p>
-      <div class="search-box">
-        <span class="search-ico" aria-hidden="true">${ICONS.search}</span>
-        <input id="search" type="search" placeholder="${esc(L.searchPlaceholder)}" autocomplete="off">
-        <button id="clear-search" class="search-clear" type="button" hidden aria-label="Clear">${ICONS.close}</button>
+      <div class="border-beam-wrap hero-search-beam">
+        <div class="search-box">
+          <span class="search-ico" aria-hidden="true">${ICONS.search}</span>
+          <input id="search" type="search" placeholder="${esc(L.searchPlaceholder)}" autocomplete="off">
+          <button id="clear-search" class="search-clear" type="button" hidden aria-label="Clear">${ICONS.close}</button>
+        </div>
       </div>
-      <div class="hero-actions">
-        <a class="btn-primary" href="${esc(aiHubPath(lang))}">${ICONS.agentHub}<span>${esc(L.navAiHub)}</span></a>
-        <a class="btn-secondary" href="${esc(explorePath(lang))}">${ICONS.compass}<span>${esc(L.exploreAll)} (${ctx.items.length})</span></a>
-        <a class="btn-secondary" href="${esc(stacksIndexPath(lang))}">${ICONS.stacks}<span>${esc(L.navStacks)} (${ctx.stacks.length})</span></a>
-        <a class="btn-secondary" href="${esc(onlineIndexPath(lang))}">${ICONS.bolt}<span>${esc(L.navOnline)} (20)</span></a>
+      <div class="hero-kpi-grid">
+        <a class="kpi-bento spotlight-card" href="${esc(aiHubPath(lang))}">
+          <div class="card-visual-wrap kpi-art" data-visual-kind="kpi" data-visual-id="kpi_hub"></div>
+          <div class="kpi-bento-head"><span class="kpi-ico">${ICONS.agentHub}</span><strong class="kpi-num">${aiTotalCount}</strong></div>
+          <div class="kpi-title">${esc(L.navAiHub)}</div>
+          <div class="kpi-sub">${esc(isZh ? "11 大主流插件生态" : "11 AI plugin ecosystems")}</div>
+        </a>
+        <a class="kpi-bento spotlight-card" href="${esc(explorePath(lang))}">
+          <div class="card-visual-wrap kpi-art" data-visual-kind="kpi" data-visual-id="kpi_dir"></div>
+          <div class="kpi-bento-head"><span class="kpi-ico">${ICONS.compass}</span><strong class="kpi-num">${ctx.items.length}</strong></div>
+          <div class="kpi-title">${esc(L.exploreAll)}</div>
+          <div class="kpi-sub">${esc(official)} ${esc(isZh ? "个在线/云端可用" : "live web & cloud")}</div>
+        </a>
+        <a class="kpi-bento spotlight-card" href="${esc(stacksIndexPath(lang))}">
+          <div class="card-visual-wrap kpi-art" data-visual-kind="kpi" data-visual-id="kpi_stacks"></div>
+          <div class="kpi-bento-head"><span class="kpi-ico">${ICONS.stacks}</span><strong class="kpi-num">${ctx.stacks.length}</strong></div>
+          <div class="kpi-title">${esc(L.navStacks)}</div>
+          <div class="kpi-sub">${esc(isZh ? "开箱即用工作流栈" : "Ready-to-run playbooks")}</div>
+        </a>
+        <a class="kpi-bento spotlight-card" href="${esc(onlineIndexPath(lang))}">
+          <div class="card-visual-wrap kpi-art" data-visual-kind="kpi" data-visual-id="kpi_online"></div>
+          <div class="kpi-bento-head"><span class="kpi-ico">${ICONS.bolt}</span><strong class="kpi-num">${ctx.APPS.length}</strong></div>
+          <div class="kpi-title">${esc(L.navOnline)}</div>
+          <div class="kpi-sub">${esc(isZh ? "零上传 · 本地秒开" : "Zero upload · instant")}</div>
+        </a>
       </div>
       <div class="meta-row">
         <span id="result-count">${esc(syncLabel)}</span>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="light" data-palette="aurora">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -27,13 +27,31 @@
 <meta name="twitter:title" content="All categories · Open Source Toolkit">
 <meta name="twitter:description" content="Browse 1807 curated open-source projects across 14 domains: Developer &amp; CLI tools, AI agents &amp; workflows, Learning &amp; awesome lists, Infrastructure &amp; security, LLMs &amp; inference, Design &amp; creativity, Frameworks &amp; UI kits, Marketing &amp; growth, Fun &amp; games, Productivity &amp; collaboration, Video &amp; media, Mo">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
-<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
-<link rel="stylesheet" href="/styles.css?v=4c84d67b">
+<script>!function(){try{var p=localStorage.getItem("lfun:palette");if(p==="aurora"||p==="mint"||p==="peach")document.documentElement.setAttribute("data-palette",p);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<link rel="stylesheet" href="/styles.css?v=1448ac97">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"All categories · Open Source Toolkit","url":"https://tools.lfun.cloud/categories/","inLanguage":"en","description":"Browse 1807 curated open-source projects across 14 domains: Developer & CLI tools, AI agents & workflows, Learning & awesome lists, Infrastructure & security, LLMs & inference, Design & creativity, Frameworks & UI kits, Marketing & growth, Fun & games, Productivity & collaboration, Video & media, Mo"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","numberOfItems":14,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://tools.lfun.cloud/category/dev-tools/","name":"Developer & CLI tools"},{"@type":"ListItem","position":2,"url":"https://tools.lfun.cloud/category/ai-agents/","name":"AI agents & workflows"},{"@type":"ListItem","position":3,"url":"https://tools.lfun.cloud/category/learning-lists/","name":"Learning & awesome lists"},{"@type":"ListItem","position":4,"url":"https://tools.lfun.cloud/category/infra-security/","name":"Infrastructure & security"},{"@type":"ListItem","position":5,"url":"https://tools.lfun.cloud/category/ai-models/","name":"LLMs & inference"},{"@type":"ListItem","position":6,"url":"https://tools.lfun.cloud/category/design-creativity/","name":"Design & creativity"},{"@type":"ListItem","position":7,"url":"https://tools.lfun.cloud/category/dev-frameworks/","name":"Frameworks & UI kits"},{"@type":"ListItem","position":8,"url":"https://tools.lfun.cloud/category/marketing-growth/","name":"Marketing & growth"},{"@type":"ListItem","position":9,"url":"https://tools.lfun.cloud/category/fun-games/","name":"Fun & games"},{"@type":"ListItem","position":10,"url":"https://tools.lfun.cloud/category/productivity/","name":"Productivity & collaboration"},{"@type":"ListItem","position":11,"url":"https://tools.lfun.cloud/category/video-media/","name":"Video & media"},{"@type":"ListItem","position":12,"url":"https://tools.lfun.cloud/category/mobile-iot/","name":"Mobile & IoT"},{"@type":"ListItem","position":13,"url":"https://tools.lfun.cloud/category/business-support/","name":"Business & support"},{"@type":"ListItem","position":14,"url":"https://tools.lfun.cloud/category/writing-knowledge/","name":"Writing & knowledge"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.lfun.cloud/"},{"@type":"ListItem","position":2,"name":"All categories","item":"https://tools.lfun.cloud/categories/"}]}</script>
 </head>
-<body data-lang="en" data-nav="categories" data-rel="/categories/">
+<body data-lang="en" data-nav="categories" data-rel="/categories/" data-palette="aurora">
+<div class="aurora-bg" aria-hidden="true">
+  <div class="aurora-orb orb-1"></div>
+  <div class="aurora-orb orb-2"></div>
+  <div class="aurora-orb orb-3"></div>
+  <div class="aurora-orb orb-4"></div>
+</div>
+<div class="dot-grid" aria-hidden="true"></div>
+<div id="scrollProgressBar" aria-hidden="true"></div>
+<canvas id="fxDotCanvas" aria-hidden="true"></canvas>
+<div id="cursorAura" aria-hidden="true"></div>
+<div id="parallaxFloatLayer" class="parallax-float-layer" aria-hidden="true">
+  <div class="glass-prism prism-1" data-parallax-depth="0.28" data-float-phase="0.4"><span class="prism-dot"></span>MCP · 85</div>
+  <div class="glass-ring ring-1" data-parallax-depth="-0.22" data-float-phase="1.8"></div>
+  <div class="glass-prism prism-2" data-parallax-depth="0.34" data-float-phase="3.1">Zero Upload</div>
+  <div class="glass-prism prism-3" data-parallax-depth="-0.30" data-float-phase="4.5">&lt;/&gt;</div>
+  <div class="glass-ring ring-2" data-parallax-depth="0.20" data-float-phase="2.4"></div>
+  <div class="glass-prism prism-4" data-parallax-depth="-0.26" data-float-phase="5.2">AI Agents</div>
+</div>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div class="app-shell">
   <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
@@ -108,12 +126,16 @@
       </button>
 
       <div class="topbar-right">
-        <a class="ctrl-btn lang-btn" href="/zh/categories/" hreflang="zh-CN">中文</a>
-        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="Toggle theme" title="Toggle theme">
-          <span class="ico-sun"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-sun"/></svg></span>
-          <span class="ico-moon"><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-moon"/></svg></span>
+        <div class="palette-group" role="group" aria-label="Switch light palette">
+          <button type="button" class="palette-btn active" data-set-palette="aurora" aria-label="Aurora Sky" aria-pressed="true"><span class="pal-dot pal-aurora"></span></button>
+          <button type="button" class="palette-btn" data-set-palette="mint" aria-label="Mint Breeze" aria-pressed="false"><span class="pal-dot pal-mint"></span></button>
+          <button type="button" class="palette-btn" data-set-palette="peach" aria-label="Peach Bloom" aria-pressed="false"><span class="pal-dot pal-peach"></span></button>
+        </div>
+        <button type="button" class="ctrl-btn fx-toggle-btn" id="fxModeToggleBtn" aria-pressed="true" title="Toggle FX intensity">
+          <svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg><span id="fxModeLabel">Panoramic</span>
         </button>
-        <a class="btn-primary topbar-submit" href="/submit/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg><span>Submit a tool</span></a>
+        <a class="ctrl-btn lang-btn" href="/zh/categories/" hreflang="zh-CN">中文</a>
+        <a class="btn-primary btn-shimmer topbar-submit" href="/submit/"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-plus"/></svg><span>Submit a tool</span></a>
       </div>
     </header>
     
@@ -327,9 +349,12 @@
 </div>
 
 <div class="toast-box" id="toast-box" aria-live="polite"></div>
-<script>window.__LANG__="en";window.__ASSET_V__="4c84d67b";</script>
-<script src="/assets/i18n.en.js?v=4c84d67b" defer></script>
-<script src="/app.js?v=4c84d67b" defer></script>
+<script>window.__LANG__="en";window.__ASSET_V__="1448ac97";</script>
+<script src="/assets/i18n.en.js?v=1448ac97" defer></script>
+<script src="/app.js?v=1448ac97" defer></script>
+<script src="/fx/panoramic-bg.js?v=1448ac97" defer></script>
+<script src="/fx/spotlight-card.js?v=1448ac97" defer></script>
+<script src="/fx/topic-visual.js?v=1448ac97" defer></script>
 
 </body>
 </html>

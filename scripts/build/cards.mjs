@@ -63,7 +63,8 @@ export function card(ctx, t, lang, opt = {}) {
     ? `<a class="btn-card-go" href="${esc(actHref)}" target="_blank" rel="${esc(ctx.outRel(t))}" data-try="${esc(t.id)}"><span>${esc(act.label)}</span>${ICONS.arrowUpRight}</a>`
     : `<a class="btn-card-go" href="${esc(toolPath(lang, t.id))}"><span>${esc(ti.aboutThisTool)}</span>${ICONS.chevronRight}</a>`;
 
-  return `<article class="tool-card fx-card" data-id="${esc(t.id)}">` +
+  return `<article class="tool-card fx-card spotlight-card" data-id="${esc(t.id)}">` +
+    `<div class="card-visual-wrap card-visual-tool" data-visual-kind="tool" data-visual-id="${esc(t.id)}" data-visual-name="${esc(titleText)}" data-visual-repo="${esc(t.repo || "")}" data-visual-cat="${esc(t.category)}"></div>` +
     `<div class="card-head">` +
     `<a class="icon-socket" href="${esc(toolPath(lang, t.id))}" aria-label="${esc(titleText)}">${toolIcon(t)}</a>` +
     `<div class="card-titles"><div class="card-title-row">${rankBadge}<h3 class="card-title"><a class="scramble-target" href="${esc(toolPath(lang, t.id))}"><span>${esc(titleText)}</span></a></h3>${commBadge}${sponsoredBadge}${archBadge}${cautionBadge}</div><div class="card-repo">${esc(t.repo || t.homepage || t.work_url || "")}</div></div>` +
@@ -76,7 +77,7 @@ export function card(ctx, t, lang, opt = {}) {
 
 export function ecoTile(ctx, slug, lang, opt = {}) {
   const { active = false, count = (ctx.byEco[slug] || []).length } = opt;
-  return `<a class="eco-tile fx-card${active ? " active" : ""}" href="${esc(aiEcoPath(lang, slug))}"><div class="eco-tile-top"><span class="icon-socket">${ecoIcon(slug)}</span><span class="mono-count">${count}</span></div><h3 class="eco-tile-name scramble-target"><span>${esc(ctx.ecoLabel(lang, slug))}</span></h3><p class="eco-tile-desc">${esc(ctx.ecoDesc(lang, slug))}</p></a>`;
+  return `<a class="eco-tile fx-card spotlight-card${active ? " active" : ""}" href="${esc(aiEcoPath(lang, slug))}"><div class="card-visual-wrap card-visual-eco" data-visual-kind="eco" data-visual-id="${esc(slug)}"></div><div class="eco-tile-top"><span class="icon-socket">${ecoIcon(slug)}</span><span class="mono-count">${count}</span></div><h3 class="eco-tile-name scramble-target"><span>${esc(ctx.ecoLabel(lang, slug))}</span></h3><p class="eco-tile-desc">${esc(ctx.ecoDesc(lang, slug))}</p></a>`;
 }
 
 export function stackCard(ctx, st, lang) {
@@ -93,14 +94,15 @@ export function stackCard(ctx, st, lang) {
     })
     .join("");
 
-  return `<a class="stack-card fx-card" href="${esc(stackPath(lang, st.slug))}"><div class="stack-card-head"><span class="chip chip-eco">${ICONS.stacks}<span>${esc(badge)}</span></span><span class="mono-count">${(st.tools || []).length} ${esc(isZh ? "个工具" : "tools")}</span></div><h3 class="stack-card-title scramble-target"><span>${esc(title)}</span></h3><p class="stack-card-desc">${esc(desc)}</p><div class="stack-nodes">${nodesHtml}</div></a>`;
+  const stackToolsList = (st.tools || []).slice(0, 4).map((node) => { const tool = ctx.itemsById.get(node.id); return tool ? tool.name : node.id; }).join("|");
+  return `<a class="stack-card fx-card spotlight-card" href="${esc(stackPath(lang, st.slug))}"><div class="card-visual-wrap card-visual-stack" data-visual-kind="stack" data-visual-id="${esc(st.slug)}" data-visual-tools="${esc(stackToolsList)}"></div><div class="stack-card-head"><span class="chip chip-eco">${ICONS.stacks}<span>${esc(badge)}</span></span><span class="mono-count">${(st.tools || []).length} ${esc(isZh ? "个工具" : "tools")}</span></div><h3 class="stack-card-title scramble-target"><span>${esc(title)}</span></h3><p class="stack-card-desc">${esc(desc)}</p><div class="stack-nodes">${nodesHtml}</div></a>`;
 }
 
 export function onlineTile(ctx, app, lang) {
   const isZh = lang === "zh";
   const name = isZh ? app.zhName : app.enName;
   const desc = isZh ? app.zhDesc : app.enDesc;
-  return `<a class="online-tile fx-card" href="${esc(onlinePath(lang, app.id))}"><span class="icon-socket">${onlineIcon(app.id)}</span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>${esc(name)}</span></h3><p class="online-tile-desc">${esc(desc)}</p></div><span class="online-tile-go">${ICONS.arrowUpRight}</span></a>`;
+  return `<a class="online-tile fx-card spotlight-card" href="${esc(onlinePath(lang, app.id))}"><div class="card-visual-wrap card-visual-online" data-visual-kind="online" data-visual-id="${esc(app.id)}"></div><div class="online-tile-row"><span class="icon-socket">${onlineIcon(app.id)}</span><div class="online-tile-body"><h3 class="online-tile-name scramble-target"><span>${esc(name)}</span></h3><p class="online-tile-desc">${esc(desc)}</p></div><span class="online-tile-go">${ICONS.arrowUpRight}</span></div></a>`;
 }
 
 export function visualHtml(t, lang) {

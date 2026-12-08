@@ -138,7 +138,8 @@
       ? '<a class="btn-card-go" href="' + esc(it.au2) + '" target="_blank" rel="' + (it.sp ? "sponsored nofollow noopener" : "noopener") + '" data-try="' + esc(it.id) + '"><span>' + esc(it.al || "Visit") + "</span>" + SVG_ARROW + "</a>"
       : '<a class="btn-card-go" href="' + toolUrl(it.id) + '"><span>' + esc(L.aboutThisTool || "Details") + "</span></a>";
 
-    return '<article class="tool-card fx-card" data-id="' + esc(it.id) + '">' +
+    return '<article class="tool-card fx-card spotlight-card" data-id="' + esc(it.id) + '">' +
+      '<div class="card-visual-wrap card-visual-tool" data-visual-kind="tool" data-visual-id="' + esc(it.id) + '" data-visual-name="' + esc(it.n) + '" data-visual-repo="' + esc(it.r || "") + '" data-visual-cat="' + esc(it.c || "") + '"></div>' +
       '<div class="card-head">' +
         '<a class="icon-socket" href="' + toolUrl(it.id) + '" aria-label="' + esc(it.n) + '">' + SVG_BOLT + "</a>" +
         '<div class="card-titles">' +
@@ -212,6 +213,8 @@
 
   /* ---------- 主题切换（默认 High-Contrast Light Mode） ---------- */
   function initTheme() {
+    document.documentElement.setAttribute("data-theme", "light");
+    return;
     var saved = null;
     try { saved = localStorage.getItem(THEME_KEY); } catch (e) {}
     document.documentElement.setAttribute("data-theme", saved === "dark" ? "dark" : "light");
@@ -1235,11 +1238,14 @@
         res[0].forEach(function (it) { map[it.id] = it; });
         var items = (res[1].items || []).filter(function (r) { return map[r.id]; });
         var prefix = LANG === "zh" ? "/zh" : "";
+        var maxVal = items.length ? Math.max(1, k === "usage" ? items[0].score : items[0].votes) : 1;
         var html = items.length ? items.map(function (r, i) {
           var it = map[r.id];
+          var num = k === "usage" ? r.score : r.votes;
+          var pct = Math.max(8, Math.round((num / maxVal) * 100));
           var val = k === "usage" ? r.score + " " + (lb.usage || "") : r.votes + " " + (lb.votes || "");
           var onCls = voted.has(it.id) ? " on" : "";
-          return '<li class="rk-row' + (i < 3 ? " rk-top" : "") + '"><span class="rk-pos">' + (i + 1) + '</span><a class="rk-name" href="' + prefix + "/tool/" + esc(it.id) + '/">' + esc(it.n) + "<small>" + esc(it.r || "") + '</small></a><span class="rk-val"><b>' + esc(val) + '</b></span><button type="button" class="vote-btn' + onCls + '" data-vote="' + esc(it.id) + '">' + SVG_HEART + '<span class="vote-n">' + (k === "votes" ? r.votes : 0) + '</span></button></li>';
+          return '<li class="rk-row spotlight-card' + (i < 3 ? " rk-top" : "") + '"><span class="rk-pos">' + (i + 1) + '</span><a class="rk-name" href="' + prefix + "/tool/" + esc(it.id) + '/">' + esc(it.n) + "<small>" + esc(it.r || "") + '</small><span class="lb-bar-track"><span class="lb-bar-pulse" style="width:' + pct + '%"></span></span></a><span class="rk-val"><b>' + esc(val) + '</b></span><button type="button" class="vote-btn' + onCls + '" data-vote="' + esc(it.id) + '">' + SVG_HEART + '<span class="vote-n">' + (k === "votes" ? r.votes : 0) + '</span></button></li>';
         }).join("") : '<li class="rk-empty">' + esc(lb.empty || "") + "</li>";
         loaded[key] = html;
         if (cur === k && range === reqRange) p.innerHTML = html;

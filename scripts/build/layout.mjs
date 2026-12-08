@@ -66,7 +66,7 @@ export function head(ctx, opt) {
     .join("\n");
 
   return `<!doctype html>
-<html lang="${esc(t.htmlLang)}" data-theme="light">
+<html lang="${esc(t.htmlLang)}" data-theme="light" data-palette="aurora">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -87,7 +87,7 @@ ${noindex ? `<meta name="robots" content="noindex, follow">\n` : ""}<link rel="c
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
 <link rel="icon" href="${FAVICON_DATA_URI}">
-<script>!function(){try{var k=localStorage.getItem("gh-tools:theme");if(k==="dark"||k==="light")document.documentElement.setAttribute("data-theme",k);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
+<script>!function(){try{var p=localStorage.getItem("lfun:palette");if(p==="aurora"||p==="mint"||p==="peach")document.documentElement.setAttribute("data-palette",p);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
 <link rel="stylesheet" href="/styles.css?v=${esc(ctx.ASSET_V)}">
 ${ldScripts}
 </head>`;
@@ -172,7 +172,26 @@ export function shellStart(ctx, opt) {
     })
     .join("");
 
-  return `<body data-lang="${esc(lang)}" data-nav="${esc(activeNav)}" data-rel="${esc(rel)}">
+  const mcpCount = (ctx.byEco["mcp"] || []).length;
+  return `<body data-lang="${esc(lang)}" data-nav="${esc(activeNav)}" data-rel="${esc(rel)}" data-palette="aurora">
+<div class="aurora-bg" aria-hidden="true">
+  <div class="aurora-orb orb-1"></div>
+  <div class="aurora-orb orb-2"></div>
+  <div class="aurora-orb orb-3"></div>
+  <div class="aurora-orb orb-4"></div>
+</div>
+<div class="dot-grid" aria-hidden="true"></div>
+<div id="scrollProgressBar" aria-hidden="true"></div>
+<canvas id="fxDotCanvas" aria-hidden="true"></canvas>
+<div id="cursorAura" aria-hidden="true"></div>
+<div id="parallaxFloatLayer" class="parallax-float-layer" aria-hidden="true">
+  <div class="glass-prism prism-1" data-parallax-depth="0.28" data-float-phase="0.4"><span class="prism-dot"></span>MCP · ${mcpCount}</div>
+  <div class="glass-ring ring-1" data-parallax-depth="-0.22" data-float-phase="1.8"></div>
+  <div class="glass-prism prism-2" data-parallax-depth="0.34" data-float-phase="3.1">Zero Upload</div>
+  <div class="glass-prism prism-3" data-parallax-depth="-0.30" data-float-phase="4.5">&lt;/&gt;</div>
+  <div class="glass-ring ring-2" data-parallax-depth="0.20" data-float-phase="2.4"></div>
+  <div class="glass-prism prism-4" data-parallax-depth="-0.26" data-float-phase="5.2">AI Agents</div>
+</div>
 <a class="skip-link" href="#main-content">${esc(lang === "zh" ? "跳到正文" : "Skip to content")}</a>
 <div class="app-shell">
   <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
@@ -247,12 +266,16 @@ export function shellStart(ctx, opt) {
       </button>
 
       <div class="topbar-right">
-        <a class="ctrl-btn lang-btn" href="${esc(switchHref)}" hreflang="${lang === "zh" ? "en" : "zh-CN"}">${esc(t.langSwitch)}</a>
-        <button type="button" class="icon-btn theme-toggle" id="theme-btn" aria-label="${esc(t.themeTitle)}" title="${esc(t.themeTitle)}">
-          <span class="ico-sun">${ICONS.sun}</span>
-          <span class="ico-moon">${ICONS.moon}</span>
+        <div class="palette-group" role="group" aria-label="${esc(lang === "zh" ? "切换亮色主题色系" : "Switch light palette")}">
+          <button type="button" class="palette-btn active" data-set-palette="aurora" aria-label="Aurora Sky" aria-pressed="true"><span class="pal-dot pal-aurora"></span></button>
+          <button type="button" class="palette-btn" data-set-palette="mint" aria-label="Mint Breeze" aria-pressed="false"><span class="pal-dot pal-mint"></span></button>
+          <button type="button" class="palette-btn" data-set-palette="peach" aria-label="Peach Bloom" aria-pressed="false"><span class="pal-dot pal-peach"></span></button>
+        </div>
+        <button type="button" class="ctrl-btn fx-toggle-btn" id="fxModeToggleBtn" aria-pressed="true" title="${esc(lang === "zh" ? "切换全景动效强度" : "Toggle FX intensity")}">
+          ${ICONS.bolt}<span id="fxModeLabel">${esc(lang === "zh" ? "炫技全景" : "Panoramic")}</span>
         </button>
-        <a class="btn-primary topbar-submit" href="${esc(contentPath(lang, "submit"))}">${ICONS.plus}<span>${esc(t.navSubmit)}</span></a>
+        <a class="ctrl-btn lang-btn" href="${esc(switchHref)}" hreflang="${lang === "zh" ? "en" : "zh-CN"}">${esc(t.langSwitch)}</a>
+        <a class="btn-primary btn-shimmer topbar-submit" href="${esc(contentPath(lang, "submit"))}">${ICONS.plus}<span>${esc(t.navSubmit)}</span></a>
       </div>
     </header>
     ${readProgress ? `<div class="read-progress" id="read-progress" aria-hidden="true"></div>` : ""}
@@ -402,6 +425,9 @@ export function shellEnd(ctx, opt) {
 <script>window.__LANG__=${JSON.stringify(lang)};window.__ASSET_V__=${JSON.stringify(ctx.ASSET_V)};</script>
 <script src="/assets/i18n.${esc(lang)}.js?v=${esc(ctx.ASSET_V)}" defer></script>
 ${includeMainJs ? `<script src="/app.js?v=${esc(ctx.ASSET_V)}" defer></script>` : ""}
+<script src="/fx/panoramic-bg.js?v=${esc(ctx.ASSET_V)}" defer></script>
+<script src="/fx/spotlight-card.js?v=${esc(ctx.ASSET_V)}" defer></script>
+<script src="/fx/topic-visual.js?v=${esc(ctx.ASSET_V)}" defer></script>
 ${extraScriptTags}
 </body>
 </html>`;
