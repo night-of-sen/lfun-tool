@@ -1,9 +1,53 @@
 {
-  "updatedAt": "2026-12-08T01:15:15.941Z",
+  "updatedAt": "2026-12-08T11:51:41.142Z",
   "days": [
     {
       "date": "2026-12-08",
       "items": [
+        {
+          "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "link": "https://carol-lyh.github.io/Jeveration/",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [],
+          "zhTitle": "Jeveration：一个冻结的视觉语言模型——把 512 像素图像作为一次决策",
+          "zh": "该项目展示冻结视觉语言模型将 512 像素图像视为单次决策。",
+          "en": "A project shows a frozen vision-language model treating a 512-pixel image as one decision."
+        },
+        {
+          "title": "Asked coding agents to record the problems while working, they recorded nothing",
+          "link": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [
+            "coding-agents"
+          ],
+          "zhTitle": "让编码智能体边工作边记录问题，结果它们什么都没记下",
+          "zh": "智能体被要求记录问题却毫无产出，文章据此提出九种 harness 工程模式。",
+          "en": "Coding agents asked to log problems logged nothing; the post offers nine harness engineering patterns."
+        },
+        {
+          "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [],
+          "zhTitle": "Zeit AI（YC S24）正在伦敦招聘产品工程师",
+          "zh": "Zeit AI 在伦敦招聘产品工程师。",
+          "en": "Zeit AI (YC S24) is hiring a product engineer in London."
+        },
+        {
+          "title": "Post-quantum SSH on the Hub",
+          "link": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face",
+          "date": "2026-12-08",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "Hub 上的后量子 SSH",
+          "zh": "Hugging Face 介绍在 Hub 上部署后量子 SSH。",
+          "en": "Hugging Face explains post-quantum SSH on the Hub."
+        },
         {
           "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
           "link": "https://simonwillison.net/2026/Dec/7/llm/",
@@ -12,19 +56,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "支持推理、OpenAI 端点并集成 Datasette 的 LLM 命令行工具（Datasette 降临节第 7 天）",
-          "zh": "LLM CLI 新增推理能力、OpenAI 端点支持与 Datasette 集成。",
-          "en": "The LLM CLI adds reasoning, OpenAI endpoint support, and Datasette integration."
-        },
-        {
-          "title": "Disruption with GitHub Actions",
-          "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-          "source": "Hacker News",
-          "date": "2026-12-07",
-          "ecosystems": [],
-          "zhTitle": "GitHub Actions 出现服务中断",
-          "zh": "GitHub 状态页通报 GitHub Actions 发生故障。",
-          "en": "GitHub's status page reports a disruption affecting GitHub Actions."
+          "zhTitle": "支持推理、OpenAI 端点和 Datasette 集成的 LLM 命令行工具（Datasette 降临节日历第 7 天）",
+          "zh": "Simon Willison 介绍具备推理能力、可接 OpenAI 端点并集成 Datasette 的 LLM 命令行工具。",
+          "en": "Simon Willison covers the LLM CLI tool with reasoning, OpenAI endpoints and Datasette integration."
         },
         {
           "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -34,19 +68,9 @@
           "ecosystems": [
             "coding-agents"
           ],
-          "zhTitle": "Copilot Fusion：成本仅三分之一，位居编程智能体第一",
-          "zh": "GitHub 称 Copilot Fusion 以三分之一成本在编程智能体中排名第一。",
+          "zhTitle": "Copilot Fusion：在编码智能体中排名第一，成本仅三分之一",
+          "zh": "GitHub 称 Copilot Fusion 在编码智能体中位列第一，成本为三分之一。",
           "en": "GitHub says Copilot Fusion ranks first among coding agents at one-third the cost."
-        },
-        {
-          "title": "GitHub needs collective moderation primitives",
-          "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-          "source": "Hacker News",
-          "date": "2026-12-07",
-          "ecosystems": [],
-          "zhTitle": "GitHub 需要集体审核基础机制",
-          "zh": "文章主张 GitHub 应提供集体审核的基础机制。",
-          "en": "The post argues GitHub needs collective moderation primitives."
         },
         {
           "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
@@ -56,9 +80,19 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Ask HN：AI“技能”是否已无关紧要？",
-          "zh": "Hacker News 讨论 AI 时代个人技能是否已不再重要。",
-          "en": "Hacker News asks whether AI \"skill\" has become irrelevant."
+          "zhTitle": "Ask HN：AI「技能」是否已无关紧要？",
+          "zh": "Hacker News 上讨论 AI 时代技能是否已无关紧要。",
+          "en": "A Hacker News thread asks whether AI skill is now irrelevant."
+        },
+        {
+          "title": "datasette-llm 0.3a0",
+          "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+          "source": "Simon Willison",
+          "date": "2026-12-07",
+          "ecosystems": [],
+          "zhTitle": "datasette-llm 0.3a0",
+          "zh": "Simon Willison 发布 datasette-llm 0.3a0。",
+          "en": "Simon Willison releases datasette-llm 0.3a0."
         },
         {
           "title": "Harness Adapters for All, Now!",
@@ -68,251 +102,15 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "面向所有人的 Harness 适配器，现已推出",
-          "zh": "Hugging Face 发文介绍面向各方的 harness 适配器。",
-          "en": "Hugging Face announces harness adapters available for everyone."
-        },
-        {
-          "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-          "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-          "source": "Hacker News",
-          "date": "2026-12-06",
-          "ecosystems": [
-            "chatgpt"
-          ],
-          "zhTitle": "OpenRouter 的 GPT-4 与 GPT-3.5 端点实际指向 GPT-4.1 mini 或 4o",
-          "zh": "有人指出 OpenRouter 旧模型端点实际路由到较新的模型。",
-          "en": "OpenRouter's GPT-4 and GPT-3.5 endpoints reportedly route to GPT-4.1 mini or 4o."
+          "zhTitle": "人人可用的 Harness 适配器，现在就来！",
+          "zh": "Hugging Face 介绍面向所有人开放的 harness 适配器。",
+          "en": "Hugging Face announces harness adapters now available for everyone."
         }
       ],
-      "toolsNew": [
-        {
-          "id": "larp",
-          "name": "Larp",
-          "repo": "larpcity/larp",
-          "stars": 9344
-        },
-        {
-          "id": "icm-architect",
-          "name": "Icm Architect",
-          "repo": "RinDig/icm-architect",
-          "stars": 8834
-        },
-        {
-          "id": "argus",
-          "name": "Argus",
-          "repo": "Ray-lea/Argus",
-          "stars": 8180
-        },
-        {
-          "id": "fluentcleaner",
-          "name": "FluentCleaner",
-          "repo": "builtbybel/FluentCleaner",
-          "stars": 8099
-        },
-        {
-          "id": "gridcraft",
-          "name": "Gridcraft",
-          "repo": "storytold/gridcraft",
-          "stars": 8081
-        },
-        {
-          "id": "gkd-subscription",
-          "name": "GKD Subscription",
-          "repo": "Lin-arm/GKD_subscription",
-          "stars": 8041
-        },
-        {
-          "id": "defending-code-reference-harness",
-          "name": "Defending Code Reference Harness",
-          "repo": "anthropics/defending-code-reference-harness",
-          "stars": 8025
-        },
-        {
-          "id": "automaton",
-          "name": "Automaton",
-          "repo": "Conway-Research/automaton",
-          "stars": 8022
-        },
-        {
-          "id": "skills-manager",
-          "name": "Skills Manager",
-          "repo": "xingkongliang/skills-manager",
-          "stars": 8008
-        },
-        {
-          "id": "3x-ui",
-          "name": "3x Ui",
-          "repo": "MHSanaei/3x-ui",
-          "stars": 51386
-        },
-        {
-          "id": "qlib",
-          "name": "Qlib",
-          "repo": "microsoft/qlib",
-          "stars": 50918
-        },
-        {
-          "id": "tmux",
-          "name": "Tmux",
-          "repo": "tmux/tmux",
-          "stars": 50905
-        },
-        {
-          "id": "pandas",
-          "name": "Pandas",
-          "repo": "pandas-dev/pandas",
-          "stars": 50800
-        },
-        {
-          "id": "huginn",
-          "name": "Huginn",
-          "repo": "huginn/huginn",
-          "stars": 50734
-        },
-        {
-          "id": "pythondatasciencehandbook",
-          "name": "PythonDataScienceHandbook",
-          "repo": "jakevdp/PythonDataScienceHandbook",
-          "stars": 50562
-        },
-        {
-          "id": "brew",
-          "name": "Brew",
-          "repo": "Homebrew/brew",
-          "stars": 50535
-        },
-        {
-          "id": "alist",
-          "name": "Alist",
-          "repo": "AlistGo/alist",
-          "stars": 50530
-        },
-        {
-          "id": "terraform",
-          "name": "Terraform",
-          "repo": "hashicorp/terraform",
-          "stars": 50527
-        },
-        {
-          "id": "x64dbg",
-          "name": "X64dbg",
-          "repo": "x64dbg/x64dbg",
-          "stars": 50513
-        },
-        {
-          "id": "made-with-ml",
-          "name": "Made With ML",
-          "repo": "GokuMohandas/Made-With-ML",
-          "stars": 50377
-        },
-        {
-          "id": "bevy",
-          "name": "Bevy",
-          "repo": "bevyengine/bevy",
-          "stars": 50268
-        },
-        {
-          "id": "awesome-design-patterns",
-          "name": "Awesome Design Patterns",
-          "repo": "DovAmir/awesome-design-patterns",
-          "stars": 50036
-        },
-        {
-          "id": "bulma",
-          "name": "Bulma",
-          "repo": "jgthms/bulma",
-          "stars": 50022
-        },
-        {
-          "id": "hacker-scripts",
-          "name": "Hacker Scripts",
-          "repo": "NARKOZ/hacker-scripts",
-          "stars": 49881
-        },
-        {
-          "id": "awesome-java",
-          "name": "Awesome Java",
-          "repo": "akullpp/awesome-java",
-          "stars": 49726
-        },
-        {
-          "id": "algorithm-visualizer",
-          "name": "Algorithm Visualizer",
-          "repo": "algorithm-visualizer/algorithm-visualizer",
-          "stars": 49725
-        },
-        {
-          "id": "htmx",
-          "name": "Htmx",
-          "repo": "bigskysoftware/htmx",
-          "stars": 49670
-        },
-        {
-          "id": "julia",
-          "name": "Julia",
-          "repo": "JuliaLang/julia",
-          "stars": 49327
-        },
-        {
-          "id": "pixijs",
-          "name": "Pixijs",
-          "repo": "pixijs/pixijs",
-          "stars": 49056
-        },
-        {
-          "id": "awesome-react-components",
-          "name": "Awesome React Components",
-          "repo": "brillout/awesome-react-components",
-          "stars": 49051
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "3x-ui",
-          "name": "3x Ui",
-          "repo": "MHSanaei/3x-ui",
-          "stars": 51386,
-          "gain": 51386
-        },
-        {
-          "id": "qlib",
-          "name": "Qlib",
-          "repo": "microsoft/qlib",
-          "stars": 50918,
-          "gain": 50918
-        },
-        {
-          "id": "tmux",
-          "name": "Tmux",
-          "repo": "tmux/tmux",
-          "stars": 50905,
-          "gain": 50905
-        },
-        {
-          "id": "pandas",
-          "name": "Pandas",
-          "repo": "pandas-dev/pandas",
-          "stars": 50800,
-          "gain": 50800
-        },
-        {
-          "id": "huginn",
-          "name": "Huginn",
-          "repo": "huginn/huginn",
-          "stars": 50734,
-          "gain": 50734
-        },
-        {
-          "id": "pythondatasciencehandbook",
-          "name": "PythonDataScienceHandbook",
-          "repo": "jakevdp/PythonDataScienceHandbook",
-          "stars": 50562,
-          "gain": 50562
-        }
-      ],
-      "rollupZh": "今日 GitHub 成为焦点：Actions 出现服务中断，同时其博客宣称 Copilot Fusion 以三分之一成本位居编程智能体第一。Simon Willison 更新 LLM CLI，加入推理、OpenAI 端点与 Datasette 集成；Hugging Face 推出面向所有人的 harness 适配器。社区方面，Hacker News 讨论 AI 时代技能是否已无关紧要，并有人指出 OpenRouter 旧模型端点实际指向新模型。",
-      "rollupEn": "GitHub dominates today's news: GitHub Actions suffered a disruption, while its blog claims Copilot Fusion ranks first among coding agents at one-third the cost. Simon Willison updated the LLM CLI with reasoning, OpenAI endpoints, and Datasette integration, and Hugging Face released harness adapters for everyone. Meanwhile, Hacker News debated whether AI-era skill is irrelevant, and OpenRouter's older model endpoints were reported to route to newer models.",
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日看点集中在编码智能体的工程实践与商业化：GitHub 宣称 Copilot Fusion 以三分之一成本在编码智能体中排名第一，也有作者反思智能体自我记录问题的不可靠并给出九种 harness 工程模式。开源侧，Hugging Face 推进 Hub 上的后量子 SSH 并开放 harness 适配器，Simon Willison 则更新 LLM 命令行工具与 datasette-llm。",
+      "rollupEn": "Today's highlights center on coding-agent engineering and economics: GitHub claims Copilot Fusion ranks first among coding agents at one-third the cost, while one author reports agents failing to log their own problems and proposes nine harness patterns. On the open-source side, Hugging Face rolls out post-quantum SSH on the Hub and opens harness adapters, and Simon Willison updates his LLM CLI tool and datasette-llm.",
       "failures": []
     },
     {

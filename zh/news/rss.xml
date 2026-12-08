@@ -11,15 +11,16 @@
       <link>https://tools.lfun.cloud/zh/news/2026-12-08/</link>
       <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日 GitHub 成为焦点：Actions 出现服务中断，同时其博客宣称 Copilot Fusion 以三分之一成本位居编程智能体第一。Simon Willison 更新 LLM CLI，加入推理、OpenAI 端点与 Datasette 集成；Hugging Face 推出面向所有人的 harness 适配器。社区方面，Hacker News 讨论 AI 时代技能是否已无关紧要，并有人指出 OpenRouter 旧模型端点实际指向新模型。
+      <description>今日看点集中在编码智能体的工程实践与商业化：GitHub 宣称 Copilot Fusion 以三分之一成本在编码智能体中排名第一，也有作者反思智能体自我记录问题的不可靠并给出九种 harness 工程模式。开源侧，Hugging Face 推进 Hub 上的后量子 SSH 并开放 harness 适配器，Simon Willison 则更新 LLM 命令行工具与 datasette-llm。
 
-- 支持推理、OpenAI 端点并集成 Datasette 的 LLM 命令行工具（Datasette 降临节第 7 天） (Simon Willison)
-- GitHub Actions 出现服务中断 (Hacker News)
-- Copilot Fusion：成本仅三分之一，位居编程智能体第一 (GitHub Blog)
-- GitHub 需要集体审核基础机制 (Hacker News)
-- Ask HN：AI“技能”是否已无关紧要？ (Hacker News)
-- 面向所有人的 Harness 适配器，现已推出 (Hugging Face)
-- OpenRouter 的 GPT-4 与 GPT-3.5 端点实际指向 GPT-4.1 mini 或 4o (Hacker News)</description>
+- Jeveration：一个冻结的视觉语言模型——把 512 像素图像作为一次决策 (Hacker News)
+- 让编码智能体边工作边记录问题，结果它们什么都没记下 (Hacker News)
+- Zeit AI（YC S24）正在伦敦招聘产品工程师 (Hacker News)
+- Hub 上的后量子 SSH (Hugging Face)
+- 支持推理、OpenAI 端点和 Datasette 集成的 LLM 命令行工具（Datasette 降临节日历第 7 天） (Simon Willison)
+- Copilot Fusion：在编码智能体中排名第一，成本仅三分之一 (GitHub Blog)
+- Ask HN：AI「技能」是否已无关紧要？ (Hacker News)
+- datasette-llm 0.3a0 (Simon Willison)</description>
     </item>
     <item>
       <title>2026-12-07 · 每日新闻</title>
