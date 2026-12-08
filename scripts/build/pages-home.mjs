@@ -9,6 +9,8 @@ import {
   homePath,
   aiHubPath,
   stacksIndexPath,
+  rankingsPath,
+  fmtStars,
   explorePath,
   toolPath,
   catPath,
@@ -48,6 +50,17 @@ export function homePage(ctx, lang) {
 
   const ecoGridHtml = AI_ECOSYSTEM_ORDER.map((slug) => ecoTile(ctx, slug, lang)).join("");
   const stackCardsHtml = ctx.stacks.slice(0, 4).map((st) => stackCard(ctx, st, lang)).join("");
+  const top5 = ctx.items
+    .filter((x) => !x.archived && x.stars > 0)
+    .slice()
+    .sort((a, b) => b.stars - a.stars)
+    .slice(0, 5);
+  const rkPreviewHtml = top5
+    .map(
+      (x, i) =>
+        `<a class="rk-mini" href="${esc(toolPath(lang, x.id))}"><span class="rk-pos">${i + 1}</span><span class="rk-mini-info"><b>${esc(x.name)}</b><small>${ICONS.starFill} ${esc(fmtStars(x.stars))}</small></span></a>`
+    )
+    .join("");
 
   const quickApps = ctx.APPS.filter((a) => (ONLINE_APP_META[a.id] || {}).featured).slice(0, 6);
   const quickAppsHtml = quickApps.map((a) => onlineTile(ctx, a, lang)).join("");
@@ -198,6 +211,18 @@ ${shellStart(ctx, { lang, rel, activeNav: "home", crumbs: [{ name: L.navHome, ur
         <a class="sec-more" href="${esc(stacksIndexPath(lang))}">${esc(L.quickOnlineMore)} →</a>
       </div>
       <div class="stack-grid">${stackCardsHtml}</div>
+    </section>
+
+    <section class="section-block reveal-box">
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="mono-idx">[TOP 5]</span> ${esc(L.rkTitle)}</h2>
+        <div class="rk-home-links">
+          <a class="chip" href="${esc(rankingsPath(lang))}?tab=usage">${esc(L.rkTabUsage)}</a>
+          <a class="chip" href="${esc(rankingsPath(lang))}?tab=votes">${esc(L.rkTabVotes)}</a>
+          <a class="sec-more" href="${esc(rankingsPath(lang))}">${esc(L.navRankings)} →</a>
+        </div>
+      </div>
+      <div class="rk-home-grid">${rkPreviewHtml}</div>
     </section>
 
     <section class="section-block" id="recent-strip" hidden>
