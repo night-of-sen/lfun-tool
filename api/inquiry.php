@@ -17,7 +17,7 @@ rate_limit('inquiry', 5, 3600);
 $origin = (string) ($_SERVER['HTTP_ORIGIN'] ?? '');
 if ($origin !== '') {
   $host = strtolower((string) (parse_url($origin, PHP_URL_HOST) ?? ''));
-  if ($host !== 'tools.lfun.cloud') { fail('提交失败', 403); }
+  if ($host !== 'lfun.cloud') { fail('提交失败', 403); }
 }
 $tsRaw = (string) ($_POST['_ts'] ?? '');
 if ($tsRaw !== '' && is_numeric($tsRaw)) {

@@ -6,7 +6,7 @@ import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const DOMAIN = (process.argv[2] || process.env.SITE_DOMAIN || "https://tools.lfun.cloud").replace(/[/]+$/, "");
+const DOMAIN = (process.argv[2] || process.env.SITE_DOMAIN || "https://lfun.cloud").replace(/[/]+$/, "");
 
 const AI_ECOS = [
   "claude-code", "chatgpt", "deepseek", "gemini-qwen", "mcp",

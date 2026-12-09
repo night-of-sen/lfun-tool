@@ -1,4 +1,4 @@
-/* tools.lfun.cloud · Style 03 Zero-Dependency Interactive Engine */
+/* lfun.cloud · Style 03 Zero-Dependency Interactive Engine */
 (function () {
   "use strict";
 
@@ -1327,7 +1327,7 @@
       var x = pad + inner, maxW = W - x * 2, y = pad + inner + Math.round(U * (t === 3 ? 0.045 : 0.025));
       c.textBaseline = "top";
       c.fillStyle = t === 0 ? "#00994d" : sub; c.font = "700 " + Math.round(U * 0.028) + "px " + mono;
-      c.fillText(t === 3 ? "OPEN SOURCE PICK" : "[ tools.lfun.cloud ]", x, y);
+      c.fillText(t === 3 ? "OPEN SOURCE PICK" : "[ lfun.cloud ]", x, y);
       y += Math.round(U * 0.085);
       c.fillStyle = ink; c.font = "800 " + Math.round(U * (t === 3 ? 0.092 : 0.086)) + "px " + (t === 3 ? "Georgia, 'Songti SC', serif" : sans);
       y = wrap(c, info.name, x, y, maxW, Math.round(U * 0.105), S.size === 2 ? 1 : 2) + Math.round(U * 0.03);

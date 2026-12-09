@@ -10,18 +10,18 @@ function cfg(?string $key = null) {
       'db_dsn'   => getenv('LFUN_DB_DSN') ?: '',
       'db_user'  => getenv('LFUN_DB_USER') ?: '',
       'db_pass'  => getenv('LFUN_DB_PASS') ?: '',
-      'site_url' => getenv('LFUN_SITE_URL') ?: 'https://tools.lfun.cloud',
+      'site_url' => getenv('LFUN_SITE_URL') ?: 'https://lfun.cloud',
       'admin_user' => getenv('LFUN_ADMIN_USER') ?: 'admin',
       // password_hash() 生成的串；明文密码不落盘
       'admin_pass_hash' => getenv('LFUN_ADMIN_PASS_HASH') ?: '',
-      'mail_from' => getenv('LFUN_MAIL_FROM') ?: 'noreply@tools.lfun.cloud',
+      'mail_from' => getenv('LFUN_MAIL_FROM') ?: 'noreply@lfun.cloud',
       'notify_to' => getenv('LFUN_NOTIFY_TO') ?: '',
       // mail() | resend
       'mail_driver' => getenv('LFUN_MAIL_DRIVER') ?: 'mail',
       'resend_key'  => getenv('LFUN_RESEND_KEY') ?: '',
       // DeepSeek：仅服务端使用（分享文案）。GitHub Secrets 只在 Actions 内可用，线上需在 config.local.php 单独配置
       'deepseek_api_key' => getenv('LFUN_DEEPSEEK_API_KEY') ?: '',
-      // GitHub OAuth App（可选）：回调地址 https://tools.lfun.cloud/api/github-oauth.php
+      // GitHub OAuth App（可选）：回调地址 https://lfun.cloud/api/github-oauth.php
       'github_client_id' => getenv('LFUN_GITHUB_CLIENT_ID') ?: '',
       'github_client_secret' => getenv('LFUN_GITHUB_CLIENT_SECRET') ?: '',
       'selftest_token' => getenv('LFUN_SELFTEST_TOKEN') ?: '',

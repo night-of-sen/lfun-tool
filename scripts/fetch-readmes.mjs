@@ -11,7 +11,7 @@ const CONC = Number(process.argv[2] || 6) || 6;
 const FORCE = process.argv.includes("--force");
 // --docker: 只补抓「自托管但还没抽到 docker 命令」的条目
 const DOCKER_RETRY = process.argv.includes("--docker");
-const UA = "Mozilla/5.0 (compatible; lfun-tools/1.0; +https://tools.lfun.cloud)";
+const UA = "Mozilla/5.0 (compatible; lfun-tools/1.0; +https://lfun.cloud)";
 
 const data = JSON.parse(await readFile(join(ROOT, "data", "tools.json"), "utf8"));
 const items = data.items;

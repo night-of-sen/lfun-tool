@@ -13,7 +13,7 @@ $site = rtrim((string) cfg('site_url'), '/');
 function gh_http(string $url, array $headers, ?array $post = null): ?array {
   $ch = curl_init($url);
   curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 15,
-    CURLOPT_HTTPHEADER => array_merge(['Accept: application/json', 'User-Agent: tools.lfun.cloud'], $headers)]);
+    CURLOPT_HTTPHEADER => array_merge(['Accept: application/json', 'User-Agent: lfun.cloud'], $headers)]);
   if ($post !== null) { curl_setopt($ch, CURLOPT_POST, true); curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($post)); }
   $res = curl_exec($ch);
   $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);

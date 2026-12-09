@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Daily News · Open Source Toolkit</title>
-    <link>https://tools.lfun.cloud/news/</link>
-    <atom:link href="https://tools.lfun.cloud/news/rss.xml" rel="self" type="application/rss+xml"/>
+    <link>https://lfun.cloud/news/</link>
+    <atom:link href="https://lfun.cloud/news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
       <title>2026-12-08 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-12-08/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-08/</guid>
+      <link>https://lfun.cloud/news/2026-12-08/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
       <description>Today: debate continues over whether local LLM development has arrived, while GitHub claims Copilot Fusion ranks first among coding agents at one-third the cost. Hugging Face advances post-quantum SSH and universal harness adapters, and Simon Willison ships LLM CLI integrations plus datasette-llm 0.3a0.
 
@@ -24,8 +24,8 @@
     </item>
     <item>
       <title>2026-12-07 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-12-07/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-07/</guid>
+      <link>https://lfun.cloud/news/2026-12-07/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-07/</guid>
       <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
       <description>Simon Willison published several posts on LLM UI anti-patterns, the new Datasette Agent and datasette-llm release, and quotes from an OpenAI–Anthropic joint statement. On security and governance, CNAS examined risks of sovereign agents while Reuters reported the NSA weighing limits on AI-powered cryptography. Open source saw new MT7601U WiFi firmware and the edge-focused physical AI model Ash.
 
@@ -40,8 +40,8 @@
     </item>
     <item>
       <title>2026-12-06 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-12-06/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-06/</guid>
+      <link>https://lfun.cloud/news/2026-12-06/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-06/</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI and Anthropic issued a rare joint statement on cryptography advances, as OpenAI also detailed its alignment measurement approach and widened AI access for California government staff. On the industry side, Sierra and Intuit shared how Codex and a custom system sped up work and secured workflows, while GitHub focused on secure development and multi-agent code review. Researchers debated the bitter lesson for agent memory, letting LLMs borrow others&#39; representations, and edge questions like replacing managers with AI or agents buying drugs on the dark web.
 
@@ -56,8 +56,8 @@
     </item>
     <item>
       <title>2026-12-05 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-12-05/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-05/</guid>
+      <link>https://lfun.cloud/news/2026-12-05/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-05/</guid>
       <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s highlights include an OpenAI preprint said to disprove the smooth four-dimensional Poincaré conjecture and discussion of its matrix-multiplication work. Anthropic explains capability measurement, while IEEE Spectrum reports Claude still falls for old jailbreaks. AI also pushes deeper into the drug industry and government services, with new OpenAI customer cases.
 
@@ -72,8 +72,8 @@
     </item>
     <item>
       <title>2026-12-04 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-12-04/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-12-04/</guid>
+      <link>https://lfun.cloud/news/2026-12-04/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-04/</guid>
       <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
       <description>Today’s highlights: MIT Technology Review examines AI’s impact inside the drug industry and governance at scale, while OpenAI-related items cover funding pressure, alignment measurement, and demand for frontier intelligence. Developer discussions focus on a threadless Actor Model OS, secure AI-assisted coding, and honeypots that counter hacking agents.
 
@@ -88,8 +88,8 @@
     </item>
     <item>
       <title>2026-11-24 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-24/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-24/</guid>
+      <link>https://lfun.cloud/news/2026-11-24/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-24/</guid>
       <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s highlights center on the costs and governance of AI: one analysis asks whether cheaper tokens can cover massive capex, while another looks at gas power demand from data center growth. Debates over model consciousness and open-source control intensified, with LeCun accusing Dario of hyping risks, and GitHub reminded maintainers they need fixes, not more AI bug reports.
 
@@ -104,8 +104,8 @@
     </item>
     <item>
       <title>2026-11-23 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-23/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-23/</guid>
+      <link>https://lfun.cloud/news/2026-11-23/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-23/</guid>
       <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s highlights include Z.ai&#39;s GLM-5.4, its first Loop Transformer, pitched at generalized coding. On the open-source side, GitHub Blog argues maintainers need fixes rather than more AI bug reports, and details an Agent Host Protocol for sessions that continue across devices. Also featured: a beginner&#39;s guide to local AI, a game where you play an LLM&#39;s subagent, and MIT Technology Review&#39;s update on AI&#39;s most misunderstood graph.
 
@@ -119,8 +119,8 @@
     </item>
     <item>
       <title>2026-11-22 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-22/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-22/</guid>
+      <link>https://lfun.cloud/news/2026-11-22/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-22/</guid>
       <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today’s highlights center on AI power, governance, and safety: Anthropic’s 2028 power mix is 87% gas and 11% coal, Pandex offers official European law for AI agents over MCP, and OpenAI addresses adversarial distillation. On the technical side, MIT Technology Review covers a major update to AI’s most misunderstood graph, Hebbia reports financial-research gains with GPT-6 Astra, and GitHub focuses on maintainer fixes and a cross-device Agent Host Protocol.
 
@@ -135,8 +135,8 @@
     </item>
     <item>
       <title>2026-11-21 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-21/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-21/</guid>
+      <link>https://lfun.cloud/news/2026-11-21/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-21/</guid>
       <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s focus is AI and the markets: an AI sell-off erased Nasdaq&#39;s 2026 gains, weighing on Anthropic&#39;s second trading day. On the research side, a paper proposes language models that rewrite their own weights, while MIT Technology Review covers a major update to AI&#39;s most misunderstood graph. OpenAI published work on countering adversarial distillation, MedChemBench, and the engineering behind ChatGPT&#39;s speed.
 
@@ -151,8 +151,8 @@
     </item>
     <item>
       <title>2026-11-20 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-20/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-20/</guid>
+      <link>https://lfun.cloud/news/2026-11-20/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-20/</guid>
       <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
       <description>AI shows progress in chip architecture design and black hole physics, while Anthropic makes its Nasdaq debut. OpenAI highlights ChatGPT performance, Daybreak deployment, and Codex security resources. GitHub covers AI bug reports and cross-device sessions, and MIT Technology Review focuses on AI smell, hype, and hydropower.
 
@@ -167,8 +167,8 @@
     </item>
     <item>
       <title>2026-11-19 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-19/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-19/</guid>
+      <link>https://lfun.cloud/news/2026-11-19/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-19/</guid>
       <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
       <description>Model news dominates: Google debuts Gemini 4 Neon, Microsoft ships seven price-performance models, and Anthropic prices its IPO. OpenAI publishes several pieces on frontier risk management, the Codex sandbox, and research acceleration. GitHub and MIT Technology Review cover maintainer burden, cross-device agent sessions, AI smell, and the hype index.
 
@@ -183,8 +183,8 @@
     </item>
     <item>
       <title>2026-11-18 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-18/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-18/</guid>
+      <link>https://lfun.cloud/news/2026-11-18/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-18/</guid>
       <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
       <description>OpenAI had a busy day, releasing GPT-6.2 Astra and Sol, launching ChatGPT for Sales, and partnering with Le Groupe Figaro to bring its journalism into ChatGPT. Attention also turned to AI&#39;s practical bottlenecks: Harvard researchers say coding agents shifted pressure to code review, and Google&#39;s AI answers reportedly cut search traffic by 40%. Other discussions covered AI smell, protein-sequence training and trustworthy AI governance.
 
@@ -199,8 +199,8 @@
     </item>
     <item>
       <title>2026-11-17 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-17/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-17/</guid>
+      <link>https://lfun.cloud/news/2026-11-17/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-17/</guid>
       <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
       <description>OpenAI made several announcements: strengthening NATO and allied cyber defenses with AI, broadening scientists&#39; access, and new tools to fight online child sexual abuse. GitHub&#39;s Octoverse reports record commits and pushes in 2026 as developers build with agents, alongside a practical guide to agent skills. Meanwhile, Windows 11 reportedly collects telemetry on which coding agents and developer tools developers use.
 
@@ -215,8 +215,8 @@
     </item>
     <item>
       <title>2026-11-16 · Daily News</title>
-      <link>https://tools.lfun.cloud/news/2026-11-16/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/news/2026-11-16/</guid>
+      <link>https://lfun.cloud/news/2026-11-16/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-16/</guid>
       <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
       <description>OpenAI had a busy day: a strategic partnership with LVMH&#39;s media division, the launch of ChatGPT Wallet and a science blog, plus lattice work toward the Standard Model. GitHub&#39;s Octoverse reports record commits and pushes in 2026 as developers build with agents, alongside a practical guide to portable agent skills. MIT Technology Review covers preserving minds, open AI risks, AI regulation and data-center power strains.
 

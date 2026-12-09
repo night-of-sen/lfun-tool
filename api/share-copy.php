@@ -49,7 +49,7 @@ function fallback_copy(string $p, string $lang, string $name, string $desc, int 
   $s = $stars > 0 ? ($lang === 'zh' ? "（GitHub {$stars} Stars）" : " ({$stars} GitHub stars)") : '';
   if ($lang === 'zh') {
     return match ($p) {
-      'xiaohongshu' => "挖到一个好用的开源工具：{$name}{$s}\n{$desc}\n\n详情和部署方式见 tools.lfun.cloud\n#开源工具 #效率工具 #AI工具\n{$url}",
+      'xiaohongshu' => "挖到一个好用的开源工具：{$name}{$s}\n{$desc}\n\n详情和部署方式见 lfun.cloud\n#开源工具 #效率工具 #AI工具\n{$url}",
       'jike' => "发现一个值得收藏的开源项目：{$name}{$s}。{$desc}\n{$url}",
       'wechat' => "推荐一个开源工具：{$name}{$s}\n{$desc}\n{$url}",
       default => "{$name}{$s}：{$desc}\n{$url}",

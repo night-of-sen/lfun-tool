@@ -201,7 +201,7 @@ export function shellStart(ctx, opt) {
         <span class="brand-logo">${ICONS.brandMark}</span>
         <span class="brand-meta">
           <strong>${esc(t.siteName)}</strong>
-          <small>tools.lfun.cloud</small>
+          <small>lfun.cloud</small>
         </span>
       </a>
       <button type="button" class="icon-btn sb-close" id="sidebar-close" aria-label="${esc(t.menuToggle)}">${ICONS.close}</button>

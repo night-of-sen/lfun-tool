@@ -2,7 +2,7 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
-export const DOMAIN = (process.argv.find((a) => /^https?:\/\//.test(a)) || process.env.SITE_DOMAIN || "https://tools.lfun.cloud").replace(/[/]+$/, "");
+export const DOMAIN = (process.argv.find((a) => /^https?:\/\//.test(a)) || process.env.SITE_DOMAIN || "https://lfun.cloud").replace(/[/]+$/, "");
 export const LANGS = ["zh", "en"];
 export const DEFAULT_LANG = "en";
 export const PAGE_SIZE = 24;

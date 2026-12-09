@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const CONC = Number(process.argv[2] || 5) || 5;
-const UA = "Mozilla/5.0 (compatible; lfun-tools-audit/1.0; +https://tools.lfun.cloud)";
+const UA = "Mozilla/5.0 (compatible; lfun-tools-audit/1.0; +https://lfun.cloud)";
 
 const items = JSON.parse(await readFile(join(ROOT, "data", "tools.json"), "utf8")).items;
 const has = (t, u) => (t.usage || []).indexOf(u) !== -1;

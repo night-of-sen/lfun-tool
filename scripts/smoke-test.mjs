@@ -97,7 +97,7 @@ check(".htaccess 拦截 .zip/.sql/.cmd 及内部 data JSON",
   ht.includes("zip|cmd|bat|sh|sql") && ht.includes("tools-lookup"), true);
 check("robots.txt 屏蔽 /admin/ /api/ /go/ /data/",
   rb.includes("Disallow: /admin/") && rb.includes("Disallow: /api/") && rb.includes("Disallow: /go/") && rb.includes("Disallow: /data/"), true);
-check("sitemap 不含 /go/ 跳转器", sm.includes("tools.lfun.cloud/go/"), false);
+check("sitemap 不含 /go/ 跳转器", sm.includes("lfun.cloud/go/"), false);
 check("sitemap 含 /ai-agents/deepseek/ 与 /stacks/deepseek-local-lab/",
   sm.includes("/ai-agents/deepseek/") && sm.includes("/stacks/deepseek-local-lab/"), true);
 
@@ -156,7 +156,7 @@ sceneHost._children = [
 ];
 
 globalThis.window = globalThis;
-globalThis.location = { pathname: "/zh/explore/", search: "", hash: "", href: "https://tools.lfun.cloud/zh/explore/" };
+globalThis.location = { pathname: "/zh/explore/", search: "", hash: "", href: "https://lfun.cloud/zh/explore/" };
 globalThis.history = { replaceState() {} };
 globalThis.document = {
   documentElement: { _a: {}, setAttribute(k, v) { this._a[k] = v; }, getAttribute(k) { return this._a[k]; } },

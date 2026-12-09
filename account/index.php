@@ -41,7 +41,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
       $c->execute([$email, date('Y-m-d H:i:s', time() - 3600)]);
       if ((int) $c->fetchColumn() < 3) {
         $link = $site . '/account/?token=' . create_login_token($email);
-        send_mail($email, '【tools.lfun.cloud】登录链接 / Sign-in link',
+        send_mail($email, '【lfun.cloud】登录链接 / Sign-in link',
           mail_template('登录 / Sign in', '<p>点击下方按钮登录，链接 15 分钟内有效，仅可使用一次。<br>Click to sign in. Valid for 15 minutes, single use.</p><p>如果不是你本人操作，请忽略此邮件。</p>', '登录 / Sign in', $link));
       }
     }
@@ -176,7 +176,7 @@ if ($me) {
 $stLabel = ['pending' => '审核中', 'paid_pending' => '等待付款确认', 'approved' => '已上线', 'rejected' => '未通过'];
 ?><!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>创作者账号 · tools.lfun.cloud</title>
+<meta name="robots" content="noindex,nofollow"><title>创作者账号 · lfun.cloud</title>
 <style>
 :root{--bg-canvas:#fafbfa;--bg-card:#fff;--bg-subtle:#f3f6f4;--ink-main:#18201b;--ink-muted:#6b7670;--line-base:#18201b;--accent:#00994d;--accent-ink:#fff;--radius-card:8px;--radius-ctrl:6px;--card-shadow:3px 3px 0 #18201b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg-canvas);color:var(--ink-main);font:14px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
@@ -210,7 +210,7 @@ button.ghost,.ctrl-btn,.chip{background:#fff;color:var(--ink-main);box-shadow:no
 .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#18201b;color:#fff;padding:8px 16px;border-radius:6px;z-index:300;font-size:13px}
 @media(max-width:760px){.share-body{grid-template-columns:1fr}}
 </style></head><body>
-<div class="top"><a href="/">tools.lfun.cloud</a><a href="/zh/rankings/">排行榜</a>
+<div class="top"><a href="/">lfun.cloud</a><a href="/zh/rankings/">排行榜</a>
 <?php if ($me): ?><span class="sp"><?= h($me['email']) ?></span>
 <form method="post" style="margin:0"><input type="hidden" name="csrf" value="<?= h($csrf) ?>"><input type="hidden" name="action" value="logout"><button class="ghost" type="submit">退出</button></form><?php endif; ?></div>
 <main>

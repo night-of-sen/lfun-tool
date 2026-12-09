@@ -130,7 +130,7 @@ async function fetchOne(source) {
   try {
     var res = await fetch(source.url, {
       signal: ctrl.signal,
-      headers: { "user-agent": "Mozilla/5.0 (compatible; tools.lfun.cloud radar bot)" },
+      headers: { "user-agent": "Mozilla/5.0 (compatible; lfun.cloud radar bot)" },
     });
     if (!res.ok) throw new Error("HTTP " + res.status);
     if (source.type === "algolia") return parseAlgolia(await res.json(), source);

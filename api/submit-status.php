@@ -45,13 +45,13 @@ header('Content-Type: text/html; charset=utf-8');
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title><?= h($L['title']) ?> · tools.lfun.cloud</title>
+<title><?= h($L['title']) ?> · lfun.cloud</title>
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 <div class="app-frame">
 <main class="wrap" style="max-width:640px;padding:48px 16px;">
-  <p class="crumbs"><a href="<?= h($home) ?>">tools.lfun.cloud</a><span>/</span><strong><?= h($L['title']) ?></strong></p>
+  <p class="crumbs"><a href="<?= h($home) ?>">lfun.cloud</a><span>/</span><strong><?= h($L['title']) ?></strong></p>
   <h1><?= h($L['title']) ?></h1>
   <?php if ($row === null): ?>
     <p><?= h($L['notfound']) ?></p>

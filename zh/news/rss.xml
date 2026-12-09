@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>每日新闻 · 开源工具集</title>
-    <link>https://tools.lfun.cloud/zh/news/</link>
-    <atom:link href="https://tools.lfun.cloud/zh/news/rss.xml" rel="self" type="application/rss+xml"/>
+    <link>https://lfun.cloud/zh/news/</link>
+    <atom:link href="https://lfun.cloud/zh/news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
       <title>2026-12-08 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-12-08/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-08/</guid>
+      <link>https://lfun.cloud/zh/news/2026-12-08/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
       <description>今日看点：本地 LLM 开发是否成熟引发讨论，GitHub 称 Copilot Fusion 在编码智能体中以三分之一的成本排名第一。Hugging Face 推进 Hub 的后量子 SSH 与通用 harness 适配器，Simon Willison 则发布 LLM CLI 集成与 datasette-llm 0.3a0。
 
@@ -24,8 +24,8 @@
     </item>
     <item>
       <title>2026-12-07 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-12-07/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-07/</guid>
+      <link>https://lfun.cloud/zh/news/2026-12-07/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-07/</guid>
       <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
       <description>今日要闻：Simon Willison 连发多篇，谈 LLM 界面设计坏味道、Datasette Agent 与 datasette-llm 更新，并摘录 OpenAI 与 Anthropic 联合声明。安全与治理方面，CNAS 讨论主权智能体的失控风险，路透报道 NSA 考虑限制 AI 驱动的密码学工作。开源侧则出现 MT7601U 无线网卡固件与边缘物理 AI 模型 Ash。
 
@@ -40,8 +40,8 @@
     </item>
     <item>
       <title>2026-12-06 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-12-06/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-06/</guid>
+      <link>https://lfun.cloud/zh/news/2026-12-06/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-06/</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
       <description>今日，OpenAI与Anthropic罕见就密码学进展发表联合声明，OpenAI同时介绍了其对齐衡量方法并扩大加州政府的AI使用权限。产业侧，Sierra与Intuit分享了用Codex和定制系统提效与保障工作流的案例；GitHub则聚焦AI大量写代码时的安全构建与Copilot代码审查。研究社区热议智能体记忆的“苦涩教训”、LLM借鉴他人表征的方法，以及AI是否该取代管理者、能否在暗网购药等边界问题。
 
@@ -56,8 +56,8 @@
     </item>
     <item>
       <title>2026-12-05 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-12-05/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-05/</guid>
+      <link>https://lfun.cloud/zh/news/2026-12-05/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-05/</guid>
       <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
       <description>今日焦点是一篇据称证伪光滑四维庞加莱猜想的 OpenAI 预印本论文，以及围绕其矩阵乘法研究的讨论。Anthropic 谈如何衡量模型能力，IEEE Spectrum 则指出 Claude 仍会被旧越狱手段攻破。此外，AI 正深入制药业与政府服务，多家企业公布了与 OpenAI 的合作案例。
 
@@ -72,8 +72,8 @@
     </item>
     <item>
       <title>2026-12-04 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-12-04/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-12-04/</guid>
+      <link>https://lfun.cloud/zh/news/2026-12-04/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-04/</guid>
       <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
       <description>今日要闻：MIT Technology Review关注AI在制药业的内部影响与规模化治理；OpenAI相关动态涉及融资压力、对齐衡量和前沿智能需求。开发者社区则讨论无线程Actor模型、AI编程安全与反制黑客智能体的蜜罐。
 
@@ -88,8 +88,8 @@
     </item>
     <item>
       <title>2026-11-24 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-24/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-24/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-24/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-24/</guid>
       <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
       <description>今日焦点围绕 AI 的代价与治理：有分析质疑更便宜的 token 能否覆盖巨额资本开支，也有报道关注数据中心扩张带来的燃气发电热潮。与此同时，关于模型意识与开源控制的争论升温，LeCun 公开指责 Dario 夸大风险；GitHub 则提醒维护者需要的是修复而非更多 AI 缺陷报告。
 
@@ -104,8 +104,8 @@
     </item>
     <item>
       <title>2026-11-23 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-23/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-23/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-23/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-23/</guid>
       <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
       <description>今日焦点包括智谱发布首个 Loop Transformer 模型 GLM-5.4，主打通用编程能力。开源侧，GitHub 博客呼吁维护者需要的是修复而非更多 AI 报告，并介绍可跨设备延续会话的 Agent Host 协议。此外还有本地 AI 入门指南、一款扮演 LLM 子代理的游戏，以及 MIT 科技评论对 AI 最被误解图表的更新解读。
 
@@ -119,8 +119,8 @@
     </item>
     <item>
       <title>2026-11-22 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-22/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-22/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-22/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-22/</guid>
       <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
       <description>今日要闻围绕AI的能源、治理与安全展开：Anthropic 2028年电力结构显示87%来自天然气、11%来自煤炭，Pandex提供基于MCP的AI代理欧洲官方法律，OpenAI讨论应对对抗性蒸馏。技术进展方面，MIT解读AI中最被误解图表的重大更新，Hebbia借助GPT-6 Astra改进金融研究，GitHub关注维护者负担与跨设备Agent会话协议。
 
@@ -135,8 +135,8 @@
     </item>
     <item>
       <title>2026-11-21 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-21/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-21/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-21/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-21/</guid>
       <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
       <description>今日焦点在 AI 与资本市场：AI 股抛售令纳斯达克回吐 2026 年全部涨幅，Anthropic 上市次日承压。研究侧，有论文提出语言模型可重写自身权重，MIT 科技评论解读 AI 最被误解图表的重大更新。OpenAI 则发布应对对抗性蒸馏、MedChemBench 及 ChatGPT 性能工程等内容。
 
@@ -151,8 +151,8 @@
     </item>
     <item>
       <title>2026-11-20 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-20/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-20/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-20/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-20/</guid>
       <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
       <description>AI在芯片架构设计与黑洞物理问题求解上取得进展，Anthropic完成纳斯达克首秀。OpenAI介绍ChatGPT性能保障、Daybreak部署及Codex安全插件等资源。GitHub关注AI错误报告与跨设备会话协议，MIT科技评论则聚焦AI嗅觉、AI炒作和水电困境。
 
@@ -167,8 +167,8 @@
     </item>
     <item>
       <title>2026-11-19 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-19/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-19/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-19/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-19/</guid>
       <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
       <description>今日模型发布密集：谷歌推出Gemini 4 Neon，微软一次发布七款主打性价比的新模型，Anthropic则为首次公开募股定价。OpenAI连发多文，谈前沿AI风险管理、Codex沙箱与研究加速。GitHub与MIT科技评论关注开源维护负担、跨设备Agent会话，以及AI嗅觉与炒作现状。
 
@@ -183,8 +183,8 @@
     </item>
     <item>
       <title>2026-11-18 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-18/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-18/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-18/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-18/</guid>
       <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
       <description>今日OpenAI动作密集：发布GPT-6.2 Astra与Sol、ChatGPT for Sales，并与费加罗报业集团合作把其新闻带入ChatGPT。业界关注AI落地瓶颈：哈佛研究指AI编程代理把压力转移到代码审查，谷歌AI回答据报令搜索流量下滑40%。此外，AI嗅觉、蛋白质序列训练与可信AI治理等话题持续引发讨论。
 
@@ -199,8 +199,8 @@
     </item>
     <item>
       <title>2026-11-17 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-17/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-17/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-17/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-17/</guid>
       <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
       <description>OpenAI 今日多线发布：与北约及盟国强化网络防御、扩大科研人员 AI 使用权限，并推出加强网络儿童安全的新工具与支持。GitHub 的 Octoverse 显示 2026 年提交与推送量创新高，开发者普遍借助 AI 代理开发，并发布代理技能实践指南。与此同时，Windows 11 被指收集开发者所用编码代理与工具遥测数据，引发关注。
 
@@ -215,8 +215,8 @@
     </item>
     <item>
       <title>2026-11-16 · 每日新闻</title>
-      <link>https://tools.lfun.cloud/zh/news/2026-11-16/</link>
-      <guid isPermaLink="true">https://tools.lfun.cloud/zh/news/2026-11-16/</guid>
+      <link>https://lfun.cloud/zh/news/2026-11-16/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-16/</guid>
       <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
       <description>今日OpenAI动作密集：LVMH媒体部门与其达成战略合作，并推出ChatGPT Wallet和科学博客，同时发布格点标准模型研究进展。GitHub方面，Octoverse显示2026年提交与推送量创新高，开发者正大量借助智能体构建，官方还给出跨智能体技能的实践指南。MIT科技评论则聚焦心智保存、开放AI风险，以及AI监管与数据中心电力压力。
 

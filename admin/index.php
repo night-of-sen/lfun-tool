@@ -154,23 +154,23 @@ function send_submission_decision_mail(string $to, string $repo, string $tier, s
   if (!valid_email($to) || $repo === '') { return false; }
   $site = rtrim((string) cfg('site_url'), '/');
   if ($status === 'approved') {
-    $body = '<p>Good news — your submission <b>' . h($repo) . '</b> to tools.lfun.cloud has been approved. ' .
+    $body = '<p>Good news — your submission <b>' . h($repo) . '</b> to lfun.cloud has been approved. ' .
       'It will appear on the site after the next daily rebuild (within 24 hours).</p>' .
-      '<p>好消息，你提交的 <b>' . h($repo) . '</b> 已通过 tools.lfun.cloud 审核，将在下次每日重建（24 小时内）后上线展示。</p>';
+      '<p>好消息，你提交的 <b>' . h($repo) . '</b> 已通过 lfun.cloud 审核，将在下次每日重建（24 小时内）后上线展示。</p>';
     if ($tier !== 'featured') {
       $body .= '<p>Want better visibility? Featured placements are available: homepage Featured from $49/mo, ' .
         'category top $39/mo, Newsletter feature $150/issue. See our partnership page for details.<br>' .
         '想要更好的展现效果？欢迎赞助：首页推荐 $49/月起、分类页置顶 $39/月、Newsletter 专期 $150/期，详见商务合作页。</p>';
-      return send_mail($to, '【tools.lfun.cloud】收录已通过 / Submission approved',
+      return send_mail($to, '【lfun.cloud】收录已通过 / Submission approved',
         mail_template('收录已通过 / Submission approved', $body, '商务合作 / Partnership', $site . '/partner/'));
     }
-    return send_mail($to, '【tools.lfun.cloud】收录已通过 / Submission approved',
+    return send_mail($to, '【lfun.cloud】收录已通过 / Submission approved',
       mail_template('收录已通过 / Submission approved', $body));
   }
-  $body = '<p>Thanks for submitting <b>' . h($repo) . '</b> to tools.lfun.cloud. It did not pass review this time, ' .
+  $body = '<p>Thanks for submitting <b>' . h($repo) . '</b> to lfun.cloud. It did not pass review this time, ' .
     'but you are welcome to improve it and submit again.</p>' .
-    '<p>感谢你向 tools.lfun.cloud 提交 <b>' . h($repo) . '</b>，本次审核未通过。欢迎改进后重新提交。</p>';
-  return send_mail($to, '【tools.lfun.cloud】收录审核结果 / Submission review result',
+    '<p>感谢你向 lfun.cloud 提交 <b>' . h($repo) . '</b>，本次审核未通过。欢迎改进后重新提交。</p>';
+  return send_mail($to, '【lfun.cloud】收录审核结果 / Submission review result',
     mail_template('收录审核结果 / Submission review result', $body));
 }
 
@@ -234,7 +234,7 @@ form.inline{display:contents}
 <?php foreach ($nav as $k => $label): ?><a class="<?= $p === $k ? 'on' : '' ?>" href="?p=<?= h($k) ?>"><?= h($label) ?></a><?php endforeach; ?>
 <a href="/rankings/" target="_blank" rel="noopener">前台排行榜 ↗</a>
 <form method="post"><input type="hidden" name="csrf" value="<?= h($csrf) ?>"><input type="hidden" name="action" value="logout"><button class="ghost" type="submit">退出登录</button></form></aside>
-<div class="wrap"><div class="top"><?= h($nav[$p] ?? '概览') ?> <span>/admin · tools.lfun.cloud</span></div>
+<div class="wrap"><div class="top"><?= h($nav[$p] ?? '概览') ?> <span>/admin · lfun.cloud</span></div>
 <main>
 <?php if ($msg !== ''): ?><div class="msg"><?= h($msg) ?></div><?php endif; ?>
 

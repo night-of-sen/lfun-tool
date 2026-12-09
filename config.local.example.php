@@ -7,7 +7,7 @@ return [
   'db_user' => '你的用户名',
   'db_pass' => '你的密码',
 
-  'site_url' => 'https://tools.lfun.cloud',
+  'site_url' => 'https://lfun.cloud',
 
   // 后台登录：用户名 + password_hash() 生成的密码散列
   // 生成方法（本地有 PHP 时）: php -r "echo password_hash('你的密码', PASSWORD_DEFAULT);"
@@ -16,7 +16,7 @@ return [
 
   // 邮件：mail() 或 resend
   'mail_driver' => 'mail',
-  'mail_from'   => 'noreply@tools.lfun.cloud',
+  'mail_from'   => 'noreply@lfun.cloud',
   'notify_to'   => '你的收件邮箱',
   'resend_key'  => '',
 
@@ -24,7 +24,7 @@ return [
   'deepseek_api_key' => '',
 
   // GitHub 登录（可选）：在 GitHub → Settings → Developer settings → OAuth Apps 创建，
-  // Authorization callback URL 填 https://tools.lfun.cloud/api/github-oauth.php
+  // Authorization callback URL 填 https://lfun.cloud/api/github-oauth.php
   'github_client_id' => '',
   'github_client_secret' => '',
 

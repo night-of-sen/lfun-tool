@@ -49,7 +49,7 @@ try { ADDED_AT_BACKFILL = JSON.parse(await readFile(resolve(ROOT, "scripts/added
 // 接口某天拉不到时，上次已上架的 approved 条目仍保留（不掉线）；下架需手动从 data/tools.json 删除。
 // 无仓库的网页提交（work_url）同样由接口吐出，直接进 developer-submissions 分类，不走 GitHub 拉取。
 // 环境变量 LFUN_APPROVED_URL 可覆盖接口地址；本地文件路径可用于测试。
-const APPROVED_URL = process.env.LFUN_APPROVED_URL || "https://tools.lfun.cloud/api/approved-tools.php";
+const APPROVED_URL = process.env.LFUN_APPROVED_URL || "https://lfun.cloud/api/approved-tools.php";
 
 function normalizeRepo(s) {
   return String(s || "").trim().replace(/^https?:\/\/github\.com\//i, "").replace(/\/$/, "").toLowerCase();
