@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-12-08T13:44:40.650Z",
+  "updatedAt": "2026-12-09T12:44:44.533Z",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+          "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [],
+          "zhTitle": "Cloudflare 命令行工具（cf）1.0 正式发布",
+          "zh": "Cloudflare CLI 1.0 版本进入正式可用阶段。",
+          "en": "Cloudflare's cf CLI reaches version 1.0 general availability."
+        },
+        {
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "link": "https://huggingface.co/blog/allenai/specter3",
+          "source": "Hugging Face",
+          "date": "2026-12-08",
+          "ecosystems": [
+            "rag-memory",
+            "local-llm"
+          ],
+          "zhTitle": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+          "zh": "AllenAI 发布用于科学文献与专利检索的 SPECTER3 嵌入模型。",
+          "en": "AllenAI releases SPECTER3 embeddings for scientific search and patent retrieval."
+        },
+        {
+          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [],
+          "zhTitle": "一篇加密的呐喊：限制大模型用于密码学研究是不好的",
+          "zh": "作者主张限制大模型用于密码学研究弊大于利。",
+          "en": "An essay argues restricting LLM use in cryptography research is harmful."
+        },
+        {
+          "title": "Quoting Anthropic",
+          "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+          "source": "Simon Willison",
+          "date": "2026-12-08",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "引用 Anthropic",
+          "zh": "Simon Willison 摘录并引用 Anthropic 的一段表述。",
+          "en": "Simon Willison quotes a passage from Anthropic."
+        },
+        {
+          "title": "I am curious about the anti-AI motivations",
+          "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [],
+          "zhTitle": "我很好奇反 AI 的动机",
+          "zh": "John Carmack 表示对反 AI 立场的动机感到好奇。",
+          "en": "John Carmack says he is curious about anti-AI motivations."
+        },
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "link": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "OpenAI",
+          "date": "2026-12-08",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "扩大对关键漏洞的协同响应规模",
+          "zh": "OpenAI 介绍借助 AI 扩大关键漏洞协同响应的做法。",
+          "en": "OpenAI describes scaling a coordinated response to critical vulnerabilities with AI."
+        },
+        {
+          "title": "State of AI, 2026",
+          "link": "https://openrouter.ai/state-of-ai/2026",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [],
+          "zhTitle": "2026 年 AI 现状",
+          "zh": "OpenRouter 发布 2026 年 AI 现状报告。",
+          "en": "OpenRouter publishes its State of AI 2026 report."
+        },
+        {
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "source": "Hacker News",
+          "date": "2026-12-08",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "关于高德纳讲座《Claude 与计算机程序设计艺术》",
+          "zh": "一篇评论探讨高德纳关于 Claude 与编程艺术的讲座。",
+          "en": "A commentary on Donald Knuth's lecture on Claude and programming art."
+        },
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "source": "OpenAI",
+          "date": "2026-12-08",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+          "zh": "Perplexity 使用 Codex 与 Daybreak 构建并加固 AI 搜索。",
+          "en": "Perplexity builds and secures AI search with Codex and Daybreak."
+        }
+      ],
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日工具侧，Cloudflare CLI 迈入 1.0 正式版；模型侧，AllenAI 推出面向科学与专利检索的 SPECTER3 嵌入。社区讨论聚焦于限制大模型用于密码学研究的争议、反 AI 动机，以及高德纳谈 Claude 的讲座。",
+      "rollupEn": "On the tooling side, Cloudflare's cf CLI hit 1.0, while AllenAI released SPECTER3 embeddings for scientific and patent search. Discussion centered on restricting LLMs in cryptography research, anti-AI motivations, and Knuth's lecture on Claude.",
+      "failures": []
+    },
     {
       "date": "2026-12-08",
       "items": [
@@ -8752,196 +8863,6 @@
       ],
       "rollupZh": "今日 OpenAI 集中发布多项政策更新：更新 Model Spec、推出让网站声明 AI 训练偏好的方式，并发布社区安全报告与青少年保护措施。开发者生态方面，GitHub Octoverse 显示 2026 年提交与推送随智能体开发创新高，其工程博客也介绍了面向智能体规模的 Git 基础设施。另有用户称 Anthropic 对涉及训练更大模型的账号进行封禁，引发讨论。",
       "rollupEn": "OpenAI published a cluster of policy updates: a revised Model Spec, an easier way for websites to express AI training preferences, and a community safety report with new teen protections. On the developer side, GitHub's Octoverse reports record commits and pushes in 2026 as developers build with agents, alongside an engineering post on agent-scale Git infrastructure. Users also reported Anthropic blocking accounts over anything touching training larger models.",
-      "failures": []
-    },
-    {
-      "date": "2026-10-31",
-      "items": [
-        {
-          "title": "Show HN: A working Nintendo in ~1GB of Qwen weights",
-          "link": "https://github.com/dbreunig/nesformer",
-          "source": "Hacker News",
-          "date": "2026-10-30",
-          "zhTitle": "Show HN：用约1GB的Qwen权重实现可运行的任天堂（红白机）",
-          "zh": "开发者在约1GB的Qwen权重中实现可运行的红白机。",
-          "en": "A working NES runs inside roughly 1GB of Qwen model weights."
-        },
-        {
-          "title": "Cisco gives engineer unlimited AI tokens to rewrite legacy code",
-          "link": "https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/",
-          "source": "Hacker News",
-          "date": "2026-10-30",
-          "zhTitle": "思科给工程师无限AI token以重写遗留代码",
-          "zh": "思科允许一名工程师无限制使用AI token重写遗留代码。",
-          "en": "Cisco gives an engineer unlimited AI tokens to rewrite legacy code."
-        },
-        {
-          "title": "Making it easier for websites to express AI training preferences",
-          "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-          "source": "OpenAI",
-          "date": "2026-10-30",
-          "zhTitle": "让网站更容易表达AI训练偏好",
-          "zh": "OpenAI推出让网站更易表达AI训练偏好的机制。",
-          "en": "OpenAI makes it easier for websites to express AI training preferences."
-        },
-        {
-          "title": "Community safety report and new protections for teens",
-          "link": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-          "source": "OpenAI",
-          "date": "2026-10-30",
-          "zhTitle": "社区安全报告与面向青少年的新保护措施",
-          "zh": "OpenAI发布社区安全报告，并新增青少年保护措施。",
-          "en": "OpenAI publishes a community safety report and new teen protections."
-        },
-        {
-          "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
-          "link": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
-          "source": "Hacker News",
-          "date": "2026-10-30",
-          "zhTitle": "Cursor市场上的VS Code版Claude Code扩展存在后门",
-          "zh": "有报告称Cursor市场中的Claude Code扩展存在后门。",
-          "en": "Reported backdoor in the Claude Code VS Code extension on Cursor Marketplace."
-        },
-        {
-          "title": "Fair use benefits everyone",
-          "link": "https://openai.com/index/fair-use-benefits-everyone",
-          "source": "OpenAI",
-          "date": "2026-10-30",
-          "zhTitle": "合理使用惠及所有人",
-          "zh": "OpenAI发文主张合理使用让所有人受益。",
-          "en": "OpenAI argues that fair use benefits everyone."
-        },
-        {
-          "title": "Building an AI-native engineering org",
-          "link": "https://twitter.com/sgondala2/status/2115832070274723875",
-          "source": "Hacker News",
-          "date": "2026-10-29",
-          "zhTitle": "构建AI原生工程组织",
-          "zh": "一则推文讨论如何打造AI原生的工程组织。",
-          "en": "A thread on building an AI-native engineering organization."
-        },
-        {
-          "title": "An updated Model Spec for more capable and beneficial AI",
-          "link": "https://openai.com/index/updated-model-spec",
-          "source": "OpenAI",
-          "date": "2026-10-29",
-          "zhTitle": "更新版Model Spec：迈向更强、更有益的AI",
-          "zh": "OpenAI发布更新版Model Spec规范。",
-          "en": "OpenAI releases an updated Model Spec for more capable, beneficial AI."
-        },
-        {
-          "title": "AI, Lean, and the Future of Formal Verification, with Lean Creator Leo de Moura",
-          "link": "https://thedataexchange.media/leo-de-moura-lean-aws/",
-          "source": "Hacker News",
-          "date": "2026-10-29",
-          "zhTitle": "AI、Lean与形式化验证的未来——对话Lean创造者Leo de Moura",
-          "zh": "Lean创造者谈AI与形式化验证的未来。",
-          "en": "Lean creator Leo de Moura discusses AI and the future of formal verification."
-        },
-        {
-          "title": "The Download: AI agent tracking and climate feedback loops",
-          "link": "https://www.technologyreview.com/2026/10/29/1147830/the-download-monitoring-ai-agents-climate-feedback-loops/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-29",
-          "zhTitle": "The Download：AI代理追踪与气候反馈循环",
-          "zh": "本期关注AI代理行为追踪与气候反馈循环。",
-          "en": "The Download covers AI agent tracking and climate feedback loops."
-        },
-        {
-          "title": "We urgently need to monitor AI agents’ actions in real time",
-          "link": "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-29",
-          "zhTitle": "我们亟需实时监控AI代理的行为",
-          "zh": "文章呼吁对AI代理的行为进行实时监控。",
-          "en": "We urgently need real-time monitoring of AI agents' actions."
-        },
-        {
-          "title": "Our climate models have a big, dangerous blind spot",
-          "link": "https://www.technologyreview.com/2026/10/29/1147735/climate-models-blind-spot/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-29",
-          "zhTitle": "我们的气候模型存在巨大而危险的盲区",
-          "zh": "文章指出气候模型存在重大而危险的盲区。",
-          "en": "Our climate models have a big, dangerous blind spot."
-        },
-        {
-          "title": "How we detect frontier model misalignment",
-          "link": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-          "source": "OpenAI",
-          "date": "2026-10-29",
-          "zhTitle": "我们如何检测前沿模型的不对齐",
-          "zh": "OpenAI介绍其检测前沿模型不对齐的方法。",
-          "en": "OpenAI explains how it detects frontier model misalignment."
-        },
-        {
-          "title": "Creating AI value with enterprise context",
-          "link": "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-28",
-          "zhTitle": "以企业上下文创造AI价值",
-          "zh": "文章讨论如何借助企业上下文创造AI价值。",
-          "en": "Creating AI value with enterprise context."
-        },
-        {
-          "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-          "link": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-          "source": "GitHub Blog",
-          "date": "2026-10-28",
-          "zhTitle": "Octoverse：2026年开发者用代理构建，提交与推送创新高",
-          "zh": "2026年开发者用AI代理编程，提交与推送量创新高。",
-          "en": "Commits and pushes reach new highs in 2026 as developers build with agents."
-        },
-        {
-          "title": "The Download: dead startups fueling AI and interspecies communication",
-          "link": "https://www.technologyreview.com/2026/10/28/1147767/the-download-dead-startups-fueling-ai-interspecies-communication/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-28",
-          "zhTitle": "The Download：倒闭初创公司为AI提供燃料，以及跨物种交流",
-          "zh": "本期关注倒闭初创公司喂养AI与跨物种交流。",
-          "en": "The Download: dead startups fueling AI and interspecies communication."
-        }
-      ],
-      "toolsNew": [],
-      "toolsTrending": [
-        {
-          "id": "rea",
-          "name": "Rea",
-          "repo": "morluto/rea",
-          "stars": 413511,
-          "gain": 3707
-        },
-        {
-          "id": "ifixai",
-          "name": "IFixAi",
-          "repo": "ifixai-ai/iFixAi",
-          "stars": 40139,
-          "gain": 2021
-        },
-        {
-          "id": "claude-mem",
-          "name": "Claude Mem",
-          "repo": "thedotmack/claude-mem",
-          "stars": 106845,
-          "gain": 1652
-        },
-        {
-          "id": "dsh-our-free-model",
-          "name": "Dsh Our Free Model",
-          "repo": "Ebony-Vinyl/dsh-our-free-model",
-          "stars": 53451,
-          "gain": 1573
-        },
-        {
-          "id": "impeccable",
-          "name": "Impeccable",
-          "repo": "pbakaus/impeccable",
-          "stars": 97532,
-          "gain": 1319
-        }
-      ],
-      "rollupZh": "今日OpenAI连发多条公告：更新Model Spec、推出网站AI训练偏好表达机制、发布社区安全报告与青少年保护，并主张合理使用惠及所有人。安全议题同样突出：有报告称Cursor市场上的Claude Code扩展存在后门，MIT科技评论呼吁实时监控AI代理行为。开发者生态方面，GitHub Octoverse显示2026年提交与推送创新高，思科则让工程师无限量使用AI token重写遗留代码。",
-      "rollupEn": "OpenAI published a batch of updates: a revised Model Spec, easier ways for websites to express AI training preferences, a community safety report with new teen protections, and an argument that fair use benefits everyone. Security concerns also stood out, with a reported backdoor in the Claude Code VS Code extension on the Cursor Marketplace and MIT Technology Review calling for real-time monitoring of AI agents. On the developer side, GitHub's Octoverse reported record commits and pushes in 2026, while Cisco granted an engineer unlimited AI tokens to rewrite legacy code.",
       "failures": []
     }
   ]
