@@ -24,7 +24,7 @@ import { toolPage } from "./build/pages-tool.mjs";
 import { onlineIndexPage, onlineAppPage } from "./build/pages-online.mjs";
 import { newsIndexPage, newsDayPage } from "./build/pages-news.mjs";
 import { authorPage, contentPage, compareIndexPage, comparePage, partnerPage, submitPage } from "./build/pages-static.mjs";
-import { affiliatesMap, sitemapXml, robotsTxt, newsRssXml } from "./build/seo.mjs";
+import { affiliatesMap, sitemapXml, robotsTxt, newsRssXml, llmsTxt } from "./build/seo.mjs";
 
 const NEWS_ONLY = process.argv.includes("--news-only");
 const ctx = await loadSiteData();
@@ -161,6 +161,7 @@ await writeFile(join(ROOT, "go", "affiliates.json"), JSON.stringify(affiliatesMa
 await writeFile(join(ROOT, "pricing.json"), JSON.stringify(ctx.PRICING), "utf8");
 await writeFile(join(ROOT, "sitemap.xml"), sitemapXml(ctx), "utf8");
 await writeFile(join(ROOT, "robots.txt"), robotsTxt(), "utf8");
+await writeFile(join(ROOT, "llms.txt"), llmsTxt(ctx), "utf8");
 
 // 同步 404.html 资源指纹
 try {

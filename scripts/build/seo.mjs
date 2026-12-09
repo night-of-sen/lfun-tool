@@ -148,3 +148,54 @@ export function newsRssXml(ctx, lang) {
     "  </channel>\n" +
     "</rss>\n";
 }
+
+
+export function llmsTxt(ctx) {
+  const lines = [
+    `# Open Source Toolkit (${DOMAIN.replace(/^https?:\/\//, "")})`,
+    "",
+    `> Curated bilingual (English & Chinese) directory of ${ctx.items.length} high-star open-source GitHub tools, 11 AI Agent plugin ecosystems, ${ctx.stacks.length} battle-tested workflow playbook stacks, and ${ctx.APPS.length} zero-upload browser developer utilities. Synced daily on ${ctx.syncedAt}.`,
+    "",
+    "## Core Hubs",
+    `- [Home (EN)](${DOMAIN}/): Full bilingual open-source directory & AI agent discovery hub`,
+    `- [Home (ZH)](${DOMAIN}/zh/): 开源工具集首页（中文）`,
+    `- [AI Agent Hub](${DOMAIN}/ai-agents/): 11 curated AI Agent plugin ecosystems`,
+    `- [Playbook Stacks](${DOMAIN}/stacks/): ${ctx.stacks.length} curated end-to-end open-source stacks`,
+    `- [Leaderboards](${DOMAIN}/rankings/): Real-time rankings by GitHub stars, usage, and community votes`,
+    `- [Explore All Tools](${DOMAIN}/explore/): Multi-filter directory across ${ctx.items.length} tools`,
+    `- [Browser Instant Utilities](${DOMAIN}/online/): ${ctx.APPS.length} zero-upload local developer tools`,
+    `- [Daily AI & Open-Source Radar](${DOMAIN}/news/): Daily curated AI engineering & open-source news`,
+    "",
+    "## 11 AI Agent Plugin Ecosystems",
+  ];
+  for (const slug of AI_ECOSYSTEM_ORDER) {
+    const cnt = (ctx.byEco[slug] || []).length;
+    lines.push(`- [${ctx.ecoLabel("en", slug)}](${DOMAIN}${aiEcoPath("en", slug)}) (${cnt} tools): ${ctx.ecoDesc("en", slug)}`);
+  }
+  lines.push("", "## Curated Playbook Stacks");
+  for (const st of ctx.stacks) {
+    lines.push(`- [${st.titleEn}](${DOMAIN}${stackPath("en", st.slug)}): ${st.descEn}`);
+  }
+  lines.push("", "## Top Open-Source Tools by Stars");
+  const topTools = ctx.items
+    .filter((t) => !t.archived && t.stars > 0)
+    .slice()
+    .sort((a, b) => b.stars - a.stars)
+    .slice(0, 30);
+  for (const t of topTools) {
+    lines.push(`- [${t.name}](${DOMAIN}${toolPath("en", t.id)}) (${t.stars} stars): ${ctx.descOf(t, "en")}`);
+  }
+  lines.push(
+    "",
+    "## Sister Products",
+    "- [Global Fact Hub](https://globalfacthub.com): GEO, SEO, and AIO audit platform — measure how ChatGPT, Gemini, Perplexity, and Google AI Overview cite your brand and auto-generate fix patches.",
+    "- [SYNTHPLAY](https://synthplay.games): Play and publish free HTML5, WebGL, and indie browser games instantly with zero downloads on isolated sandboxes.",
+    "",
+    "## Sitemaps & Feeds",
+    `- [XML Sitemap](${DOMAIN}/sitemap.xml)`,
+    `- [RSS Feed (EN)](${DOMAIN}/news/rss.xml)`,
+    `- [RSS Feed (ZH)](${DOMAIN}/zh/news/rss.xml)`,
+    ""
+  );
+  return lines.join("\n");
+}

@@ -3,6 +3,7 @@
 import { esc, abs, homePath, rankingsPath, toolPath, fmtStars } from "./config.mjs";
 import { head, shellStart, shellEnd, breadcrumbJsonLd } from "./layout.mjs";
 import { ICONS } from "./icons.mjs";
+import { networkPromoBanner } from "./cards.mjs";
 
 export function rankingsPage(ctx, lang) {
   const t = ctx.T[lang];
@@ -77,5 +78,6 @@ ${shellStart(ctx, { lang, rel, activeNav: "rankings", crumbs })}
     <ol class="rk-list" data-rk-panel="usage" hidden></ol>
     <ol class="rk-list" data-rk-panel="votes" hidden></ol>
   </section>
+  ${networkPromoBanner(lang)}
 ${shellEnd(ctx, { lang })}`;
 }

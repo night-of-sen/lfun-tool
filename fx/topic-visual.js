@@ -269,6 +269,26 @@
     ));
   }
 
+  function renderSisterVisual(id) {
+    if (id === "globalfacthub") {
+      return svgWrap("#EEF2FF", "#ECFDF5", winBox(20, 14, 280, 102, "globalfacthub.com · GEO + SEO + AIO", "#4F46E5",
+        pill(32, 46, 74, 22, "ChatGPT OK", "#ECFDF5", "#6EE7B7", "#047857", 8.5) +
+        pill(114, 46, 76, 22, "Perplexity", "#EEF2FF", "#C7D2FE", "#4338CA", 8.5) +
+        pill(198, 46, 88, 22, "AI Overview", "#F0F9FF", "#BAE6FD", "#0369A1", 8.5) +
+        '<rect x="32" y="78" width="254" height="10" rx="5" fill="#E0E7FF"/>' +
+        '<rect x="32" y="78" width="216" height="10" rx="5" fill="#4F46E5"/>' +
+        '<text x="32" y="103" font-family="ui-monospace, monospace" font-size="8.5" fill="#4338CA">Auto-Fix Patch Ready · 8 AI Engines</text>'
+      ));
+    }
+    return svgWrap("#FDF2F8", "#EEF2FF", winBox(20, 14, 280, 102, "synthplay.games · HTML5 & WebGL", "#E11D48",
+      '<polygon points="62,48 62,92 100,70" fill="#E11D48" fill-opacity="0.88"/>' +
+      pill(116, 46, 78, 22, "WebGL 60FPS", "#FFE4E6", "#FDA4AF", "#BE123C", 8.5) +
+      pill(202, 46, 84, 22, "Zero Install", "#ECFDF5", "#A7F3D0", "#047857", 8.5) +
+      '<path d="M116 84 H274" stroke="#E11D48" stroke-width="1.8" class="svg-flow"/>' +
+      '<text x="116" y="102" font-family="ui-monospace, monospace" font-size="8.5" fill="#6D28D9">Instant Sandbox · 100% Free Publish</text>'
+    ));
+  }
+
   function renderOnlineVisual(id) {
     var map = {
       "json-format": svgWrap("#EEF2FF", "#F8FAFC", winBox(24, 14, 272, 102, "JSON Formatter · Live", "#4F46E5",
@@ -340,6 +360,7 @@
       if (kind === "kpi") svg = renderKpiArt(id);
       else if (kind === "eco") svg = renderEcoVisual(id);
       else if (kind === "stack") svg = renderStackVisual(id, el.getAttribute("data-visual-tools") || "");
+      else if (kind === "sister") svg = renderSisterVisual(id);
       else if (kind === "online") svg = renderOnlineVisual(id);
       else svg = renderToolVisual(id, el.getAttribute("data-visual-name") || "", el.getAttribute("data-visual-repo") || "", el.getAttribute("data-visual-cat") || "");
       el.innerHTML = svg + '<div class="card-visual-mist" aria-hidden="true"></div>';

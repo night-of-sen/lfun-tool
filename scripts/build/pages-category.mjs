@@ -13,7 +13,7 @@ import {
   comparePath,
 } from "./config.mjs";
 import { head, shellStart, shellEnd, breadcrumbJsonLd } from "./layout.mjs";
-import { card } from "./cards.mjs";
+import { card, featuredSisterCard } from "./cards.mjs";
 import { ICONS, catIcon } from "./icons.mjs";
 
 export function categoriesIndexPage(ctx, lang) {
@@ -181,6 +181,8 @@ ${shellStart(ctx, { lang, rel, activeNav: "categories", activeCat: key, crumbs }
 
   <div class="eco-strip">${catNav}</div>
   ${compareStrip}
+
+  ${featuredSisterCard(lang, key)}
 
   <section class="sponsor-block section-block" id="sponsor-cat" data-slot="category" data-category="${esc(key)}" hidden>
     <div class="grid card-grid" id="sponsor-cat-grid"></div>

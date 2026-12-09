@@ -19,7 +19,7 @@ import {
   contentPath,
 } from "./config.mjs";
 import { head, shellStart, shellEnd } from "./layout.mjs";
-import { card, ecoTile, stackCard, onlineTile } from "./cards.mjs";
+import { card, ecoTile, stackCard, onlineTile, networkPromoBanner } from "./cards.mjs";
 import { ICONS, catIcon } from "./icons.mjs";
 
 export function homePage(ctx, lang) {
@@ -260,6 +260,8 @@ ${shellStart(ctx, { lang, rel, activeNav: "home", crumbs: [{ name: L.navHome, ur
       </div>
       <div class="rk-home-grid">${rkPreviewHtml}</div>
     </section>
+
+    ${networkPromoBanner(lang)}
 
     <section class="section-block" id="recent-strip" hidden>
       <div class="sec-head">

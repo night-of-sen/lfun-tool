@@ -113,3 +113,98 @@ export function visualHtml(t, lang) {
   return "";
 }
 
+
+
+export function networkPromoBanner(lang) {
+  const isZh = lang === "zh";
+  const kicker = isZh ? "[ECOSYSTEM · 旗下站点推荐]" : "[ECOSYSTEM · SISTER SITES]";
+  const gfhBadge = isZh ? "主站 · GEO / SEO / AIO 审计" : "FLAGSHIP · GEO / SEO / AIO";
+  const gfhTitle = isZh ? "Global Fact Hub — 一站式 AI 搜索与 SEO 审计" : "Global Fact Hub — GEO, SEO & AIO in One Audit";
+  const gfhDesc = isZh
+    ? "检测 ChatGPT、Gemini、Perplexity、Google AI Overview 等主流 AI 引擎如何引用你的品牌，几分钟自动生成修复补丁并复测。"
+    : "Audit how ChatGPT, Gemini, Perplexity, Google AI Overview & 4 more AI engines cite your brand, auto-generate fix patches in minutes, and re-measure.";
+  const gfhCta = isZh ? "访问 globalfacthub.com" : "Visit globalfacthub.com";
+
+  const spBadge = isZh ? "游戏站 · 免费 HTML5 / 独立网页游戏" : "GAMES · FREE HTML5 & INDIE WEB GAMES";
+  const spTitle = isZh ? "SYNTHPLAY — 零下载即点即玩与免费发布平台" : "SYNTHPLAY — Play & Publish Free HTML5 Web Games";
+  const spDesc = isZh
+    ? "免下载即刻畅玩 HTML5 / WebGL 独立网页游戏；独立与 AI 创作者可 100% 免费发布单文件或 ZIP 游戏到隔离沙盒。"
+    : "Play free HTML5, WebGL & indie browser games instantly with zero downloads. Independent & AI creators publish single-file or ZIP games 100% free.";
+  const spCta = isZh ? "畅玩 synthplay.games" : "Play on synthplay.games";
+
+  return `<section class="section-block promo-network-sec reveal-box" aria-label="${esc(isZh ? "旗下站点推荐" : "Sister sites")}">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="mono-idx">${esc(kicker)}</span> ${esc(isZh ? "探索同系列精选产品" : "Explore Our Sister Products")}</h2>
+    </div>
+    <div class="promo-network-grid">
+      <a class="promo-banner-card promo-gfh spotlight-card" href="https://globalfacthub.com" target="_blank" rel="noopener">
+        <div class="promo-banner-top">
+          <span class="chip promo-chip-gfh">${esc(gfhBadge)}</span>
+          <span class="promo-domain">globalfacthub.com</span>
+        </div>
+        <h3 class="promo-title">${esc(gfhTitle)}</h3>
+        <p class="promo-desc">${esc(gfhDesc)}</p>
+        <span class="promo-cta btn-shimmer"><span>${esc(gfhCta)}</span>${ICONS.arrowUpRight}</span>
+      </a>
+      <a class="promo-banner-card promo-sp spotlight-card" href="https://synthplay.games" target="_blank" rel="noopener">
+        <div class="promo-banner-top">
+          <span class="chip promo-chip-sp">${esc(spBadge)}</span>
+          <span class="promo-domain">synthplay.games</span>
+        </div>
+        <h3 class="promo-title">${esc(spTitle)}</h3>
+        <p class="promo-desc">${esc(spDesc)}</p>
+        <span class="promo-cta btn-shimmer"><span>${esc(spCta)}</span>${ICONS.arrowUpRight}</span>
+      </a>
+    </div>
+  </section>`;
+}
+
+export function featuredSisterCard(lang, key) {
+  const isZh = lang === "zh";
+  const items = {
+    "marketing-growth": {
+      id: "globalfacthub",
+      url: "https://globalfacthub.com",
+      domain: "globalfacthub.com",
+      name: "Global Fact Hub",
+      badge: isZh ? "加精置顶 · 官方主站" : "FEATURED · PINNED",
+      desc: isZh
+        ? "一站式 GEO、SEO 与 AIO 审计平台：检测 ChatGPT、Gemini、Perplexity、Google AI Overview 等 8 大 AI 引擎如何引用你的品牌，自动生成修复补丁并复测提升可见度。"
+        : "GEO, SEO and AIO in one audit: see how ChatGPT, Gemini, Perplexity, Google AI Overview & 4 more AI engines cite your brand, auto-generate fix patches in minutes, and re-measure.",
+      tags: ["GEO Audit", "SEO", "AIO", "AI Visibility"],
+      cta: isZh ? "立即免费审计" : "Run Audit",
+    },
+    "fun-games": {
+      id: "synthplay",
+      url: "https://synthplay.games",
+      domain: "synthplay.games",
+      name: "SYNTHPLAY",
+      badge: isZh ? "加精置顶 · 合作游戏站" : "FEATURED · PINNED",
+      desc: isZh
+        ? "免费 HTML5、WebGL 与独立网页游戏即玩与发布平台：零下载打开即玩，独立与 AI 创作者可 100% 免费将单文件 HTML5 或 ZIP 游戏发布到隔离沙盒。"
+        : "Play free HTML5, WebGL & indie browser games instantly with zero downloads. Independent & AI creators publish single-file HTML5 or ZIP games 100% free on isolated sandboxes.",
+      tags: ["HTML5 Games", "WebGL", "Zero Download", "Indie Creators"],
+      cta: isZh ? "立即开玩 / 发布" : "Play & Publish",
+    },
+  };
+  const item = items[key];
+  if (!item) return "";
+  const tagsHtml = item.tags.map((tg) => `<span class="chip chip-eco">${esc(tg)}</span>`).join("");
+  return `<section class="section-block pinned-featured-wrap">
+    <article class="pinned-featured-card spotlight-card">
+      <div class="card-visual-wrap pinned-visual" data-visual-kind="sister" data-visual-id="${esc(item.id)}"></div>
+      <div class="pinned-body">
+        <div class="pinned-head">
+          <span class="chip pinned-badge">${ICONS.starFill}<span>${esc(item.badge)}</span></span>
+          <span class="promo-domain">${esc(item.domain)}</span>
+        </div>
+        <h2 class="pinned-title"><a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.name)}</a></h2>
+        <p class="pinned-desc">${esc(item.desc)}</p>
+        <div class="pinned-foot">
+          <div class="card-meta">${tagsHtml}</div>
+          <a class="btn-primary btn-shimmer" href="${esc(item.url)}" target="_blank" rel="noopener"><span>${esc(item.cta)}</span>${ICONS.arrowUpRight}</a>
+        </div>
+      </div>
+    </article>
+  </section>`;
+}
