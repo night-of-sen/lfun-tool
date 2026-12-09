@@ -130,5 +130,95 @@
         }
       ]
     }
+  },
+  "privacy": {
+    "zh": {
+      "title": "隐私政策",
+      "desc": "开源工具集（lfun.cloud）隐私政策：说明数据收集范围、Cookie 与 Google AdSense / Google Analytics 第三方服务使用方式，以及你的选择与退出途径。",
+      "h1": "隐私政策",
+      "sub": "生效日期：2026 年 12 月 8 日 · 适用于 lfun.cloud 全站",
+      "blocks": [
+        {
+          "h": "1. 概述",
+          "p": "开源工具集（lfun.cloud，以下简称「本站」）尊重并保护每一位访问者的隐私。本隐私政策说明你在访问本站、使用浏览器在线工具、提交项目或登录创作者中心时，我们如何处理相关数据，以及你对个人数据享有的控制权。"
+        },
+        {
+          "h": "2. 我们收集的信息",
+          "p": "普通浏览本站无需注册账号。为维持社区互动与防刷机制，当你对工具点赞、点击外链或访问详情页时，服务端仅记录经哈希脱敏后的匿名计数信息，不保存可识别个人身份的明文 IP 地址。你的主题配色、收藏夹、最近浏览记录与对比队列仅保存在你设备的浏览器本地存储（localStorage）中。仅当你主动订阅邮件周报、提交工具投稿、提交商务合作表单或登录创作者中心时，我们才会收集你主动填写的电子邮箱、项目链接及 GitHub 公开账号信息。"
+        },
+        {
+          "h": "3. 第三方广告与 Google AdSense",
+          "p": "本站使用 Google AdSense 展示广告以支持网站持续运营。包括 Google 在内的第三方广告供应商会使用 Cookie（例如 DoubleClick Cookie）根据你此前访问本站或其他网站的记录来投放与你兴趣相关的个性化广告。Google 使用广告 Cookie 使其及其合作伙伴能够根据你对本站及互联网上其他网站的访问情况向你投放广告。你可以随时前往 Google 广告设置停用个性化广告，或访问 aboutads.info 管理第三方供应商用于个性化广告的 Cookie。",
+          "links": [
+            { "label": "Google 广告设置（管理或关闭个性化广告）", "href": "https://adssettings.google.com", "external": true },
+            { "label": "AboutAds（第三方广告 Cookie 退出选择）", "href": "https://optout.aboutads.info", "external": true },
+            { "label": "Google 合作伙伴网站隐私与数据说明", "href": "https://policies.google.com/technologies/partner-sites", "external": true }
+          ]
+        },
+        {
+          "h": "4. 网站分析（Google Analytics）",
+          "p": "本站使用 Google Analytics 4（GA4）统计匿名访问流量、热门页面与整体性能指标，以便改进目录检索体验。Google Analytics 通过第一方 Cookie 收集匿名统计数据，你可以随时通过浏览器设置禁用 Cookie 或安装 Google 官方浏览器停用插件来退出统计。"
+        },
+        {
+          "h": "5. 浏览器在线工具的零上传承诺",
+          "p": "本站 /online/ 目录下的所有浏览器在线实用工具（如 JSON 格式化、正则测试、图片压缩、哈希计算等）均 100% 在你的本地浏览器中运行，你输入或拖入的任何文本、代码与文件都不会上传至本站服务器。"
+        },
+        {
+          "h": "6. 外部链接与第三方服务",
+          "p": "本站包含大量指向 GitHub、项目官网及第三方服务的外部链接。点击离开本站后，你的访问将受目标站点自身的隐私政策约束，我们无法控制第三方网站的数据实践。"
+        },
+        {
+          "h": "7. 你的权利与联系方式",
+          "p": "你随时可以清除浏览器 Cookie 与本地存储；如需退订邮件周报、查询、更正或删除你提交的项目记录及创作者账号信息，请通过商务合作与联系页面与我们取得联系，我们将在合理期限内响应处理。",
+          "links": [
+            { "label": "前往联系与合作页面", "href": "/zh/partner/", "external": false }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Privacy Policy",
+      "desc": "Privacy Policy for Open Source Toolkit (lfun.cloud): how we handle data, cookies, Google AdSense advertising, Google Analytics, and your opt-out choices.",
+      "h1": "Privacy Policy",
+      "sub": "Effective Date: December 8, 2026 · Applies to lfun.cloud",
+      "blocks": [
+        {
+          "h": "1. Overview",
+          "p": "Open Source Toolkit (lfun.cloud, \"we\", \"our\", or \"this site\") respects your privacy. This Privacy Policy explains what information is collected when you browse our directory, use our browser utilities, submit a project, or sign in to the creator portal, and how you can control your data."
+        },
+        {
+          "h": "2. Information We Collect",
+          "p": "You can browse the directory without creating an account. To power community rankings and prevent abuse, interactions such as upvotes, outbound clicks, and page views are recorded using anonymized, hashed counters rather than storing raw personally identifiable IP addresses. Preferences such as color palette, saved favorites, recently viewed items, and your comparison queue are stored solely in your browser's localStorage. We only collect personal contact details—such as your email address, submitted project links, or public GitHub profile—when you voluntarily subscribe to our newsletter, submit a tool, send a partnership inquiry, or sign in to the creator portal."
+        },
+        {
+          "h": "3. Third-Party Advertising & Google AdSense",
+          "p": "We use Google AdSense to serve advertisements that help keep this site free. Third-party vendors, including Google, use cookies (such as the DoubleClick cookie) to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet. You may opt out of personalized advertising at any time by visiting Google Ads Settings, or opt out of a third-party vendor's use of cookies for personalized advertising by visiting aboutads.info.",
+          "links": [
+            { "label": "Google Ads Settings (manage or opt out of personalized ads)", "href": "https://adssettings.google.com", "external": true },
+            { "label": "AboutAds (opt out of third-party advertising cookies)", "href": "https://optout.aboutads.info", "external": true },
+            { "label": "How Google uses data when you use our partners' sites", "href": "https://policies.google.com/technologies/partner-sites", "external": true }
+          ]
+        },
+        {
+          "h": "4. Analytics (Google Analytics)",
+          "p": "We use Google Analytics 4 (GA4) to understand aggregate traffic, popular categories, and site performance so we can improve discovery. Google Analytics uses cookies to collect anonymized usage metrics. You can disable cookies in your browser settings or use Google's opt-out browser add-on at any time."
+        },
+        {
+          "h": "5. Browser Utilities & Zero-Upload Guarantee",
+          "p": "All browser utilities under /online/ (including JSON formatting, regex testing, image compression, and hashing) execute 100% locally in your browser. Files, text, and code you paste or drop into these tools are never uploaded to our servers."
+        },
+        {
+          "h": "6. External Links",
+          "p": "This directory links to GitHub repositories, project homepages, and third-party services. Once you leave lfun.cloud, your activity is governed by the privacy policies of those external sites, which we do not control."
+        },
+        {
+          "h": "7. Your Rights & Contact",
+          "p": "You may clear cookies and localStorage in your browser at any time. To unsubscribe from emails, or to request access, correction, or deletion of your submitted tool entries or creator account data, please reach out via our Partner & Contact page.",
+          "links": [
+            { "label": "Contact us via the Partner & Inquiry page", "href": "/partner/", "external": false }
+          ]
+        }
+      ]
+    }
   }
 }

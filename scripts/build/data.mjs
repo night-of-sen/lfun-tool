@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 import {
-  ROOT, AI_ECOSYSTEM_ORDER, FLAGSHIP_LIMIT,
+  ROOT, AI_ECOSYSTEM_ORDER, FLAGSHIP_LIMIT, ADS_RISK_IDS,
   TIER_LABELS, PLATFORM_LABELS, has, sceneKey, authorSlug
 } from "./config.mjs";
 
@@ -213,6 +213,7 @@ export async function loadSiteData() {
   const comparePairList = [];
   const compareToolIds = new Set();
   for (const [idA, idB] of curatedPairsRaw) {
+    if (ADS_RISK_IDS.has(idA) || ADS_RISK_IDS.has(idB)) continue;
     const a = itemsById.get(idA);
     const b = itemsById.get(idB);
     if (a && b) {
@@ -222,9 +223,10 @@ export async function loadSiteData() {
     }
   }
 
-  // L2 旗舰深度页筛选门禁：确保进入 Google Sitemap 的工具页全为高价值、非重复、非归档项目
+  // L2 旗舰深度页筛选门禁：确保进入 Google Sitemap 的工具页全为高价值、非重复、非归档、非广告高敏项目
   const flagshipCandidates = items.filter((t) => {
     if (t.archived) return false;
+    if (ADS_RISK_IDS.has(t.id)) return false;
     if (SECONDARY_CLONE_RE.test(t.id)) return false;
     const hasZh = !!(t.desc && CJK_RE.test(t.desc));
     const hasEn = !!(t.descEn && !CJK_RE.test(t.descEn));

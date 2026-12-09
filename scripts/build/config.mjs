@@ -22,6 +22,29 @@ export const AI_ECOSYSTEM_ORDER = [
   "browser-gui"
 ];
 
+// AdSense 政策高敏工具隔离名单（视频下载器、翻墙代理、安全渗透、疑似盗版/绕过检测、粗口名称）
+// 策略：保留站内详情页但移除广告脚本、设 noindex 退出 Sitemap、不进入首页/排行榜推荐位
+export const ADS_RISK_IDS = new Set([
+  "yt-dlp",
+  "youtube-dl",
+  "you-get",
+  "iptv",
+  "awesome-zhuiju-free",
+  "awesome-hacking",
+  "hackingtool",
+  "payloadsallthethings",
+  "fucking-algorithm",
+  "v2rayn",
+  "v2rayng",
+  "shadowsocks-windows",
+  "fanqiang",
+  "3x-ui",
+  "strix",
+  "hacker-scripts",
+  "seal",
+  "turnitout-humanizer"
+]);
+
 export function s(v) { return v == null ? "" : String(v); }
 export function esc(v) {
   return s(v)

@@ -4,6 +4,7 @@ import {
   PLATFORM_LABELS,
   TIER_DESC,
   ONLINE_APP_META,
+  ADS_RISK_IDS,
   esc,
   fmtStars,
   sceneKey,
@@ -273,7 +274,8 @@ export function toolPage(ctx, t, lang) {
     ? relApps
     : ctx.APPS.filter((ap) => (ONLINE_APP_META[ap.id] || {}).featured).slice(0, 3);
 
-  return `${head(ctx, { lang, title: pageTitle, desc: metaDesc, rel, ogType: "article", jsonLd, noindex: !isFlagship })}
+  const isAdsRisk = ADS_RISK_IDS.has(t.id);
+  return `${head(ctx, { lang, title: pageTitle, desc: metaDesc, rel, ogType: "article", jsonLd, noindex: !isFlagship || isAdsRisk, noAds: isAdsRisk })}
 ${shellStart(ctx, { lang, rel, activeNav: "explore", activeCat: t.category, activeEco: ecos[0] || "", crumbs, readProgress: true })}
 <div class="detail-wrap">
   <div class="detail-layout">

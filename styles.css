@@ -1425,3 +1425,8 @@ body:not(.fx-calm) .spotlight-card:hover .card-foil-glare { opacity: 0.9; }
 .promo-title a:hover { color: var(--accent-1); }
 .pinned-featured-card { grid-template-columns: 360px minmax(0, 1fr) !important; align-items: center !important; }
 @media (max-width: 860px) { .pinned-featured-card { grid-template-columns: 1fr !important; } }
+
+/* Privacy / prose structured reference links */
+.prose-links { margin: 12px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.prose-links a { color: var(--accent-1); text-decoration: underline; text-underline-offset: 3px; }
+.prose-links a:hover { opacity: 0.85; }

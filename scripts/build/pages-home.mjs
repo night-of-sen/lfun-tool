@@ -4,6 +4,7 @@ import {
   PAGE_SIZE,
   ONLINE_APP_META,
   AI_ECOSYSTEM_ORDER,
+  ADS_RISK_IDS,
   esc,
   abs,
   homePath,
@@ -34,7 +35,7 @@ export function homePage(ctx, lang) {
   const rel = homePath(lang);
   const official = ctx.items.filter((t) => t.homepage || t.work_url).length;
 
-  const sorted = ctx.items.slice().sort((a, b) => {
+  const sorted = ctx.items.filter((t) => !ADS_RISK_IDS.has(t.id)).sort((a, b) => {
     const sa = ctx.affiliateOf(a) ? 1 : 0;
     const sb = ctx.affiliateOf(b) ? 1 : 0;
     if (sb !== sa) return sb - sa;
@@ -43,7 +44,7 @@ export function homePage(ctx, lang) {
   const initialCards = sorted.slice(0, PAGE_SIZE).map((t) => card(ctx, t, lang)).join("\n");
 
   const wizardInitial = ctx.items
-    .filter((t) => !t.archived && (t.ecosystems || []).length > 0)
+    .filter((t) => !t.archived && !ADS_RISK_IDS.has(t.id) && (t.ecosystems || []).length > 0)
     .sort((a, b) => (b.stars || 0) - (a.stars || 0))
     .slice(0, 3);
   const wizardCardsHtml = wizardInitial.map((t) => card(ctx, t, lang)).join("\n");
@@ -51,7 +52,7 @@ export function homePage(ctx, lang) {
   const ecoGridHtml = AI_ECOSYSTEM_ORDER.map((slug) => ecoTile(ctx, slug, lang)).join("");
   const stackCardsHtml = ctx.stacks.slice(0, 4).map((st) => stackCard(ctx, st, lang)).join("");
   const top5 = ctx.items
-    .filter((x) => !x.archived && x.stars > 0)
+    .filter((x) => !x.archived && !ADS_RISK_IDS.has(x.id) && x.stars > 0)
     .slice()
     .sort((a, b) => b.stars - a.stars)
     .slice(0, 5);

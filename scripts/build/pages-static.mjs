@@ -82,12 +82,22 @@ export function contentPage(ctx, lang, key) {
   ];
 
   const blocks = C.blocks
-    .map(
-      (b) => `<section class="prose-block detail-main fx-card">
+    .map((b) => {
+      const linksHtml =
+        Array.isArray(b.links) && b.links.length
+          ? `<ul class="prose-links">${b.links
+              .map((lk) => {
+                const ext = lk.external ? ` target="_blank" rel="noopener noreferrer"` : "";
+                return `<li><a href="${esc(lk.href)}"${ext}>${esc(lk.label)}</a></li>`;
+              })
+              .join("")}</ul>`
+          : "";
+      return `<section class="prose-block detail-main fx-card">
   <h2>${esc(b.h)}</h2>
   <p>${esc(b.p)}</p>
-</section>`
-    )
+  ${linksHtml}
+</section>`;
+    })
     .join("\n");
 
   return `${head(ctx, { lang, title: `${C.title} · ${L.siteName}`, desc: C.desc, rel, ogType: "article", jsonLd })}
@@ -459,7 +469,7 @@ done.innerHTML=html;done.hidden=false;done.scrollIntoView();
     .map((k) => `<option value="${esc(k)}">${esc(ctx.catLabel(lang, k))}</option>`)
     .join("");
 
-  return `${head(ctx, { lang, title: `${L.submitTitle} · ${L.siteName}`, desc: L.submitDesc, rel, jsonLd })}
+  return `${head(ctx, { lang, title: `${L.submitTitle} · ${L.siteName}`, desc: L.submitDesc, rel, jsonLd, noAds: true })}
 ${shellStart(ctx, { lang, rel, activeNav: "submit", crumbs })}
 <section class="hero-stage hero-compact fx-card">
   <div class="hero-content">

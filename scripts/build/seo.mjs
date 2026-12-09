@@ -1,5 +1,5 @@
 import {
-  DOMAIN, LANGS, DEFAULT_LANG, AI_ECOSYSTEM_ORDER, esc, abs,
+  DOMAIN, LANGS, DEFAULT_LANG, AI_ECOSYSTEM_ORDER, ADS_RISK_IDS, esc, abs,
   homePath, aiHubPath, aiEcoPath, stacksIndexPath, stackPath, rankingsPath,
   explorePath, toolPath, catPath, categoriesPath,
   authorPath, onlinePath, onlineIndexPath, compareIndexPath, comparePath,
@@ -68,7 +68,7 @@ export function sitemapXml(ctx) {
     add((l) => authorPath(l, g.slug), "0.6", "weekly", newestDate(g.works, codeMod));
   }
 
-  for (const key of ["about", "disclaimer", "partner", "submit"]) {
+  for (const key of ["about", "privacy", "disclaimer", "partner", "submit"]) {
     add((l) => contentPath(l, key), "0.5", "monthly", codeMod);
   }
 
@@ -178,7 +178,7 @@ export function llmsTxt(ctx) {
   }
   lines.push("", "## Top Open-Source Tools by Stars");
   const topTools = ctx.items
-    .filter((t) => !t.archived && t.stars > 0)
+    .filter((t) => !t.archived && !ADS_RISK_IDS.has(t.id) && t.stars > 0)
     .slice()
     .sort((a, b) => b.stars - a.stars)
     .slice(0, 30);

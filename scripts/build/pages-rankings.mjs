@@ -1,6 +1,6 @@
 // 排行榜 /rankings/：星级（SSR）+ 使用量 + 点赞（来自 /api/rankings.php 的真实统计）
 
-import { esc, abs, homePath, rankingsPath, toolPath, fmtStars } from "./config.mjs";
+import { ADS_RISK_IDS, esc, abs, homePath, rankingsPath, toolPath, fmtStars } from "./config.mjs";
 import { head, shellStart, shellEnd, breadcrumbJsonLd } from "./layout.mjs";
 import { ICONS } from "./icons.mjs";
 import { networkPromoBanner } from "./cards.mjs";
@@ -13,7 +13,7 @@ export function rankingsPage(ctx, lang) {
     { name: t.navRankings, url: rel },
   ];
   const top = ctx.items
-    .filter((x) => !x.archived && x.stars > 0)
+    .filter((x) => !x.archived && !ADS_RISK_IDS.has(x.id) && x.stars > 0)
     .slice()
     .sort((a, b) => b.stars - a.stars)
     .slice(0, 50);

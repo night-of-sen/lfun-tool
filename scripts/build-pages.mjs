@@ -56,7 +56,7 @@ if (NEWS_ONLY) {
 // 全量清理所有生成目录（含 ai-agents / stacks / news / partner / submit / explore / assets）
 const cleanDirs = [
   "ai-agents", "stacks", "rankings", "tool", "explore", "category", "categories", "compare", "online",
-  "go", "about", "disclaimer", "author", "news", "partner", "submit", "assets"
+  "go", "about", "privacy", "disclaimer", "author", "news", "partner", "submit", "assets"
 ];
 for (const d of cleanDirs) {
   await rm(join(ROOT, d), { recursive: true, force: true });
@@ -138,7 +138,7 @@ for (const lang of LANGS) {
     written++;
   }
 
-  for (const pk of ["about", "disclaimer"]) {
+  for (const pk of ["about", "privacy", "disclaimer"]) {
     await writePage(contentPath(lang, pk), contentPage(ctx, lang, pk));
     written++;
   }

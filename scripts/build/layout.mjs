@@ -33,6 +33,9 @@ const GA_TAG = `<!-- Google tag (gtag.js) -->
   gtag('config', 'G-573M99RHVE');
 </script>`;
 
+const ADSENSE_TAG = `<meta name="google-adsense-account" content="ca-pub-9713722525832645">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9713722525832645" crossorigin="anonymous"></script>`;
+
 export function alternatePaths(rel) {
   const clean = rel || "/";
   if (clean === "/zh" || clean.startsWith("/zh/")) {
@@ -54,6 +57,7 @@ export function head(ctx, opt) {
     ogType = "website",
     jsonLd = [],
     noindex = false,
+    noAds = false,
   } = opt;
   const t = ctx.T[lang];
   const alt = alternatePaths(rel);
@@ -71,9 +75,7 @@ export function head(ctx, opt) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${GA_TAG}
-<meta name="google-adsense-account" content="ca-pub-9713722525832645">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9713722525832645" crossorigin="anonymous"></script>
-<title>${esc(title)}</title>
+${noAds ? "" : ADSENSE_TAG + "\n"}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${noindex ? `<meta name="robots" content="noindex, follow">\n` : ""}<link rel="canonical" href="${esc(canonicalUrl)}">
 <link rel="alternate" hreflang="en" href="${esc(enUrl)}">
@@ -330,6 +332,7 @@ export function shellEnd(ctx, opt) {
         [t.navAccount, "/account/"],
         [t.navPartner, contentPath(lang, "partner")],
         [t.aboutLabel, contentPath(lang, "about")],
+        [t.privacyLabel, contentPath(lang, "privacy")],
         [t.disclaimerLabel, contentPath(lang, "disclaimer")],
       ],
     },
