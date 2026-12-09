@@ -117,44 +117,84 @@ export function visualHtml(t, lang) {
 
 export function networkPromoBanner(lang) {
   const isZh = lang === "zh";
-  const kicker = isZh ? "[ECOSYSTEM · 旗下站点推荐]" : "[ECOSYSTEM · SISTER SITES]";
-  const gfhBadge = isZh ? "主站 · GEO / SEO / AIO 审计" : "FLAGSHIP · GEO / SEO / AIO";
-  const gfhTitle = isZh ? "Global Fact Hub — 一站式 AI 搜索与 SEO 审计" : "Global Fact Hub — GEO, SEO & AIO in One Audit";
-  const gfhDesc = isZh
-    ? "检测 ChatGPT、Gemini、Perplexity、Google AI Overview 等主流 AI 引擎如何引用你的品牌，几分钟自动生成修复补丁并复测。"
-    : "Audit how ChatGPT, Gemini, Perplexity, Google AI Overview & 4 more AI engines cite your brand, auto-generate fix patches in minutes, and re-measure.";
-  const gfhCta = isZh ? "访问 globalfacthub.com" : "Visit globalfacthub.com";
+  const kicker = isZh ? "[ECOSYSTEM · 旗下站点轮播]" : "[ECOSYSTEM · SISTER SITES]";
+  const slides = [
+    {
+      cls: "promo-gfh",
+      chipCls: "promo-chip-gfh",
+      url: "https://globalfacthub.com",
+      domain: "globalfacthub.com",
+      img: "/img/banner-globalfacthub.jpg",
+      alt: "Global Fact Hub — GEO, SEO & AIO Audit Platform",
+      tab: "Global Fact Hub",
+      badge: isZh ? "官方主站 · GEO / SEO / AIO" : "FLAGSHIP · GEO / SEO / AIO",
+      title: isZh ? "Global Fact Hub — 一站式 AI 搜索与 SEO 审计" : "Global Fact Hub — GEO, SEO & AIO in One Audit",
+      desc: isZh
+        ? "实时采样 ChatGPT、Gemini、Perplexity、Google AI Overview 等 8 大 AI 引擎对品牌的引用表现，几分钟自动生成 llms.txt 与 Schema 修复补丁并复测提升。"
+        : "Sample how ChatGPT, Gemini, Perplexity, Google AI Overview & 4 more AI engines cite your brand, auto-ship llms.txt & Schema fixes, and re-measure lift.",
+      tags: ["GEO Audit", "8 AI Engines", "Auto Fix PR"],
+      cta: isZh ? "访问 globalfacthub.com" : "Visit globalfacthub.com",
+    },
+    {
+      cls: "promo-sp",
+      chipCls: "promo-chip-sp",
+      url: "https://synthplay.games",
+      domain: "synthplay.games",
+      img: "/img/banner-synthplay.jpg",
+      alt: "SYNTHPLAY — Free HTML5 & Indie Web Game Platform",
+      tab: "SYNTHPLAY",
+      badge: isZh ? "旗下游戏站 · HTML5 / WebGL" : "GAMES · HTML5 & INDIE WEB GAMES",
+      title: isZh ? "SYNTHPLAY — 免费独立网页游戏即玩与发布平台" : "SYNTHPLAY — Play & Publish Free HTML5 Web Games",
+      desc: isZh
+        ? "零下载即点即玩 60+ 款精品 HTML5 / WebGL 独立游戏；独立与 AI 游戏创作者可 100% 免费上传单文件或 ZIP 构建，自带全球榜单与免费嵌入，0% 抽成。"
+        : "Play 60+ free HTML5, WebGL & indie browser games instantly with zero downloads. Creators upload single-file or ZIP builds 100% free with 0% cut.",
+      tags: ["60+ Free Games", "Zero Download", "0% Cut"],
+      cta: isZh ? "畅玩 synthplay.games" : "Play on synthplay.games",
+    },
+  ];
 
-  const spBadge = isZh ? "游戏站 · 免费 HTML5 / 独立网页游戏" : "GAMES · FREE HTML5 & INDIE WEB GAMES";
-  const spTitle = isZh ? "SYNTHPLAY — 零下载即点即玩与免费发布平台" : "SYNTHPLAY — Play & Publish Free HTML5 Web Games";
-  const spDesc = isZh
-    ? "免下载即刻畅玩 HTML5 / WebGL 独立网页游戏；独立与 AI 创作者可 100% 免费发布单文件或 ZIP 游戏到隔离沙盒。"
-    : "Play free HTML5, WebGL & indie browser games instantly with zero downloads. Independent & AI creators publish single-file or ZIP games 100% free.";
-  const spCta = isZh ? "畅玩 synthplay.games" : "Play on synthplay.games";
+  const slidesHtml = slides
+    .map(
+      (s, i) => `<div class="promo-slide ${s.cls}${i === 0 ? " is-active" : ""}" data-promo-slide="${i}"${i > 0 ? " aria-hidden=\"true\"" : ""}>
+        <a class="promo-shot-link" href="${esc(s.url)}" target="_blank" rel="noopener">
+          <div class="promo-shot-frame">
+            <div class="promo-shot-bar"><i></i><i></i><i></i><span>${esc(s.domain)}</span></div>
+            <img class="promo-shot-img" src="${esc(s.img)}" alt="${esc(s.alt)}" width="1280" height="720" loading="lazy" decoding="async">
+          </div>
+        </a>
+        <div class="promo-slide-body">
+          <div class="promo-banner-top">
+            <span class="chip ${s.chipCls}">${esc(s.badge)}</span>
+            <span class="promo-domain">${esc(s.domain)}</span>
+          </div>
+          <h3 class="promo-title"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></h3>
+          <p class="promo-desc">${esc(s.desc)}</p>
+          <div class="card-meta">${s.tags.map((tg) => `<span class="chip chip-eco">${esc(tg)}</span>`).join("")}</div>
+          <a class="promo-cta btn-shimmer" href="${esc(s.url)}" target="_blank" rel="noopener"><span>${esc(s.cta)}</span>${ICONS.arrowUpRight}</a>
+        </div>
+      </div>`
+    )
+    .join("");
 
-  return `<section class="section-block promo-network-sec reveal-box" aria-label="${esc(isZh ? "旗下站点推荐" : "Sister sites")}">
+  const tabsHtml = slides
+    .map(
+      (s, i) => `<button type="button" class="promo-tab${i === 0 ? " active" : ""}" data-promo-to="${i}" aria-pressed="${i === 0 ? "true" : "false"}"><span class="promo-tab-dot"></span><span>${esc(s.tab)}</span></button>`
+    )
+    .join("");
+
+  return `<section class="section-block promo-network-sec reveal-box" aria-label="${esc(isZh ? "旗下站点轮播推荐" : "Sister sites carousel")}">
     <div class="sec-head">
       <h2 class="sec-title"><span class="mono-idx">${esc(kicker)}</span> ${esc(isZh ? "探索同系列精选产品" : "Explore Our Sister Products")}</h2>
+      <div class="promo-controls">
+        <div class="promo-tabs" role="tablist">${tabsHtml}</div>
+        <div class="promo-arrows">
+          <button type="button" class="icon-btn promo-arrow" data-promo-dir="-1" aria-label="${esc(isZh ? "上一张" : "Previous")}">&lsaquo;</button>
+          <button type="button" class="icon-btn promo-arrow" data-promo-dir="1" aria-label="${esc(isZh ? "下一张" : "Next")}">&rsaquo;</button>
+        </div>
+      </div>
     </div>
-    <div class="promo-network-grid">
-      <a class="promo-banner-card promo-gfh spotlight-card" href="https://globalfacthub.com" target="_blank" rel="noopener">
-        <div class="promo-banner-top">
-          <span class="chip promo-chip-gfh">${esc(gfhBadge)}</span>
-          <span class="promo-domain">globalfacthub.com</span>
-        </div>
-        <h3 class="promo-title">${esc(gfhTitle)}</h3>
-        <p class="promo-desc">${esc(gfhDesc)}</p>
-        <span class="promo-cta btn-shimmer"><span>${esc(gfhCta)}</span>${ICONS.arrowUpRight}</span>
-      </a>
-      <a class="promo-banner-card promo-sp spotlight-card" href="https://synthplay.games" target="_blank" rel="noopener">
-        <div class="promo-banner-top">
-          <span class="chip promo-chip-sp">${esc(spBadge)}</span>
-          <span class="promo-domain">synthplay.games</span>
-        </div>
-        <h3 class="promo-title">${esc(spTitle)}</h3>
-        <p class="promo-desc">${esc(spDesc)}</p>
-        <span class="promo-cta btn-shimmer"><span>${esc(spCta)}</span>${ICONS.arrowUpRight}</span>
-      </a>
+    <div class="promo-carousel spotlight-card" data-promo-carousel>
+      <div class="promo-track">${slidesHtml}</div>
     </div>
   </section>`;
 }
@@ -166,6 +206,7 @@ export function featuredSisterCard(lang, key) {
       id: "globalfacthub",
       url: "https://globalfacthub.com",
       domain: "globalfacthub.com",
+      img: "/img/banner-globalfacthub.jpg",
       name: "Global Fact Hub",
       badge: isZh ? "加精置顶 · 官方主站" : "FEATURED · PINNED",
       desc: isZh
@@ -178,6 +219,7 @@ export function featuredSisterCard(lang, key) {
       id: "synthplay",
       url: "https://synthplay.games",
       domain: "synthplay.games",
+      img: "/img/banner-synthplay.jpg",
       name: "SYNTHPLAY",
       badge: isZh ? "加精置顶 · 合作游戏站" : "FEATURED · PINNED",
       desc: isZh
@@ -192,7 +234,12 @@ export function featuredSisterCard(lang, key) {
   const tagsHtml = item.tags.map((tg) => `<span class="chip chip-eco">${esc(tg)}</span>`).join("");
   return `<section class="section-block pinned-featured-wrap">
     <article class="pinned-featured-card spotlight-card">
-      <div class="card-visual-wrap pinned-visual" data-visual-kind="sister" data-visual-id="${esc(item.id)}"></div>
+      <a class="pinned-shot-link" href="${esc(item.url)}" target="_blank" rel="noopener">
+        <div class="promo-shot-frame pinned-shot-frame">
+          <div class="promo-shot-bar"><i></i><i></i><i></i><span>${esc(item.domain)}</span></div>
+          <img class="promo-shot-img" src="${esc(item.img)}" alt="${esc(item.name)}" width="1280" height="720" loading="lazy" decoding="async">
+        </div>
+      </a>
       <div class="pinned-body">
         <div class="pinned-head">
           <span class="chip pinned-badge">${ICONS.starFill}<span>${esc(item.badge)}</span></span>

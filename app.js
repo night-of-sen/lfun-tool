@@ -1476,5 +1476,48 @@
   initExplorePage();
   initCategoryPage();
   initRankingsPage();
+  function initPromoCarousel() {
+    var secs = document.querySelectorAll(".promo-network-sec");
+    if (!secs.length) return;
+    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    Array.prototype.forEach.call(secs, function (sec) {
+      var slides = sec.querySelectorAll("[data-promo-slide]");
+      var tabs = sec.querySelectorAll("[data-promo-to]");
+      if (slides.length < 2) return;
+      var idx = 0, timer = 0, paused = false;
+      function go(n) {
+        idx = (n + slides.length) % slides.length;
+        Array.prototype.forEach.call(slides, function (sl, i) {
+          var on = i === idx;
+          sl.classList.toggle("is-active", on);
+          sl.setAttribute("aria-hidden", on ? "false" : "true");
+        });
+        Array.prototype.forEach.call(tabs, function (tb, i) {
+          var on = i === idx;
+          tb.classList.toggle("active", on);
+          tb.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      }
+      function start() {
+        if (reduced) return;
+        clearInterval(timer);
+        timer = setInterval(function () { if (!paused && !document.hidden) go(idx + 1); }, 5500);
+      }
+      sec.addEventListener("click", function (e) {
+        var to = e.target.closest("[data-promo-to]");
+        if (to) { go(parseInt(to.getAttribute("data-promo-to"), 10) || 0); start(); return; }
+        var dir = e.target.closest("[data-promo-dir]");
+        if (dir) { go(idx + (parseInt(dir.getAttribute("data-promo-dir"), 10) || 1)); start(); }
+      });
+      sec.addEventListener("mouseenter", function () { paused = true; });
+      sec.addEventListener("mouseleave", function () { paused = false; });
+      sec.addEventListener("focusin", function () { paused = true; });
+      sec.addEventListener("focusout", function () { paused = false; });
+      window.addEventListener("pagehide", function () { clearInterval(timer); });
+      start();
+    });
+  }
+
   initShareStudio();
+  initPromoCarousel();
 })();

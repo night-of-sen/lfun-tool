@@ -28,7 +28,7 @@
 <meta name="twitter:description" content="三张榜单：GitHub 星级、真实使用量（官网/试用点击 + 详情页浏览）、用户点赞。使用量与点赞来自站内真实统计。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2300994d%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%227%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%227%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%2021.5h7M21.5%2018v7%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <script>!function(){try{var p=localStorage.getItem("lfun:palette");if(p==="aurora"||p==="mint"||p==="peach")document.documentElement.setAttribute("data-palette",p);var c=localStorage.getItem("gh-tools:sb-collapsed");if(c==="1")document.documentElement.setAttribute("data-sb-collapsed","1")}catch(e){}}();</script>
-<link rel="stylesheet" href="/styles.css?v=271174db">
+<link rel="stylesheet" href="/styles.css?v=12e3dded">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"工具排行榜","url":"https://lfun.cloud/zh/rankings/","itemListElement":[{"@type":"ListItem","position":1,"url":"https://lfun.cloud/zh/tool/build-your-own-x/","name":"Build Your Own X"},{"@type":"ListItem","position":2,"url":"https://lfun.cloud/zh/tool/awesome/","name":"Awesome"},{"@type":"ListItem","position":3,"url":"https://lfun.cloud/zh/tool/public-apis/","name":"Public Apis"},{"@type":"ListItem","position":4,"url":"https://lfun.cloud/zh/tool/rea/","name":"Rea"},{"@type":"ListItem","position":5,"url":"https://lfun.cloud/zh/tool/freecodecamp/","name":"freeCodeCamp"},{"@type":"ListItem","position":6,"url":"https://lfun.cloud/zh/tool/free-programming-books/","name":"Free Programming Books"},{"@type":"ListItem","position":7,"url":"https://lfun.cloud/zh/tool/openclaw/","name":"Openclaw"},{"@type":"ListItem","position":8,"url":"https://lfun.cloud/zh/tool/system-design-primer/","name":"System Design Primer"},{"@type":"ListItem","position":9,"url":"https://lfun.cloud/zh/tool/developer-roadmap/","name":"Developer Roadmaps"},{"@type":"ListItem","position":10,"url":"https://lfun.cloud/zh/tool/coding-interview-university/","name":"Coding Interview University"},{"@type":"ListItem","position":11,"url":"https://lfun.cloud/zh/tool/awesome-selfhosted/","name":"Awesome Selfhosted"},{"@type":"ListItem","position":12,"url":"https://lfun.cloud/zh/tool/skills/","name":"Skills"},{"@type":"ListItem","position":13,"url":"https://lfun.cloud/zh/tool/awesome-python/","name":"Awesome Python"},{"@type":"ListItem","position":14,"url":"https://lfun.cloud/zh/tool/superpowers/","name":"Superpowers"},{"@type":"ListItem","position":15,"url":"https://lfun.cloud/zh/tool/ecc/","name":"ECC"},{"@type":"ListItem","position":16,"url":"https://lfun.cloud/zh/tool/deepseek-harness/","name":"Deepseek Harness"},{"@type":"ListItem","position":17,"url":"https://lfun.cloud/zh/tool/project-based-learning/","name":"Project Based Learning"},{"@type":"ListItem","position":18,"url":"https://lfun.cloud/zh/tool/996-icu/","name":"996.ICU"},{"@type":"ListItem","position":19,"url":"https://lfun.cloud/zh/tool/hermes-agent/","name":"Hermes Agent"},{"@type":"ListItem","position":20,"url":"https://lfun.cloud/zh/tool/the-book-of-secret-knowledge/","name":"The Book Of Secret Knowledge"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://lfun.cloud/zh/"},{"@type":"ListItem","position":2,"name":"排行榜","item":"https://lfun.cloud/zh/rankings/"}]}</script>
 </head>
@@ -163,29 +163,53 @@
     <ol class="rk-list" data-rk-panel="usage" hidden></ol>
     <ol class="rk-list" data-rk-panel="votes" hidden></ol>
   </section>
-  <section class="section-block promo-network-sec reveal-box" aria-label="旗下站点推荐">
+  <section class="section-block promo-network-sec reveal-box" aria-label="旗下站点轮播推荐">
     <div class="sec-head">
-      <h2 class="sec-title"><span class="mono-idx">[ECOSYSTEM · 旗下站点推荐]</span> 探索同系列精选产品</h2>
+      <h2 class="sec-title"><span class="mono-idx">[ECOSYSTEM · 旗下站点轮播]</span> 探索同系列精选产品</h2>
+      <div class="promo-controls">
+        <div class="promo-tabs" role="tablist"><button type="button" class="promo-tab active" data-promo-to="0" aria-pressed="true"><span class="promo-tab-dot"></span><span>Global Fact Hub</span></button><button type="button" class="promo-tab" data-promo-to="1" aria-pressed="false"><span class="promo-tab-dot"></span><span>SYNTHPLAY</span></button></div>
+        <div class="promo-arrows">
+          <button type="button" class="icon-btn promo-arrow" data-promo-dir="-1" aria-label="上一张">&lsaquo;</button>
+          <button type="button" class="icon-btn promo-arrow" data-promo-dir="1" aria-label="下一张">&rsaquo;</button>
+        </div>
+      </div>
     </div>
-    <div class="promo-network-grid">
-      <a class="promo-banner-card promo-gfh spotlight-card" href="https://globalfacthub.com" target="_blank" rel="noopener">
-        <div class="promo-banner-top">
-          <span class="chip promo-chip-gfh">主站 · GEO / SEO / AIO 审计</span>
-          <span class="promo-domain">globalfacthub.com</span>
+    <div class="promo-carousel spotlight-card" data-promo-carousel>
+      <div class="promo-track"><div class="promo-slide promo-gfh is-active" data-promo-slide="0">
+        <a class="promo-shot-link" href="https://globalfacthub.com" target="_blank" rel="noopener">
+          <div class="promo-shot-frame">
+            <div class="promo-shot-bar"><i></i><i></i><i></i><span>globalfacthub.com</span></div>
+            <img class="promo-shot-img" src="/img/banner-globalfacthub.jpg" alt="Global Fact Hub — GEO, SEO &amp; AIO Audit Platform" width="1280" height="720" loading="lazy" decoding="async">
+          </div>
+        </a>
+        <div class="promo-slide-body">
+          <div class="promo-banner-top">
+            <span class="chip promo-chip-gfh">官方主站 · GEO / SEO / AIO</span>
+            <span class="promo-domain">globalfacthub.com</span>
+          </div>
+          <h3 class="promo-title"><a href="https://globalfacthub.com" target="_blank" rel="noopener">Global Fact Hub — 一站式 AI 搜索与 SEO 审计</a></h3>
+          <p class="promo-desc">实时采样 ChatGPT、Gemini、Perplexity、Google AI Overview 等 8 大 AI 引擎对品牌的引用表现，几分钟自动生成 llms.txt 与 Schema 修复补丁并复测提升。</p>
+          <div class="card-meta"><span class="chip chip-eco">GEO Audit</span><span class="chip chip-eco">8 AI Engines</span><span class="chip chip-eco">Auto Fix PR</span></div>
+          <a class="promo-cta btn-shimmer" href="https://globalfacthub.com" target="_blank" rel="noopener"><span>访问 globalfacthub.com</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
         </div>
-        <h3 class="promo-title">Global Fact Hub — 一站式 AI 搜索与 SEO 审计</h3>
-        <p class="promo-desc">检测 ChatGPT、Gemini、Perplexity、Google AI Overview 等主流 AI 引擎如何引用你的品牌，几分钟自动生成修复补丁并复测。</p>
-        <span class="promo-cta btn-shimmer"><span>访问 globalfacthub.com</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span>
-      </a>
-      <a class="promo-banner-card promo-sp spotlight-card" href="https://synthplay.games" target="_blank" rel="noopener">
-        <div class="promo-banner-top">
-          <span class="chip promo-chip-sp">游戏站 · 免费 HTML5 / 独立网页游戏</span>
-          <span class="promo-domain">synthplay.games</span>
+      </div><div class="promo-slide promo-sp" data-promo-slide="1" aria-hidden="true">
+        <a class="promo-shot-link" href="https://synthplay.games" target="_blank" rel="noopener">
+          <div class="promo-shot-frame">
+            <div class="promo-shot-bar"><i></i><i></i><i></i><span>synthplay.games</span></div>
+            <img class="promo-shot-img" src="/img/banner-synthplay.jpg" alt="SYNTHPLAY — Free HTML5 &amp; Indie Web Game Platform" width="1280" height="720" loading="lazy" decoding="async">
+          </div>
+        </a>
+        <div class="promo-slide-body">
+          <div class="promo-banner-top">
+            <span class="chip promo-chip-sp">旗下游戏站 · HTML5 / WebGL</span>
+            <span class="promo-domain">synthplay.games</span>
+          </div>
+          <h3 class="promo-title"><a href="https://synthplay.games" target="_blank" rel="noopener">SYNTHPLAY — 免费独立网页游戏即玩与发布平台</a></h3>
+          <p class="promo-desc">零下载即点即玩 60+ 款精品 HTML5 / WebGL 独立游戏；独立与 AI 游戏创作者可 100% 免费上传单文件或 ZIP 构建，自带全球榜单与免费嵌入，0% 抽成。</p>
+          <div class="card-meta"><span class="chip chip-eco">60+ Free Games</span><span class="chip chip-eco">Zero Download</span><span class="chip chip-eco">0% Cut</span></div>
+          <a class="promo-cta btn-shimmer" href="https://synthplay.games" target="_blank" rel="noopener"><span>畅玩 synthplay.games</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></a>
         </div>
-        <h3 class="promo-title">SYNTHPLAY — 零下载即点即玩与免费发布平台</h3>
-        <p class="promo-desc">免下载即刻畅玩 HTML5 / WebGL 独立网页游戏；独立与 AI 创作者可 100% 免费发布单文件或 ZIP 游戏到隔离沙盒。</p>
-        <span class="promo-cta btn-shimmer"><span>畅玩 synthplay.games</span><svg class="ic-sm" aria-hidden="true"><use href="/assets/icons.svg#i-arrowUpRight"/></svg></span>
-      </a>
+      </div></div>
     </div>
   </section>
 </main>
@@ -271,12 +295,12 @@
 </div>
 
 <div class="toast-box" id="toast-box" aria-live="polite"></div>
-<script>window.__LANG__="zh";window.__ASSET_V__="271174db";</script>
-<script src="/assets/i18n.zh.js?v=271174db" defer></script>
-<script src="/app.js?v=271174db" defer></script>
-<script src="/fx/panoramic-bg.js?v=271174db" defer></script>
-<script src="/fx/spotlight-card.js?v=271174db" defer></script>
-<script src="/fx/topic-visual.js?v=271174db" defer></script>
+<script>window.__LANG__="zh";window.__ASSET_V__="12e3dded";</script>
+<script src="/assets/i18n.zh.js?v=12e3dded" defer></script>
+<script src="/app.js?v=12e3dded" defer></script>
+<script src="/fx/panoramic-bg.js?v=12e3dded" defer></script>
+<script src="/fx/spotlight-card.js?v=12e3dded" defer></script>
+<script src="/fx/topic-visual.js?v=12e3dded" defer></script>
 
 </body>
 </html>
