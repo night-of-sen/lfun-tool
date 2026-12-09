@@ -12863,5 +12863,215 @@
     "source": "README.md",
     "rawLength": 9686,
     "fetchedAt": "2026-12-08T13:41:29.001Z"
+  },
+  "react-2": {
+    "summary": "React has documentation for how to start a new React project with some of the most popular frameworks. Here's how to start them with TypeScript:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 76492,
+    "fetchedAt": "2026-12-09T15:20:54.659Z"
+  },
+  "files": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-09T15:20:54.659Z",
+    "missing": true
+  },
+  "monaco-editor": {
+    "summary": "Monaco editor is best known for being the text editor that powers VS Code. However, it's a bit more nuanced. Some basic understanding about the underlying concepts is needed to use Monaco editor effectively.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7714,
+    "fetchedAt": "2026-12-09T15:20:54.659Z"
+  },
+  "30-days-of-javascript": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-09T15:20:59.285Z",
+    "missing": true
+  },
+  "serverless": {
+    "summary": "Serverless Framework also has a great plugin that allows you to run a server locally and emulate AWS API Gateway. This is the serverless-offline plugin.",
+    "docker": "# serverless-compose.yml\n\nservices:\n  service-a:\n    path: service-a\n\n  service-b:\n    path: service-b\n    params:\n      queueUrl: ${service-a.queueUrl}",
+    "source": "README.md",
+    "rawLength": 31455,
+    "fetchedAt": "2026-12-09T15:20:59.285Z"
+  },
+  "v2ray-core": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1827,
+    "fetchedAt": "2026-12-09T15:20:59.285Z"
+  },
+  "milvus": {
+    "summary": "🐦 Milvus is a high-performance vector database built for scale. It powers AI applications by efficiently organizing and searching vast amounts of unstructured data, such as text, images, and multi-modal information.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 70759,
+    "fetchedAt": "2026-12-09T15:20:59.285Z"
+  },
+  "awesome-compose": {
+    "summary": "",
+    "docker": "docker compose up -d",
+    "source": "README.md",
+    "rawLength": 6607,
+    "fetchedAt": "2026-12-09T15:20:59.285Z"
+  },
+  "awesome-cheatsheets": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4262,
+    "fetchedAt": "2026-12-09T15:20:59.285Z"
+  },
+  "streamlit": {
+    "summary": "Streamlit is the agent-native data app framework. Use it for dashboards, forecasting apps, workflow apps, and any other app built around your data.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11090,
+    "fetchedAt": "2026-12-09T15:20:59.812Z"
+  },
+  "vnpy": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13318,
+    "fetchedAt": "2026-12-09T15:20:59.812Z"
+  },
+  "full-stack-fastapi-template": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3147,
+    "fetchedAt": "2026-12-09T15:20:59.812Z"
+  },
+  "tts": {
+    "summary": "",
+    "docker": "docker run --rm -it -p 5002:5002 --entrypoint /bin/bash ghcr.io/coqui-ai/tts-cpu\npython3 TTS/server/server.py --list_models #To get the list of available models\npython3 TTS/server/server.py --model_name tts_models/en/vctk/vits # To start a server",
+    "source": "README.md",
+    "rawLength": 17322,
+    "fetchedAt": "2026-12-09T15:20:59.812Z"
+  },
+  "payload": {
+    "summary": "Payload is the first-ever Next.js native CMS that can install directly in your existing /app folder. It's the start of a new era for headless CMS.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8204,
+    "fetchedAt": "2026-12-09T15:20:59.812Z"
+  },
+  "bubbletea": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16018,
+    "fetchedAt": "2026-12-09T15:20:59.812Z"
+  },
+  "gkd": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3946,
+    "fetchedAt": "2026-12-09T15:21:00.384Z"
+  },
+  "leaflet": {
+    "summary": "Leaflet is used for documenting Russia's war crimes, tracking the front line and finding humanitarian aid. The future of Ukraine is the future of Leaflet.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2846,
+    "fetchedAt": "2026-12-09T15:21:00.384Z"
+  },
+  "learn-regex": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 43347,
+    "fetchedAt": "2026-12-09T15:21:00.384Z"
+  },
+  "sentry": {
+    "summary": "Sentry is the debugging platform that helps every developer detect, trace, and fix issues. Code breaks, fix it faster.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5053,
+    "fetchedAt": "2026-12-09T15:21:00.384Z"
+  },
+  "architecture-samples": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3564,
+    "fetchedAt": "2026-12-09T15:21:00.384Z"
+  },
+  "zx": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1724,
+    "fetchedAt": "2026-12-09T15:21:00.384Z"
+  },
+  "adminlte": {
+    "summary": "AdminLTE is the most popular open-source admin dashboard template — fully responsive, built on Bootstrap 5.3 with vanilla JavaScript (no jQuery), highly customizable, and easy to use. It fits every screen from small mobile devices to large desktops, and it's MIT-licensed.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21009,
+    "fetchedAt": "2026-12-09T15:21:00.879Z"
+  },
+  "kazumi": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7372,
+    "fetchedAt": "2026-12-09T15:21:00.879Z"
+  },
+  "cppcoreguidelines": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4135,
+    "fetchedAt": "2026-12-09T15:21:00.879Z"
+  },
+  "grpc": {
+    "summary": "gRPC is a modern, open source, high-performance remote procedure call (RPC) framework that can run anywhere. gRPC enables client and server applications to communicate transparently, and simplifies the building of connected systems.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4619,
+    "fetchedAt": "2026-12-09T15:21:00.879Z"
+  },
+  "jest": {
+    "summary": "Jest will set process.env.NODEENV to 'test' if it's not set to something else. You can use that in your configuration to conditionally setup only the compilation needed for Jest, e.g.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12772,
+    "fetchedAt": "2026-12-09T15:21:00.879Z"
+  },
+  "data-engineer-handbook": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 28321,
+    "fetchedAt": "2026-12-09T15:21:00.879Z"
+  },
+  "pyenv": {
+    "summary": "pyenv lets you easily switch between multiple versions of Python. It's simple, unobtrusive, and follows the UNIX tradition of single-purpose tools that do one thing well.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 33701,
+    "fetchedAt": "2026-12-09T15:21:12.794Z"
+  },
+  "freehand": {
+    "summary": "Freehand gives a frontier model a runtime description of about 200 words, one bash tool, and control over its own context. Against Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, on five benchmarks with three model families, it scored highest and cost least in every setting we ran…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 17613,
+    "fetchedAt": "2026-12-09T15:21:12.794Z"
+  },
+  "mygo": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4227,
+    "fetchedAt": "2026-12-09T15:22:15.235Z"
   }
 }

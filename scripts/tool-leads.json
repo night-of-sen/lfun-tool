@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:42:45.162Z",
+  "generatedAt": "2026-12-09T15:22:32.095Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -7348,6 +7348,130 @@
     "trafficmonitor": {
       "en": "For users monitoring network speed, CPU and memory usage, this desktop floating window tool displays them and supports taskbar display and skin changes.",
       "zh": "为需要查看网速、CPU 与内存占用的用户提供桌面悬浮窗显示，并支持任务栏显示与换肤。"
+    },
+    "files": {
+      "en": "A modern file manager for users who need help organizing their files and folders.",
+      "zh": "一款现代文件管理器，帮助用户整理文件和文件夹。"
+    },
+    "react-2": {
+      "en": "Cheatsheets that help experienced React developers get started with TypeScript.",
+      "zh": "为熟悉 React 的开发者提供速查表，帮助他们上手 TypeScript。"
+    },
+    "monaco-editor": {
+      "en": "A browser based code editor for developers who need code editing inside web pages and apps.",
+      "zh": "面向需要在网页和应用中提供代码编辑功能的开发者，Monaco Editor 是一款基于浏览器的代码编辑器。"
+    },
+    "milvus": {
+      "en": "Milvus is a cloud-native vector database for developers who need scalable approximate nearest neighbor vector search.",
+      "zh": "Milvus 是云原生向量数据库，面向需要可扩展向量近似最近邻搜索的开发者。"
+    },
+    "serverless": {
+      "en": "For developers on AWS Lambda and managed cloud services, Serverless Framework lets you build apps that auto-scale and cost nothing when idle.",
+      "zh": "面向使用 AWS Lambda 等托管云服务的开发者，Serverless Framework 可轻松构建自动扩缩容、空闲零成本的应用。"
+    },
+    "30-days-of-javascript": {
+      "en": "A step-by-step guide for learners who want to learn JavaScript in 30 days at their own pace.",
+      "zh": "面向想学 JavaScript 的学习者，提供按自己节奏学习的分步指南。"
+    },
+    "jeecgboot": {
+      "en": "Open-source AI low-code platform for developers building complex business systems, with built-in permissions, multi-tenancy, workflows, reports and AI-generated code.",
+      "zh": "开源 AI 低代码平台，内置权限、多租户、工作流与报表，AI 生成业务差异部分。"
+    },
+    "v2ray-core": {
+      "en": "For users facing network restrictions, V2ray Core is a platform for building proxies to bypass them.",
+      "zh": "面向受网络限制的用户，V2ray Core 是构建代理以绕过限制的平台。"
+    },
+    "awesome-cheatsheets": {
+      "en": "Awesome Cheatsheets offers single-file reference sheets for popular programming languages, frameworks and development tools, helping developers look up key syntax and concepts quickly.",
+      "zh": "Awesome Cheatsheets 为主流编程语言、框架和开发工具提供单文件速查表，帮助开发者快速查阅关键语法与概念。"
+    },
+    "streamlit": {
+      "en": "Streamlit is an agent-native framework for building data apps and dashboards, aimed at people who need to turn data into interactive apps.",
+      "zh": "Streamlit 是一个面向 agent 的数据应用与仪表盘框架，适合需要把数据做成交互式应用的人。"
+    },
+    "awesome-compose": {
+      "en": "A curated list of Docker Compose samples for developers who want reference setups to start their own services.",
+      "zh": "面向需要参考配置来搭建自己服务的开发者，整理了一份 Docker Compose 示例清单。"
+    },
+    "vnpy": {
+      "en": "A Python-based open-source framework for developers building quantitative trading platforms and strategies.",
+      "zh": "面向量化交易开发者的Python开源框架，用于搭建量化交易平台与策略。"
+    },
+    "bubbletea": {
+      "en": "A small TUI framework for developers who build terminal user interfaces.",
+      "zh": "面向开发者的轻量 TUI 框架，用于构建终端用户界面。"
+    },
+    "gkd": {
+      "en": "Gkd is an Android app for custom screen tapping, built on accessibility, advanced selectors, and subscription rules.",
+      "zh": "Gkd 是一款安卓应用，基于无障碍、高级选择器和订阅规则实现自定义屏幕点击。"
+    },
+    "payload": {
+      "en": "Payload is an open-source fullstack Next.js framework for developers who need a TypeScript backend, admin panel, or headless CMS.",
+      "zh": "Payload 是开源的全栈 Next.js 框架，面向需要 TypeScript 后端、管理面板或无头 CMS 的开发者。"
+    },
+    "leaflet": {
+      "en": "A JavaScript library for developers who need to build interactive maps in web projects.",
+      "zh": "面向开发者的 JavaScript 库，用于在网页项目中构建交互式地图。"
+    },
+    "sentry": {
+      "en": "Sentry helps developers track errors and monitor performance in their applications.",
+      "zh": "Sentry 帮助开发者追踪应用错误并监控性能。"
+    },
+    "learn-regex": {
+      "en": "Learn Regex helps developers and beginners learn regular expressions in an easy way.",
+      "zh": "Learn Regex 帮助开发者和初学者以简单的方式学习正则表达式。"
+    },
+    "tts": {
+      "en": "TTS is a deep learning toolkit for text-to-speech, used by research and production teams.",
+      "zh": "TTS 是供研究和生产团队使用的语音合成深度学习工具包。"
+    },
+    "adminlte": {
+      "en": "A free admin dashboard template for developers building Bootstrap 5 admin interfaces.",
+      "zh": "面向开发者的免费后台管理面板模板，基于 Bootstrap 5 构建。"
+    },
+    "architecture-samples": {
+      "en": "Sample collection for Android developers to discuss and showcase architectural tools and patterns.",
+      "zh": "为 Android 开发者提供示例集合，用于讨论和展示不同的架构工具与模式。"
+    },
+    "full-stack-fastapi-template": {
+      "en": "A template for developers building full-stack web apps, combining FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.",
+      "zh": "为全栈 Web 应用开发者提供的模板，整合 FastAPI、React、PostgreSQL、Vite 与 Docker Compose 等组件。"
+    },
+    "cppcoreguidelines": {
+      "en": "C++ developers can use CppCoreGuidelines, a set of guidelines, rules, and best practices about coding in C++.",
+      "zh": "CppCoreGuidelines 是一套关于 C++ 编码的准则、规则和最佳实践，供 C++ 开发者参考使用。"
+    },
+    "kazumi": {
+      "en": "For anime viewers, Kazumi collects anime via custom rules and supports streaming, danmaku, and real-time super-resolution.",
+      "zh": "面向番剧观众，Kazumi 基于自定义规则采集番剧，支持流媒体在线观看、弹幕与实时超分辨率。"
+    },
+    "zx": {
+      "en": "Zx is a dev tool for people writing scripts, aimed at helping them write better scripts.",
+      "zh": "Zx 是一款面向编写脚本的开发者的开发工具，用于帮助写出更好的脚本。"
+    },
+    "data-engineer-handbook": {
+      "en": "A link collection for people who want to learn data engineering, gathered into one repository.",
+      "zh": "为想学习数据工程的人准备的链接合集，集中收录在一个代码仓库中。"
+    },
+    "jest": {
+      "en": "A JavaScript testing tool for developers, aimed at making testing delightful.",
+      "zh": "面向开发者的 JavaScript 测试工具，让测试过程更愉快。"
+    },
+    "pyenv": {
+      "en": "A tool for developers who need to switch between multiple Python versions and manage them per project.",
+      "zh": "面向需要在多个 Python 版本间切换并按项目管理的开发者。"
+    },
+    "grpc": {
+      "en": "gRPC is a C++-based framework for developers working in C++, Python, Ruby, Objective-C, PHP, and C#.",
+      "zh": "gRPC 是基于 C++ 的框架，面向 C++、Python、Ruby、Objective-C、PHP、C# 开发者。"
+    },
+    "mygo": {
+      "en": "A Go tool for developers building desktop apps with either native UI or a web frontend.",
+      "zh": "面向 Go 开发者，用于构建使用原生界面或 Web 前端的桌面应用。"
+    },
+    "freehand": {
+      "en": "For frontier-model users: a harness that leaves decisions to the model—one bash tool, a short prompt, self-managed context, and a cost/time meter.",
+      "zh": "给前沿模型用户：把决策交给模型的 agent harness，一个 bash 工具、简短提示词、自管上下文与用量计量。"
     }
   }
 }

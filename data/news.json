@@ -1,18 +1,40 @@
 {
-  "updatedAt": "2026-12-09T12:44:44.533Z",
+  "updatedAt": "2026-12-09T15:24:36.326Z",
   "days": [
     {
       "date": "2026-12-09",
       "items": [
+        {
+          "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+          "link": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+          "source": "Hacker News",
+          "date": "2026-12-09",
+          "ecosystems": [],
+          "zhTitle": "路透/益普索民调：美国人对英伟达CEO黄仁勋好感下降，对AI持怀疑态度",
+          "zh": "路透与益普索民调显示美国人对黄仁勋好感下降、对AI存疑。",
+          "en": "Reuters/Ipsos poll finds Americans souring on Nvidia CEO Huang and skeptical of AI."
+        },
+        {
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "link": "https://huggingface.co/blog/recall-eval",
+          "source": "Hugging Face",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "你的Agent记忆能找到答案吗？recall-eval发布",
+          "zh": "Hugging Face发布recall-eval，用于评估Agent记忆能否找到答案。",
+          "en": "Hugging Face introduces recall-eval to test whether an agent's memory can find the answer."
+        },
         {
           "title": "Cloudflare CLI (cf) 1.0 is now generally available",
           "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
           "source": "Hacker News",
           "date": "2026-12-08",
           "ecosystems": [],
-          "zhTitle": "Cloudflare 命令行工具（cf）1.0 正式发布",
-          "zh": "Cloudflare CLI 1.0 版本进入正式可用阶段。",
-          "en": "Cloudflare's cf CLI reaches version 1.0 general availability."
+          "zhTitle": "Cloudflare CLI（cf）1.0正式可用",
+          "zh": "Cloudflare命令行工具cf 1.0正式发布。",
+          "en": "Cloudflare CLI (cf) version 1.0 is now generally available."
         },
         {
           "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -23,9 +45,9 @@
             "rag-memory",
             "local-llm"
           ],
-          "zhTitle": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
-          "zh": "AllenAI 发布用于科学文献与专利检索的 SPECTER3 嵌入模型。",
-          "en": "AllenAI releases SPECTER3 embeddings for scientific search and patent retrieval."
+          "zhTitle": "SPECTER3：用于科学搜索与专利检索的嵌入模型",
+          "zh": "Allen AI发布SPECTER3嵌入模型，面向科学搜索与专利检索。",
+          "en": "SPECTER3 embeddings are built for scientific search and patent retrieval."
         },
         {
           "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
@@ -33,9 +55,9 @@
           "source": "Hacker News",
           "date": "2026-12-08",
           "ecosystems": [],
-          "zhTitle": "一篇加密的呐喊：限制大模型用于密码学研究是不好的",
-          "zh": "作者主张限制大模型用于密码学研究弊大于利。",
-          "en": "An essay argues restricting LLM use in cryptography research is harmful."
+          "zhTitle": "加密的呐喊：限制密码学研究使用LLM并不可取",
+          "zh": "文章认为限制密码学研究使用大语言模型会带来负面影响。",
+          "en": "Essay argues that restricting LLM usage for cryptography research is bad."
         },
         {
           "title": "Quoting Anthropic",
@@ -45,9 +67,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "引用 Anthropic",
-          "zh": "Simon Willison 摘录并引用 Anthropic 的一段表述。",
-          "en": "Simon Willison quotes a passage from Anthropic."
+          "zhTitle": "引用Anthropic",
+          "zh": "Simon Willison摘录并评论Anthropic的一段表态。",
+          "en": "Simon Willison quotes and comments on a statement from Anthropic."
         },
         {
           "title": "I am curious about the anti-AI motivations",
@@ -55,9 +77,9 @@
           "source": "Hacker News",
           "date": "2026-12-08",
           "ecosystems": [],
-          "zhTitle": "我很好奇反 AI 的动机",
-          "zh": "John Carmack 表示对反 AI 立场的动机感到好奇。",
-          "en": "John Carmack says he is curious about anti-AI motivations."
+          "zhTitle": "卡马克：我对反AI的动机感到好奇",
+          "zh": "卡马克在推文中表示好奇反AI立场背后的动机。",
+          "en": "John Carmack says he is curious about the motivations behind anti-AI sentiment."
         },
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -67,8 +89,8 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "扩大对关键漏洞的协同响应规模",
-          "zh": "OpenAI 介绍借助 AI 扩大关键漏洞协同响应的做法。",
+          "zhTitle": "扩大对关键漏洞的协同响应",
+          "zh": "OpenAI介绍以AI扩大对关键漏洞的协同响应。",
           "en": "OpenAI describes scaling a coordinated response to critical vulnerabilities with AI."
         },
         {
@@ -77,21 +99,9 @@
           "source": "Hacker News",
           "date": "2026-12-08",
           "ecosystems": [],
-          "zhTitle": "2026 年 AI 现状",
-          "zh": "OpenRouter 发布 2026 年 AI 现状报告。",
+          "zhTitle": "2026年AI现状报告",
+          "zh": "OpenRouter发布2026年AI现状报告。",
           "en": "OpenRouter publishes its State of AI 2026 report."
-        },
-        {
-          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-          "source": "Hacker News",
-          "date": "2026-12-08",
-          "ecosystems": [
-            "claude-code"
-          ],
-          "zhTitle": "关于高德纳讲座《Claude 与计算机程序设计艺术》",
-          "zh": "一篇评论探讨高德纳关于 Claude 与编程艺术的讲座。",
-          "en": "A commentary on Donald Knuth's lecture on Claude and programming art."
         },
         {
           "title": "Perplexity builds and secures AI search with Codex and Daybreak",
@@ -101,15 +111,239 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
-          "zh": "Perplexity 使用 Codex 与 Daybreak 构建并加固 AI 搜索。",
-          "en": "Perplexity builds and secures AI search with Codex and Daybreak."
+          "zhTitle": "Perplexity借助Codex与Daybreak构建并保障AI搜索",
+          "zh": "OpenAI客户案例：Perplexity用Codex与Daybreak构建并保障AI搜索。",
+          "en": "OpenAI customer story: Perplexity builds and secures AI search with Codex and Daybreak."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日工具侧，Cloudflare CLI 迈入 1.0 正式版；模型侧，AllenAI 推出面向科学与专利检索的 SPECTER3 嵌入。社区讨论聚焦于限制大模型用于密码学研究的争议、反 AI 动机，以及高德纳谈 Claude 的讲座。",
-      "rollupEn": "On the tooling side, Cloudflare's cf CLI hit 1.0, while AllenAI released SPECTER3 embeddings for scientific and patent search. Discussion centered on restricting LLMs in cryptography research, anti-AI motivations, and Knuth's lecture on Claude.",
+      "toolsNew": [
+        {
+          "id": "freehand",
+          "name": "FreeHand",
+          "repo": "microsoft/FreeHand",
+          "stars": 9062
+        },
+        {
+          "id": "mygo",
+          "name": "Mygo",
+          "repo": "egoist/mygo",
+          "stars": 8006
+        },
+        {
+          "id": "react-2",
+          "name": "React",
+          "repo": "typescript-cheatsheets/react",
+          "stars": 47093
+        },
+        {
+          "id": "files",
+          "name": "Files",
+          "repo": "files-community/Files",
+          "stars": 47092
+        },
+        {
+          "id": "monaco-editor",
+          "name": "Monaco Editor",
+          "repo": "microsoft/monaco-editor",
+          "stars": 47052
+        },
+        {
+          "id": "30-days-of-javascript",
+          "name": "30 Days Of JavaScript",
+          "repo": "Asabeneh/30-Days-Of-JavaScript",
+          "stars": 47037
+        },
+        {
+          "id": "serverless",
+          "name": "Serverless",
+          "repo": "serverless/serverless",
+          "stars": 46939
+        },
+        {
+          "id": "v2ray-core",
+          "name": "V2ray Core",
+          "repo": "v2ray/v2ray-core",
+          "stars": 46903
+        },
+        {
+          "id": "milvus",
+          "name": "Milvus",
+          "repo": "milvus-io/milvus",
+          "stars": 46840
+        },
+        {
+          "id": "awesome-compose",
+          "name": "Awesome Compose",
+          "repo": "docker/awesome-compose",
+          "stars": 46819
+        },
+        {
+          "id": "awesome-cheatsheets",
+          "name": "Awesome Cheatsheets",
+          "repo": "LeCoupa/awesome-cheatsheets",
+          "stars": 46760
+        },
+        {
+          "id": "streamlit",
+          "name": "Streamlit",
+          "repo": "streamlit/streamlit",
+          "stars": 46708
+        },
+        {
+          "id": "vnpy",
+          "name": "Vnpy",
+          "repo": "vnpy/vnpy",
+          "stars": 46689
+        },
+        {
+          "id": "full-stack-fastapi-template",
+          "name": "Full Stack Fastapi Template",
+          "repo": "fastapi/full-stack-fastapi-template",
+          "stars": 46448
+        },
+        {
+          "id": "tts",
+          "name": "TTS",
+          "repo": "coqui-ai/TTS",
+          "stars": 46332
+        },
+        {
+          "id": "payload",
+          "name": "Payload",
+          "repo": "payloadcms/payload",
+          "stars": 46192
+        },
+        {
+          "id": "bubbletea",
+          "name": "Bubbletea",
+          "repo": "charmbracelet/bubbletea",
+          "stars": 46112
+        },
+        {
+          "id": "gkd",
+          "name": "Gkd",
+          "repo": "gkd-kit/gkd",
+          "stars": 46103
+        },
+        {
+          "id": "leaflet",
+          "name": "Leaflet",
+          "repo": "Leaflet/Leaflet",
+          "stars": 46050
+        },
+        {
+          "id": "learn-regex",
+          "name": "Learn Regex",
+          "repo": "ziishaned/learn-regex",
+          "stars": 46028
+        },
+        {
+          "id": "sentry",
+          "name": "Sentry",
+          "repo": "getsentry/sentry",
+          "stars": 45965
+        },
+        {
+          "id": "architecture-samples",
+          "name": "Architecture Samples",
+          "repo": "android/architecture-samples",
+          "stars": 45919
+        },
+        {
+          "id": "zx",
+          "name": "Zx",
+          "repo": "google/zx",
+          "stars": 45892
+        },
+        {
+          "id": "adminlte",
+          "name": "AdminLTE",
+          "repo": "ColorlibHQ/AdminLTE",
+          "stars": 45719
+        },
+        {
+          "id": "kazumi",
+          "name": "Kazumi",
+          "repo": "Predidit/Kazumi",
+          "stars": 45628
+        },
+        {
+          "id": "cppcoreguidelines",
+          "name": "CppCoreGuidelines",
+          "repo": "isocpp/CppCoreGuidelines",
+          "stars": 45528
+        },
+        {
+          "id": "grpc",
+          "name": "Grpc",
+          "repo": "grpc/grpc",
+          "stars": 45499
+        },
+        {
+          "id": "jest",
+          "name": "Jest",
+          "repo": "jestjs/jest",
+          "stars": 45494
+        },
+        {
+          "id": "data-engineer-handbook",
+          "name": "Data Engineer Handbook",
+          "repo": "DataExpert-io/data-engineer-handbook",
+          "stars": 45422
+        },
+        {
+          "id": "pyenv",
+          "name": "Pyenv",
+          "repo": "pyenv/pyenv",
+          "stars": 45192
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "react-2",
+          "name": "React",
+          "repo": "typescript-cheatsheets/react",
+          "stars": 47093,
+          "gain": 47093
+        },
+        {
+          "id": "files",
+          "name": "Files",
+          "repo": "files-community/Files",
+          "stars": 47092,
+          "gain": 47092
+        },
+        {
+          "id": "monaco-editor",
+          "name": "Monaco Editor",
+          "repo": "microsoft/monaco-editor",
+          "stars": 47052,
+          "gain": 47052
+        },
+        {
+          "id": "30-days-of-javascript",
+          "name": "30 Days Of JavaScript",
+          "repo": "Asabeneh/30-Days-Of-JavaScript",
+          "stars": 47037,
+          "gain": 47037
+        },
+        {
+          "id": "serverless",
+          "name": "Serverless",
+          "repo": "serverless/serverless",
+          "stars": 46939,
+          "gain": 46939
+        },
+        {
+          "id": "v2ray-core",
+          "name": "V2ray Core",
+          "repo": "v2ray/v2ray-core",
+          "stars": 46903,
+          "gain": 46903
+        }
+      ],
+      "rollupZh": "今日要闻：路透/益普索民调显示美国人对英伟达CEO黄仁勋好感下降、对AI存疑；Hugging Face推出recall-eval评估Agent记忆检索，Allen AI发布SPECTER3科学嵌入模型。工具侧，Cloudflare CLI cf 1.0正式可用，OpenRouter发布2026年AI现状报告。",
+      "rollupEn": "Today: a Reuters/Ipsos poll finds Americans souring on Nvidia's CEO and skeptical of AI, while Hugging Face launches recall-eval for agent memory and Allen AI releases SPECTER3 scientific embeddings. In tooling, Cloudflare CLI cf 1.0 is generally available and OpenRouter publishes its State of AI 2026.",
       "failures": []
     },
     {

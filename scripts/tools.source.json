@@ -49664,7 +49664,7 @@
       "name": "Design Patterns For Humans",
       "repo": "nilbuild/design-patterns-for-humans",
       "homepage": "",
-      "category": "design-creativity",
+      "category": "learning-lists",
       "desc": "面向想轻松入门设计模式的人，提供对设计模式的极简解释。",
       "tags": [
         "architecture",
@@ -49711,9 +49711,9 @@
       "descEn": "AI AI AI AI AI Skills —— BPM AI MCP",
       "pushedAt": "2026-12-02",
       "ecosystems": [
-        "mcp"
+        "workflows"
       ],
-      "pluginRole": "mcp"
+      "pluginRole": "skill"
     },
     {
       "id": "exo",
@@ -50459,6 +50459,811 @@
       "cloud": "",
       "descEn": "A meticulous HTTP client for the JVM, Android, and GraalVM.",
       "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "freehand",
+      "name": "FreeHand",
+      "repo": "microsoft/FreeHand",
+      "homepage": "https://microsoft.github.io/FreeHand/",
+      "category": "ai-agents",
+      "desc": "给前沿模型用户：把决策交给模型的 agent harness，一个 bash 工具、简短提示词、自管上下文与用量计量。",
+      "tags": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli"
+      ],
+      "seed": {
+        "stars": 9056,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workf",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [
+        "workflows"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "mygo",
+      "name": "Mygo",
+      "repo": "egoist/mygo",
+      "homepage": "https://mygo.run",
+      "category": "dev-tools",
+      "desc": "面向 Go 开发者，用于构建使用原生界面或 Web 前端的桌面应用。",
+      "tags": [],
+      "seed": {
+        "stars": 8006,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Develop desktop apps with native UI or web frontend in Go",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "react-2",
+      "name": "React",
+      "repo": "typescript-cheatsheets/react",
+      "homepage": "https://react-typescript-cheatsheet.netlify.app",
+      "category": "learning-lists",
+      "desc": "为熟悉 React 的开发者提供速查表，帮助他们上手 TypeScript。",
+      "tags": [
+        "cheatsheet",
+        "guide",
+        "react",
+        "typescript"
+      ],
+      "seed": {
+        "stars": 47093,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Cheatsheets for experienced React developers getting started with TypeScript",
+      "pushedAt": "2026-09-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "files",
+      "name": "Files",
+      "repo": "files-community/Files",
+      "homepage": "https://files.community",
+      "category": "dev-tools",
+      "desc": "一款现代文件管理器，帮助用户整理文件和文件夹。",
+      "tags": [
+        "alternatives",
+        "csharp",
+        "customization",
+        "developer-tools"
+      ],
+      "seed": {
+        "stars": 47092,
+        "language": "C#"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A modern file manager that helps users organize their files and folders.",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "monaco-editor",
+      "name": "Monaco Editor",
+      "repo": "microsoft/monaco-editor",
+      "homepage": "https://microsoft.github.io/monaco-editor/",
+      "category": "dev-tools",
+      "desc": "面向需要在网页和应用中提供代码编辑功能的开发者，Monaco Editor 是一款基于浏览器的代码编辑器。",
+      "tags": [
+        "browser",
+        "editor",
+        "monaco-editor",
+        "typescript"
+      ],
+      "seed": {
+        "stars": 47053,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A browser based code editor",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "30-days-of-javascript",
+      "name": "30 Days Of JavaScript",
+      "repo": "Asabeneh/30-Days-Of-JavaScript",
+      "homepage": "",
+      "category": "dev-frameworks",
+      "desc": "面向想学 JavaScript 的学习者，提供按自己节奏学习的分步指南。",
+      "tags": [
+        "30daysofjavascript",
+        "angular",
+        "challenge",
+        "css"
+      ],
+      "seed": {
+        "stars": 47037,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days. This challenge may take more than 100 days, please just fol",
+      "pushedAt": "2026-08-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "serverless",
+      "name": "Serverless",
+      "repo": "serverless/serverless",
+      "homepage": "https://serverless.com",
+      "category": "dev-frameworks",
+      "desc": "面向使用 AWS Lambda 等托管云服务的开发者，Serverless Framework 可轻松构建自动扩缩容、空闲零成本的应用。",
+      "tags": [
+        "aws",
+        "aws-dynamodb",
+        "aws-lambda",
+        "azure-functions"
+      ],
+      "seed": {
+        "stars": 46939,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services.",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "v2ray-core",
+      "name": "V2ray Core",
+      "repo": "v2ray/v2ray-core",
+      "homepage": "https://www.v2ray.com/",
+      "category": "infra-security",
+      "desc": "面向受网络限制的用户，V2ray Core 是构建代理以绕过限制的平台。",
+      "tags": [
+        "golang",
+        "http-proxy",
+        "proxy",
+        "shadowsocks"
+      ],
+      "seed": {
+        "stars": 46903,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A platform for building proxies to bypass network restrictions.",
+      "pushedAt": "2026-11-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "milvus",
+      "name": "Milvus",
+      "repo": "milvus-io/milvus",
+      "homepage": "https://milvus.io",
+      "category": "dev-tools",
+      "desc": "Milvus 是云原生向量数据库，面向需要可扩展向量近似最近邻搜索的开发者。",
+      "tags": [
+        "anns",
+        "cloud-native",
+        "diskann",
+        "distributed"
+      ],
+      "seed": {
+        "stars": 46840,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [
+        "rag-memory"
+      ],
+      "pluginRole": "rag"
+    },
+    {
+      "id": "awesome-compose",
+      "name": "Awesome Compose",
+      "repo": "docker/awesome-compose",
+      "homepage": "https://docs.docker.com/compose/",
+      "category": "learning-lists",
+      "desc": "面向需要参考配置来搭建自己服务的开发者，整理了一份 Docker Compose 示例清单。",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "docker-compose"
+      ],
+      "seed": {
+        "stars": 46819,
+        "language": "HTML"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Awesome Docker Compose samples",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-cheatsheets",
+      "name": "Awesome Cheatsheets",
+      "repo": "LeCoupa/awesome-cheatsheets",
+      "homepage": "https://lecoupa.github.io/awesome-cheatsheets/",
+      "category": "learning-lists",
+      "desc": "Awesome Cheatsheets 为主流编程语言、框架和开发工具提供单文件速查表，帮助开发者快速查阅关键语法与概念。",
+      "tags": [
+        "backend",
+        "bash",
+        "cheatsheet",
+        "cheatsheets"
+      ],
+      "seed": {
+        "stars": 46760,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
+      "pushedAt": "2026-10-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "streamlit",
+      "name": "Streamlit",
+      "repo": "streamlit/streamlit",
+      "homepage": "https://streamlit.io",
+      "category": "ai-agents",
+      "desc": "Streamlit 是一个面向 agent 的数据应用与仪表盘框架，适合需要把数据做成交互式应用的人。",
+      "tags": [
+        "agents",
+        "business-intelligence",
+        "dashboards",
+        "data-analysis"
+      ],
+      "seed": {
+        "stars": 46708,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Streamlit — The agent-native framework for data apps and dashboards.",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "vnpy",
+      "name": "Vnpy",
+      "repo": "vnpy/vnpy",
+      "homepage": "http://www.vnpy.com",
+      "category": "business-support",
+      "desc": "面向量化交易开发者的Python开源框架，用于搭建量化交易平台与策略。",
+      "tags": [
+        "algotrading",
+        "finance",
+        "fintech",
+        "investment"
+      ],
+      "seed": {
+        "stars": 46689,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A Python-based open-source framework for developers building quantitative trading platforms and strategies.",
+      "pushedAt": "2026-11-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "full-stack-fastapi-template",
+      "name": "Full Stack Fastapi Template",
+      "repo": "fastapi/full-stack-fastapi-template",
+      "homepage": "",
+      "category": "infra-security",
+      "desc": "为全栈 Web 应用开发者提供的模板，整合 FastAPI、React、PostgreSQL、Vite 与 Docker Compose 等组件。",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "fastapi",
+        "fastapi-cloud"
+      ],
+      "seed": {
+        "stars": 46448,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "tts",
+      "name": "TTS",
+      "repo": "coqui-ai/TTS",
+      "homepage": "http://coqui.ai",
+      "category": "ai-models",
+      "desc": "TTS 是供研究和生产团队使用的语音合成深度学习工具包。",
+      "tags": [
+        "deep-learning",
+        "glow-tts",
+        "hifigan",
+        "melgan"
+      ],
+      "seed": {
+        "stars": 46332,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production",
+      "pushedAt": "2024-08-16",
+      "ecosystems": [
+        "local-llm"
+      ],
+      "pluginRole": "runtime"
+    },
+    {
+      "id": "payload",
+      "name": "Payload",
+      "repo": "payloadcms/payload",
+      "homepage": "https://payloadcms.com",
+      "category": "writing-knowledge",
+      "desc": "Payload 是开源的全栈 Next.js 框架，面向需要 TypeScript 后端、管理面板或无头 CMS 的开发者。",
+      "tags": [
+        "cms",
+        "content-management",
+        "content-management-system",
+        "express"
+      ],
+      "seed": {
+        "stars": 46192,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless ",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "bubbletea",
+      "name": "Bubbletea",
+      "repo": "charmbracelet/bubbletea",
+      "homepage": "",
+      "category": "dev-frameworks",
+      "desc": "面向开发者的轻量 TUI 框架，用于构建终端用户界面。",
+      "tags": [
+        "cli",
+        "elm-architecture",
+        "framework",
+        "functional"
+      ],
+      "seed": {
+        "stars": 46112,
+        "language": "Go"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A powerful little TUI framework 🏗",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "gkd",
+      "name": "Gkd",
+      "repo": "gkd-kit/gkd",
+      "homepage": "https://gkd.li",
+      "category": "dev-tools",
+      "desc": "Gkd 是一款安卓应用，基于无障碍、高级选择器和订阅规则实现自定义屏幕点击。",
+      "tags": [
+        "accessibility",
+        "android",
+        "auto",
+        "click"
+      ],
+      "seed": {
+        "stars": 46103,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "mobile"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Gkd is an Android app for custom screen tapping, built on accessibility, advanced selectors, and subscription rules.",
+      "pushedAt": "2026-11-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "leaflet",
+      "name": "Leaflet",
+      "repo": "Leaflet/Leaflet",
+      "homepage": "https://leafletjs.com",
+      "category": "dev-frameworks",
+      "desc": "面向开发者的 JavaScript 库，用于在网页项目中构建交互式地图。",
+      "tags": [
+        "javascript",
+        "leaflet",
+        "maps"
+      ],
+      "seed": {
+        "stars": 46050,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🍃 number one JavaScript library for interactive maps 🇺🇦",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "learn-regex",
+      "name": "Learn Regex",
+      "repo": "ziishaned/learn-regex",
+      "homepage": "https://gum.co/learn-regex",
+      "category": "learning-lists",
+      "desc": "Learn Regex 帮助开发者和初学者以简单的方式学习正则表达式。",
+      "tags": [
+        "learn-regex",
+        "regex",
+        "regular-expression"
+      ],
+      "seed": {
+        "stars": 46028,
+        "language": "Python"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Learn regex the easy way",
+      "pushedAt": "2026-11-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "repo": "getsentry/sentry",
+      "homepage": "https://sentry.io",
+      "category": "dev-tools",
+      "desc": "Sentry 帮助开发者追踪应用错误并监控性能。",
+      "tags": [
+        "apm",
+        "crash-reporting",
+        "crash-reports",
+        "csp-report"
+      ],
+      "seed": {
+        "stars": 45965,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Developer-first error tracking and performance monitoring",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "architecture-samples",
+      "name": "Architecture Samples",
+      "repo": "android/architecture-samples",
+      "homepage": "",
+      "category": "mobile-iot",
+      "desc": "为 Android 开发者提供示例集合，用于讨论和展示不同的架构工具与模式。",
+      "tags": [
+        "android",
+        "android-architecture",
+        "sample",
+        "samples"
+      ],
+      "seed": {
+        "stars": 45919,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "mobile"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.",
+      "pushedAt": "2026-12-03",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "zx",
+      "name": "Zx",
+      "repo": "google/zx",
+      "homepage": "https://google.github.io/zx/",
+      "category": "dev-tools",
+      "desc": "Zx 是一款面向编写脚本的开发者的开发工具，用于帮助写出更好的脚本。",
+      "tags": [
+        "bash",
+        "child-process",
+        "cli",
+        "exec"
+      ],
+      "seed": {
+        "stars": 45892,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A tool for writing better scripts",
+      "pushedAt": "2026-11-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "adminlte",
+      "name": "AdminLTE",
+      "repo": "ColorlibHQ/AdminLTE",
+      "homepage": "https://adminlte.io",
+      "category": "dev-frameworks",
+      "desc": "面向开发者的免费后台管理面板模板，基于 Bootstrap 5 构建。",
+      "tags": [
+        "admin",
+        "admin-dashboard",
+        "admin-dashboard-template",
+        "admin-dashboard-ui"
+      ],
+      "seed": {
+        "stars": 45719,
+        "language": "Astro"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "AdminLTE - Free admin dashboard template based on Bootstrap 5",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "kazumi",
+      "name": "Kazumi",
+      "repo": "Predidit/Kazumi",
+      "homepage": "https://kazumi.app",
+      "category": "mobile-iot",
+      "desc": "面向番剧观众，Kazumi 基于自定义规则采集番剧，支持流媒体在线观看、弹幕与实时超分辨率。",
+      "tags": [
+        "android",
+        "cross-platform",
+        "danmaku",
+        "flutter"
+      ],
+      "seed": {
+        "stars": 45627,
+        "language": "Dart"
+      },
+      "usage": [
+        "mobile"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For anime viewers, Kazumi collects anime via custom rules and supports streaming, danmaku, and real-time super-resolution.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "cppcoreguidelines",
+      "name": "CppCoreGuidelines",
+      "repo": "isocpp/CppCoreGuidelines",
+      "homepage": "http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "category": "dev-tools",
+      "desc": "CppCoreGuidelines 是一套关于 C++ 编码的准则、规则和最佳实践，供 C++ 开发者参考使用。",
+      "tags": [],
+      "seed": {
+        "stars": 45528,
+        "language": "CSS"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++",
+      "pushedAt": "2026-11-02",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "grpc",
+      "name": "Grpc",
+      "repo": "grpc/grpc",
+      "homepage": "https://grpc.io",
+      "category": "dev-tools",
+      "desc": "gRPC 是基于 C++ 的框架，面向 C++、Python、Ruby、Objective-C、PHP、C# 开发者。",
+      "tags": [],
+      "seed": {
+        "stars": 45499,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "jest",
+      "name": "Jest",
+      "repo": "jestjs/jest",
+      "homepage": "https://jestjs.io",
+      "category": "dev-tools",
+      "desc": "面向开发者的 JavaScript 测试工具，让测试过程更愉快。",
+      "tags": [
+        "easy",
+        "expectation",
+        "facebook",
+        "immersive"
+      ],
+      "seed": {
+        "stars": 45494,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Delightful JavaScript Testing.",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "data-engineer-handbook",
+      "name": "Data Engineer Handbook",
+      "repo": "DataExpert-io/data-engineer-handbook",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "为想学习数据工程的人准备的链接合集，集中收录在一个代码仓库中。",
+      "tags": [
+        "apachespark",
+        "awesome",
+        "bigdata",
+        "data"
+      ],
+      "seed": {
+        "stars": 45422,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "This is a repo with links to everything you'd ever want to learn about data engineering",
+      "pushedAt": "2026-11-29",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pyenv",
+      "name": "Pyenv",
+      "repo": "pyenv/pyenv",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向需要在多个 Python 版本间切换并按项目管理的开发者。",
+      "tags": [
+        "python",
+        "shell"
+      ],
+      "seed": {
+        "stars": 45192,
+        "language": "Shell"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Simple Python version management",
+      "pushedAt": "2026-12-08",
       "ecosystems": [],
       "pluginRole": ""
     }
