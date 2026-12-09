@@ -71,6 +71,8 @@ export function head(ctx, opt) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${GA_TAG}
+<meta name="google-adsense-account" content="ca-pub-9713722525832645">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9713722525832645" crossorigin="anonymous"></script>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${noindex ? `<meta name="robots" content="noindex, follow">\n` : ""}<link rel="canonical" href="${esc(canonicalUrl)}">
