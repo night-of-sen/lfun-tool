@@ -1,6 +1,247 @@
 {
-  "updatedAt": "2026-12-09T15:24:36.326Z",
+  "updatedAt": "2026-12-10T15:22:32.323Z",
   "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "用 Google Cloud TPU 训练下一代 Olmo",
+          "zh": "AllenAI 介绍在 Google Cloud TPU 上训练下一代 Olmo 模型。",
+          "en": "AllenAI shares how it trains the next Olmo model on Google Cloud TPUs."
+        },
+        {
+          "title": "Investing in San Francisco",
+          "link": "https://openai.com/index/investing-in-san-francisco-housing",
+          "source": "OpenAI",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "投资旧金山",
+          "zh": "OpenAI 宣布在旧金山住房方面的投资。",
+          "en": "OpenAI announces an investment in San Francisco housing."
+        },
+        {
+          "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+          "link": "https://whyileftgoogle.ai/",
+          "source": "Hacker News",
+          "date": "2026-12-10",
+          "ecosystems": [],
+          "zhTitle": "谷歌翻译工程师因抗议 AI 递归自我改进而辞职",
+          "zh": "一名谷歌翻译工程师以辞职抗议 AI 递归自我改进。",
+          "en": "A Google Translate engineer resigns in protest of AI recursive self-improvement."
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "link": "https://openai.com/index/honoring-human-rights-defenders",
+          "source": "OpenAI",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "致敬人权捍卫者",
+          "zh": "OpenAI 发文致敬人权捍卫者。",
+          "en": "OpenAI publishes a post honoring human rights defenders."
+        },
+        {
+          "title": "Qwen-SVG",
+          "link": "https://github.com/QwenLM/Qwen-SVG",
+          "source": "Hacker News",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "gemini-qwen"
+          ],
+          "zhTitle": "Qwen-SVG",
+          "zh": "Qwen 团队在 GitHub 发布 Qwen-SVG 项目。",
+          "en": "Qwen releases the Qwen-SVG project on GitHub."
+        },
+        {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "source": "Hacker News",
+          "date": "2026-12-10",
+          "ecosystems": [],
+          "zhTitle": "GitHub Sponsors 在 1000 美元捐款上收取 1000 美元费用",
+          "zh": "博主称 GitHub Sponsors 对 1000 美元捐款收取 1000 美元费用。",
+          "en": "A blogger reports GitHub Sponsors charged a $1k fee on a $1k donation."
+        },
+        {
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "QVAC TranscribePsy2：从手机到 GPU 的更准确多语言语音识别",
+          "zh": "QVAC 发布 TranscribePsy2，提升多语言语音识别准确率。",
+          "en": "QVAC releases TranscribePsy2 for more accurate multilingual speech recognition, phone to GPU."
+        },
+        {
+          "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+          "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+          "source": "Hacker News",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "花 7 美元救活六个 Google WiFi 设备：靠向 Claude 小黄鸭式讲解过关",
+          "zh": "作者花 7 美元修复六个变砖的 Google WiFi 设备。",
+          "en": "The author unbricks six Google WiFi pucks for $7 by rubberducking Claude."
+        },
+        {
+          "title": "Quoting Claude Model 4",
+          "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+          "source": "Simon Willison",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "引用 Claude Model 4",
+          "zh": "Simon Willison 摘录 Claude Model 4 的相关表述。",
+          "en": "Simon Willison quotes Claude Model 4."
+        },
+        {
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "link": "https://github.com/facebookresearch/universal-brain",
+          "source": "Hacker News",
+          "date": "2026-12-10",
+          "ecosystems": [],
+          "zhTitle": "Meta 通用大脑模型：一个编码器适配五种脑设备，11.3 万小时数据",
+          "zh": "Meta 发布通用大脑模型，一个编码器适配五种脑设备。",
+          "en": "Meta's Universal Brain Model uses one encoder across five brain devices with 113k hours."
+        },
+        {
+          "title": "GitHub availability report: November 2026",
+          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "source": "GitHub Blog",
+          "date": "2026-12-10",
+          "ecosystems": [],
+          "zhTitle": "GitHub 可用性报告：2026 年 11 月",
+          "zh": "GitHub 发布 2026 年 11 月可用性报告。",
+          "en": "GitHub publishes its November 2026 availability report."
+        },
+        {
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "source": "Hugging Face",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "为欧盟 AI 办公室的有害操纵评估提供开放、标准化报告",
+          "zh": "文章提出面向欧盟 AI 办公室有害操纵评估的开放标准化报告。",
+          "en": "Open, standardized reporting proposed for the EU AI Office's harmful manipulation evaluations."
+        },
+        {
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "source": "Simon Willison",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "gemini-qwen",
+            "local-llm"
+          ],
+          "zhTitle": "在 Datasette 中运行 Qwen 等本地大模型来分析数据、构建自定义应用（Advent 第 9 天）",
+          "zh": "在 Datasette 内运行 Qwen 等本地模型来分析和构建应用。",
+          "en": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps."
+        },
+        {
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "source": "Simon Willison",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "datasette-llama-server-mac 1.1.1a0",
+          "zh": "datasette-llama-server-mac 发布 1.1.1a0 版本。",
+          "en": "datasette-llama-server-mac 1.1.1a0 is released."
+        },
+        {
+          "title": "datasette-llama-server 0.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+          "source": "Simon Willison",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "datasette-llama-server 0.1a0",
+          "zh": "datasette-llama-server 发布 0.1a0 版本。",
+          "en": "datasette-llama-server 0.1a0 is released."
+        },
+        {
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "source": "Hugging Face",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "在联想 ThinkStation PGX（NVIDIA GB10）上用小型语言模型 24 小时能做什么",
+          "zh": "黑客松展示在联想 ThinkStation PGX 上用小型模型的 24 小时成果。",
+          "en": "What you can build in 24 hours with small language models on a Lenovo ThinkStation PGX."
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "source": "OpenAI",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "OpenAI 与 Moonshot 合作，引入更早干预以帮助预防暴力相关伤害",
+          "zh": "OpenAI 与 Moonshot 合作，提前干预以预防暴力相关伤害。",
+          "en": "OpenAI and Moonshot partner on earlier interventions to prevent violence-related harm."
+        },
+        {
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "会醒来的智能体：CUGA 如何倾听、行动并回报",
+          "zh": "IBM 介绍 CUGA 智能体如何倾听、行动并反馈结果。",
+          "en": "IBM explains how the CUGA agent listens, acts and reports back."
+        },
+        {
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+          "source": "GitHub Blog",
+          "date": "2026-12-09",
+          "ecosystems": [],
+          "zhTitle": "GitHub 安全漏洞赏金计划 12 周年",
+          "zh": "GitHub 回顾安全漏洞赏金计划 12 年历程。",
+          "en": "GitHub marks 12 years of its Security Bug Bounty program."
+        },
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "source": "OpenAI",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "马自达与 OpenAI 如何用 Astra 重新思考汽车设计",
+          "zh": "马自达与 OpenAI 用 Astra 重新构想汽车设计。",
+          "en": "How Mazda and OpenAI are rethinking automotive design with Astra."
+        }
+      ],
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日要闻：AllenAI 用 Google Cloud TPU 训练下一代 Olmo，Meta 开源可用单一编码器适配五种脑设备的通用大脑模型；开发者侧关注在 Datasette 中运行 Qwen 等本地模型，以及 GitHub Sponsors 收费争议。OpenAI 一方面投资旧金山住房、与人权捍卫者和 Moonshot 相关的公益与安全议题，一方面展示与马自达的汽车设计合作。",
+      "rollupEn": "Today: AllenAI trains its next Olmo on Google Cloud TPUs, and Meta open-sources a universal brain model with one encoder for five brain devices. Developers discuss running local LLMs like Qwen inside Datasette and a GitHub Sponsors fee dispute. OpenAI covers San Francisco housing investment, human rights and violence-prevention work with Moonshot, plus a Mazda design collaboration.",
+      "failures": []
+    },
     {
       "date": "2026-12-09",
       "items": [
@@ -8945,158 +9186,6 @@
       ],
       "rollupZh": "今日要闻：中国首度以前沿AI出口管制公告出手，OpenAI则推出网站AI训练偏好表达机制并发布青少年保护与安全报告。GitHub数据显示2026年代理驱动的开发使提交量创新高，业界同时呼吁实时监控AI代理行为。",
       "rollupEn": "Today: China issued its first frontier AI export controls, while OpenAI added ways for sites to express AI training preferences plus new teen protections. GitHub reports record 2026 activity driven by agents, amid calls for real-time monitoring of AI agent actions.",
-      "failures": []
-    },
-    {
-      "date": "2026-11-01",
-      "items": [
-        {
-          "title": "The AI cost of JavaScript frameworks",
-          "link": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
-          "source": "Hacker News",
-          "date": "2026-11-01",
-          "zhTitle": "JavaScript 框架的 AI 成本",
-          "zh": "文章讨论 JS 框架给 AI 编程带来的成本代价",
-          "en": "A post on the AI cost of JavaScript frameworks."
-        },
-        {
-          "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
-          "link": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve",
-          "source": "Hacker News",
-          "date": "2026-10-31",
-          "zhTitle": "Memdoor：5 个 Qwen3.8-27B 模型组队，在 LiveCodeBench Hard 上击败 Fable 5",
-          "zh": "五个 Qwen3.8-27B 组队解题，胜过 Fable 5",
-          "en": "Five Qwen3.8-27B models team up to beat Fable 5 on LiveCodeBench Hard."
-        },
-        {
-          "title": "Anthropic blocks users for anything touching training larger models",
-          "link": "https://twitter.com/jiahaoshao1/status/2116475922190922088",
-          "source": "Hacker News",
-          "date": "2026-10-31",
-          "zhTitle": "Anthropic 封禁任何涉及训练更大模型的用户",
-          "zh": "有用户称因涉训练更大模型被 Anthropic 封号",
-          "en": "Users say Anthropic blocks accounts for anything touching training larger models."
-        },
-        {
-          "title": "Making it easier for websites to express AI training preferences",
-          "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-          "source": "OpenAI",
-          "date": "2026-10-30",
-          "zhTitle": "让网站更便捷地表达 AI 训练偏好",
-          "zh": "OpenAI 推出新方式让网站声明 AI 训练偏好",
-          "en": "OpenAI makes it easier for websites to express AI training preferences."
-        },
-        {
-          "title": "Community safety report and new protections for teens",
-          "link": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-          "source": "OpenAI",
-          "date": "2026-10-30",
-          "zhTitle": "社区安全报告与面向青少年的新保护措施",
-          "zh": "OpenAI 发布社区安全报告，新增青少年保护",
-          "en": "OpenAI publishes a community safety report and new protections for teens."
-        },
-        {
-          "title": "Fair use benefits everyone",
-          "link": "https://openai.com/index/fair-use-benefits-everyone",
-          "source": "OpenAI",
-          "date": "2026-10-30",
-          "zhTitle": "合理使用惠及所有人",
-          "zh": "OpenAI 发文称合理使用让所有人受益",
-          "en": "OpenAI argues that fair use benefits everyone."
-        },
-        {
-          "title": "An updated Model Spec for more capable and beneficial AI",
-          "link": "https://openai.com/index/updated-model-spec",
-          "source": "OpenAI",
-          "date": "2026-10-29",
-          "zhTitle": "更新版 Model Spec：面向更强能力与更有益的 AI",
-          "zh": "OpenAI 发布更新版 Model Spec",
-          "en": "OpenAI releases an updated Model Spec for more capable, beneficial AI."
-        },
-        {
-          "title": "No AI, 52 min. Build all Linux Files utils in C by Hand [video]",
-          "link": "https://www.youtube.com/watch?v=gQRmSlcTq9c",
-          "source": "Hacker News",
-          "date": "2026-10-29",
-          "zhTitle": "不用 AI，52 分钟纯手写全部 Linux 文件工具（C 语言）[视频]",
-          "zh": "视频：52 分钟手写 C 实现 Linux 文件工具",
-          "en": "Video: hand-building all Linux file utilities in C in 52 minutes, no AI."
-        },
-        {
-          "title": "The Download: AI agent tracking and climate feedback loops",
-          "link": "https://www.technologyreview.com/2026/10/29/1147830/the-download-monitoring-ai-agents-climate-feedback-loops/",
-          "source": "MIT Technology Review",
-          "date": "2026-10-29",
-          "zhTitle": "The Download：AI 智能体追踪与气候反馈循环",
-          "zh": "今日速览：追踪 AI 智能体与气候反馈循环",
-          "en": "The Download covers tracking AI agents and climate feedback loops."
-        },
-        {
-          "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-          "link": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-          "source": "GitHub Blog",
-          "date": "2026-10-28",
-          "zhTitle": "Octoverse：2026 年开发者以智能体开发，提交与推送创新高",
-          "zh": "GitHub：智能体开发推动 commit 与 push 创新高",
-          "en": "Octoverse: commits and pushes hit new highs in 2026 as developers build with agents."
-        },
-        {
-          "title": "The bridge to agent-scale Git infrastructure",
-          "link": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
-          "source": "GitHub Blog",
-          "date": "2026-10-21",
-          "zhTitle": "通往智能体规模的 Git 基础设施之桥",
-          "zh": "GitHub 介绍支撑智能体规模负载的 Git 基建",
-          "en": "GitHub engineering on the bridge to agent-scale Git infrastructure."
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "awesome-dsh-plugin",
-          "name": "Awesome Dsh Plugin",
-          "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
-          "stars": 21852
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "awesome-dsh-plugin",
-          "name": "Awesome Dsh Plugin",
-          "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
-          "stars": 21852,
-          "gain": 21852
-        },
-        {
-          "id": "rea",
-          "name": "Rea",
-          "repo": "morluto/rea",
-          "stars": 416715,
-          "gain": 3204
-        },
-        {
-          "id": "ifixai",
-          "name": "IFixAi",
-          "repo": "ifixai-ai/iFixAi",
-          "stars": 41913,
-          "gain": 1774
-        },
-        {
-          "id": "dsh-our-free-model",
-          "name": "Dsh Our Free Model",
-          "repo": "Ebony-Vinyl/dsh-our-free-model",
-          "stars": 55087,
-          "gain": 1636
-        },
-        {
-          "id": "claude-mem",
-          "name": "Claude Mem",
-          "repo": "thedotmack/claude-mem",
-          "stars": 108364,
-          "gain": 1519
-        }
-      ],
-      "rollupZh": "今日 OpenAI 集中发布多项政策更新：更新 Model Spec、推出让网站声明 AI 训练偏好的方式，并发布社区安全报告与青少年保护措施。开发者生态方面，GitHub Octoverse 显示 2026 年提交与推送随智能体开发创新高，其工程博客也介绍了面向智能体规模的 Git 基础设施。另有用户称 Anthropic 对涉及训练更大模型的账号进行封禁，引发讨论。",
-      "rollupEn": "OpenAI published a cluster of policy updates: a revised Model Spec, an easier way for websites to express AI training preferences, and a community safety report with new teen protections. On the developer side, GitHub's Octoverse reports record commits and pushes in 2026 as developers build with agents, alongside an engineering post on agent-scale Git infrastructure. Users also reported Anthropic blocking accounts over anything touching training larger models.",
       "failures": []
     }
   ]

@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-10 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-10/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻：AllenAI 用 Google Cloud TPU 训练下一代 Olmo，Meta 开源可用单一编码器适配五种脑设备的通用大脑模型；开发者侧关注在 Datasette 中运行 Qwen 等本地模型，以及 GitHub Sponsors 收费争议。OpenAI 一方面投资旧金山住房、与人权捍卫者和 Moonshot 相关的公益与安全议题，一方面展示与马自达的汽车设计合作。
+
+- 用 Google Cloud TPU 训练下一代 Olmo (Hugging Face)
+- 投资旧金山 (OpenAI)
+- 谷歌翻译工程师因抗议 AI 递归自我改进而辞职 (Hacker News)
+- 致敬人权捍卫者 (OpenAI)
+- Qwen-SVG (Hacker News)
+- GitHub Sponsors 在 1000 美元捐款上收取 1000 美元费用 (Hacker News)
+- QVAC TranscribePsy2：从手机到 GPU 的更准确多语言语音识别 (Hugging Face)
+- 花 7 美元救活六个 Google WiFi 设备：靠向 Claude 小黄鸭式讲解过关 (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-09 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-09/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-09/</guid>
@@ -212,22 +228,6 @@
 - 费加罗集团与OpenAI合作，将费加罗新闻带入ChatGPT (OpenAI)
 - 哈佛研究者发现AI编程代理把瓶颈转移到代码审查 (Hacker News)
 - 维护者不需要更多AI错误报告，他们需要修复 (GitHub Blog)</description>
-    </item>
-    <item>
-      <title>2026-11-17 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-11-17/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-17/</guid>
-      <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI 今日多线发布：与北约及盟国强化网络防御、扩大科研人员 AI 使用权限，并推出加强网络儿童安全的新工具与支持。GitHub 的 Octoverse 显示 2026 年提交与推送量创新高，开发者普遍借助 AI 代理开发，并发布代理技能实践指南。与此同时，Windows 11 被指收集开发者所用编码代理与工具遥测数据，引发关注。
-
-- Claude Code 团队如何看待验证 (Hacker News)
-- 用 AI 强化北约及盟国网络防御 (OpenAI)
-- Windows 11 正在收集你使用哪些编码代理与开发者工具的数据 (Hacker News)
-- 让更多科学家获得 AI 使用机会 (OpenAI)
-- 以新工具与支持加强打击网络儿童性虐待 (OpenAI)
-- 用设限约束而非预测来构建可信 AI (MIT Technology Review)
-- 构建可跨企业运转的 AI (MIT Technology Review)
-- 前沿科学：科学家如何使用 ChatGPT (OpenAI)</description>
     </item>
   </channel>
 </rss>
