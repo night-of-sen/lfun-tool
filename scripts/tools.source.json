@@ -9679,7 +9679,7 @@
     {
       "id": "sunshine",
       "name": "Sunshine",
-      "repo": "LizardByte/Sunshine",
+      "repo": "SunshineStream/Sunshine",
       "homepage": "https://app.lizardbyte.dev/Sunshine/",
       "category": "fun-games",
       "desc": "把电脑游戏串流到手机电视，NVIDIA GameStream 的开源替代",
@@ -44315,7 +44315,8 @@
       "descEn": "Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.",
       "pushedAt": "2026-11-20",
       "ecosystems": [
-        "mcp"
+        "mcp",
+        "coding-agents"
       ],
       "pluginRole": "mcp"
     },
@@ -51264,6 +51265,807 @@
       "cloud": "",
       "descEn": "Simple Python version management",
       "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "open-higgsfield",
+      "name": "Open Higgsfield",
+      "repo": "wide-trace/open-higgsfield",
+      "homepage": "https://openhiggsfield.ai",
+      "category": "dev-tools",
+      "desc": "面向图片和视频生成者：一个提示栏、各模型自带设置，完成的运行收在同一画廊。",
+      "tags": [],
+      "seed": {
+        "stars": 8065,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+      "pushedAt": "2026-09-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "anti-defensive-writing-skill",
+      "name": "Anti Defensive Writing Skill",
+      "repo": "Adkid-Zephyr/anti-defensive-writing-Skill",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "一套轻量 Skill 与提示包，帮学术写作者在论文中避免防御性写作。",
+      "tags": [
+        "academic-writing",
+        "ai-writing",
+        "claude-skill",
+        "paper-writing"
+      ],
+      "seed": {
+        "stars": 8008,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A lightweight skill and prompt pack that helps academic writers stop defensive writing in papers.",
+      "pushedAt": "2026-11-15",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "ccxt",
+      "name": "Ccxt",
+      "repo": "ccxt/ccxt",
+      "homepage": "https://docs.ccxt.com",
+      "category": "business-support",
+      "desc": "开发者用Ccxt，以统一API接入100多家加密交易所和预测市场，支持多种语言。",
+      "tags": [
+        "altcoin",
+        "api",
+        "arbitrage",
+        "bitcoin"
+      ],
+      "seed": {
+        "stars": 45175,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "cobra",
+      "name": "Cobra",
+      "repo": "spf13/cobra",
+      "homepage": "https://cobra.dev",
+      "category": "dev-tools",
+      "desc": "Cobra 是一个面向 Go 开发者的命令行框架，用于构建现代 CLI 交互。",
+      "tags": [
+        "cli",
+        "cli-app",
+        "cobra",
+        "cobra-generator"
+      ],
+      "seed": {
+        "stars": 45014,
+        "language": "Go"
+      },
+      "usage": [
+        "cli",
+        "online"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A Commander for modern Go CLI interactions",
+      "pushedAt": "2026-07-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "react-hook-form",
+      "name": "React Hook Form",
+      "repo": "react-hook-form/react-hook-form",
+      "homepage": "https://react-hook-form.com",
+      "category": "dev-frameworks",
+      "desc": "面向需要表单状态管理与校验的开发者，适用于 Web 和 React Native。",
+      "tags": [
+        "dx",
+        "form-builder",
+        "forms",
+        "react-hooks"
+      ],
+      "seed": {
+        "stars": 44937,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "📋 React Hooks for form state management and validation (Web + React Native)",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "reactjs-interview-questions",
+      "name": "Reactjs Interview Questions",
+      "repo": "sudheerj/reactjs-interview-questions",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向准备面试的开发者的 500 道 ReactJS 面试题与答案合集。",
+      "tags": [
+        "interview-preparation",
+        "interview-questions",
+        "javascript",
+        "javascript-applications"
+      ],
+      "seed": {
+        "stars": 44921,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "List of top 500 ReactJS Interview Questions & Answers....Coding exercise questions are coming soon!!",
+      "pushedAt": "2026-10-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "fabric",
+      "name": "Fabric",
+      "repo": "danielmiessler/Fabric",
+      "homepage": "https://danielmiessler.com/p/fabric-origin-story",
+      "category": "ai-agents",
+      "desc": "Fabric 是开源框架，帮助想用 AI 增强工作的人，借社区众包的提示词模块化解决具体问题，随处可用。",
+      "tags": [
+        "ai",
+        "augmentation",
+        "flourishing",
+        "life"
+      ],
+      "seed": {
+        "stars": 44896,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be use",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "easyspider",
+      "name": "EasySpider",
+      "repo": "NaiboWang/EasySpider",
+      "homepage": "https://www.easyspider.net",
+      "category": "dev-tools",
+      "desc": "EasySpider 是可视化无代码爬虫，让不会编程的用户图形化设计并执行数据采集或浏览器自动化任务。",
+      "tags": [
+        "batch-processing",
+        "batch-script",
+        "code-free",
+        "crawler"
+      ],
+      "seed": {
+        "stars": 44835,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "EasySpider is a visual no-code web crawler for users who want to design and run scraping or browser automation tasks without programming.",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [
+        "rag-memory"
+      ],
+      "pluginRole": "rag"
+    },
+    {
+      "id": "meteor",
+      "name": "Meteor",
+      "repo": "meteor/meteor",
+      "homepage": "https://meteor.com",
+      "category": "dev-frameworks",
+      "desc": "Meteor 是面向 JavaScript 应用开发者的应用平台。",
+      "tags": [
+        "build-system",
+        "framework",
+        "hacktoberfest",
+        "javascript"
+      ],
+      "seed": {
+        "stars": 44785,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Meteor, the JavaScript App Platform",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "spark",
+      "name": "Spark",
+      "repo": "apache/spark",
+      "homepage": "https://spark.apache.org/",
+      "category": "dev-tools",
+      "desc": "Apache Spark 是一个面向大规模数据处理的统一分析引擎，适合需要处理大数据工作负载的团队。",
+      "tags": [
+        "big-data",
+        "java",
+        "jdbc",
+        "python"
+      ],
+      "seed": {
+        "stars": 44757,
+        "language": "Scala"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Apache Spark - A unified analytics engine for large-scale data processing",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "zod",
+      "name": "Zod",
+      "repo": "colinhacks/zod",
+      "homepage": "https://zod.dev",
+      "category": "dev-frameworks",
+      "desc": "面向 TypeScript 开发者的模式校验库，可从定义的 schema 推断静态类型。",
+      "tags": [
+        "runtime-validation",
+        "schema-validation",
+        "static-types",
+        "type-inference"
+      ],
+      "seed": {
+        "stars": 44677,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "TypeScript-first schema validation with static type inference",
+      "pushedAt": "2026-12-02",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "ray",
+      "name": "Ray",
+      "repo": "ray-project/ray",
+      "homepage": "https://ray.io",
+      "category": "ai-models",
+      "desc": "Ray 是面向机器学习开发者的 AI 计算引擎，提供核心分布式运行时和一组 AI 库来加速 ML 工作负载。",
+      "tags": [
+        "data-science",
+        "deep-learning",
+        "deployment",
+        "distributed"
+      ],
+      "seed": {
+        "stars": 44498,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "kong",
+      "name": "Kong",
+      "repo": "Kong/kong",
+      "homepage": "https://konghq.com/install/",
+      "category": "ai-agents",
+      "desc": "Kong 是面向需要 API 与 AI 网关的团队的 API 和 AI 网关。",
+      "tags": [
+        "ai",
+        "ai-gateway",
+        "api-gateway",
+        "api-management"
+      ],
+      "seed": {
+        "stars": 44475,
+        "language": "Lua"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🦍 The API and AI Gateway",
+      "pushedAt": "2026-11-23",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "gradio",
+      "name": "Gradio",
+      "repo": "gradio-app/gradio",
+      "homepage": "http://www.gradio.app",
+      "category": "ai-models",
+      "desc": "面向机器学习开发者，让他们用纯 Python 构建并分享机器学习应用。",
+      "tags": [
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "deep-learning"
+      ],
+      "seed": {
+        "stars": 44272,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "airllm",
+      "name": "Airllm",
+      "repo": "lyogavin/airllm",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "AirLLM 让开发者用单张 4GB GPU 运行大语言模型推理。",
+      "tags": [
+        "chinese-llm",
+        "chinese-nlp",
+        "finetune",
+        "generative-ai"
+      ],
+      "seed": {
+        "stars": 44146,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "AirLLM 2.8T LLM inference with single 4GB GPU",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "babel",
+      "name": "Babel",
+      "repo": "babel/babel",
+      "homepage": "https://babel.dev",
+      "category": "dev-tools",
+      "desc": "面向希望使用新一代 JavaScript 语法编写代码的开发者的编译器。",
+      "tags": [
+        "ast",
+        "babel",
+        "compiler",
+        "es2015"
+      ],
+      "seed": {
+        "stars": 44094,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🐠 Babel is a compiler for writing next generation JavaScript.",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "yazi",
+      "name": "Yazi",
+      "repo": "sxyazi/yazi",
+      "homepage": "https://yazi-rs.github.io",
+      "category": "dev-tools",
+      "desc": "面向命令行用户的终端文件管理器，用于快速浏览目录，使用 Rust 编写并基于异步 I/O。",
+      "tags": [
+        "android",
+        "asyncio",
+        "cli",
+        "command-line"
+      ],
+      "seed": {
+        "stars": 44044,
+        "language": "Rust"
+      },
+      "usage": [
+        "cli",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "parcel",
+      "name": "Parcel",
+      "repo": "parcel-bundler/parcel",
+      "homepage": "https://parceljs.org",
+      "category": "dev-tools",
+      "desc": "面向 Web 开发者的零配置构建工具，无需编写构建配置即可打包项目。",
+      "tags": [
+        "assets",
+        "build-tool",
+        "commonjs",
+        "compiler"
+      ],
+      "seed": {
+        "stars": 44033,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The zero configuration build tool for the web. 📦🚀",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "front-end-interview-handbook",
+      "name": "Front End Interview Handbook",
+      "repo": "yangshun/front-end-interview-handbook",
+      "homepage": "https://frontendinterviewhandbook.com",
+      "category": "learning-lists",
+      "desc": "为忙碌的工程师提供前端面试准备资料的学习资源，已更新至 2026 年。",
+      "tags": [
+        "css",
+        "css-questions",
+        "front-end",
+        "front-end-development"
+      ],
+      "seed": {
+        "stars": 43994,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Front End interview preparation materials for busy engineers (updated for 2026)",
+      "pushedAt": "2026-10-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "react-use",
+      "name": "React Use",
+      "repo": "streamich/react-use",
+      "homepage": "http://streamich.github.io/react-use",
+      "category": "dev-frameworks",
+      "desc": "面向 React 开发者的 React Hooks 集合，用于组件开发。",
+      "tags": [],
+      "seed": {
+        "stars": 43971,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "React Hooks — 👍",
+      "pushedAt": "2026-06-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "stats",
+      "name": "Stats",
+      "repo": "exelban/stats",
+      "homepage": "https://mac-stats.com",
+      "category": "dev-tools",
+      "desc": "面向希望在菜单栏中查看系统监控的 macOS 用户。",
+      "tags": [
+        "battery",
+        "bluetooth",
+        "clock",
+        "cpu"
+      ],
+      "seed": {
+        "stars": 43948,
+        "language": "Swift"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "macOS system monitor in your menu bar",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "duckdb",
+      "name": "Duckdb",
+      "repo": "duckdb/duckdb",
+      "homepage": "http://www.duckdb.org",
+      "category": "infra-security",
+      "desc": "面向需要运行分析查询的分析师和开发者，DuckDB 提供高性能的分析型数据库系统。",
+      "tags": [
+        "analytics",
+        "database",
+        "embedded-database",
+        "olap"
+      ],
+      "seed": {
+        "stars": 43944,
+        "language": "C++"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "DuckDB is a high-performance analytical database system",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "retrofit",
+      "name": "Retrofit",
+      "repo": "lysine-dev/retrofit",
+      "homepage": "https://lysine.dev/retrofit/",
+      "category": "mobile-iot",
+      "desc": "为 Android 和 JVM 开发者提供的类型安全 HTTP 客户端，用于处理网络请求。",
+      "tags": [
+        "android",
+        "java"
+      ],
+      "seed": {
+        "stars": 43940,
+        "language": "Java"
+      },
+      "usage": [
+        "mobile"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A type-safe HTTP client for Android and the JVM",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "curl",
+      "name": "Curl",
+      "repo": "curl/curl",
+      "homepage": "https://curl.se/",
+      "category": "dev-frameworks",
+      "desc": "给开发者的命令行工具和库，用URL语法传输数据，支持HTTP、FTP多种协议。",
+      "tags": [
+        "c",
+        "client",
+        "curl",
+        "ftp"
+      ],
+      "seed": {
+        "stars": 43878,
+        "language": "C"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, ",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-system-design-resources",
+      "name": "Awesome System Design Resources",
+      "repo": "ashishps1/awesome-system-design-resources",
+      "homepage": "https://algomaster.io/learn/system-design",
+      "category": "learning-lists",
+      "desc": "面向学习者和面试准备者，提供免费资源以学习系统设计概念。",
+      "tags": [
+        "awesome",
+        "backend",
+        "computer-science",
+        "distributed-systems"
+      ],
+      "seed": {
+        "stars": 43866,
+        "language": "Java"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Learn System Design concepts and prepare for interviews using free resources.",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "manim-2",
+      "name": "Manim",
+      "repo": "ManimCommunity/manim",
+      "homepage": "https://www.manim.community",
+      "category": "dev-frameworks",
+      "desc": "面向制作数学动画的用户，这是一个由社区维护的 Python 框架。",
+      "tags": [
+        "animations",
+        "hacktoberfest",
+        "manim",
+        "math"
+      ],
+      "seed": {
+        "stars": 43829,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A community-maintained Python framework for creating mathematical animations.",
+      "pushedAt": "2026-12-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "build-web-application-with-golang",
+      "name": "Build Web Application With Golang",
+      "repo": "astaxie/build-web-application-with-golang",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "一本面向开发者的电子书，介绍如何用 Golang 构建 Web 应用。",
+      "tags": [],
+      "seed": {
+        "stars": 43828,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A golang ebook intro how to build a web with golang",
+      "pushedAt": "2024-05-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "sniffnet",
+      "name": "Sniffnet",
+      "repo": "GyulyVGC/sniffnet",
+      "homepage": "https://sniffnet.app",
+      "category": "dev-tools",
+      "desc": "面向希望轻松监控网络流量的用户的一款工具。",
+      "tags": [
+        "app",
+        "application",
+        "cybersecurity",
+        "gui"
+      ],
+      "seed": {
+        "stars": 43797,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "aria2",
+      "name": "Aria2",
+      "repo": "aria2/aria2",
+      "homepage": "https://aria2.github.io/",
+      "category": "productivity",
+      "desc": "面向命令行用户的轻量跨平台下载工具，支持 HTTP/HTTPS、FTP、SFTP、BitTorrent 与 Metalink 的多协议、多来源下载。",
+      "tags": [
+        "bittorrent",
+        "cpp11",
+        "download",
+        "ftp"
+      ],
+      "seed": {
+        "stars": 43781,
+        "language": "C++"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.",
+      "pushedAt": "2026-06-25",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "free",
+      "name": "Free",
+      "repo": "freefq/free",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向需要免费翻墙的用户，提供免费节点与免费 ss/v2ray/trojan 节点信息。",
+      "tags": [
+        "bulink",
+        "fanqiang",
+        "freefq",
+        "gfw"
+      ],
+      "seed": {
+        "stars": 43771,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For users seeking free circumvention tools, it lists free nodes and free ss/v2ray/trojan access options.",
+      "pushedAt": "2024-08-20",
       "ecosystems": [],
       "pluginRole": ""
     }

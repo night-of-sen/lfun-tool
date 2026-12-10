@@ -7,6 +7,19 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-11 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-11/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Anthropic shared feedback from 490k people on what they want from AI, while OpenAI examined AI&#39;s water and electricity use. On the open-source side, Phonon TTS expanded to 15 languages and Color used open models to speed beta development. HN also debated whether YC still accepts non-AI startups.
+
+- What 490k people told Anthropic they want from AI (Hacker News)
+- Does YC still accepts NON AI startups since most of the hype is all about AI? (Hacker News)
+- Phonon TTS now speaks 15 languages (Hugging Face)
+- Accelerating Color’s beta development with open models (Hugging Face)
+- How much water and electricity does AI use? (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-10 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-10/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-10/</guid>
@@ -212,22 +225,6 @@
 - The Download: AI learns to smell and hydropower struggles (MIT Technology Review)
 - This smell startup says its AI nose is as good as a human’s (MIT Technology Review)
 - The Silent Consensus (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-11-18 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-11-18/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-18/</guid>
-      <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI had a busy day, releasing GPT-6.2 Astra and Sol, launching ChatGPT for Sales, and partnering with Le Groupe Figaro to bring its journalism into ChatGPT. Attention also turned to AI&#39;s practical bottlenecks: Harvard researchers say coding agents shifted pressure to code review, and Google&#39;s AI answers reportedly cut search traffic by 40%. Other discussions covered AI smell, protein-sequence training and trustworthy AI governance.
-
-- This smell startup says its AI nose is as good as a human’s (MIT Technology Review)
-- AI is killing All About Berlin (Hacker News)
-- Why is Gemini 4 Carbon taking so long? (Hacker News)
-- Claude was trained on protein sequences at scale (Hacker News)
-- Google&#39;s AI answers reducing search traffic by 40% (Hacker News)
-- Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT (OpenAI)
-- Harvard researchers find AI coding agents shifted the bottleneck to code review (Hacker News)
-- Maintainers don&amp;#8217;t need more AI bug reports. They need fixes. (GitHub Blog)</description>
     </item>
   </channel>
 </rss>

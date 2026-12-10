@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:22:32.095Z",
+  "generatedAt": "2026-12-10T17:16:04.167Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -7472,6 +7472,126 @@
     "freehand": {
       "en": "For frontier-model users: a harness that leaves decisions to the model—one bash tool, a short prompt, self-managed context, and a cost/time meter.",
       "zh": "给前沿模型用户：把决策交给模型的 agent harness，一个 bash 工具、简短提示词、自管上下文与用量计量。"
+    },
+    "react-hook-form": {
+      "en": "React Hooks for developers who need form state management and validation on Web and React Native.",
+      "zh": "面向需要表单状态管理与校验的开发者，适用于 Web 和 React Native。"
+    },
+    "cobra": {
+      "en": "Cobra is a commander library for Go developers building modern command-line interfaces and interactions.",
+      "zh": "Cobra 是一个面向 Go 开发者的命令行框架，用于构建现代 CLI 交互。"
+    },
+    "reactjs-interview-questions": {
+      "en": "A collection of 500 ReactJS interview questions and answers for developers preparing for interviews.",
+      "zh": "面向准备面试的开发者的 500 道 ReactJS 面试题与答案合集。"
+    },
+    "spark": {
+      "en": "Apache Spark is a unified analytics engine for large-scale data processing, built for teams that need to handle big data workloads.",
+      "zh": "Apache Spark 是一个面向大规模数据处理的统一分析引擎，适合需要处理大数据工作负载的团队。"
+    },
+    "meteor": {
+      "en": "Meteor is a JavaScript app platform for developers who build JavaScript applications.",
+      "zh": "Meteor 是面向 JavaScript 应用开发者的应用平台。"
+    },
+    "easyspider": {
+      "en": "EasySpider is a visual no-code web crawler for users who want to design and run scraping or browser automation tasks without programming.",
+      "zh": "EasySpider 是可视化无代码爬虫，让不会编程的用户图形化设计并执行数据采集或浏览器自动化任务。"
+    },
+    "ray": {
+      "en": "Ray is an AI compute engine for developers running ML workloads, offering a core distributed runtime and AI libraries.",
+      "zh": "Ray 是面向机器学习开发者的 AI 计算引擎，提供核心分布式运行时和一组 AI 库来加速 ML 工作负载。"
+    },
+    "zod": {
+      "en": "A schema validation library for TypeScript developers that infers static types from the schemas they define.",
+      "zh": "面向 TypeScript 开发者的模式校验库，可从定义的 schema 推断静态类型。"
+    },
+    "fabric": {
+      "en": "Fabric is an open-source framework for people augmenting their work with AI; it offers a modular system of crowdsourced prompts usable anywhere.",
+      "zh": "Fabric 是开源框架，帮助想用 AI 增强工作的人，借社区众包的提示词模块化解决具体问题，随处可用。"
+    },
+    "airllm": {
+      "en": "AirLLM lets developers run large language model inference on a single 4GB GPU.",
+      "zh": "AirLLM 让开发者用单张 4GB GPU 运行大语言模型推理。"
+    },
+    "gradio": {
+      "en": "For machine learning developers who want to build and share ML apps entirely in Python.",
+      "zh": "面向机器学习开发者，让他们用纯 Python 构建并分享机器学习应用。"
+    },
+    "babel": {
+      "en": "A compiler for developers who want to write next generation JavaScript.",
+      "zh": "面向希望使用新一代 JavaScript 语法编写代码的开发者的编译器。"
+    },
+    "yazi": {
+      "en": "A terminal file manager for command-line users who need fast directory browsing, written in Rust and based on async I/O.",
+      "zh": "面向命令行用户的终端文件管理器，用于快速浏览目录，使用 Rust 编写并基于异步 I/O。"
+    },
+    "front-end-interview-handbook": {
+      "en": "A study resource offering front end interview preparation materials for busy engineers, updated for 2026.",
+      "zh": "为忙碌的工程师提供前端面试准备资料的学习资源，已更新至 2026 年。"
+    },
+    "parcel": {
+      "en": "A zero configuration build tool for the web that lets web developers bundle projects without writing build config.",
+      "zh": "面向 Web 开发者的零配置构建工具，无需编写构建配置即可打包项目。"
+    },
+    "ccxt": {
+      "en": "Developers building crypto trading tools use Ccxt to access over 100 exchanges and prediction markets through one unified API in multiple languages.",
+      "zh": "开发者用Ccxt，以统一API接入100多家加密交易所和预测市场，支持多种语言。"
+    },
+    "kong": {
+      "en": "Kong is an API and AI gateway for teams that need an API and AI gateway.",
+      "zh": "Kong 是面向需要 API 与 AI 网关的团队的 API 和 AI 网关。"
+    },
+    "react-use": {
+      "en": "A React Hooks collection for React developers building components.",
+      "zh": "面向 React 开发者的 React Hooks 集合，用于组件开发。"
+    },
+    "stats": {
+      "en": "For macOS users who want a system monitor that sits in their menu bar.",
+      "zh": "面向希望在菜单栏中查看系统监控的 macOS 用户。"
+    },
+    "duckdb": {
+      "en": "For analysts and developers running analytical queries, DuckDB provides a high-performance analytical database system.",
+      "zh": "面向需要运行分析查询的分析师和开发者，DuckDB 提供高性能的分析型数据库系统。"
+    },
+    "awesome-system-design-resources": {
+      "en": "A free resource list for learners and interview candidates who want to study system design concepts.",
+      "zh": "面向学习者和面试准备者，提供免费资源以学习系统设计概念。"
+    },
+    "retrofit": {
+      "en": "A type-safe HTTP client for Android and JVM developers who need to make network requests.",
+      "zh": "为 Android 和 JVM 开发者提供的类型安全 HTTP 客户端，用于处理网络请求。"
+    },
+    "build-web-application-with-golang": {
+      "en": "An ebook that introduces developers to building web applications with Golang.",
+      "zh": "一本面向开发者的电子书，介绍如何用 Golang 构建 Web 应用。"
+    },
+    "sniffnet": {
+      "en": "A tool for users who want to monitor their network traffic comfortably.",
+      "zh": "面向希望轻松监控网络流量的用户的一款工具。"
+    },
+    "manim-2": {
+      "en": "A community-maintained Python framework for people who create mathematical animations.",
+      "zh": "面向制作数学动画的用户，这是一个由社区维护的 Python 框架。"
+    },
+    "anti-defensive-writing-skill": {
+      "en": "A lightweight skill and prompt pack that helps academic writers stop defensive writing in papers.",
+      "zh": "一套轻量 Skill 与提示包，帮学术写作者在论文中避免防御性写作。"
+    },
+    "curl": {
+      "en": "A command line tool and library for developers to transfer data with URL syntax across many protocols including HTTP and FTP.",
+      "zh": "给开发者的命令行工具和库，用URL语法传输数据，支持HTTP、FTP多种协议。"
+    },
+    "free": {
+      "en": "For users seeking free circumvention tools, it lists free nodes and free ss/v2ray/trojan access options.",
+      "zh": "面向需要免费翻墙的用户，提供免费节点与免费 ss/v2ray/trojan 节点信息。"
+    },
+    "open-higgsfield": {
+      "en": "For creators generating images and videos: one prompt bar, per-model settings, and all finished runs in one gallery.",
+      "zh": "面向图片和视频生成者：一个提示栏、各模型自带设置，完成的运行收在同一画廊。"
+    },
+    "aria2": {
+      "en": "A lightweight, cross-platform command-line download utility for users who need multi-protocol, multi-source downloads over HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.",
+      "zh": "面向命令行用户的轻量跨平台下载工具，支持 HTTP/HTTPS、FTP、SFTP、BitTorrent 与 Metalink 的多协议、多来源下载。"
     }
   }
 }

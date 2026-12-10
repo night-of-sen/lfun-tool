@@ -7,6 +7,19 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-11 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-11/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Anthropic汇总49万人对AI的期待，OpenAI则回应AI的水电消耗问题。开源侧，Phonon TTS扩展到15种语言，Color用开放模型加速beta开发。HN还热议YC是否仍接纳非AI初创。
+
+- 49万人告诉Anthropic他们想从AI得到什么 (Hacker News)
+- YC现在还接受非AI初创公司吗？ (Hacker News)
+- Phonon TTS现支持15种语言 (Hugging Face)
+- 用开放模型加速Color的测试版开发 (Hugging Face)
+- AI到底消耗多少水和电？ (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-10 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-10/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-10/</guid>
@@ -212,22 +225,6 @@
 - 《下载》：AI 学会闻味，水电陷入困境 (MIT Technology Review)
 - 这家嗅觉初创公司称其 AI 鼻子可媲美人类 (MIT Technology Review)
 - 沉默的共识 (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-11-18 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-11-18/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-18/</guid>
-      <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今日OpenAI动作密集：发布GPT-6.2 Astra与Sol、ChatGPT for Sales，并与费加罗报业集团合作把其新闻带入ChatGPT。业界关注AI落地瓶颈：哈佛研究指AI编程代理把压力转移到代码审查，谷歌AI回答据报令搜索流量下滑40%。此外，AI嗅觉、蛋白质序列训练与可信AI治理等话题持续引发讨论。
-
-- 这家嗅觉初创公司称其AI鼻子与人类嗅觉一样好 (MIT Technology Review)
-- AI正在杀死All About Berlin (Hacker News)
-- Gemini 4 Carbon为何耗时如此之久？ (Hacker News)
-- Claude曾大规模接受蛋白质序列训练 (Hacker News)
-- 谷歌AI回答使搜索流量减少40% (Hacker News)
-- 费加罗集团与OpenAI合作，将费加罗新闻带入ChatGPT (OpenAI)
-- 哈佛研究者发现AI编程代理把瓶颈转移到代码审查 (Hacker News)
-- 维护者不需要更多AI错误报告，他们需要修复 (GitHub Blog)</description>
     </item>
   </channel>
 </rss>

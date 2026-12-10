@@ -13073,5 +13073,215 @@
     "source": "README.md",
     "rawLength": 4227,
     "fetchedAt": "2026-12-09T15:22:15.235Z"
+  },
+  "ccxt": {
+    "summary": "CCXT Terminal is a non-custodial trading platform built on the same open-source CCXT library you already use. It takes you from market analysis to order execution in one place, pairing a scalper DOM and real-time liquidity visualization with low-latency order routing across multiple exchanges.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 153905,
+    "fetchedAt": "2026-12-10T17:13:33.308Z"
+  },
+  "cobra": {
+    "summary": "Cobra is used in many Go projects such as Kubernetes, Hugo, and GitHub CLI to name a few. This list contains a more extensive list of projects using Cobra.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4949,
+    "fetchedAt": "2026-12-10T17:13:35.541Z"
+  },
+  "react-hook-form": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5589,
+    "fetchedAt": "2026-12-10T17:13:35.541Z"
+  },
+  "reactjs-interview-questions": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 582826,
+    "fetchedAt": "2026-12-10T17:13:35.541Z"
+  },
+  "fabric": {
+    "summary": "Fabric was created to address this by creating and organizing the fundamental units of AI—the prompts themselves!",
+    "docker": "# Use latest image from Docker Hub\ndocker run --rm -it kayvan/fabric:latest --version\n\n# Use specific version from GHCR\ndocker run --rm -it ghcr.io/ksylvan/fabric:v1.4.305 --version\n\n# Run setup (first time)\nmkdir -p $HOME/.fabric-config\ndocker run --rm -it -v $HOME/.fabric-config:/home/appuser/.config/fabric kayvan/fabric:latest --setup\n\n# Use Fabric with your patterns\ndocker run --rm -it -v $HOME/.fabric-config:/home/appuser/.config/fabric kayvan/fabric:latest -p summarize\n\n# Run the REST API server (see REST API Server section)\ndocker run --rm -it -p 8080:8080 -v $HOME/.fabric-config:/home/appuser/.config/fabric kayvan/fabric:latest --serve",
+    "source": "README.md",
+    "rawLength": 53029,
+    "fetchedAt": "2026-12-10T17:13:35.541Z"
+  },
+  "easyspider": {
+    "summary": "",
+    "docker": "",
+    "source": "Readme.md",
+    "rawLength": 17057,
+    "fetchedAt": "2026-12-10T17:13:35.541Z"
+  },
+  "meteor": {
+    "summary": "Meteor is made possible by our amazing sponsors. Support the project and get your logo here by visiting our Sponsorship page.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12787,
+    "fetchedAt": "2026-12-10T17:13:35.541Z"
+  },
+  "spark": {
+    "summary": "Spark is built using Apache Maven. To build Spark and its example programs, run:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 25519,
+    "fetchedAt": "2026-12-10T17:13:36.091Z"
+  },
+  "zod": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 22,
+    "fetchedAt": "2026-12-10T17:13:36.091Z"
+  },
+  "ray": {
+    "summary": "Ray is a unified framework for scaling AI and Python applications. Ray consists of a core distributed runtime and a set of AI libraries for simplifying ML compute:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5554,
+    "fetchedAt": "2026-12-10T17:13:36.091Z"
+  },
+  "kong": {
+    "summary": "Kong or Kong Gateway is a cloud-native, platform-agnostic, scalable API 𖧹 LLM 𖧹 MCP Gateway distinguished for its high performance and extensibility via plugins. It also provides advanced AI traffic capabilities with multi-LLM support, semantic security, MCP traffic security and analytics, and mor…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9316,
+    "fetchedAt": "2026-12-10T17:13:36.091Z"
+  },
+  "gradio": {
+    "summary": "Gradio is an open-source Python package that allows you to quickly build a demo or web application for your machine learning model, API, or any arbitrary Python function. You can then share a link to your demo or web application in just a few seconds using Gradio's built-in sharing features. No Java…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13723,
+    "fetchedAt": "2026-12-10T17:13:36.091Z"
+  },
+  "airllm": {
+    "summary": "AirLLM works out of the box with virtually every popular open LLM — just pass its Hugging Face ID to AutoModel.frompretrained(...). That covers all the major families:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21380,
+    "fetchedAt": "2026-12-10T17:13:36.091Z"
+  },
+  "babel": {
+    "summary": "Babel (pronounced \"babble\") is a community-driven project used by many companies and projects, and is maintained by a group of volunteers. If you'd like to help support the future of the project, please consider:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7837,
+    "fetchedAt": "2026-12-10T17:13:36.606Z"
+  },
+  "yazi": {
+    "summary": "Yazi (means \"duck\") is a terminal file manager written in Rust, based on non-blocking async I/O. It aims to provide an efficient, user-friendly, and customizable file management experience.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7212,
+    "fetchedAt": "2026-12-10T17:13:36.606Z"
+  },
+  "parcel": {
+    "summary": "Parcel is a batteries-included build tool for the web. It combines a great out-of-the-box development experience with a scalable architecture that can take your project from just getting started to massive production application.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5520,
+    "fetchedAt": "2026-12-10T17:13:36.606Z"
+  },
+  "front-end-interview-handbook": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6625,
+    "fetchedAt": "2026-12-10T17:13:36.606Z"
+  },
+  "react-use": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16213,
+    "fetchedAt": "2026-12-10T17:13:36.606Z"
+  },
+  "stats": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11428,
+    "fetchedAt": "2026-12-10T17:13:36.606Z"
+  },
+  "duckdb": {
+    "summary": "DuckDB is available as a standalone CLI application and has clients for Python, R, Java, Rust, Go, Wasm, and many more, with deep integrations with packages such as pandas.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5808,
+    "fetchedAt": "2026-12-10T17:13:37.137Z"
+  },
+  "retrofit": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1754,
+    "fetchedAt": "2026-12-10T17:13:37.137Z"
+  },
+  "curl": {
+    "summary": "curl is a command-line tool for transferring data from or to a server using URLs. It supports these protocols: DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2068,
+    "fetchedAt": "2026-12-10T17:13:37.137Z"
+  },
+  "awesome-system-design-resources": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13590,
+    "fetchedAt": "2026-12-10T17:13:37.138Z"
+  },
+  "manim-2": {
+    "summary": "Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatically, as demonstrated in the videos of 3Blue1Brown.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8378,
+    "fetchedAt": "2026-12-10T17:13:37.138Z"
+  },
+  "build-web-application-with-golang": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1526,
+    "fetchedAt": "2026-12-10T17:13:37.138Z"
+  },
+  "sniffnet": {
+    "summary": "Sniffnet is completely free, open-source software which needs lots of effort and time to develop and maintain.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13065,
+    "fetchedAt": "2026-12-10T17:13:47.579Z"
+  },
+  "aria2": {
+    "summary": "aria2 is a utility for downloading files. The supported protocols are HTTP(S), FTP, SFTP, BitTorrent, and Metalink. aria2 can download a file from multiple sources/protocols and tries to utilize your maximum download bandwidth. It supports downloading a file from HTTP(S)/FTP/SFTP and BitTorrent at t…",
+    "docker": "",
+    "source": "README.rst",
+    "rawLength": 22434,
+    "fetchedAt": "2026-12-10T17:13:47.579Z"
+  },
+  "free": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5331,
+    "fetchedAt": "2026-12-10T17:13:47.579Z"
+  },
+  "open-higgsfield": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6785,
+    "fetchedAt": "2026-12-10T17:14:51.367Z"
+  },
+  "anti-defensive-writing-skill": {
+    "summary": "插件发布包包含相同的两份 Skill，没有 MCP 服务或额外运行依赖。通过 python3 scripts/buildplugin.py 生成可上传到 OpenAI 发布后台的 ZIP；隐私政策。官方目录发布状态以 OpenAI 后台为准，GitHub release 不是官方目录上架记录。",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2714,
+    "fetchedAt": "2026-12-10T17:14:51.367Z"
   }
 }
