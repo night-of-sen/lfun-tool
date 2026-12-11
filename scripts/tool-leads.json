@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:16:04.167Z",
+  "generatedAt": "2026-12-11T18:40:49.354Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -7592,6 +7592,142 @@
     "aria2": {
       "en": "A lightweight, cross-platform command-line download utility for users who need multi-protocol, multi-source downloads over HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.",
       "zh": "面向命令行用户的轻量跨平台下载工具，支持 HTTP/HTTPS、FTP、SFTP、BitTorrent 与 Metalink 的多协议、多来源下载。"
+    },
+    "tensorflow-examples": {
+      "en": "A collection of TensorFlow tutorials and examples for beginners, with support for both TF v1 and v2.",
+      "zh": "面向初学者的 TensorFlow 教程与示例集合，同时支持 TF v1 和 v2。"
+    },
+    "artcraft": {
+      "en": "ArtCraft is an intentional crafting engine aimed at artists, designers, and filmmakers, supporting their creative work.",
+      "zh": "ArtCraft 是一款面向艺术家、设计师和电影制作人的有意创作引擎，服务于他们的创作工作。"
+    },
+    "what-happens-when": {
+      "en": "A resource for developers and interview candidates explaining what happens when you type google.com into a browser and press enter.",
+      "zh": "面向开发者和面试准备者，讲解在浏览器输入 google.com 并回车后发生了什么。"
+    },
+    "zig": {
+      "en": "A dev tool whose project has moved to Codeberg, so users should look there for its current source.",
+      "zh": "一个开发工具，项目已迁移到 Codeberg，用户可在该平台查看当前源码。"
+    },
+    "deepspeed": {
+      "en": "DeepSpeed is a deep learning optimization library for developers who need easier, more efficient distributed training and inference.",
+      "zh": "DeepSpeed 是一个深度学习优化库，帮助开发者更轻松、高效地进行分布式训练和推理。"
+    },
+    "cplusplusthings": {
+      "en": "CPlusPlusThings gathers C++ material for developers who want to study the language.",
+      "zh": "C++那些事面向想学习 C++ 的开发者，整理相关的 C++ 内容。"
+    },
+    "pm2": {
+      "en": "A process manager for Node.js, TypeScript, and Bun that keeps production apps running with a built-in load balancer.",
+      "zh": "面向 Node.js、TypeScript 和 Bun 生产环境用户的进程管理器，内置负载均衡，帮助保持应用稳定运行。"
+    },
+    "daisyui": {
+      "en": "A free and open-source Tailwind CSS component library for developers who want ready-made UI components while building with Tailwind CSS.",
+      "zh": "一个免费开源的 Tailwind CSS 组件库，为使用 Tailwind CSS 构建界面的开发者提供现成组件。"
+    },
+    "python-patterns": {
+      "en": "A collection of design patterns and idioms in Python, for developers who want reference examples of common patterns.",
+      "zh": "这是一个 Python 设计模式与惯用写法合集，为需要参考常见模式示例的开发者提供资料。"
+    },
+    "xray-core": {
+      "en": "Xray Core is an open platform for various uses, providing a v2ray-core base for users who need one.",
+      "zh": "Xray Core 是一个面向多种用途的开放平台，为需要 v2ray-core 的用户提供基础。"
+    },
+    "browser": {
+      "en": "For AI and automation developers, Lightpanda is a headless browser built for these workflows.",
+      "zh": "面向 AI 与自动化开发者，Lightpanda 是一款为此类流程设计的无头浏览器。"
+    },
+    "bettafish": {
+      "en": "BettaFish is a multi-agent public opinion analysis assistant for general users, built from scratch without any framework, aiming to break information cocoons, restore the full picture of public opinion, and support decision-making.",
+      "zh": "BettaFish（微舆）是人人可用的多Agent舆情分析助手，从0实现、不依赖任何框架，帮助用户打破信息茧房、还原舆情原貌，辅助决策。"
+    },
+    "linkswift": {
+      "en": "A JavaScript tool for users who need download links from eight cloud storage services, including Baidu and Aliyun Drive.",
+      "zh": "面向需要获取网盘文件下载地址的用户，基于 JavaScript 编写，支持百度网盘、阿里云盘等八种网盘。"
+    },
+    "diagrams": {
+      "en": "A diagram-as-code tool for developers and architects who need to prototype cloud system architectures.",
+      "zh": "一款用代码画图的工具，供开发者和架构师快速搭建云系统架构原型。"
+    },
+    "fuels-rs": {
+      "en": "A Rust SDK for developers building on the Fuel Network, giving them tooling in Rust.",
+      "zh": "面向在 Fuel Network 上开发的开发者，提供 Rust 语言的 SDK 工具。"
+    },
+    "fuels-ts": {
+      "en": "A TypeScript SDK for the Fuel Network, aimed at developers building TypeScript applications on Fuel.",
+      "zh": "面向在 Fuel 网络上开发区块链应用的开发者，提供 TypeScript SDK。"
+    },
+    "open-notebook": {
+      "en": "An open source tool for people who want a flexible Notebook LM style workspace for notes and sources.",
+      "zh": "面向需要灵活笔记与资料整理工作区的用户的开源 Notebook LM 类工具。"
+    },
+    "bitnet": {
+      "en": "For developers working with 1-bit LLMs, it provides an official inference framework.",
+      "zh": "面向使用 1-bit 大语言模型的开发者，提供官方推理框架。"
+    },
+    "fastlane": {
+      "en": "Fastlane helps mobile developers automate the building and releasing of iOS and Android apps.",
+      "zh": "Fastlane 面向移动开发者，用于自动化 iOS 和 Android 应用的构建与发布流程。"
+    },
+    "ailearning": {
+      "en": "AiLearning offers learners hands-on material on data analysis, machine learning practice, linear algebra, PyTorch, NLTK and TF2.",
+      "zh": "AiLearning 为学习者提供数据分析、机器学习实战、线性代数、PyTorch、NLTK 和 TF2 的学习内容。"
+    },
+    "chatbox": {
+      "en": "Chatbox is an AI client tool; the given description does not specify its target users or the problem it solves.",
+      "zh": "Chatbox 是一款 AI 客户端工具，给定描述未说明具体用户与要解决的问题。"
+    },
+    "alamofire": {
+      "en": "Alamofire provides elegant HTTP networking in Swift for developers building networked apps.",
+      "zh": "Alamofire 为使用 Swift 构建网络应用的开发者提供优雅的 HTTP 网络能力。"
+    },
+    "git-flight-rules": {
+      "en": "A Git reference for developers, presenting flight rules for Git.",
+      "zh": "面向使用 Git 的开发者，提供 Git 的 flight rules 参考。"
+    },
+    "ai-engineering-hub": {
+      "en": "For developers learning AI agents: tutorials on LLMs, RAGs and real-world agent applications.",
+      "zh": "面向学习 AI 智能体的开发者：提供 LLMs、RAG 与真实智能体应用的教程。"
+    },
+    "qbittorrent": {
+      "en": "qBittorrent is an open-source BitTorrent client for users who need to download and share files over BitTorrent.",
+      "zh": "qBittorrent 是一款开源 BitTorrent 客户端，供需要通过 BT 网络下载和分享文件的用户使用。"
+    },
+    "paperbanana": {
+      "en": "PaperBanana helps AI scientists automate academic illustration, reducing manual work when producing figures for research papers.",
+      "zh": "PaperBanana 面向 AI 科研人员，用于自动生成学术插图，减少论文配图制作中的手工工作。"
+    },
+    "arke": {
+      "en": "A fast, attractive file explorer for Windows users, built with Rust and GPUI for a responsive browsing experience.",
+      "zh": "面向 Windows 用户的快速、美观文件浏览器，基于 Rust 和 GPUI 构建，浏览更流畅。"
+    },
+    "openevolve": {
+      "en": "An open-source implementation of AlphaEvolve for developers who want an openly available version of it.",
+      "zh": "AlphaEvolve 的开源实现，面向希望使用其开放版本的开发者。"
+    },
+    "floorplan": {
+      "en": "For developers who need to understand a codebase: an interactive, plain-English map of how the app fits together, drawn by Claude or Codex.",
+      "zh": "面向需要理解代码库的开发者：由 Claude 或 Codex 绘制，用通俗语言交互式呈现应用各部分的组成关系。"
+    },
+    "ti-84-calculator-online": {
+      "en": "A free browser graphing calculator modeled on the TI-84 Plus CE, made for students and teachers.",
+      "zh": "一款在浏览器中免费使用的图形计算器，仿照 TI-84 Plus CE 设计，面向学生和教师。"
+    },
+    "extension-downloader": {
+      "en": "Helps developers and researchers download Chrome extensions as CRX or ZIP files and compare permissions, versions, reviews, and user growth.",
+      "zh": "面向开发者与研究人员，可下载 CRX 或 ZIP 格式的 Chrome 扩展，并比较其权限、版本、评价与用户增长情况。"
+    },
+    "ui-skills-2": {
+      "en": "For front-end developers, it previews interactive web animations in the browser and lets you copy ready-to-run HTML examples.",
+      "zh": "面向前端开发者，在浏览器预览交互动效，并可复制可直接运行的 HTML 示例。"
+    },
+    "my-look-story": {
+      "en": "For people exploring new looks, it lets you try hairstyles and compare hair colors on your own photo, plus make avatars and edit portraits.",
+      "zh": "想尝试新造型的人可用自己照片试戴发型、比较发色，并制作头像或编辑人像。"
+    },
+    "hentai-park": {
+      "en": "Cross-platform client giving users one place to search, read, play, subscribe to and download adult images, videos, asmr, novels and games, with privacy controls.",
+      "zh": "面向想浏览成人图集、视频、音声、小说与游戏的用户，提供聚合搜索、排行榜与离线下载。"
     }
   }
 }

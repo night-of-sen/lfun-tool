@@ -13283,5 +13283,243 @@
     "source": "README.md",
     "rawLength": 2714,
     "fetchedAt": "2026-12-10T17:14:51.367Z"
+  },
+  "tensorflow-examples": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 22518,
+    "fetchedAt": "2026-12-11T18:38:08.986Z"
+  },
+  "cplusplusthings": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14040,
+    "fetchedAt": "2026-12-11T18:38:14.432Z"
+  },
+  "zig": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 118,
+    "fetchedAt": "2026-12-11T18:38:14.432Z"
+  },
+  "what-happens-when": {
+    "summary": "",
+    "docker": "",
+    "source": "README.rst",
+    "rawLength": 33132,
+    "fetchedAt": "2026-12-11T18:38:14.432Z"
+  },
+  "artcraft": {
+    "summary": "ArtCraft is the IDE for interactive AI image and video creation. Compose in 2D, stage scenes in 3D, and choose the models that fit your work. Turn prompting into crafting with visual tools for precise, repeatable results.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 15754,
+    "fetchedAt": "2026-12-11T18:38:14.432Z"
+  },
+  "xray-core": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13083,
+    "fetchedAt": "2026-12-11T18:38:14.432Z"
+  },
+  "deepspeed": {
+    "summary": "DeepSpeed hosts regular office hours on the last Tuesday of each month at 12:00 America/NewYork to discuss development plans, features, etc. This meeting is public for anyone to join and ask questions. The meeting is hosted on Zoom and can be joined here.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 34189,
+    "fetchedAt": "2026-12-11T18:38:14.432Z"
+  },
+  "pm2": {
+    "summary": "PM2 is a production process manager for Node.js/Bun applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and to facilitate common system admin tasks.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6510,
+    "fetchedAt": "2026-12-11T18:38:15.545Z"
+  },
+  "daisyui": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2734,
+    "fetchedAt": "2026-12-11T18:38:15.545Z"
+  },
+  "linkswift": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 24027,
+    "fetchedAt": "2026-12-11T18:38:15.545Z"
+  },
+  "python-patterns": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12241,
+    "fetchedAt": "2026-12-11T18:38:15.545Z"
+  },
+  "browser": {
+    "summary": "",
+    "docker": "docker run -d --name lightpanda -p 127.0.0.1:9222:9222 lightpanda/browser:latest",
+    "source": "README.md",
+    "rawLength": 20522,
+    "fetchedAt": "2026-12-11T18:38:15.545Z"
+  },
+  "bettafish": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1122,
+    "fetchedAt": "2026-12-11T18:38:15.545Z"
+  },
+  "fuels-rs": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3054,
+    "fetchedAt": "2026-12-11T18:38:16.242Z"
+  },
+  "fuels-ts": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4376,
+    "fetchedAt": "2026-12-11T18:38:16.242Z"
+  },
+  "diagrams": {
+    "summary": "Diagrams lets you draw the cloud system architecture in Python code. It was born for prototyping a new system architecture design without any design tools. You can also describe or visualize the existing system architecture as well. Diagrams currently supports main major providers including: AWS, Az…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7326,
+    "fetchedAt": "2026-12-11T18:38:16.242Z"
+  },
+  "bitnet": {
+    "summary": "bitnet.cpp is the official inference framework for 1-bit LLMs (e.g., BitNet b1.58). It offers a suite of optimized kernels that support fast and lossless inference of 1.58-bit models on CPU and GPU (NPU support coming next).",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 20592,
+    "fetchedAt": "2026-12-11T18:38:16.242Z"
+  },
+  "open-notebook": {
+    "summary": "",
+    "docker": "docker compose up -d",
+    "source": "README.md",
+    "rawLength": 21035,
+    "fetchedAt": "2026-12-11T18:38:16.242Z"
+  },
+  "chatbox": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12513,
+    "fetchedAt": "2026-12-11T18:38:16.242Z"
+  },
+  "ailearning": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 15777,
+    "fetchedAt": "2026-12-11T18:38:16.956Z"
+  },
+  "fastlane": {
+    "summary": "fastlane is a tool for iOS and Android developers to automate tedious tasks like generating screenshots, dealing with provisioning profiles, and releasing your application.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6239,
+    "fetchedAt": "2026-12-11T18:38:16.956Z"
+  },
+  "git-flight-rules": {
+    "summary": "git-filter-branch is more cumbersome and has less features, but you may use it if you cannot install or run bfg.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 83029,
+    "fetchedAt": "2026-12-11T18:38:16.956Z"
+  },
+  "alamofire": {
+    "summary": "Alamofire's compact syntax and extensive feature set allow requests with powerful features like automatic retry to be written in just a few lines of code.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 18689,
+    "fetchedAt": "2026-12-11T18:38:16.956Z"
+  },
+  "qbittorrent": {
+    "summary": "qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2261,
+    "fetchedAt": "2026-12-11T18:38:16.956Z"
+  },
+  "ai-engineering-hub": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11921,
+    "fetchedAt": "2026-12-11T18:38:16.956Z"
+  },
+  "arke": {
+    "summary": "Arke checks GitHub for a new version about once an hour and installs only files signed with its own key. The exes aren't code-signed for Windows, so SmartScreen may ask for confirmation the first time.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13982,
+    "fetchedAt": "2026-12-11T18:38:30.477Z"
+  },
+  "hentai-park": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4332,
+    "fetchedAt": "2026-12-11T18:38:30.477Z"
+  },
+  "paperbanana": {
+    "summary": "PaperBanana is a reference-driven multi-agent framework for automated academic illustration generation. Acting like a creative team of specialized agents, it transforms raw scientific content into publication-quality diagrams and plots through an orchestrated pipeline of Retriever, Planner, Stylist…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 29963,
+    "fetchedAt": "2026-12-11T18:39:34.526Z"
+  },
+  "floorplan": {
+    "summary": "Floorplan gives you the diagram nobody drew. Ask Claude Code or Codex for a floorplan and a few minutes later you have a map you can explore, ask questions on, and keep up to date as you work.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21080,
+    "fetchedAt": "2026-12-11T18:39:34.526Z"
+  },
+  "openevolve": {
+    "summary": "OpenEvolve is an open-source implementation of Google DeepMind's AlphaEvolve. It uses LLMs to mutate programs and evolves them with MAP-Elites and island populations, so you can point it at any problem you can score. It has become a standard tool and baseline for LLM-driven algorithm discovery: cite…",
+    "docker": "docker pull ghcr.io/algorithmicsuperintelligence/openevolve:latest\n\ndocker run --rm -v $(pwd):/app ghcr.io/algorithmicsuperintelligence/openevolve:latest \\\n  examples/function_minimization/initial_program.py \\\n  examples/function_minimization/evaluator.py --iterations 100",
+    "source": "README.md",
+    "rawLength": 14643,
+    "fetchedAt": "2026-12-11T18:39:34.526Z"
+  },
+  "ti-84-calculator-online": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-11T18:40:38.553Z",
+    "missing": true
+  },
+  "extension-downloader": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-11T18:40:38.553Z",
+    "missing": true
+  },
+  "ui-skills-2": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-11T18:40:38.553Z",
+    "missing": true
+  },
+  "my-look-story": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-11T18:40:38.553Z",
+    "missing": true
   }
 }

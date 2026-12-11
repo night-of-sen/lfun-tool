@@ -52047,7 +52047,7 @@
       "name": "Free",
       "repo": "freefq/free",
       "homepage": "",
-      "category": "dev-tools",
+      "category": "learning-lists",
       "desc": "面向需要免费翻墙的用户，提供免费节点与免费 ss/v2ray/trojan 节点信息。",
       "tags": [
         "bulink",
@@ -52068,6 +52068,795 @@
       "pushedAt": "2024-08-20",
       "ecosystems": [],
       "pluginRole": ""
+    },
+    {
+      "id": "arke",
+      "name": "Arke",
+      "repo": "Koimsurai/Arke",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向 Windows 用户的快速、美观文件浏览器，基于 Rust 和 GPUI 构建，浏览更流畅。",
+      "tags": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust"
+      ],
+      "seed": {
+        "stars": 9735,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "hentai-park",
+      "name": "Hentai Park",
+      "repo": "twobirdsfly/Hentai-Park",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向想浏览成人图集、视频、音声、小说与游戏的用户，提供聚合搜索、排行榜与离线下载。",
+      "tags": [],
+      "seed": {
+        "stars": 8071,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Cross-platform client giving users one place to search, read, play, subscribe to and download adult images, videos, asmr, novels and games, with privacy controls.",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "paperbanana",
+      "name": "PaperBanana",
+      "repo": "dwzhu-pku/PaperBanana",
+      "homepage": "https://dwzhu-pku.github.io/PaperBanana/",
+      "category": "dev-tools",
+      "desc": "PaperBanana 面向 AI 科研人员，用于自动生成学术插图，减少论文配图制作中的手工工作。",
+      "tags": [],
+      "seed": {
+        "stars": 8013,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "PaperBanana: Automating Academic Illustration For AI Scientists",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "floorplan",
+      "name": "Floorplan",
+      "repo": "haydenschmitty/floorplan",
+      "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
+      "category": "ai-agents",
+      "desc": "面向需要理解代码库的开发者：由 Claude 或 Codex 绘制，用通俗语言交互式呈现应用各部分的组成关系。",
+      "tags": [
+        "ai-coding",
+        "architecture-diagram",
+        "claude",
+        "claude-code"
+      ],
+      "seed": {
+        "stars": 8007,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "cli",
+        "online"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
+      "pushedAt": "2026-11-16",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": "cli"
+    },
+    {
+      "id": "openevolve",
+      "name": "Openevolve",
+      "repo": "algorithmicsuperintelligence/openevolve",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "AlphaEvolve 的开源实现，面向希望使用其开放版本的开发者。",
+      "tags": [
+        "alpha-evolve",
+        "alphacode",
+        "alphaevolve",
+        "coding-agent"
+      ],
+      "seed": {
+        "stars": 8004,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open-source implementation of AlphaEvolve",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [
+        "coding-agents"
+      ],
+      "pluginRole": "cli"
+    },
+    {
+      "id": "tensorflow-examples",
+      "name": "TensorFlow Examples",
+      "repo": "aymericdamien/TensorFlow-Examples",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向初学者的 TensorFlow 教程与示例集合，同时支持 TF v1 和 v2。",
+      "tags": [
+        "deep-learning",
+        "examples",
+        "machine-learning",
+        "python"
+      ],
+      "seed": {
+        "stars": 43728,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2)",
+      "pushedAt": "2026-11-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "cplusplusthings",
+      "name": "CPlusPlusThings",
+      "repo": "Light-City/CPlusPlusThings",
+      "homepage": "https://light-city.github.io/stories_things/",
+      "category": "dev-tools",
+      "desc": "C++那些事面向想学习 C++ 的开发者，整理相关的 C++ 内容。",
+      "tags": [
+        "cplusplus",
+        "cpp",
+        "cpp11",
+        "cpp14"
+      ],
+      "seed": {
+        "stars": 43652,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "CPlusPlusThings gathers C++ material for developers who want to study the language.",
+      "pushedAt": "2026-10-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "repo": "ziglang/zig",
+      "homepage": "https://ziglang.org/news/migrating-from-github-to-codeberg/",
+      "category": "dev-tools",
+      "desc": "一个开发工具，项目已迁移到 Codeberg，用户可在该平台查看当前源码。",
+      "tags": [
+        "compiler",
+        "language",
+        "zig"
+      ],
+      "seed": {
+        "stars": 43636,
+        "language": "Zig"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Moved to Codeberg",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "what-happens-when",
+      "name": "What Happens When",
+      "repo": "alex/what-happens-when",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向开发者和面试准备者，讲解在浏览器输入 google.com 并回车后发生了什么。",
+      "tags": [],
+      "seed": {
+        "stars": 43516,
+        "language": ""
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An attempt to answer the age old interview question \"What happens when you type google.com into your browser and press enter?\"",
+      "pushedAt": "2024-08-19",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "artcraft",
+      "name": "Artcraft",
+      "repo": "storytold/artcraft",
+      "homepage": "https://getartcraft.com",
+      "category": "ai-agents",
+      "desc": "ArtCraft 是一款面向艺术家、设计师和电影制作人的有意创作引擎，服务于他们的创作工作。",
+      "tags": [
+        "3d-graphics",
+        "ai",
+        "aivideo",
+        "filmmaking"
+      ],
+      "seed": {
+        "stars": 43502,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "xray-core",
+      "name": "Xray Core",
+      "repo": "XTLS/Xray-core",
+      "homepage": "https://t.me/projectXray",
+      "category": "infra-security",
+      "desc": "Xray Core 是一个面向多种用途的开放平台，为需要 v2ray-core 的用户提供基础。",
+      "tags": [
+        "anticensorship",
+        "dns",
+        "network",
+        "proxy"
+      ],
+      "seed": {
+        "stars": 43437,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "deepspeed",
+      "name": "DeepSpeed",
+      "repo": "deepspeedai/DeepSpeed",
+      "homepage": "https://www.deepspeed.ai/",
+      "category": "ai-models",
+      "desc": "DeepSpeed 是一个深度学习优化库，帮助开发者更轻松、高效地进行分布式训练和推理。",
+      "tags": [
+        "billion-parameters",
+        "compression",
+        "data-parallelism",
+        "deep-learning"
+      ],
+      "seed": {
+        "stars": 43416,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pm2",
+      "name": "Pm2",
+      "repo": "Unitech/pm2",
+      "homepage": "https://pm2.keymetrics.io/docs/usage/quick-start/",
+      "category": "dev-tools",
+      "desc": "面向 Node.js、TypeScript 和 Bun 生产环境用户的进程管理器，内置负载均衡，帮助保持应用稳定运行。",
+      "tags": [
+        "command-line",
+        "command-line-tool",
+        "deploy",
+        "load-balancer"
+      ],
+      "seed": {
+        "stars": 43345,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.",
+      "pushedAt": "2026-12-04",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "daisyui",
+      "name": "Daisyui",
+      "repo": "saadeghi/daisyui",
+      "homepage": "https://daisyui.com",
+      "category": "dev-frameworks",
+      "desc": "一个免费开源的 Tailwind CSS 组件库，为使用 Tailwind CSS 构建界面的开发者提供现成组件。",
+      "tags": [
+        "component",
+        "component-library",
+        "components",
+        "css"
+      ],
+      "seed": {
+        "stars": 43174,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "linkswift",
+      "name": "LinkSwift",
+      "repo": "hmjz100/LinkSwift",
+      "homepage": "https://github.com/hmjz100/LinkSwift/raw/main/%EF%BC%88%E6%94%B9%EF%BC%89%E7%BD%91%E7%9B%98%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js",
+      "category": "dev-tools",
+      "desc": "面向需要获取网盘文件下载地址的用户，基于 JavaScript 编写，支持百度网盘、阿里云盘等八种网盘。",
+      "tags": [
+        "123pan",
+        "aliyun-drive",
+        "aliyunpan",
+        "aria2"
+      ],
+      "seed": {
+        "stars": 43138,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A JavaScript tool for users who need download links from eight cloud storage services, including Baidu and Aliyun Drive.",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "python-patterns",
+      "name": "Python Patterns",
+      "repo": "faif/python-patterns",
+      "homepage": "",
+      "category": "design-creativity",
+      "desc": "这是一个 Python 设计模式与惯用写法合集，为需要参考常见模式示例的开发者提供资料。",
+      "tags": [
+        "design-patterns",
+        "idioms",
+        "python"
+      ],
+      "seed": {
+        "stars": 43132,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A collection of design patterns/idioms in Python",
+      "pushedAt": "2026-11-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "browser",
+      "name": "Browser",
+      "repo": "lightpanda-io/browser",
+      "homepage": "https://lightpanda.io",
+      "category": "productivity",
+      "desc": "面向 AI 与自动化开发者，Lightpanda 是一款为此类流程设计的无头浏览器。",
+      "tags": [
+        "browser",
+        "browser-automation",
+        "cdp",
+        "headless"
+      ],
+      "seed": {
+        "stars": 43121,
+        "language": "Zig"
+      },
+      "usage": [
+        "selfhost",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Lightpanda: the headless browser designed for AI and automation",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "bettafish",
+      "name": "BettaFish",
+      "repo": "666ghj/BettaFish",
+      "homepage": "https://x.com/whoisbaifu/status/2128898079881613501?a=luZ5iOvPyf7yRf9GFtg&s=20",
+      "category": "ai-agents",
+      "desc": "BettaFish（微舆）是人人可用的多Agent舆情分析助手，从0实现、不依赖任何框架，帮助用户打破信息茧房、还原舆情原貌，辅助决策。",
+      "tags": [
+        "agent-framework",
+        "data-analysis",
+        "deep-research",
+        "deep-search"
+      ],
+      "seed": {
+        "stars": 42908,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "BettaFish is a multi-agent public opinion analysis assistant for general users, built from scratch without any framework, aiming to break information cocoons, restore the full picture of public opinion, and support decision-making.",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [
+        "workflows"
+      ],
+      "pluginRole": "workflow"
+    },
+    {
+      "id": "fuels-rs",
+      "name": "Fuels Rs",
+      "repo": "FuelLabs/fuels-rs",
+      "homepage": "https://fuellabs.github.io/fuels-rs",
+      "category": "dev-frameworks",
+      "desc": "面向在 Fuel Network 上开发的开发者，提供 Rust 语言的 SDK 工具。",
+      "tags": [],
+      "seed": {
+        "stars": 42892,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Fuel Network Rust SDK",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "fuels-ts",
+      "name": "Fuels Ts",
+      "repo": "FuelLabs/fuels-ts",
+      "homepage": "https://docs.fuel.network/docs/fuels-ts/",
+      "category": "dev-frameworks",
+      "desc": "面向在 Fuel 网络上开发区块链应用的开发者，提供 TypeScript SDK。",
+      "tags": [
+        "fuel",
+        "typescript"
+      ],
+      "seed": {
+        "stars": 42857,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Fuel Network Typescript SDK",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "diagrams",
+      "name": "Diagrams",
+      "repo": "mingrammer/diagrams",
+      "homepage": "https://diagrams.mingrammer.com",
+      "category": "design-creativity",
+      "desc": "一款用代码画图的工具，供开发者和架构师快速搭建云系统架构原型。",
+      "tags": [
+        "architecture",
+        "diagram",
+        "diagram-as-code",
+        "graphviz"
+      ],
+      "seed": {
+        "stars": 42853,
+        "language": "Python"
+      },
+      "usage": [
+        "online"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": ":art: Diagram as Code for prototyping cloud system architectures",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "bitnet",
+      "name": "BitNet",
+      "repo": "microsoft/BitNet",
+      "homepage": "",
+      "category": "dev-frameworks",
+      "desc": "面向使用 1-bit 大语言模型的开发者，提供官方推理框架。",
+      "tags": [],
+      "seed": {
+        "stars": 42814,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Official inference framework for 1-bit LLMs",
+      "pushedAt": "2026-07-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "open-notebook",
+      "name": "Open Notebook",
+      "repo": "lfnovo/open-notebook",
+      "homepage": "https://www.open-notebook.ai",
+      "category": "learning-lists",
+      "desc": "面向需要灵活笔记与资料整理工作区的用户的开源 Notebook LM 类工具。",
+      "tags": [
+        "assistant",
+        "learning",
+        "note-taking",
+        "notebook"
+      ],
+      "seed": {
+        "stars": 42746,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An Open Source implementation of Notebook LM with more flexibility and features",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "chatbox",
+      "name": "Chatbox",
+      "repo": "chatboxai/chatbox",
+      "homepage": "https://chatboxai.app?utm_medium=github",
+      "category": "ai-agents",
+      "desc": "Chatbox 是一款 AI 客户端工具，给定描述未说明具体用户与要解决的问题。",
+      "tags": [
+        "assistant",
+        "chatbot",
+        "chatgpt",
+        "claude"
+      ],
+      "seed": {
+        "stars": 42713,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Powerful AI Client",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "ailearning",
+      "name": "Ailearning",
+      "repo": "apachecn/ailearning",
+      "homepage": "http://ailearning.apachecn.org/",
+      "category": "dev-tools",
+      "desc": "AiLearning 为学习者提供数据分析、机器学习实战、线性代数、PyTorch、NLTK 和 TF2 的学习内容。",
+      "tags": [
+        "adaboost",
+        "apriori",
+        "deeplearning",
+        "dnn"
+      ],
+      "seed": {
+        "stars": 42648,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "AiLearning offers learners hands-on material on data analysis, machine learning practice, linear algebra, PyTorch, NLTK and TF2.",
+      "pushedAt": "2024-11-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "fastlane",
+      "name": "Fastlane",
+      "repo": "fastlane/fastlane",
+      "homepage": "https://fastlane.tools",
+      "category": "mobile-iot",
+      "desc": "Fastlane 面向移动开发者，用于自动化 iOS 和 Android 应用的构建与发布流程。",
+      "tags": [
+        "android",
+        "apps",
+        "automation",
+        "deployment"
+      ],
+      "seed": {
+        "stars": 42632,
+        "language": "Ruby"
+      },
+      "usage": [
+        "mobile"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "git-flight-rules",
+      "name": "Git Flight Rules",
+      "repo": "k88hudson/git-flight-rules",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向使用 Git 的开发者，提供 Git 的 flight rules 参考。",
+      "tags": [],
+      "seed": {
+        "stars": 42565,
+        "language": ""
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Flight rules for git",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "alamofire",
+      "name": "Alamofire",
+      "repo": "Alamofire/Alamofire",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "Alamofire 为使用 Swift 构建网络应用的开发者提供优雅的 HTTP 网络能力。",
+      "tags": [
+        "alamofire",
+        "carthage",
+        "certificate-pinning",
+        "cocoapods"
+      ],
+      "seed": {
+        "stars": 42395,
+        "language": "Swift"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Elegant HTTP Networking in Swift",
+      "pushedAt": "2026-12-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "qbittorrent",
+      "name": "QBittorrent",
+      "repo": "qbittorrent/qBittorrent",
+      "homepage": "https://www.qbittorrent.org",
+      "category": "dev-tools",
+      "desc": "qBittorrent 是一款开源 BitTorrent 客户端，供需要通过 BT 网络下载和分享文件的用户使用。",
+      "tags": [
+        "bittorrent",
+        "bittorrent-client",
+        "c-plus-plus",
+        "crossplatform"
+      ],
+      "seed": {
+        "stars": 42375,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "qBittorrent BitTorrent client",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "ai-engineering-hub",
+      "name": "Ai Engineering Hub",
+      "repo": "patchy631/ai-engineering-hub",
+      "homepage": "https://join.dailydoseofds.com",
+      "category": "ai-models",
+      "desc": "面向学习 AI 智能体的开发者：提供 LLMs、RAG 与真实智能体应用的教程。",
+      "tags": [
+        "agents",
+        "ai",
+        "llms",
+        "machine-learning"
+      ],
+      "seed": {
+        "stars": 42360,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+      "pushedAt": "2026-11-01",
+      "ecosystems": [
+        "rag-memory"
+      ],
+      "pluginRole": "rag"
     }
   ]
 }

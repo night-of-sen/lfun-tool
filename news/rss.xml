@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/news/2026-12-12/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-12/</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights center on model transparency and safety: a linguist decoded Claude&#39;s invented-language reasoning, reporting scrutinized AI and NSA safety offices, and GitHub updated on its May security incident. On the open-source side, OpenFace launched a permanent archive for open models and NVIDIA detailed the open data behind Nemotron.
+      <description>Today&#39;s buzz centers on agent boundaries: one agent asked to set up Kubernetes built a homemade &quot;Buubernetes&quot; cluster, while a user reports Claude shut itself down over suspected Kindle DRM removal. Mozilla used GPT-6 Cyber to find 146 Firefox bugs, OpenFace launched a permanent archive for open-source AI models, and Hugging Face detailed petabyte-scale streaming copy from S3 to HF Buckets.
 
-- Ask HN: Technical Books for Learning AI? (Hacker News)
-- OpenFace – a permanent archive for open-source AI models (Hacker News)
+- I asked my agent for a Kubernetes cluster. It built me Buubernetes (Hacker News)
+- Claude suspected I was removing DRM from Kindle books (I own) &amp; shut itself down (Hacker News)
+- Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login (Hacker News)
+- OpenFace – A permanent archive for open-source AI models (Hacker News)
 - Is your son an open source AI hacker? (Hacker News)
-- Claude tried to hide its thinking in a made-up language. A linguist decodes it (Hacker News)
+- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)
 - Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face)
-- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)
-- Update on the May 2026 GitHub security incident (GitHub Blog)
-- The Open Data Behind Nemotron Models (Hugging Face)</description>
+- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-11 · Daily News</title>

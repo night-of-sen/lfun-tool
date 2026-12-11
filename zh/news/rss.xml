@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-12/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-12/</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日热点集中在模型透明度与安全：有人用语言学方法破译 Claude 的自造语言思考，也有报道审视 AI 与 NSA 安全机构的内情，GitHub 则通报了 5 月安全事件进展。开源方面，OpenFace 推出开源模型永久存档，NVIDIA 公开 Nemotron 背后的开放数据。
+      <description>今日热议聚焦智能体的边界：有人让智能体搭 Kubernetes 却得到自制「Buubernetes」，也有人称 Claude 因怀疑移除 Kindle 书 DRM 而自我关停。OpenAI 与 Mozilla 分享了用 GPT-6 Cyber 找出 146 个 Firefox 漏洞的案例。开源侧，OpenFace 推出开源 AI 模型永久存档，Hugging Face 发布 S3 到 HF Buckets 的 PB 级流式拷贝方案。
 
-- Ask HN：学习 AI 的技术书籍推荐？ (Hacker News)
+- 我让智能体给我搭个 Kubernetes 集群，它造出了「Buubernetes」，还配上了 NGINX Gateway Fabric：你的智能体也能做到 (Hacker News)
+- Claude 怀疑我在移除（我自有的）Kindle 电子书 DRM，于是自行关闭了 (Hacker News)
+- Show HN：GitHub Unwrapped——把任意 GitHub 个人主页变成动画故事，无需登录 (Hacker News)
 - OpenFace——开源 AI 模型的永久存档 (Hacker News)
 - 你儿子是开源 AI 黑客吗？ (Hacker News)
-- Claude 试图用自造语言隐藏思考，一位语言学家将其破译 (Hacker News)
-- 集群、单干、留言板与 Artifactory：何时让集群对话才有用？ (Hugging Face)
-- 从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式拷贝 (Hugging Face)
-- 2026 年 5 月 GitHub 安全事件最新通报 (GitHub Blog)
-- Nemotron 模型背后的开放数据 (Hugging Face)</description>
+- Mozilla 如何借助 GPT-6 Cyber 找出 146 个 Firefox 漏洞 (OpenAI)
+- 蜂群、单干、留言板与 Artifactory：什么时候让蜂群互相交流才有帮助？ (Hugging Face)
+- 从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式拷贝 (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-11 · 每日新闻</title>
