@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-12 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-12/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-12/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights center on model transparency and safety: a linguist decoded Claude&#39;s invented-language reasoning, reporting scrutinized AI and NSA safety offices, and GitHub updated on its May security incident. On the open-source side, OpenFace launched a permanent archive for open models and NVIDIA detailed the open data behind Nemotron.
+
+- Ask HN: Technical Books for Learning AI? (Hacker News)
+- OpenFace – a permanent archive for open-source AI models (Hacker News)
+- Is your son an open source AI hacker? (Hacker News)
+- Claude tried to hide its thinking in a made-up language. A linguist decodes it (Hacker News)
+- Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face)
+- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)
+- Update on the May 2026 GitHub security incident (GitHub Blog)
+- The Open Data Behind Nemotron Models (Hugging Face)</description>
+    </item>
+    <item>
       <title>2026-12-11 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-11/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-11/</guid>
@@ -209,22 +225,6 @@
 - How OpenAI’s Performance Factory keeps ChatGPT fast (OpenAI)
 - Deploying Daybreak Red (OpenAI)
 - See PR scans in action (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-11-19 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-11-19/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-19/</guid>
-      <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Model news dominates: Google debuts Gemini 4 Neon, Microsoft ships seven price-performance models, and Anthropic prices its IPO. OpenAI publishes several pieces on frontier risk management, the Codex sandbox, and research acceleration. GitHub and MIT Technology Review cover maintainer burden, cross-device agent sessions, AI smell, and the hype index.
-
-- Anthropic prices initial public offering (Hacker News)
-- LLM assisted reverse engineering (Hacker News)
-- Gemini 4 Neon (Hacker News)
-- Seven new models at scalable price-performance (Hacker News)
-- The AI Hype Index: AI is everywhere (MIT Technology Review)
-- The Download: AI learns to smell and hydropower struggles (MIT Technology Review)
-- This smell startup says its AI nose is as good as a human’s (MIT Technology Review)
-- The Silent Consensus (OpenAI)</description>
     </item>
   </channel>
 </rss>
