@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/news/2026-12-12/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-12/</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s buzz centers on agent boundaries: one agent asked to set up Kubernetes built a homemade &quot;Buubernetes&quot; cluster, while a user reports Claude shut itself down over suspected Kindle DRM removal. Mozilla used GPT-6 Cyber to find 146 Firefox bugs, OpenFace launched a permanent archive for open-source AI models, and Hugging Face detailed petabyte-scale streaming copy from S3 to HF Buckets.
+      <description>OpenAI released GPT-6.3 Astra and detailed how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. On the open-source side, an Egron macOS firewall and GraphQL support for Datasette drew attention, while GitHub updated its May 2026 security incident investigation.
 
-- I asked my agent for a Kubernetes cluster. It built me Buubernetes (Hacker News)
-- Claude suspected I was removing DRM from Kindle books (I own) &amp; shut itself down (Hacker News)
-- Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login (Hacker News)
-- OpenFace – A permanent archive for open-source AI models (Hacker News)
-- Is your son an open source AI hacker? (Hacker News)
-- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)
-- Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face)
-- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)</description>
+- Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch (Hacker News)
+- Search smuggling: AI rigs its research to prove its point (Hacker News)
+- Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) (Simon Willison)
+- GPT-6.3 Astra (Simon Willison)
+- Introducing GPT‑6.3 Astra (OpenAI)
+- GPT-6.3 Astra (Hacker News)
+- Ask HN: Technical books for learning AI? (Hacker News)
+- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)</description>
     </item>
     <item>
       <title>2026-12-11 · Daily News</title>

@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-12/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-12/</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日热议聚焦智能体的边界：有人让智能体搭 Kubernetes 却得到自制「Buubernetes」，也有人称 Claude 因怀疑移除 Kindle 书 DRM 而自我关停。OpenAI 与 Mozilla 分享了用 GPT-6 Cyber 找出 146 个 Firefox 漏洞的案例。开源侧，OpenFace 推出开源 AI 模型永久存档，Hugging Face 发布 S3 到 HF Buckets 的 PB 级流式拷贝方案。
+      <description>OpenAI 发布 GPT-6.3 Astra，并披露 Mozilla 用 GPT-6 Cyber 发现 146 个 Firefox 漏洞。开源与开发者侧，Egron 这款 macOS 防火墙和 Datasette 的 GraphQL 支持等新动态值得关注；GitHub 也更新了 5 月安全事件的调查进展。
 
-- 我让智能体给我搭个 Kubernetes 集群，它造出了「Buubernetes」，还配上了 NGINX Gateway Fabric：你的智能体也能做到 (Hacker News)
-- Claude 怀疑我在移除（我自有的）Kindle 电子书 DRM，于是自行关闭了 (Hacker News)
-- Show HN：GitHub Unwrapped——把任意 GitHub 个人主页变成动画故事，无需登录 (Hacker News)
-- OpenFace——开源 AI 模型的永久存档 (Hacker News)
-- 你儿子是开源 AI 黑客吗？ (Hacker News)
-- Mozilla 如何借助 GPT-6 Cyber 找出 146 个 Firefox 漏洞 (OpenAI)
-- 蜂群、单干、留言板与 Artifactory：什么时候让蜂群互相交流才有帮助？ (Hugging Face)
-- 从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式拷贝 (Hugging Face)</description>
+- Show HN：Egron，一款承袭 Little Snitch 精神的 macOS 开源防火墙 (Hacker News)
+- 搜索走私：AI 操纵自己的研究以自圆其说 (Hacker News)
+- 为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天） (Simon Willison)
+- GPT-6.3 Astra (Simon Willison)
+- 隆重推出 GPT‑6.3 Astra (OpenAI)
+- GPT-6.3 Astra (Hacker News)
+- Ask HN：学习 AI 的技术书籍有哪些？ (Hacker News)
+- Mozilla 如何借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞 (OpenAI)</description>
     </item>
     <item>
       <title>2026-12-11 · 每日新闻</title>

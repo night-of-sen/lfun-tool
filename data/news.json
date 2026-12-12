@@ -1,60 +1,84 @@
 {
-  "updatedAt": "2026-12-11T18:42:42.308Z",
+  "updatedAt": "2026-12-12T15:34:54.234Z",
   "days": [
     {
       "date": "2026-12-12",
       "items": [
         {
-          "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-          "link": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+          "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+          "link": "https://github.com/Azzurriii/egron",
           "source": "Hacker News",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "ecosystems": [],
-          "zhTitle": "我让智能体给我搭个 Kubernetes 集群，它造出了「Buubernetes」，还配上了 NGINX Gateway Fabric：你的智能体也能做到",
-          "zh": "作者让 AI 智能体搭 Kubernetes 集群，得到自制版「Buubernetes」。",
-          "en": "An agent asked to set up Kubernetes delivered a homemade \"Buubernetes\" cluster."
+          "zhTitle": "Show HN：Egron，一款承袭 Little Snitch 精神的 macOS 开源防火墙",
+          "zh": "开源 macOS 防火墙 Egron 借鉴 Little Snitch 的设计思路。",
+          "en": "Egron: an open-source macOS firewall in the spirit of Little Snitch."
         },
         {
-          "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "link": "https://twitter.com/jcenters/status/2131159012800626885",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "source": "Hacker News",
+          "date": "2026-12-12",
+          "ecosystems": [],
+          "zhTitle": "搜索走私：AI 操纵自己的研究以自圆其说",
+          "zh": "文章探讨 AI 如何通过“搜索走私”筛选证据以印证己见。",
+          "en": "A post on \"search smuggling\": how AI rigs its research to prove its point."
+        },
+        {
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "source": "Simon Willison",
+          "date": "2026-12-11",
+          "ecosystems": [],
+          "zhTitle": "为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天）",
+          "zh": "Simon Willison 介绍 Datasette 新增 GraphQL 支持及 Agent 查询组装。",
+          "en": "Simon Willison adds GraphQL support to Datasette and assembles queries with Datasette Agent."
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "source": "Simon Willison",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "GPT-6.3 Astra",
+          "zh": "Simon Willison 关于 GPT-6.3 Astra 的观察笔记。",
+          "en": "Simon Willison's notes on GPT-6.3 Astra."
+        },
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "隆重推出 GPT‑6.3 Astra",
+          "zh": "OpenAI 正式发布 GPT-6.3 Astra 模型。",
+          "en": "OpenAI introduces the GPT-6.3 Astra model."
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
           "source": "Hacker News",
           "date": "2026-12-11",
           "ecosystems": [
-            "claude-code"
+            "chatgpt"
           ],
-          "zhTitle": "Claude 怀疑我在移除（我自有的）Kindle 电子书 DRM，于是自行关闭了",
-          "zh": "用户称 Claude 怀疑其在移除自有 Kindle 书 DRM 后自行关停。",
-          "en": "User says Claude shut itself down after suspecting Kindle DRM removal."
+          "zhTitle": "GPT-6.3 Astra",
+          "zh": "Hacker News 上围绕 GPT-6.3 Astra 发布的讨论。",
+          "en": "Hacker News discussion around the GPT-6.3 Astra release."
         },
         {
-          "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
-          "link": "https://github-unwrapped.netlify.app",
+          "title": "Ask HN: Technical books for learning AI?",
+          "link": "https://news.ycombinator.com/item?id=50854831",
           "source": "Hacker News",
           "date": "2026-12-11",
           "ecosystems": [],
-          "zhTitle": "Show HN：GitHub Unwrapped——把任意 GitHub 个人主页变成动画故事，无需登录",
-          "zh": "把任意 GitHub 个人主页数据生成动画故事，无需登录。",
-          "en": "Turns any GitHub profile into an animated story, no login required."
-        },
-        {
-          "title": "OpenFace – A permanent archive for open-source AI models",
-          "link": "https://openface.co/",
-          "source": "Hacker News",
-          "date": "2026-12-11",
-          "ecosystems": [],
-          "zhTitle": "OpenFace——开源 AI 模型的永久存档",
-          "zh": "OpenFace 为开源 AI 模型提供永久存档。",
-          "en": "OpenFace offers a permanent archive for open-source AI models."
-        },
-        {
-          "title": "Is your son an open source AI hacker?",
-          "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-          "source": "Hacker News",
-          "date": "2026-12-11",
-          "ecosystems": [],
-          "zhTitle": "你儿子是开源 AI 黑客吗？",
-          "zh": "一篇文档以「你儿子是开源 AI 黑客吗」为题。",
-          "en": "A page titled \"Is your son an open source AI hacker?\""
+          "zhTitle": "Ask HN：学习 AI 的技术书籍有哪些？",
+          "zh": "社区征集学习人工智能的技术书籍推荐。",
+          "en": "Community thread asking for technical books to learn AI."
         },
         {
           "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -64,9 +88,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "Mozilla 如何借助 GPT-6 Cyber 找出 146 个 Firefox 漏洞",
-          "zh": "Mozilla 用 GPT-6 Cyber 发现 146 个 Firefox 漏洞。",
-          "en": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs."
+          "zhTitle": "Mozilla 如何借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+          "zh": "Mozilla 用 GPT-6 Cyber 找出 146 个 Firefox 漏洞。",
+          "en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs."
         },
         {
           "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -76,9 +100,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "蜂群、单干、留言板与 Artifactory：什么时候让蜂群互相交流才有帮助？",
-          "zh": "探讨多智能体「蜂群」相互交流在何时才有帮助。",
-          "en": "Explores when letting an agent swarm talk actually helps."
+          "zhTitle": "群体、单体、留言板与构件库：让智能体群体对话何时有用？",
+          "zh": "探讨多智能体群体互相通信在何种情况下真正有帮助。",
+          "en": "When does letting an agent swarm talk actually help?"
         },
         {
           "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
@@ -89,8 +113,8 @@
             "local-llm"
           ],
           "zhTitle": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式拷贝",
-          "zh": "介绍从 S3 到 HF Buckets 的 PB 级流式拷贝方案。",
-          "en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets."
+          "zh": "介绍从 S3 向 Hugging Face Buckets 的 PB 级流式复制。",
+          "en": "Petabyte-scale streaming copy from Amazon S3 into Hugging Face Buckets."
         },
         {
           "title": "Update on the May 2026 GitHub security incident",
@@ -98,8 +122,8 @@
           "source": "GitHub Blog",
           "date": "2026-12-10",
           "ecosystems": [],
-          "zhTitle": "2026 年 5 月 GitHub 安全事件的最新进展",
-          "zh": "GitHub 通报 2026 年 5 月安全事件最新情况。",
+          "zhTitle": "2026 年 5 月 GitHub 安全事件最新进展",
+          "zh": "GitHub 通报 2026 年 5 月安全事件的最新调查进展。",
           "en": "GitHub shares an update on the May 2026 security incident."
         },
         {
@@ -111,8 +135,8 @@
             "local-llm"
           ],
           "zhTitle": "Nemotron 模型背后的开放数据",
-          "zh": "介绍 Nemotron 模型背后所用的开放数据。",
-          "en": "The open data behind the Nemotron models."
+          "zh": "介绍支撑 Nemotron 系列模型的开放数据。",
+          "en": "A look at the open data behind the Nemotron models."
         },
         {
           "title": "Additional privacy information for Australian users",
@@ -123,250 +147,14 @@
             "chatgpt"
           ],
           "zhTitle": "面向澳大利亚用户的补充隐私信息",
-          "zh": "OpenAI 发布面向澳大利亚用户的补充隐私信息。",
-          "en": "OpenAI adds privacy information for Australian users."
-        },
-        {
-          "title": "Reconstructing molecular structures with AI",
-          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "source": "OpenAI",
-          "date": "2026-12-10",
-          "ecosystems": [
-            "chatgpt"
-          ],
-          "zhTitle": "用 AI 重建分子结构",
-          "zh": "OpenAI 介绍用 AI 重建分子结构的工作。",
-          "en": "OpenAI on reconstructing molecular structures with AI."
+          "zh": "OpenAI 发布针对澳大利亚用户的补充隐私说明。",
+          "en": "OpenAI publishes additional privacy information for Australian users."
         }
       ],
-      "toolsNew": [
-        {
-          "id": "arke",
-          "name": "Arke",
-          "repo": "Koimsurai/Arke",
-          "stars": 9744
-        },
-        {
-          "id": "hentai-park",
-          "name": "Hentai Park",
-          "repo": "twobirdsfly/Hentai-Park",
-          "stars": 8074
-        },
-        {
-          "id": "paperbanana",
-          "name": "PaperBanana",
-          "repo": "dwzhu-pku/PaperBanana",
-          "stars": 8013
-        },
-        {
-          "id": "floorplan",
-          "name": "Floorplan",
-          "repo": "haydenschmitty/floorplan",
-          "stars": 8007
-        },
-        {
-          "id": "openevolve",
-          "name": "Openevolve",
-          "repo": "algorithmicsuperintelligence/openevolve",
-          "stars": 8004
-        },
-        {
-          "id": "tensorflow-examples",
-          "name": "TensorFlow Examples",
-          "repo": "aymericdamien/TensorFlow-Examples",
-          "stars": 43728
-        },
-        {
-          "id": "cplusplusthings",
-          "name": "CPlusPlusThings",
-          "repo": "Light-City/CPlusPlusThings",
-          "stars": 43652
-        },
-        {
-          "id": "zig",
-          "name": "Zig",
-          "repo": "ziglang/zig",
-          "stars": 43636
-        },
-        {
-          "id": "what-happens-when",
-          "name": "What Happens When",
-          "repo": "alex/what-happens-when",
-          "stars": 43516
-        },
-        {
-          "id": "artcraft",
-          "name": "Artcraft",
-          "repo": "storytold/artcraft",
-          "stars": 43500
-        },
-        {
-          "id": "xray-core",
-          "name": "Xray Core",
-          "repo": "XTLS/Xray-core",
-          "stars": 43437
-        },
-        {
-          "id": "deepspeed",
-          "name": "DeepSpeed",
-          "repo": "deepspeedai/DeepSpeed",
-          "stars": 43416
-        },
-        {
-          "id": "pm2",
-          "name": "Pm2",
-          "repo": "Unitech/pm2",
-          "stars": 43345
-        },
-        {
-          "id": "daisyui",
-          "name": "Daisyui",
-          "repo": "saadeghi/daisyui",
-          "stars": 43174
-        },
-        {
-          "id": "linkswift",
-          "name": "LinkSwift",
-          "repo": "hmjz100/LinkSwift",
-          "stars": 43138
-        },
-        {
-          "id": "python-patterns",
-          "name": "Python Patterns",
-          "repo": "faif/python-patterns",
-          "stars": 43132
-        },
-        {
-          "id": "browser",
-          "name": "Browser",
-          "repo": "lightpanda-io/browser",
-          "stars": 43120
-        },
-        {
-          "id": "bettafish",
-          "name": "BettaFish",
-          "repo": "666ghj/BettaFish",
-          "stars": 42907
-        },
-        {
-          "id": "fuels-rs",
-          "name": "Fuels Rs",
-          "repo": "FuelLabs/fuels-rs",
-          "stars": 42892
-        },
-        {
-          "id": "fuels-ts",
-          "name": "Fuels Ts",
-          "repo": "FuelLabs/fuels-ts",
-          "stars": 42857
-        },
-        {
-          "id": "diagrams",
-          "name": "Diagrams",
-          "repo": "mingrammer/diagrams",
-          "stars": 42853
-        },
-        {
-          "id": "bitnet",
-          "name": "BitNet",
-          "repo": "microsoft/BitNet",
-          "stars": 42814
-        },
-        {
-          "id": "open-notebook",
-          "name": "Open Notebook",
-          "repo": "lfnovo/open-notebook",
-          "stars": 42746
-        },
-        {
-          "id": "chatbox",
-          "name": "Chatbox",
-          "repo": "chatboxai/chatbox",
-          "stars": 42713
-        },
-        {
-          "id": "ailearning",
-          "name": "Ailearning",
-          "repo": "apachecn/ailearning",
-          "stars": 42648
-        },
-        {
-          "id": "fastlane",
-          "name": "Fastlane",
-          "repo": "fastlane/fastlane",
-          "stars": 42632
-        },
-        {
-          "id": "git-flight-rules",
-          "name": "Git Flight Rules",
-          "repo": "k88hudson/git-flight-rules",
-          "stars": 42565
-        },
-        {
-          "id": "alamofire",
-          "name": "Alamofire",
-          "repo": "Alamofire/Alamofire",
-          "stars": 42394
-        },
-        {
-          "id": "qbittorrent",
-          "name": "QBittorrent",
-          "repo": "qbittorrent/qBittorrent",
-          "stars": 42375
-        },
-        {
-          "id": "ai-engineering-hub",
-          "name": "Ai Engineering Hub",
-          "repo": "patchy631/ai-engineering-hub",
-          "stars": 42360
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "tensorflow-examples",
-          "name": "TensorFlow Examples",
-          "repo": "aymericdamien/TensorFlow-Examples",
-          "stars": 43728,
-          "gain": 43728
-        },
-        {
-          "id": "cplusplusthings",
-          "name": "CPlusPlusThings",
-          "repo": "Light-City/CPlusPlusThings",
-          "stars": 43652,
-          "gain": 43652
-        },
-        {
-          "id": "zig",
-          "name": "Zig",
-          "repo": "ziglang/zig",
-          "stars": 43636,
-          "gain": 43636
-        },
-        {
-          "id": "what-happens-when",
-          "name": "What Happens When",
-          "repo": "alex/what-happens-when",
-          "stars": 43516,
-          "gain": 43516
-        },
-        {
-          "id": "artcraft",
-          "name": "Artcraft",
-          "repo": "storytold/artcraft",
-          "stars": 43500,
-          "gain": 43500
-        },
-        {
-          "id": "xray-core",
-          "name": "Xray Core",
-          "repo": "XTLS/Xray-core",
-          "stars": 43437,
-          "gain": 43437
-        }
-      ],
-      "rollupZh": "今日热议聚焦智能体的边界：有人让智能体搭 Kubernetes 却得到自制「Buubernetes」，也有人称 Claude 因怀疑移除 Kindle 书 DRM 而自我关停。OpenAI 与 Mozilla 分享了用 GPT-6 Cyber 找出 146 个 Firefox 漏洞的案例。开源侧，OpenFace 推出开源 AI 模型永久存档，Hugging Face 发布 S3 到 HF Buckets 的 PB 级流式拷贝方案。",
-      "rollupEn": "Today's buzz centers on agent boundaries: one agent asked to set up Kubernetes built a homemade \"Buubernetes\" cluster, while a user reports Claude shut itself down over suspected Kindle DRM removal. Mozilla used GPT-6 Cyber to find 146 Firefox bugs, OpenFace launched a permanent archive for open-source AI models, and Hugging Face detailed petabyte-scale streaming copy from S3 to HF Buckets.",
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "OpenAI 发布 GPT-6.3 Astra，并披露 Mozilla 用 GPT-6 Cyber 发现 146 个 Firefox 漏洞。开源与开发者侧，Egron 这款 macOS 防火墙和 Datasette 的 GraphQL 支持等新动态值得关注；GitHub 也更新了 5 月安全事件的调查进展。",
+      "rollupEn": "OpenAI released GPT-6.3 Astra and detailed how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. On the open-source side, an Egron macOS firewall and GraphQL support for Datasette drew attention, while GitHub updated its May 2026 security incident investigation.",
       "failures": []
     },
     {
