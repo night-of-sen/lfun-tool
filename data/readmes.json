@@ -13521,5 +13521,215 @@
     "source": "",
     "fetchedAt": "2026-12-11T18:40:38.553Z",
     "missing": true
+  },
+  "black": {
+    "summary": "Black is the uncompromising Python code formatter. By using it, you agree to cede control over minutiae of hand-formatting. In return, Black gives you speed, determinism, and freedom from pycodestyle nagging about formatting. You will save time and mental energy for more important matters.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9875,
+    "fetchedAt": "2026-12-12T17:15:59.886Z"
+  },
+  "tabler": {
+    "summary": "Tabler is a set of ready-made layouts, components and demo pages for admin panels, dashboards and web apps. Every component is built on Bootstrap 5, works in light and dark mode, and can be customized with Sass or CSS custom properties.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12757,
+    "fetchedAt": "2026-12-12T17:16:00.383Z"
+  },
+  "awesome-design-tools": {
+    "summary": "Design handoff happens when designers finish the work and need to deliver designs to developers with all specs and assets. Design handoff tools allow to automatically generate style guide, comment on the design, inspect elements. These tools minimize guesswork and improve the effectiveness of the de…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 143693,
+    "fetchedAt": "2026-12-12T17:16:00.383Z"
+  },
+  "faiss": {
+    "summary": "Faiss comes with precompiled libraries for Pypi in Python, see faiss-cpu, faiss-gpu and faiss-gpu-cuvs. The library is mostly implemented in C++, the only dependency is a BLAS implementation. Optional GPU support is provided via CUDA or AMD ROCm, and the Python interface is also optional. The backen…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6636,
+    "fetchedAt": "2026-12-12T17:16:00.383Z"
+  },
+  "erpnext": {
+    "summary": "",
+    "docker": "docker compose -f pwd.yml up -d",
+    "source": "README.md",
+    "rawLength": 7438,
+    "fetchedAt": "2026-12-12T17:16:00.383Z"
+  },
+  "swiper": {
+    "summary": "Swiper - is the free and most modern mobile touch slider with hardware accelerated transitions and amazing native behavior. It is intended to be used in mobile websites, mobile web apps, and mobile native/hybrid apps.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 51723,
+    "fetchedAt": "2026-12-12T17:16:00.383Z"
+  },
+  "cheat-sh": {
+    "summary": "Cheat sheets are formatted as code of the queried programming language (at least we are trying our best to do so) so they can be pasted into a program in this language directly. Text comments, if there are any, are formatted according to the language syntax.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 37438,
+    "fetchedAt": "2026-12-12T17:16:00.383Z"
+  },
+  "php-src": {
+    "summary": "PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5414,
+    "fetchedAt": "2026-12-12T17:16:00.852Z"
+  },
+  "maigret": {
+    "summary": "Maigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. AI profiling (demo).",
+    "docker": "# official image (CLI)\ndocker pull soxoj/maigret\n\n# CLI usage\ndocker run -v /mydir:/app/reports soxoj/maigret:latest username --html\n\n# Web UI (open http://localhost:5000)\ndocker run -p 5000:5000 soxoj/maigret:web\n\n# Web UI on a custom port\ndocker run -e PORT=8080 -p 8080:8080 soxoj/maigret:web\n\n# manual build\ndocker build -t maigret .                  # CLI image (default target)\ndocker build --target web -t maigret-web . # Web UI image",
+    "source": "README.md",
+    "rawLength": 20661,
+    "fetchedAt": "2026-12-12T17:16:00.852Z"
+  },
+  "llvm-project": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2255,
+    "fetchedAt": "2026-12-12T17:16:00.852Z"
+  },
+  "hexo": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3738,
+    "fetchedAt": "2026-12-12T17:16:00.852Z"
+  },
+  "uni-app": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2654,
+    "fetchedAt": "2026-12-12T17:16:00.852Z"
+  },
+  "dubbo": {
+    "summary": "Dubbo provides solutions for communication, service discovery, traffic management, observability, security, tooling, and best practices for building enterprise-grade microservices.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8431,
+    "fetchedAt": "2026-12-12T17:16:00.852Z"
+  },
+  "zju-icicles": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1927,
+    "fetchedAt": "2026-12-12T17:16:01.345Z"
+  },
+  "aseprite": {
+    "summary": "Aseprite was originally created by David Capello and is now being developed and maintained by Igara Studio and contributors.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5273,
+    "fetchedAt": "2026-12-12T17:16:01.345Z"
+  },
+  "yarn": {
+    "summary": "Yarn wouldn't exist if it wasn't for excellent prior art. Yarn has been inspired by the following projects:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6087,
+    "fetchedAt": "2026-12-12T17:16:01.345Z"
+  },
+  "colossalai": {
+    "summary": "",
+    "docker": "docker run -ti --gpus all --rm --ipc=host colossalai bash",
+    "source": "README.md",
+    "rawLength": 35432,
+    "fetchedAt": "2026-12-12T17:16:01.345Z"
+  },
+  "remote-jobs": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 978,
+    "fetchedAt": "2026-12-12T17:16:01.345Z"
+  },
+  "vim": {
+    "summary": "Vim is a greatly improved version of the good old UNIX editor Vi. Many new features have been added: multi-level undo, syntax highlighting, command line history, on-line help, spell checking, filename completion, block operations, script language, etc. There is also a Graphical User Interface (GUI)…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6968,
+    "fetchedAt": "2026-12-12T17:16:01.345Z"
+  },
+  "nushell": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11374,
+    "fetchedAt": "2026-12-12T17:16:01.815Z"
+  },
+  "500-ai-agents-projects": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 37159,
+    "fetchedAt": "2026-12-12T17:16:01.815Z"
+  },
+  "nw-js": {
+    "summary": "NW.js is an app runtime based on Chromium and node.js. You can write native apps in HTML and JavaScript with NW.js. It also lets you call Node.js modules directly from the DOM and enables a new way of writing native applications with all Web technologies.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6418,
+    "fetchedAt": "2026-12-12T17:16:01.815Z"
+  },
+  "lightrag": {
+    "summary": "LightRAG requires LLM/VLMs of four different roles during its workflow. You should configure models with different capabilities and speeds for different roles to strike a balance between performance and processing speed. LightRAG has higher capability requirements for Large Language Models (LLMs) th…",
+    "docker": "git clone https://github.com/HKUDS/LightRAG.git\ncd LightRAG\ncp env.example .env  # edit it first: see \"Minimum .env Changes\" below\ndocker compose up",
+    "source": "README.md",
+    "rawLength": 61822,
+    "fetchedAt": "2026-12-12T17:16:01.815Z"
+  },
+  "zoxide": {
+    "summary": "zoxide runs on most major platforms. If your platform isn't listed below, please [open an issue][issues].",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 23548,
+    "fetchedAt": "2026-12-12T17:16:01.815Z"
+  },
+  "vuetify": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 26,
+    "fetchedAt": "2026-12-12T17:16:01.815Z"
+  },
+  "phaser": {
+    "summary": "Phaser is a fast, free, and fun open source HTML5 game framework that offers WebGL and Canvas rendering across desktop and mobile web browsers and has been actively developed for over 13 years.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 18905,
+    "fetchedAt": "2026-12-12T17:16:08.696Z"
+  },
+  "idroid": {
+    "summary": "iDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively on your phone's arm64 CPU, inside an ordinary app, without root or flashing. There is no CPU emulation and no hypervisor: a small program, ikernel, stands in for Apple's XNU kernel.",
+    "docker": "docker run --rm -it \\\n  --platform linux/arm64 \\\n  --security-opt seccomp=unconfined \\\n  -p 127.0.0.1:8080:8080 \\\n  -v idroid-data:/data \\\n  ghcr.io/tiann/idroid:latest",
+    "source": "README.md",
+    "rawLength": 9772,
+    "fetchedAt": "2026-12-12T17:16:08.696Z"
+  },
+  "telemetrycleaner": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6208,
+    "fetchedAt": "2026-12-12T17:17:11.009Z"
+  },
+  "ung220z-tool": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11709,
+    "fetchedAt": "2026-12-12T17:17:11.009Z"
+  },
+  "locally-uncensored": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 28268,
+    "fetchedAt": "2026-12-12T17:17:11.009Z"
   }
 }

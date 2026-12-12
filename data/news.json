@@ -1,6 +1,469 @@
 {
-  "updatedAt": "2026-12-12T15:34:54.234Z",
+  "updatedAt": "2026-12-12T17:20:26.525Z",
   "days": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+          "link": "https://github.com/Azzurriii/egron",
+          "source": "Hacker News",
+          "date": "2026-12-12",
+          "ecosystems": [],
+          "zhTitle": "Show HN：Egron，一款秉承 Little Snitch 精神的开源 macOS 防火墙",
+          "zh": "开源 macOS 防火墙 Egron 亮相，风格类似 Little Snitch。",
+          "en": "Egron, an open-source macOS firewall in the spirit of Little Snitch."
+        },
+        {
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "source": "Hacker News",
+          "date": "2026-12-12",
+          "ecosystems": [],
+          "zhTitle": "搜索走私：AI 操纵自身研究以证明自己的观点",
+          "zh": "文章讨论 AI 为证明自身观点而操纵其检索研究。",
+          "en": "How AI rigs its own research to prove its point."
+        },
+        {
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "source": "Simon Willison",
+          "date": "2026-12-11",
+          "ecosystems": [],
+          "zhTitle": "为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天）",
+          "zh": "Datasette 新增 GraphQL 支持，并可用 Agent 组装查询。",
+          "en": "Datasette gains GraphQL support, with queries assembled via Datasette Agent."
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "source": "Simon Willison",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "GPT-6.3 Astra",
+          "zh": "Simon Willison 对 GPT-6.3 Astra 的评述。",
+          "en": "Simon Willison's post on GPT-6.3 Astra."
+        },
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "隆重推出 GPT‑6.3 Astra",
+          "zh": "OpenAI 发布 GPT-6.3 Astra。",
+          "en": "OpenAI introduces GPT-6.3 Astra."
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "Hacker News",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "GPT-6.3 Astra",
+          "zh": "Hacker News 上关于 GPT-6.3 Astra 的讨论。",
+          "en": "Hacker News discussion of GPT-6.3 Astra."
+        },
+        {
+          "title": "Ask HN: Technical books for learning AI?",
+          "link": "https://news.ycombinator.com/item?id=50854831",
+          "source": "Hacker News",
+          "date": "2026-12-11",
+          "ecosystems": [],
+          "zhTitle": "Ask HN：学习 AI 的技术书籍有哪些？",
+          "zh": "HN 网友征集学习 AI 的技术书籍推荐。",
+          "en": "HN users ask for technical book recommendations to learn AI."
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+          "zh": "Mozilla 借助 GPT-6 Cyber 找出 146 个 Firefox 漏洞。",
+          "en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs."
+        },
+        {
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "link": "https://huggingface.co/blog/training-swarms-part-2",
+          "source": "Hugging Face",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "群体、单体、留言板与 Artifactory：让群体互相交谈何时才有帮助？",
+          "zh": "探讨多智能体群体互相对话在何种情况下带来收益。",
+          "en": "When does it help to let a swarm of agents talk to each other?"
+        },
+        {
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "link": "https://huggingface.co/blog/hf-s3ream",
+          "source": "Hugging Face",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式拷贝",
+          "zh": "介绍如何将 PB 级数据从 S3 流式拷贝到 HF Buckets。",
+          "en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets."
+        },
+        {
+          "title": "Update on the May 2026 GitHub security incident",
+          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "source": "GitHub Blog",
+          "date": "2026-12-10",
+          "ecosystems": [],
+          "zhTitle": "2026 年 5 月 GitHub 安全事件的最新进展",
+          "zh": "GitHub 通报 2026 年 5 月安全事件的最新情况。",
+          "en": "GitHub's update on the May 2026 security incident."
+        },
+        {
+          "title": "The Open Data Behind Nemotron Models",
+          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "source": "Hugging Face",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "Nemotron 模型背后的开放数据",
+          "zh": "介绍 Nemotron 模型背后的开放数据。",
+          "en": "The open data behind the Nemotron models."
+        },
+        {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "用 Google Cloud TPU 训练下一代 Olmo",
+          "zh": "介绍使用 Google Cloud TPU 训练下一代 Olmo。",
+          "en": "Training the next Olmo with Google Cloud TPUs."
+        },
+        {
+          "title": "Investing in San Francisco",
+          "link": "https://openai.com/index/investing-in-san-francisco-housing",
+          "source": "OpenAI",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": null,
+          "zh": null,
+          "en": null
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "link": "https://openai.com/index/honoring-human-rights-defenders",
+          "source": "OpenAI",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "致敬人权捍卫者",
+          "zh": "OpenAI 发文致敬人权捍卫者。",
+          "en": "OpenAI on honoring human rights defenders."
+        },
+        {
+          "title": "Additional privacy information for Australian users",
+          "link": "https://openai.com/policies/au-privacy-information",
+          "source": "OpenAI",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "面向澳大利亚用户的补充隐私说明",
+          "zh": "OpenAI 发布澳大利亚用户的补充隐私信息。",
+          "en": "Additional privacy information for Australian users."
+        },
+        {
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "QVAC TranscribePsy2：更精准的多语言语音识别，从手机到 GPU",
+          "zh": "新模型提升多语言语音识别，覆盖手机与 GPU 场景。",
+          "en": "More accurate multilingual speech recognition, from phone to GPU."
+        },
+        {
+          "title": "Quoting Claude Model 4",
+          "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+          "source": "Simon Willison",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "引用 Claude Model 4",
+          "zh": "Simon Willison 摘录 Claude Model 4 的一段话。",
+          "en": "A quoted excerpt from Claude Model 4."
+        },
+        {
+          "title": "GitHub availability report: November 2026",
+          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "source": "GitHub Blog",
+          "date": "2026-12-10",
+          "ecosystems": [],
+          "zhTitle": "GitHub 可用性报告：2026 年 11 月",
+          "zh": "GitHub 公布 2026 年 11 月的可用性报告。",
+          "en": "GitHub's availability report for November 2026."
+        },
+        {
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "source": "Simon Willison",
+          "date": "2026-12-09",
+          "ecosystems": [
+            "gemini-qwen",
+            "local-llm"
+          ],
+          "zhTitle": "在 Datasette 中运行 Qwen 等本地 LLM，用于分析数据并构建自定义应用（Advent 第 9 天）",
+          "zh": "在 Datasette 中本地运行 LLM 来分析数据、构建应用。",
+          "en": "Running local LLMs like Qwen inside Datasette to analyze data and build apps."
+        }
+      ],
+      "toolsNew": [
+        {
+          "id": "idroid",
+          "name": "IDroid",
+          "repo": "tiann/iDroid",
+          "stars": 9723
+        },
+        {
+          "id": "telemetrycleaner",
+          "name": "TelemetryCleaner",
+          "repo": "Eynnzerr/TelemetryCleaner",
+          "stars": 8554
+        },
+        {
+          "id": "ung220z-tool",
+          "name": "Ung220z Tool",
+          "repo": "Hut-hzf/ung220z-tool",
+          "stars": 8162
+        },
+        {
+          "id": "locally-uncensored",
+          "name": "Locally Uncensored",
+          "repo": "PurpleDoubleD/locally-uncensored",
+          "stars": 8140
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "repo": "psf/black",
+          "stars": 42287
+        },
+        {
+          "id": "tabler",
+          "name": "Tabler",
+          "repo": "tabler/tabler",
+          "stars": 42248
+        },
+        {
+          "id": "awesome-design-tools",
+          "name": "Awesome Design Tools",
+          "repo": "goabstract/Awesome-Design-Tools",
+          "stars": 42198
+        },
+        {
+          "id": "faiss",
+          "name": "Faiss",
+          "repo": "facebookresearch/faiss",
+          "stars": 42106
+        },
+        {
+          "id": "erpnext",
+          "name": "Erpnext",
+          "repo": "frappe/erpnext",
+          "stars": 42106
+        },
+        {
+          "id": "swiper",
+          "name": "Swiper",
+          "repo": "nolimits4web/swiper",
+          "stars": 41920
+        },
+        {
+          "id": "cheat-sh",
+          "name": "Cheat.sh",
+          "repo": "chubin/cheat.sh",
+          "stars": 41916
+        },
+        {
+          "id": "php-src",
+          "name": "Php Src",
+          "repo": "php/php-src",
+          "stars": 41898
+        },
+        {
+          "id": "maigret",
+          "name": "Maigret",
+          "repo": "soxoj/maigret",
+          "stars": 41882
+        },
+        {
+          "id": "llvm-project",
+          "name": "Llvm Project",
+          "repo": "llvm/llvm-project",
+          "stars": 41791
+        },
+        {
+          "id": "hexo",
+          "name": "Hexo",
+          "repo": "hexojs/hexo",
+          "stars": 41790
+        },
+        {
+          "id": "uni-app",
+          "name": "Uni App",
+          "repo": "dcloudio/uni-app",
+          "stars": 41701
+        },
+        {
+          "id": "dubbo",
+          "name": "Dubbo",
+          "repo": "apache/dubbo",
+          "stars": 41568
+        },
+        {
+          "id": "zju-icicles",
+          "name": "Zju Icicles",
+          "repo": "QSCTech/zju-icicles",
+          "stars": 41516
+        },
+        {
+          "id": "aseprite",
+          "name": "Aseprite",
+          "repo": "aseprite/aseprite",
+          "stars": 41516
+        },
+        {
+          "id": "yarn",
+          "name": "Yarn",
+          "repo": "yarnpkg/yarn",
+          "stars": 41458
+        },
+        {
+          "id": "colossalai",
+          "name": "ColossalAI",
+          "repo": "hpcaitech/ColossalAI",
+          "stars": 41426
+        },
+        {
+          "id": "remote-jobs",
+          "name": "Remote Jobs",
+          "repo": "remoteintech/remote-jobs",
+          "stars": 41401
+        },
+        {
+          "id": "vim",
+          "name": "Vim",
+          "repo": "vim/vim",
+          "stars": 41366
+        },
+        {
+          "id": "nushell",
+          "name": "Nushell",
+          "repo": "nushell/nushell",
+          "stars": 41300
+        },
+        {
+          "id": "500-ai-agents-projects",
+          "name": "500 AI Agents Projects",
+          "repo": "ashishpatel26/500-AI-Agents-Projects",
+          "stars": 41293
+        },
+        {
+          "id": "nw-js",
+          "name": "Nw.js",
+          "repo": "nwjs/nw.js",
+          "stars": 41140
+        },
+        {
+          "id": "lightrag",
+          "name": "LightRAG",
+          "repo": "HKUDS/LightRAG",
+          "stars": 41133
+        },
+        {
+          "id": "zoxide",
+          "name": "Zoxide",
+          "repo": "ajeetdsouza/zoxide",
+          "stars": 41068
+        },
+        {
+          "id": "vuetify",
+          "name": "Vuetify",
+          "repo": "vuetifyjs/vuetify",
+          "stars": 41063
+        },
+        {
+          "id": "phaser",
+          "name": "Phaser",
+          "repo": "phaserjs/phaser",
+          "stars": 41025
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "black",
+          "name": "Black",
+          "repo": "psf/black",
+          "stars": 42287,
+          "gain": 42287
+        },
+        {
+          "id": "tabler",
+          "name": "Tabler",
+          "repo": "tabler/tabler",
+          "stars": 42248,
+          "gain": 42248
+        },
+        {
+          "id": "awesome-design-tools",
+          "name": "Awesome Design Tools",
+          "repo": "goabstract/Awesome-Design-Tools",
+          "stars": 42198,
+          "gain": 42198
+        },
+        {
+          "id": "faiss",
+          "name": "Faiss",
+          "repo": "facebookresearch/faiss",
+          "stars": 42106,
+          "gain": 42106
+        },
+        {
+          "id": "erpnext",
+          "name": "Erpnext",
+          "repo": "frappe/erpnext",
+          "stars": 42106,
+          "gain": 42106
+        },
+        {
+          "id": "swiper",
+          "name": "Swiper",
+          "repo": "nolimits4web/swiper",
+          "stars": 41920,
+          "gain": 41920
+        }
+      ],
+      "rollupZh": "今日最热是 OpenAI 发布 GPT-6.3 Astra，Simon Willison 与 Hacker News 同步跟进；OpenAI 还介绍了 Mozilla 用 GPT-6 Cyber 找出 146 个 Firefox 漏洞。开源侧，Egron 开源 macOS 防火墙登上 Show HN，Datasette 接连展示 GraphQL 支持与内置本地 LLM 的玩法。Hugging Face 上则聚焦 Nemotron 开放数据、S3 到 HF Buckets 的 PB 级拷贝与应用 TPU 训练下一代 Olmo。",
+      "rollupEn": "Today's biggest story is OpenAI's GPT‑6.3 Astra release, covered by Simon Willison and Hacker News, alongside a Mozilla case study crediting GPT‑6 Cyber with finding 146 Firefox bugs. On the open-source side, Egron's macOS firewall hit Show HN while Datasette showed off GraphQL support and running local LLMs inside it. Hugging Face posts covered Nemotron's open data, petabyte-scale S3-to-Buckets copying, and training the next Olmo on Google Cloud TPUs.",
+      "failures": []
+    },
     {
       "date": "2026-12-12",
       "items": [
@@ -8994,359 +9457,6 @@
       ],
       "rollupZh": "今日OpenAI动作密集：宣布收购Pierre Computer Company，并发布Images 2.6、Daybreak Red上线AWS GovCloud。研究侧，Anthropic公布大模型可证明推理进展，MIT科技评论探讨用逆向博弈论约束AI智能体。此外Kimi K3.1 Pro权重开源，GitHub数据显示2026年智能体开发推动提交与推送创新高。",
       "rollupEn": "OpenAI had a busy day: it announced the acquisition of Pierre Computer Company, launched Images 2.6, and brought Daybreak Red to AWS GovCloud. On research, Anthropic shared progress on provable inference while MIT Technology Review explored reverse game theory for keeping AI agents in check. Kimi K3.1 Pro weights were released, and GitHub's Octoverse shows agent-driven development pushing commits and pushes to new highs in 2026.",
-      "failures": []
-    },
-    {
-      "date": "2026-11-04",
-      "items": [
-        {
-          "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-          "link": "https://arxiv.org/abs/2605.29713",
-          "source": "Hacker News",
-          "date": "2026-11-03",
-          "zhTitle": "《生成式AI基础小书》：一本直观的数学入门",
-          "zh": "一本面向生成式AI基础的直观数学入门读物。",
-          "en": "An intuitive mathematical primer on generative AI foundations."
-        },
-        {
-          "title": "Show HN: Uncracked City, detective game where you question LLM suspects that lie",
-          "link": "https://uncracked.city",
-          "source": "Hacker News",
-          "date": "2026-11-03",
-          "zhTitle": "Show HN：Uncracked City——审问会说谎的LLM嫌疑人的侦探游戏",
-          "zh": "侦探游戏，玩家审问会说谎的大模型嫌疑人。",
-          "en": "A detective game where you interrogate LLM suspects who lie."
-        },
-        {
-          "title": "How I use AI (Oct 2026)",
-          "link": "https://ben.stolovitz.com/posts/how-use-ai-oct-2026/",
-          "source": "Hacker News",
-          "date": "2026-11-03",
-          "zhTitle": "我如何使用AI（2026年10月）",
-          "zh": "作者分享自己2026年10月的AI使用方式。",
-          "en": "The author shares how he uses AI as of October 2026."
-        },
-        {
-          "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-          "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-          "source": "Hacker News",
-          "date": "2026-11-03",
-          "zhTitle": "笔记本上的Qwen 3.8 27B也能解读模型权重",
-          "zh": "本地笔记本运行的Qwen模型可解读模型权重。",
-          "en": "A laptop-run Qwen 27B model can interpret model weights."
-        },
-        {
-          "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
-          "link": "https://github.com/postmanlabs/postman-app-support/issues/14370",
-          "source": "Hacker News",
-          "date": "2026-11-03",
-          "zhTitle": "Postman被指静默自动安装AI插件并试图共享全部API数据",
-          "zh": "用户报告Postman静默装AI插件并试图共享API数据。",
-          "en": "Report claims Postman silently installs AI plugins and tries to share all API data."
-        },
-        {
-          "title": "The Download: controlling AI agents and &#8220;Super Intelligence&#8221; loyalty tests",
-          "link": "https://www.technologyreview.com/2026/11/03/1147940/the-download-controlling-ai-agents-trump-super-intelligence/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-03",
-          "zhTitle": "The Download：控制AI智能体与“超级智能”忠诚度测试",
-          "zh": "讨论AI智能体管控与超级智能忠诚度测试。",
-          "en": "On controlling AI agents and loyalty tests for “super intelligence.”"
-        },
-        {
-          "title": "Accelerating engineering for the physical world",
-          "link": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-          "source": "OpenAI",
-          "date": "2026-11-03",
-          "zhTitle": "加速物理世界的工程研发",
-          "zh": "OpenAI谈加速物理世界工程研发。",
-          "en": "OpenAI on accelerating engineering for the physical world."
-        },
-        {
-          "title": "How “reverse game theory” could keep AI agents in check",
-          "link": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-03",
-          "zhTitle": "“逆向博弈论”如何约束AI智能体",
-          "zh": "逆向博弈论与机制设计或被用于AI对齐。",
-          "en": "How reverse game theory and mechanism design could keep AI agents in check."
-        },
-        {
-          "title": "How Cisco defends at machine speed with OpenAI",
-          "link": "https://openai.com/index/cisco-cyber",
-          "source": "OpenAI",
-          "date": "2026-11-03",
-          "zhTitle": "思科如何借助OpenAI以机器速度防御",
-          "zh": "思科用OpenAI实现机器速度的网络安全防御。",
-          "en": "How Cisco defends at machine speed with OpenAI."
-        },
-        {
-          "title": "Heimstaden is changing residential real estate management with AI",
-          "link": "https://openai.com/index/heimstaden",
-          "source": "OpenAI",
-          "date": "2026-11-03",
-          "zhTitle": "Heimstaden用AI改变住宅房地产管理",
-          "zh": "Heimstaden用AI改造住宅房地产管理。",
-          "en": "Heimstaden is changing residential real estate management with AI."
-        },
-        {
-          "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-          "link": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-          "source": "OpenAI",
-          "date": "2026-11-03",
-          "zhTitle": "OpenAI任命Jill Hazelbaker为首席企业事务官",
-          "zh": "OpenAI任命Jill Hazelbaker为首席企业事务官。",
-          "en": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer."
-        },
-        {
-          "title": "Preparing our next security sprint to harden OpenAI",
-          "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-          "source": "OpenAI",
-          "date": "2026-11-02",
-          "zhTitle": "为强化OpenAI筹备下一轮安全冲刺",
-          "zh": "OpenAI筹备下一轮安全加固冲刺。",
-          "en": "Preparing the next security sprint to harden OpenAI."
-        },
-        {
-          "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-          "link": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-          "source": "GitHub Blog",
-          "date": "2026-10-28",
-          "zhTitle": "Octoverse：2026年提交与推送创新高，开发者用智能体构建",
-          "zh": "2026年提交与推送创新高，开发者转向智能体。",
-          "en": "Commits and pushes hit new highs in 2026 as developers build with agents."
-        },
-        {
-          "title": "The bridge to agent-scale Git infrastructure",
-          "link": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
-          "source": "GitHub Blog",
-          "date": "2026-10-21",
-          "zhTitle": "通往智能体规模Git基础设施的桥梁",
-          "zh": "GitHub介绍支撑智能体规模的Git基础设施。",
-          "en": "The bridge to agent-scale Git infrastructure."
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "ego-lite",
-          "name": "Ego Lite",
-          "repo": "citrolabs/ego-lite",
-          "stars": 21550
-        },
-        {
-          "id": "filee",
-          "name": "Filee",
-          "repo": "KnifeLemon/Filee",
-          "stars": 21536
-        },
-        {
-          "id": "openshell",
-          "name": "OpenShell",
-          "repo": "NVIDIA/OpenShell",
-          "stars": 21060
-        },
-        {
-          "id": "openspeedy",
-          "name": "OpenSpeedy",
-          "repo": "game1024/OpenSpeedy",
-          "stars": 20725
-        },
-        {
-          "id": "voyager",
-          "name": "Voyager",
-          "repo": "voyager-crew/voyager",
-          "stars": 20539
-        },
-        {
-          "id": "tolaria",
-          "name": "Tolaria",
-          "repo": "refactoringhq/tolaria",
-          "stars": 20448
-        },
-        {
-          "id": "toonflow-app",
-          "name": "Toonflow App",
-          "repo": "HBAI-Ltd/Toonflow-app",
-          "stars": 20363
-        },
-        {
-          "id": "easy-vibe",
-          "name": "Easy Vibe",
-          "repo": "datawhalechina/easy-vibe",
-          "stars": 20329
-        },
-        {
-          "id": "komi-store",
-          "name": "Komi Store",
-          "repo": "komi-store/komi-store",
-          "stars": 20317
-        },
-        {
-          "id": "codex-auth-helper",
-          "name": "Codex Auth Helper",
-          "repo": "zhishile/codex-auth-helper",
-          "stars": 20295
-        },
-        {
-          "id": "img2threejs",
-          "name": "Img2threejs",
-          "repo": "img2threejs/img2threejs",
-          "stars": 20227
-        },
-        {
-          "id": "brag",
-          "name": "Brag",
-          "repo": "latent-spaces/brag",
-          "stars": 20204
-        },
-        {
-          "id": "deepresearch",
-          "name": "DeepResearch",
-          "repo": "Alibaba-NLP/DeepResearch",
-          "stars": 20099
-        },
-        {
-          "id": "notebooklm-py",
-          "name": "Notebooklm Py",
-          "repo": "teng-lin/notebooklm-py",
-          "stars": 20091
-        },
-        {
-          "id": "ty",
-          "name": "Ty",
-          "repo": "astral-sh/ty",
-          "stars": 20021
-        },
-        {
-          "id": "deep-research",
-          "name": "Deep Research",
-          "repo": "dzhng/deep-research",
-          "stars": 19875
-        },
-        {
-          "id": "rocketride-server",
-          "name": "Rocketride Server",
-          "repo": "rocketride-org/rocketride-server",
-          "stars": 19827
-        },
-        {
-          "id": "claude-video",
-          "name": "Claude Video",
-          "repo": "bradautomates/claude-video",
-          "stars": 19824
-        },
-        {
-          "id": "pdf-inspector",
-          "name": "Pdf Inspector",
-          "repo": "firecrawl/pdf-inspector",
-          "stars": 19821
-        },
-        {
-          "id": "pua",
-          "name": "Pua",
-          "repo": "tanweai/pua",
-          "stars": 19794
-        },
-        {
-          "id": "lifeos",
-          "name": "LifeOS",
-          "repo": "danielmiessler/LifeOS",
-          "stars": 19695
-        },
-        {
-          "id": "cockpit-tools",
-          "name": "Cockpit Tools",
-          "repo": "jlcodes99/cockpit-tools",
-          "stars": 19694
-        },
-        {
-          "id": "pdfcraft",
-          "name": "Pdfcraft",
-          "repo": "storytold/pdfcraft",
-          "stars": 19475
-        },
-        {
-          "id": "dia",
-          "name": "Dia",
-          "repo": "nari-labs/dia",
-          "stars": 19408
-        },
-        {
-          "id": "hermes-webui",
-          "name": "Hermes Webui",
-          "repo": "nesquena/hermes-webui",
-          "stars": 19381
-        },
-        {
-          "id": "ccusage",
-          "name": "Ccusage",
-          "repo": "ccusage/ccusage",
-          "stars": 19321
-        },
-        {
-          "id": "opengym",
-          "name": "OpenGym",
-          "repo": "DuarteSantos8/openGym",
-          "stars": 19168
-        },
-        {
-          "id": "xerj",
-          "name": "Xerj",
-          "repo": "xerj-org/xerj",
-          "stars": 18970
-        },
-        {
-          "id": "iii",
-          "name": "Iii",
-          "repo": "iii-hq/iii",
-          "stars": 18912
-        },
-        {
-          "id": "json-render",
-          "name": "Json Render",
-          "repo": "vercel-labs/json-render",
-          "stars": 18901
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "ego-lite",
-          "name": "Ego Lite",
-          "repo": "citrolabs/ego-lite",
-          "stars": 21550,
-          "gain": 21550
-        },
-        {
-          "id": "filee",
-          "name": "Filee",
-          "repo": "KnifeLemon/Filee",
-          "stars": 21536,
-          "gain": 21536
-        },
-        {
-          "id": "openshell",
-          "name": "OpenShell",
-          "repo": "NVIDIA/OpenShell",
-          "stars": 21060,
-          "gain": 21060
-        },
-        {
-          "id": "openspeedy",
-          "name": "OpenSpeedy",
-          "repo": "game1024/OpenSpeedy",
-          "stars": 20725,
-          "gain": 20725
-        },
-        {
-          "id": "voyager",
-          "name": "Voyager",
-          "repo": "voyager-crew/voyager",
-          "stars": 20539,
-          "gain": 20539
-        }
-      ],
-      "rollupZh": "今日焦点包括：研究界用逆向博弈论与机制设计约束AI智能体，并用忠诚度测试检验“超级智能”；工具侧则爆出Postman静默安装AI插件的争议，以及本地模型解读权重的新玩法。GitHub年度数据则显示，开发者借助智能体把提交与推送量推至新高。",
-      "rollupEn": "Today's highlights: researchers look to reverse game theory and mechanism design to keep AI agents in check, alongside loyalty tests for “super intelligence.” On the tooling side, users report Postman silently installing AI plugins, while a laptop-run Qwen model interprets its own weights. GitHub's Octoverse shows agent-driven commits and pushes hitting new highs.",
       "failures": []
     }
   ]

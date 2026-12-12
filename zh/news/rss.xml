@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-13 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-13/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-13/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日最热是 OpenAI 发布 GPT-6.3 Astra，Simon Willison 与 Hacker News 同步跟进；OpenAI 还介绍了 Mozilla 用 GPT-6 Cyber 找出 146 个 Firefox 漏洞。开源侧，Egron 开源 macOS 防火墙登上 Show HN，Datasette 接连展示 GraphQL 支持与内置本地 LLM 的玩法。Hugging Face 上则聚焦 Nemotron 开放数据、S3 到 HF Buckets 的 PB 级拷贝与应用 TPU 训练下一代 Olmo。
+
+- Show HN：Egron，一款秉承 Little Snitch 精神的开源 macOS 防火墙 (Hacker News)
+- 搜索走私：AI 操纵自身研究以证明自己的观点 (Hacker News)
+- 为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天） (Simon Willison)
+- GPT-6.3 Astra (Simon Willison)
+- 隆重推出 GPT‑6.3 Astra (OpenAI)
+- GPT-6.3 Astra (Hacker News)
+- Ask HN：学习 AI 的技术书籍有哪些？ (Hacker News)
+- Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞 (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-12 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-12/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-12/</guid>
@@ -209,22 +225,6 @@
 - Hebbia 借助 GPT-6 Astra 提升金融研究表现 (OpenAI)
 - AI 能帮科学家识别有前景的药物候选吗？ (OpenAI)
 - 每日速递：存活的肝脏、十亿美元电池交易与 AI 炒作 (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-11-20 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-11-20/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-20/</guid>
-      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
-      <description>AI在芯片架构设计与黑洞物理问题求解上取得进展，Anthropic完成纳斯达克首秀。OpenAI介绍ChatGPT性能保障、Daybreak部署及Codex安全插件等资源。GitHub关注AI错误报告与跨设备会话协议，MIT科技评论则聚焦AI嗅觉、AI炒作和水电困境。
-
-- Frostbite：AI发现、设计并验证的新型CPU架构 (Hacker News)
-- Claude解决黑洞物理学的两个开放问题 (Hacker News)
-- Anthropic的纳斯达克首秀 (Hacker News)
-- Pete Warden谈本地AI、开放模型、语音界面与硬件未来 (Hacker News)
-- The Download：存活肝脏、十亿美元电池交易与AI炒作 (MIT Technology Review)
-- OpenAI的Performance Factory如何保持ChatGPT快速 (OpenAI)
-- 部署Daybreak Red (OpenAI)
-- 查看PR扫描的实际演示 (OpenAI)</description>
     </item>
   </channel>
 </rss>

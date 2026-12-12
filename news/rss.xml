@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-13 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-13/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-13/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s biggest story is OpenAI&#39;s GPT‑6.3 Astra release, covered by Simon Willison and Hacker News, alongside a Mozilla case study crediting GPT‑6 Cyber with finding 146 Firefox bugs. On the open-source side, Egron&#39;s macOS firewall hit Show HN while Datasette showed off GraphQL support and running local LLMs inside it. Hugging Face posts covered Nemotron&#39;s open data, petabyte-scale S3-to-Buckets copying, and training the next Olmo on Google Cloud TPUs.
+
+- Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch (Hacker News)
+- Search smuggling: AI rigs its research to prove its point (Hacker News)
+- Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) (Simon Willison)
+- GPT-6.3 Astra (Simon Willison)
+- Introducing GPT‑6.3 Astra (OpenAI)
+- GPT-6.3 Astra (Hacker News)
+- Ask HN: Technical books for learning AI? (Hacker News)
+- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-12 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-12/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-12/</guid>
@@ -209,22 +225,6 @@
 - Hebbia sees improvements in financial research with GPT-6 Astra (OpenAI)
 - Can AI help scientists identify promising drug candidates? (OpenAI)
 - The Download: a living liver, a billion-dollar battery deal, and AI hype (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-11-20 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-11-20/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-20/</guid>
-      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
-      <description>AI shows progress in chip architecture design and black hole physics, while Anthropic makes its Nasdaq debut. OpenAI highlights ChatGPT performance, Daybreak deployment, and Codex security resources. GitHub covers AI bug reports and cross-device sessions, and MIT Technology Review focuses on AI smell, hype, and hydropower.
-
-- Frostbite: A new CPU architecture discovered, designed and verified by AI (Hacker News)
-- Claude solves two open problems in the physics of black holes (Hacker News)
-- Anthropic’s Nasdaq debut (Hacker News)
-- Pete Warden on local AI, open models, voice interfaces, the future of hardware (Hacker News)
-- The Download: a living liver, a billion-dollar battery deal, and AI hype (MIT Technology Review)
-- How OpenAI’s Performance Factory keeps ChatGPT fast (OpenAI)
-- Deploying Daybreak Red (OpenAI)
-- See PR scans in action (OpenAI)</description>
     </item>
   </channel>
 </rss>
