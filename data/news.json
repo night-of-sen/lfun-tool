@@ -1,6 +1,342 @@
 {
-  "updatedAt": "2026-12-13T14:25:59.892Z",
+  "updatedAt": "2026-12-13T16:33:01.278Z",
   "days": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "source": "Hacker News",
+          "date": "2026-12-13",
+          "ecosystems": [],
+          "zhTitle": "面向开放权重模型的确定性 BitTorrent 信息哈希",
+          "zh": "为开放权重模型提供确定性种子哈希的打包规范。",
+          "en": "A packing spec giving open-weight models deterministic BitTorrent infohashes."
+        },
+        {
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "source": "Simon Willison",
+          "date": "2026-12-11",
+          "ecosystems": [],
+          "zhTitle": "为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天）",
+          "zh": "Datasette 新增 GraphQL 支持，可由 Agent 组装查询。",
+          "en": "Datasette gains GraphQL support, with queries assembled via Datasette Agent."
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "source": "Simon Willison",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "GPT-6.3 Astra",
+          "zh": "Simon Willison 发布关于 GPT-6.3 Astra 的文章。",
+          "en": "Simon Willison publishes a post on GPT-6.3 Astra."
+        },
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "隆重推出 GPT‑6.3 Astra",
+          "zh": "OpenAI 正式发布 GPT‑6.3 Astra。",
+          "en": "OpenAI announces GPT-6.3 Astra."
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+          "zh": "Mozilla 借助 GPT-6 Cyber 找出 146 个 Firefox 缺陷。",
+          "en": "How Mozilla used GPT-6 Cyber to uncover 146 Firefox bugs."
+        },
+        {
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "link": "https://huggingface.co/blog/training-swarms-part-2",
+          "source": "Hugging Face",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "群体、单体、留言板与 Artifactory：让群体对话何时才有帮助？",
+          "zh": "Hugging Face 探讨多智能体群体通信何时带来收益。",
+          "en": "Hugging Face asks when letting a swarm of agents talk actually helps."
+        },
+        {
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "link": "https://huggingface.co/blog/hf-s3ream",
+          "source": "Hugging Face",
+          "date": "2026-12-11",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "zh": "Hugging Face 介绍 S3 到 Buckets 的 PB 级流式复制。",
+          "en": "Streaming petabyte-scale copies from Amazon S3 into Hugging Face Buckets."
+        },
+        {
+          "title": "Update on the May 2026 GitHub security incident",
+          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "source": "GitHub Blog",
+          "date": "2026-12-10",
+          "ecosystems": [],
+          "zhTitle": "2026 年 5 月 GitHub 安全事件的最新进展",
+          "zh": "GitHub 通报 2026 年 5 月安全事件的最新情况。",
+          "en": "GitHub shares an update on the May 2026 security incident."
+        },
+        {
+          "title": "The Open Data Behind Nemotron Models",
+          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "source": "Hugging Face",
+          "date": "2026-12-10",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "Nemotron 模型背后的开放数据",
+          "zh": "NVIDIA 介绍支撑 Nemotron 模型的开放数据。",
+          "en": "NVIDIA on the open data behind its Nemotron models."
+        }
+      ],
+      "toolsNew": [
+        {
+          "id": "claude-code-skills",
+          "name": "Claude Code Skills",
+          "repo": "VoltAgent/claude-code-skills",
+          "stars": 38056
+        },
+        {
+          "id": "rustyfiles",
+          "name": "Rustyfiles",
+          "repo": "gelenmedya/rustyfiles",
+          "stars": 8466
+        },
+        {
+          "id": "apple-design-skill",
+          "name": "Apple Design Skill",
+          "repo": "dickwu/apple-design-skill",
+          "stars": 8096
+        },
+        {
+          "id": "netcatty",
+          "name": "Netcatty",
+          "repo": "binaricat/Netcatty",
+          "stars": 8001
+        },
+        {
+          "id": "trpc",
+          "name": "Trpc",
+          "repo": "trpc/trpc",
+          "stars": 41016
+        },
+        {
+          "id": "styled-components",
+          "name": "Styled Components",
+          "repo": "styled-components/styled-components",
+          "stars": 41002
+        },
+        {
+          "id": "ruoyi-vue-pro",
+          "name": "Ruoyi Vue Pro",
+          "repo": "YunaiV/ruoyi-vue-pro",
+          "stars": 40973
+        },
+        {
+          "id": "hyprland",
+          "name": "Hyprland",
+          "repo": "hyprwm/Hyprland",
+          "stars": 40968
+        },
+        {
+          "id": "vue2-elm",
+          "name": "Vue2 Elm",
+          "repo": "bailicangdu/vue2-elm",
+          "stars": 40930
+        },
+        {
+          "id": "polars",
+          "name": "Polars",
+          "repo": "pola-rs/polars",
+          "stars": 40835
+        },
+        {
+          "id": "tidb",
+          "name": "Tidb",
+          "repo": "pingcap/tidb",
+          "stars": 40832
+        },
+        {
+          "id": "chatglm-6b",
+          "name": "ChatGLM 6B",
+          "repo": "zai-org/ChatGLM-6B",
+          "stars": 40802
+        },
+        {
+          "id": "chakra-ui",
+          "name": "Chakra Ui",
+          "repo": "chakra-ui/chakra-ui",
+          "stars": 40796
+        },
+        {
+          "id": "tailscale",
+          "name": "Tailscale",
+          "repo": "tailscale/tailscale",
+          "stars": 40770
+        },
+        {
+          "id": "halo",
+          "name": "Halo",
+          "repo": "halo-dev/halo",
+          "stars": 40673
+        },
+        {
+          "id": "50projects50days",
+          "name": "50projects50days",
+          "repo": "bradtraversy/50projects50days",
+          "stars": 40623
+        },
+        {
+          "id": "github-chinese",
+          "name": "Github Chinese",
+          "repo": "maboloshi/github-chinese",
+          "stars": 40619
+        },
+        {
+          "id": "searxng",
+          "name": "Searxng",
+          "repo": "searxng/searxng",
+          "stars": 40492
+        },
+        {
+          "id": "fiber",
+          "name": "Fiber",
+          "repo": "gofiber/fiber",
+          "stars": 40480
+        },
+        {
+          "id": "awesome-english-ebooks",
+          "name": "Awesome English Ebooks",
+          "repo": "hehonghui/awesome-english-ebooks",
+          "stars": 40458
+        },
+        {
+          "id": "shellcheck",
+          "name": "Shellcheck",
+          "repo": "koalaman/shellcheck",
+          "stars": 40456
+        },
+        {
+          "id": "wrk",
+          "name": "Wrk",
+          "repo": "wg/wrk",
+          "stars": 40430
+        },
+        {
+          "id": "ink",
+          "name": "Ink",
+          "repo": "vadimdemedes/ink",
+          "stars": 40387
+        },
+        {
+          "id": "esbuild",
+          "name": "Esbuild",
+          "repo": "evanw/esbuild",
+          "stars": 40334
+        },
+        {
+          "id": "video-js",
+          "name": "Video.js",
+          "repo": "videojs/video.js",
+          "stars": 40311
+        },
+        {
+          "id": "insomnia",
+          "name": "Insomnia",
+          "repo": "Kong/insomnia",
+          "stars": 40224
+        },
+        {
+          "id": "awesome-deepseek-integration",
+          "name": "Awesome Deepseek Integration",
+          "repo": "deepseek-ai/awesome-deepseek-integration",
+          "stars": 40181
+        },
+        {
+          "id": "dioxus",
+          "name": "Dioxus",
+          "repo": "DioxusLabs/dioxus",
+          "stars": 40146
+        },
+        {
+          "id": "chattts",
+          "name": "ChatTTS",
+          "repo": "2noise/ChatTTS",
+          "stars": 40066
+        },
+        {
+          "id": "everyone-can-use-english",
+          "name": "Everyone Can Use English",
+          "repo": "ZuodaoTech/everyone-can-use-english",
+          "stars": 40058
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "trpc",
+          "name": "Trpc",
+          "repo": "trpc/trpc",
+          "stars": 41016,
+          "gain": 41016
+        },
+        {
+          "id": "styled-components",
+          "name": "Styled Components",
+          "repo": "styled-components/styled-components",
+          "stars": 41002,
+          "gain": 41002
+        },
+        {
+          "id": "ruoyi-vue-pro",
+          "name": "Ruoyi Vue Pro",
+          "repo": "YunaiV/ruoyi-vue-pro",
+          "stars": 40973,
+          "gain": 40973
+        },
+        {
+          "id": "hyprland",
+          "name": "Hyprland",
+          "repo": "hyprwm/Hyprland",
+          "stars": 40968,
+          "gain": 40968
+        },
+        {
+          "id": "vue2-elm",
+          "name": "Vue2 Elm",
+          "repo": "bailicangdu/vue2-elm",
+          "stars": 40930,
+          "gain": 40930
+        },
+        {
+          "id": "polars",
+          "name": "Polars",
+          "repo": "pola-rs/polars",
+          "stars": 40835,
+          "gain": 40835
+        }
+      ],
+      "rollupZh": "今日 OpenAI 发布 GPT‑6.3 Astra，并公布 Mozilla 借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞的案例。开源与工具侧，Datasette 新增 GraphQL 支持，Hugging Face 展示了 PB 级 S3 流式复制与 Nemotron 模型背后的开放数据；此外还有面向开放权重模型的确定性 BitTorrent 打包规范与 GitHub 安全事件更新。",
+      "rollupEn": "OpenAI released GPT-6.3 Astra and detailed how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. On the open-source side, Datasette added GraphQL support, Hugging Face covered petabyte-scale S3 streaming copies and the open data behind Nemotron, alongside a deterministic BitTorrent packing spec for open-weight models and a GitHub security incident update.",
+      "failures": []
+    },
     {
       "date": "2026-12-13",
       "items": [
@@ -8758,368 +9094,6 @@
       ],
       "rollupZh": "今日，OpenAI 一端连发多项更新：GPT‑6 Cyber 面向对齐的网络安全智能体，并公布 Cult.fit、Merge 等企业用例与负责任 AI 基础设施标准。开发者侧，GitHub Octoverse 显示 2026 年提交与推送创新高，智能体成为主要构建方式，同时 Claude Code 被指泄露邮箱地址。政策与风险方面，得州 AI 数据中心热潮或告终结，库班则指控 Facebook 明知故犯投放 AI 深度伪造诈骗广告。",
       "rollupEn": "OpenAI had a busy day: GPT-6 Cyber targets aligned cybersecurity agents, alongside enterprise case studies from Cult.fit and Merge and a new responsible-AI infrastructure standard. On the developer side, GitHub's Octoverse shows commits and pushes hitting new highs in 2026 as agents take over building, while Claude Code was reported to leak email addresses. Elsewhere, Texas's AI data center boom may be over, and Mark Cuban accused Facebook of knowingly running AI deepfake scam ads.",
-      "failures": []
-    },
-    {
-      "date": "2026-11-05",
-      "items": [
-        {
-          "title": "Qualcomm Cloud AI 100 Ultra – 150W AI Accelerator Card with 128GB at 548GB/s",
-          "link": "https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra",
-          "source": "Hacker News",
-          "date": "2026-11-04",
-          "zhTitle": "高通 Cloud AI 100 Ultra：150W、128GB 显存、548GB/s 带宽的 AI 加速卡",
-          "zh": "高通推出150W的Cloud AI 100 Ultra加速卡，配128GB内存与548GB/s带宽。",
-          "en": "Qualcomm unveils the 150W Cloud AI 100 Ultra accelerator card with 128GB memory at 548GB/s."
-        },
-        {
-          "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
-          "link": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-04",
-          "zhTitle": "得州曾是AI数据中心建设的新中心，如今这一势头或已终结",
-          "zh": "报道称得州作为AI数据中心建设新中心的地位可能不再成立。",
-          "en": "Texas was the new epicenter of AI data center buildout—that may now be over."
-        },
-        {
-          "title": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
-          "link": "https://news.ycombinator.com/item?id=50368804",
-          "source": "Hacker News",
-          "date": "2026-11-04",
-          "zhTitle": "Launch HN：Kino AI（YC S23）——AI 媒体管理器与视频编辑器",
-          "zh": "YC S23 项目Kino AI在HN发布AI媒体管理与视频编辑工具。",
-          "en": "YC S23 startup Kino AI launches an AI media manager and video editor on HN."
-        },
-        {
-          "title": "Progress on provable inference for large language models",
-          "link": "https://www.anthropic.com/research/provable-inference",
-          "source": "Hacker News",
-          "date": "2026-11-04",
-          "zhTitle": "大语言模型可证明推理的研究进展",
-          "zh": "Anthropic公布大语言模型可证明推理（provable inference）方面的进展。",
-          "en": "Anthropic shares progress on provable inference for large language models."
-        },
-        {
-          "title": "Kimi K3.1 Pro model weights are out",
-          "link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-          "source": "Hacker News",
-          "date": "2026-11-04",
-          "zhTitle": "Kimi K3.1 Pro 模型权重已发布",
-          "zh": "Kimi K3.1 Pro的模型权重已在Hugging Face上公开。",
-          "en": "Kimi K3.1 Pro model weights are now released on Hugging Face."
-        },
-        {
-          "title": "OpenAI to acquire Pierre Computer Company",
-          "link": "https://openai.com/index/openai-to-acquire-pierre/",
-          "source": "Hacker News",
-          "date": "2026-11-04",
-          "zhTitle": "OpenAI 将收购 Pierre Computer Company",
-          "zh": "OpenAI宣布将收购Pierre Computer Company。",
-          "en": "OpenAI announces it will acquire Pierre Computer Company."
-        },
-        {
-          "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-          "link": "https://openai.com/index/openai-to-acquire-pierre",
-          "source": "OpenAI",
-          "date": "2026-11-04",
-          "zhTitle": "OpenAI 将收购 Pierre Computer Company, Inc.",
-          "zh": "OpenAI官网发文宣布收购Pierre Computer Company, Inc.。",
-          "en": "OpenAI posts that it is acquiring Pierre Computer Company, Inc."
-        },
-        {
-          "title": "A thousand fewer paths to root",
-          "link": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-          "source": "OpenAI",
-          "date": "2026-11-04",
-          "zhTitle": "少了一千条通往 root 的路径",
-          "zh": "OpenAI发文介绍削减系统中上千条提权至root路径的工作。",
-          "en": "OpenAI describes work eliminating a thousand paths to root access."
-        },
-        {
-          "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-          "link": "https://openai.com/index/daybreak-red-aws-govcloud",
-          "source": "OpenAI",
-          "date": "2026-11-04",
-          "zhTitle": "Daybreak Red 现已在 AWS GovCloud（美国东部）上线",
-          "zh": "Daybreak Red现已在AWS GovCloud美东区域可用。",
-          "en": "Daybreak Red is now available in AWS GovCloud (US-East)."
-        },
-        {
-          "title": "Introducing Images 2.6",
-          "link": "https://openai.com/index/introducing-images-2-6",
-          "source": "OpenAI",
-          "date": "2026-11-04",
-          "zhTitle": "推出 Images 2.6",
-          "zh": "OpenAI发布Images 2.6。",
-          "en": "OpenAI introduces Images 2.6."
-        },
-        {
-          "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-          "link": "https://openai.com/index/devrev-enterprise-self-service",
-          "source": "OpenAI",
-          "date": "2026-11-04",
-          "zhTitle": "DevRev 借助 GPT-6.1 Sol 实现自主自助服务",
-          "zh": "DevRev用GPT-6.1 Sol打造自主企业自助服务。",
-          "en": "DevRev delivers autonomous self-service using GPT-6.1 Sol."
-        },
-        {
-          "title": "The Download: controlling AI agents and &#8220;Super Intelligence&#8221; loyalty tests",
-          "link": "https://www.technologyreview.com/2026/11/03/1147940/the-download-controlling-ai-agents-trump-super-intelligence/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-03",
-          "zhTitle": "The Download：控制AI智能体与“超级智能”忠诚度测试",
-          "zh": "本期Download关注AI智能体管控与“超级智能”忠诚度测试。",
-          "en": "The Download covers controlling AI agents and \"super intelligence\" loyalty tests."
-        },
-        {
-          "title": "How “reverse game theory” could keep AI agents in check",
-          "link": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-03",
-          "zhTitle": "“逆向博弈论”如何约束AI智能体",
-          "zh": "文章探讨用逆向博弈论的机制设计来约束AI智能体、服务对齐。",
-          "en": "How \"reverse game theory\" and mechanism design could keep AI agents in check."
-        },
-        {
-          "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-          "link": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-          "source": "GitHub Blog",
-          "date": "2026-10-28",
-          "zhTitle": "Octoverse：2026 年开发者用智能体开发，提交与推送创新高",
-          "zh": "GitHub Octoverse显示2026年提交与推送量因智能体开发创新高。",
-          "en": "Octoverse: commits and pushes hit new highs in 2026 as developers build with agents."
-        },
-        {
-          "title": "The bridge to agent-scale Git infrastructure",
-          "link": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
-          "source": "GitHub Blog",
-          "date": "2026-10-21",
-          "zhTitle": "通往智能体规模 Git 基础设施的桥梁",
-          "zh": "GitHub工程博客介绍支撑智能体规模负载的Git基础设施改造。",
-          "en": "GitHub engineering on building the bridge to agent-scale Git infrastructure."
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "dsh-desktop-2",
-          "name": "Dsh Desktop",
-          "repo": "dataelement/dsh-desktop",
-          "stars": 17403
-        },
-        {
-          "id": "ai-goofish-monitor",
-          "name": "Ai Goofish Monitor",
-          "repo": "Usagi-org/ai-goofish-monitor",
-          "stars": 17264
-        },
-        {
-          "id": "awesome-codex-skills",
-          "name": "Awesome Codex Skills",
-          "repo": "composio-community/awesome-codex-skills",
-          "stars": 17202
-        },
-        {
-          "id": "video-shotcraft",
-          "name": "Video Shotcraft",
-          "repo": "Vincentwei1021/video-shotcraft",
-          "stars": 17150
-        },
-        {
-          "id": "edict",
-          "name": "Edict",
-          "repo": "cft0808/edict",
-          "stars": 17049
-        },
-        {
-          "id": "ag-ui",
-          "name": "Ag Ui",
-          "repo": "ag-ui-protocol/ag-ui",
-          "stars": 17029
-        },
-        {
-          "id": "ai-berkshire",
-          "name": "Ai Berkshire",
-          "repo": "xbtlin/ai-berkshire",
-          "stars": 17017
-        },
-        {
-          "id": "huobao-drama",
-          "name": "Huobao Drama",
-          "repo": "chatfire-AI/huobao-drama",
-          "stars": 17016
-        },
-        {
-          "id": "xiaohongshu-mcp",
-          "name": "Xiaohongshu Mcp",
-          "repo": "xpzouying/xiaohongshu-mcp",
-          "stars": 16918
-        },
-        {
-          "id": "gpu-unlock",
-          "name": "Gpu Unlock",
-          "repo": "Zagitta/gpu-unlock",
-          "stars": 16882
-        },
-        {
-          "id": "deepcode",
-          "name": "DeepCode",
-          "repo": "HKUDS/DeepCode",
-          "stars": 16804
-        },
-        {
-          "id": "kittentts",
-          "name": "KittenTTS",
-          "repo": "KittenML/KittenTTS",
-          "stars": 16800
-        },
-        {
-          "id": "awesome-ai-apps",
-          "name": "Awesome Ai Apps",
-          "repo": "Arindam200/awesome-ai-apps",
-          "stars": 16714
-        },
-        {
-          "id": "freetoken",
-          "name": "FreeToken",
-          "repo": "FlashML-org/FreeToken",
-          "stars": 16667
-        },
-        {
-          "id": "artemis",
-          "name": "Artemis",
-          "repo": "google/artemis",
-          "stars": 16654
-        },
-        {
-          "id": "web-ui",
-          "name": "Web Ui",
-          "repo": "browser-use/web-ui",
-          "stars": 16645
-        },
-        {
-          "id": "openwa",
-          "name": "OpenWA",
-          "repo": "rmyndharis/OpenWA",
-          "stars": 16536
-        },
-        {
-          "id": "vphone-cli",
-          "name": "Vphone Cli",
-          "repo": "Lakr233/vphone-cli",
-          "stars": 16508
-        },
-        {
-          "id": "opensandbox",
-          "name": "OpenSandbox",
-          "repo": "opensandbox-group/OpenSandbox",
-          "stars": 16460
-        },
-        {
-          "id": "valdi",
-          "name": "Valdi",
-          "repo": "Snapchat/Valdi",
-          "stars": 16380
-        },
-        {
-          "id": "omnivoice",
-          "name": "OmniVoice",
-          "repo": "k2-fsa/OmniVoice",
-          "stars": 16308
-        },
-        {
-          "id": "nano-vllm",
-          "name": "Nano Vllm",
-          "repo": "GeeeekExplorer/nano-vllm",
-          "stars": 16300
-        },
-        {
-          "id": "bentopdf",
-          "name": "Bentopdf",
-          "repo": "alam00000/bentopdf",
-          "stars": 16255
-        },
-        {
-          "id": "cc-connect",
-          "name": "Cc Connect",
-          "repo": "chenhg5/cc-connect",
-          "stars": 16249
-        },
-        {
-          "id": "zvec",
-          "name": "Zvec",
-          "repo": "alibaba/zvec",
-          "stars": 16188
-        },
-        {
-          "id": "claude-obsidian",
-          "name": "Claude Obsidian",
-          "repo": "AgriciDaniel/claude-obsidian",
-          "stars": 16185
-        },
-        {
-          "id": "openharness",
-          "name": "OpenHarness",
-          "repo": "HKUDS/OpenHarness",
-          "stars": 16165
-        },
-        {
-          "id": "figma-context-mcp",
-          "name": "Figma Context MCP",
-          "repo": "GLips/Figma-Context-MCP",
-          "stars": 16165
-        },
-        {
-          "id": "agent-desktop",
-          "name": "Agent Desktop",
-          "repo": "vercel-labs/agent-desktop",
-          "stars": 16033
-        },
-        {
-          "id": "ziwei-doushu",
-          "name": "Ziwei Doushu",
-          "repo": "Renhuai123/ziwei-doushu",
-          "stars": 16024
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "dsh-desktop-2",
-          "name": "Dsh Desktop",
-          "repo": "dataelement/dsh-desktop",
-          "stars": 17403,
-          "gain": 17403
-        },
-        {
-          "id": "ai-goofish-monitor",
-          "name": "Ai Goofish Monitor",
-          "repo": "Usagi-org/ai-goofish-monitor",
-          "stars": 17264,
-          "gain": 17264
-        },
-        {
-          "id": "awesome-codex-skills",
-          "name": "Awesome Codex Skills",
-          "repo": "composio-community/awesome-codex-skills",
-          "stars": 17202,
-          "gain": 17202
-        },
-        {
-          "id": "video-shotcraft",
-          "name": "Video Shotcraft",
-          "repo": "Vincentwei1021/video-shotcraft",
-          "stars": 17150,
-          "gain": 17150
-        },
-        {
-          "id": "edict",
-          "name": "Edict",
-          "repo": "cft0808/edict",
-          "stars": 17049,
-          "gain": 17049
-        }
-      ],
-      "rollupZh": "今日OpenAI动作密集：宣布收购Pierre Computer Company，并发布Images 2.6、Daybreak Red上线AWS GovCloud。研究侧，Anthropic公布大模型可证明推理进展，MIT科技评论探讨用逆向博弈论约束AI智能体。此外Kimi K3.1 Pro权重开源，GitHub数据显示2026年智能体开发推动提交与推送创新高。",
-      "rollupEn": "OpenAI had a busy day: it announced the acquisition of Pierre Computer Company, launched Images 2.6, and brought Daybreak Red to AWS GovCloud. On research, Anthropic shared progress on provable inference while MIT Technology Review explored reverse game theory for keeping AI agents in check. Kimi K3.1 Pro weights were released, and GitHub's Octoverse shows agent-driven development pushing commits and pushes to new highs in 2026.",
       "failures": []
     }
   ]

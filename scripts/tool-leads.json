@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:18:23.559Z",
+  "generatedAt": "2026-12-13T16:31:08.499Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -7848,6 +7848,126 @@
     "locally-uncensored": {
       "en": "Free, open source desktop app for Windows and Linux users wanting local chat, image and video generation and a coding agent, no Docker or cloud.",
       "zh": "免费开源桌面应用，本地提供聊天、图像视频生成与编程智能体，无需Docker或云端。"
+    },
+    "vue2-elm": {
+      "en": "A large single page application with 45 pages built on vue2 and vuex, useful for developers studying a multi-page Vue2 project structure.",
+      "zh": "一个基于 vue2 和 vuex 构建的 45 页大型单页应用，适合开发者参考多页面 Vue2 项目的结构。"
+    },
+    "trpc": {
+      "en": "A framework for developers building APIs, offering end-to-end typesafe APIs with ease.",
+      "zh": "面向 API 开发者的框架，让端到端类型安全的 API 更易实现。"
+    },
+    "ruoyi-vue-pro": {
+      "en": "A Spring Boot and Vue admin system for developers building multi-tenant backends, with RBAC permissions, workflows, and mini-program support.",
+      "zh": "面向需要搭建多租户后台系统的开发者，基于 Spring Boot 与 Vue，提供权限管理、工作流与小程序支持。"
+    },
+    "hyprland": {
+      "en": "Hyprland is a dynamic tiling Wayland compositor for users who want a highly customizable, independent setup without sacrificing looks.",
+      "zh": "Hyprland 是面向希望高度自定义且不牺牲外观的用户的动态平铺 Wayland 合成器。"
+    },
+    "chakra-ui": {
+      "en": "Chakra UI is a component system for developers who build SaaS products and want to work faster.",
+      "zh": "Chakra UI 是一个组件系统，面向希望更快构建 SaaS 产品的开发者。"
+    },
+    "chatglm-6b": {
+      "en": "ChatGLM-6B is an open bilingual dialogue language model for developers building conversational applications.",
+      "zh": "ChatGLM-6B 是开源双语对话语言模型，供开发者构建对话类应用。"
+    },
+    "polars": {
+      "en": "A fast DataFrame query engine written in Rust for developers who need to query tabular data.",
+      "zh": "用 Rust 编写的快速 DataFrame 查询引擎，面向需要查询表格数据的开发者。"
+    },
+    "styled-components": {
+      "en": "For React developers: write fast, expressive styles for server components, streaming SSR, and React Native with one API.",
+      "zh": "面向 React 开发者：用一套 API 为服务端组件、流式 SSR 和 React Native 编写快速、表现力强的样式。"
+    },
+    "50projects50days": {
+      "en": "A set of 50+ mini web projects built with HTML, CSS and JavaScript, giving learners hands-on practice material.",
+      "zh": "一套用 HTML、CSS 和 JavaScript 编写的 50 多个迷你网页项目，为学习者提供动手练习素材。"
+    },
+    "tidb": {
+      "en": "For teams running unpredictable agentic workloads, TiDB offers ACID guarantees with native transactions, analytics, and vector search in one system.",
+      "zh": "面向负载难以预测的智能体应用，TiDB 提供 ACID 保障，支持事务、分析与向量搜索。"
+    },
+    "halo": {
+      "en": "Halo is an easy-to-use open-source website building tool for personal blogs, knowledge bases, corporate sites, and online stores.",
+      "zh": "Halo 是一款易用的开源建站工具，适用于个人博客、知识库、企业官网和在线商城。"
+    },
+    "github-chinese": {
+      "en": "A plugin that translates the GitHub interface into Chinese for users who prefer a Chinese UI.",
+      "zh": "一个把 GitHub 界面翻译成中文的插件，适合更习惯中文界面的用户。"
+    },
+    "tailscale": {
+      "en": "For teams and developers who need to connect devices securely, Tailscale provides WireGuard-based networking with two-factor authentication.",
+      "zh": "为需要安全连接设备的团队和开发者，Tailscale 提供基于 WireGuard 与双因素认证的网络连接。"
+    },
+    "awesome-english-ebooks": {
+      "en": "Readers who want English magazines such as The Economist, The New Yorker, The Guardian, Wired and The Atlantic can download free epub, mobi and pdf files, updated weekly.",
+      "zh": "为想读英语杂志的读者提供免费下载，涵盖经济学人、纽约客、卫报、连线、大西洋月刊等，支持epub、mobi、pdf格式，每周更新。"
+    },
+    "fiber": {
+      "en": "A Go web framework for developers who want an Express-inspired routing style.",
+      "zh": "面向 Go 开发者、借鉴 Express 风格的 Web 框架。"
+    },
+    "wrk": {
+      "en": "A modern HTTP benchmarking tool for developers who need to measure how a web service handles load.",
+      "zh": "一款现代 HTTP 基准测试工具，面向需要衡量 Web 服务负载处理能力的开发者。"
+    },
+    "shellcheck": {
+      "en": "ShellCheck is a static analysis tool for shell scripts, aimed at people who write and review shell scripts.",
+      "zh": "ShellCheck 是一款面向 shell 脚本编写者的静态分析工具。"
+    },
+    "esbuild": {
+      "en": "A fast bundler for web developers who need quick builds and dependency packaging.",
+      "zh": "面向需要快速构建和依赖打包的 Web 开发者的快速打包工具。"
+    },
+    "ink": {
+      "en": "Ink lets developers build interactive command-line apps using React components.",
+      "zh": "Ink 让开发者用 React 组件构建交互式命令行应用。"
+    },
+    "video-js": {
+      "en": "Video.js v10 is an open source media player framework for developers building media playback in HTML and React.",
+      "zh": "Video.js v10 是面向开发者的开源媒体播放器框架，用于在 HTML 和 React 中构建媒体播放功能。"
+    },
+    "dioxus": {
+      "en": "Dioxus is a fullstack app framework for developers building web, desktop, and mobile apps from one codebase.",
+      "zh": "Dioxus 是面向开发者的全栈应用框架，可用一套代码构建 Web、桌面和移动应用。"
+    },
+    "searxng": {
+      "en": "SearXNG is a free metasearch engine for privacy-conscious users; it aggregates results from various search services and databases without tracking or profiling users.",
+      "zh": "SearXNG 是免费元搜索引擎，面向注重隐私的用户，聚合多个搜索服务与数据库的结果，不追踪或分析用户。"
+    },
+    "awesome-deepseek-integration": {
+      "en": "A learning list for developers who want to integrate the DeepSeek API into popular software.",
+      "zh": "面向希望将 DeepSeek API 集成到常用软件中的开发者的学习清单。"
+    },
+    "everyone-can-use-english": {
+      "en": "A dev tool called Everyone Can Use English that helps English learners who want to use English in their work.",
+      "zh": "一个名为「人人都能用英语」的开发工具，面向希望在工作中使用英语的英语学习者。"
+    },
+    "chattts": {
+      "en": "A generative speech model for daily dialogue, for users who need speech generated for conversational scenarios.",
+      "zh": "面向日常对话场景的生成式语音模型，适合需要为对话生成语音的用户。"
+    },
+    "netcatty": {
+      "en": "Netcatty puts an SSH workspace, SFTP, and terminals in one place for developers working with remote servers.",
+      "zh": "Netcatty 把 SSH 工作区、SFTP 和终端整合在一起，方便开发者管理远程服务器。"
+    },
+    "claude-code-skills": {
+      "en": "A curated collection of 1000+ agent skills from official dev teams and the community, for developers using Claude Code, Codex, Gemini CLI, and Cursor.",
+      "zh": "面向使用 Claude Code、Cursor 等工具的开发者，收录官方团队与社区的 1000+ 智能体技能。"
+    },
+    "insomnia": {
+      "en": "An open-source, cross-platform API client for developers to work with GraphQL, REST, WebSockets, SSE and gRPC, with Cloud, Local and Git storage.",
+      "zh": "供开发者使用的开源跨平台 API 客户端，支持 GraphQL、REST、WebSockets、SSE 和 gRPC，并提供云端、本地和 Git 存储。"
+    },
+    "rustyfiles": {
+      "en": "A Rust-written file manager for Windows and macOS users who need tabs, dual panes, archive browsing and quick previews without freezing.",
+      "zh": "Windows 与 macOS 的 Rust 文件管理器，支持标签页、双窗格。"
+    },
+    "apple-design-skill": {
+      "en": "A design reviewer for developers building Flutter, Tauri, Electron, or React Native apps, checking UI/UX against Apple HIG inside Claude Code, Cursor, or Codex.",
+      "zh": "面向跨平台开发者，依据 Apple HIG 审查 UI/UX 设计。"
     }
   }
 }

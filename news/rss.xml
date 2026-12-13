@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-14 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-14/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI released GPT-6.3 Astra and detailed how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. On the open-source side, Datasette added GraphQL support, Hugging Face covered petabyte-scale S3 streaming copies and the open data behind Nemotron, alongside a deterministic BitTorrent packing spec for open-weight models and a GitHub security incident update.
+
+- Deterministic BitTorrent Infohashes for Open-Weight Models (Hacker News)
+- Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) (Simon Willison)
+- GPT-6.3 Astra (Simon Willison)
+- Introducing GPT‑6.3 Astra (OpenAI)
+- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)
+- Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face)
+- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)
+- Update on the May 2026 GitHub security incident (GitHub Blog)</description>
+    </item>
+    <item>
       <title>2026-12-13 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-13/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-13/</guid>
@@ -205,22 +221,6 @@
 - The Mythology of Conscious AI (Hacker News)
 - Pandex – Official European Law for AI Agents, over MCP (Hacker News)
 - The most misunderstood graph in AI just got a major update (MIT Technology Review)
-- Combatting adversarial distillation (OpenAI)
-- Hebbia sees improvements in financial research with GPT-6 Astra (OpenAI)
-- Can AI help scientists identify promising drug candidates? (OpenAI)
-- The Download: a living liver, a billion-dollar battery deal, and AI hype (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-11-21 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-11-21/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-21/</guid>
-      <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s focus is AI and the markets: an AI sell-off erased Nasdaq&#39;s 2026 gains, weighing on Anthropic&#39;s second trading day. On the research side, a paper proposes language models that rewrite their own weights, while MIT Technology Review covers a major update to AI&#39;s most misunderstood graph. OpenAI published work on countering adversarial distillation, MedChemBench, and the engineering behind ChatGPT&#39;s speed.
-
-- ClawDOS – An AI coding agent for DOS (Hacker News)
-- The most misunderstood graph in AI just got a major update (MIT Technology Review)
-- Language Models Can Rewrite Their Own Weights (Hacker News)
-- Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day (Hacker News)
 - Combatting adversarial distillation (OpenAI)
 - Hebbia sees improvements in financial research with GPT-6 Astra (OpenAI)
 - Can AI help scientists identify promising drug candidates? (OpenAI)

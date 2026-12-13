@@ -13731,5 +13731,215 @@
     "source": "README.md",
     "rawLength": 28268,
     "fetchedAt": "2026-12-12T17:17:11.009Z"
+  },
+  "trpc": {
+    "summary": "tRPC lets you build and consume fully typesafe APIs without schemas or code generation.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9577,
+    "fetchedAt": "2026-12-13T16:28:32.469Z"
+  },
+  "styled-components": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 36,
+    "fetchedAt": "2026-12-13T16:28:33.009Z"
+  },
+  "ruoyi-vue-pro": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 31242,
+    "fetchedAt": "2026-12-13T16:28:33.009Z"
+  },
+  "hyprland": {
+    "summary": "Hyprland is a 100% independent, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4202,
+    "fetchedAt": "2026-12-13T16:28:33.009Z"
+  },
+  "vue2-elm": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10877,
+    "fetchedAt": "2026-12-13T16:28:33.009Z"
+  },
+  "polars": {
+    "summary": "Polars is an analytical query engine written in Rust. Write your queries with the DataFrame API, in SQL, or mix both: they run through the same optimizer and the same engine. It is designed to be fast, easy to use and expressive. Key features are:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7202,
+    "fetchedAt": "2026-12-13T16:28:33.009Z"
+  },
+  "tidb": {
+    "summary": "TiDB (/’taɪdiːbi:/, \"Ti\" stands for Titanium) is an open-source, cloud-native, distributed SQL database designed for high availability, horizontal and vertical scalability, strong consistency, and high performance.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10127,
+    "fetchedAt": "2026-12-13T16:28:33.009Z"
+  },
+  "chatglm-6b": {
+    "summary": "ChatGLM-6B 是一个开源的、支持中英双语的对话语言模型，基于 General Language Model (GLM) 架构，具有 62 亿参数。结合模型量化技术，用户可以在消费级的显卡上进行本地部署（INT4 量化级别下最低只需 6GB 显存）。 ChatGLM-6B 使用了和 ChatGPT 相似的技术，针对中文问答和对话进行了优化。经过约 1T 标识符的中英双语训练，辅以监督微调、反馈自助、人类反馈强化学习等技术的加持，62 亿参数的 ChatGLM-6B 已经能生成相当符合人类偏好的回答，更多信息请参考我们的博客。欢迎通过 chatglm.cn 体验更大规模的 ChatGLM…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16999,
+    "fetchedAt": "2026-12-13T16:28:33.547Z"
+  },
+  "chakra-ui": {
+    "summary": "Chakra UI is a component system for building products with speed. Accessible React components for building high-quality web apps and design systems. Works with Next.js RSC",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6997,
+    "fetchedAt": "2026-12-13T16:28:33.547Z"
+  },
+  "tailscale": {
+    "summary": "Tailscale is primarily developed by the people at https://github.com/orgs/tailscale/people. For other contributors, see:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2976,
+    "fetchedAt": "2026-12-13T16:28:33.547Z"
+  },
+  "halo": {
+    "summary": "",
+    "docker": "docker run -d --name halo -p 8090:8090 -v ~/.halo2:/root/.halo2 halohub/halo:2.27",
+    "source": "README.md",
+    "rawLength": 3967,
+    "fetchedAt": "2026-12-13T16:28:33.547Z"
+  },
+  "50projects50days": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13051,
+    "fetchedAt": "2026-12-13T16:28:33.547Z"
+  },
+  "github-chinese": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21473,
+    "fetchedAt": "2026-12-13T16:28:33.547Z"
+  },
+  "searxng": {
+    "summary": "",
+    "docker": "",
+    "source": "README.rst",
+    "rawLength": 2296,
+    "fetchedAt": "2026-12-13T16:28:39.838Z"
+  },
+  "fiber": {
+    "summary": "Fiber requires Go version 1.26 or higher to run. If you need to install or upgrade Go, visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 39158,
+    "fetchedAt": "2026-12-13T16:28:39.838Z"
+  },
+  "awesome-english-ebooks": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1292,
+    "fetchedAt": "2026-12-13T16:28:39.838Z"
+  },
+  "shellcheck": {
+    "summary": "ShellCheck.net is always synchronized to the latest git commit, and is the easiest way to give ShellCheck a go. Tell your friends!",
+    "docker": "docker run --rm -v \"$PWD:/mnt\" koalaman/shellcheck:stable myscript\n# Or :v0.4.7 for that version, or :latest for daily builds",
+    "source": "README.md",
+    "rawLength": 21251,
+    "fetchedAt": "2026-12-13T16:28:39.838Z"
+  },
+  "wrk": {
+    "summary": "wrk is a modern HTTP benchmarking tool capable of generating significant load when run on a single multi-core CPU. It combines a multithreaded design with scalable event notification systems such as epoll and kqueue.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3497,
+    "fetchedAt": "2026-12-13T16:28:39.838Z"
+  },
+  "ink": {
+    "summary": "Ink provides the same component-based UI building experience that React offers in the browser, but for command-line apps. It uses Yoga to build Flexbox layouts in the terminal, so most CSS-like properties are available in Ink as well. If you are already familiar with React, you already know Ink.",
+    "docker": "",
+    "source": "readme.md",
+    "rawLength": 87468,
+    "fetchedAt": "2026-12-13T16:28:39.838Z"
+  },
+  "esbuild": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2104,
+    "fetchedAt": "2026-12-13T16:28:40.372Z"
+  },
+  "video-js": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3635,
+    "fetchedAt": "2026-12-13T16:28:40.372Z"
+  },
+  "insomnia": {
+    "summary": "Insomnia is an open-source, cross-platform API client for GraphQL, REST, WebSockets, Server-Sent Events (SSE), gRPC and any other HTTP compatible protocol.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8208,
+    "fetchedAt": "2026-12-13T16:28:40.372Z"
+  },
+  "awesome-deepseek-integration": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 104167,
+    "fetchedAt": "2026-12-13T16:28:40.372Z"
+  },
+  "dioxus": {
+    "summary": "Dioxus apps are styled with HTML and CSS. Use the built-in TailwindCSS support or load your favorite CSS library. Easily call into native code (objective-c, JNI, Web-Sys) for a perfect native touch.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11936,
+    "fetchedAt": "2026-12-13T16:28:40.372Z"
+  },
+  "chattts": {
+    "summary": "ChatTTS is a text-to-speech model designed specifically for dialogue scenarios such as LLM assistant.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11442,
+    "fetchedAt": "2026-12-13T16:28:40.372Z"
+  },
+  "everyone-can-use-english": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2368,
+    "fetchedAt": "2026-12-13T16:28:50.754Z"
+  },
+  "claude-code-skills": {
+    "summary": "Skills in this list are curated, not audited. They may be updated, modified, or replaced by their original maintainers at any time after being added here.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 267703,
+    "fetchedAt": "2026-12-13T16:28:50.754Z"
+  },
+  "rustyfiles": {
+    "summary": "rustyfiles keeps a name index of the local drives and answers searches from it. Searching every subfolder of a user folder with 3.6 million files and folders for \"rapor\", timed until the results on screen stopped changing:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 37239,
+    "fetchedAt": "2026-12-13T16:29:54.581Z"
+  },
+  "apple-design-skill": {
+    "summary": "Design heritage draws on Apple's archived guidelines from the 1987 Apple Desktop Interface to the 2014 iOS 7 and OS X editions, summarized in references/heritage.md. It traces each of today's principles back to its older statement and test (the four consistency questions, the list of acceptable mode…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 15570,
+    "fetchedAt": "2026-12-13T16:29:54.581Z"
+  },
+  "netcatty": {
+    "summary": "Netcatty is a modern SSH client and terminal manager for macOS, Windows, and Linux, designed for developers, sysadmins, and DevOps engineers who need to manage multiple remote servers efficiently.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 22623,
+    "fetchedAt": "2026-12-13T16:29:54.581Z"
   }
 }

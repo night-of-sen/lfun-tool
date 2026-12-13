@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-14 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-14/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日 OpenAI 发布 GPT‑6.3 Astra，并公布 Mozilla 借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞的案例。开源与工具侧，Datasette 新增 GraphQL 支持，Hugging Face 展示了 PB 级 S3 流式复制与 Nemotron 模型背后的开放数据；此外还有面向开放权重模型的确定性 BitTorrent 打包规范与 GitHub 安全事件更新。
+
+- 面向开放权重模型的确定性 BitTorrent 信息哈希 (Hacker News)
+- 为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天） (Simon Willison)
+- GPT-6.3 Astra (Simon Willison)
+- 隆重推出 GPT‑6.3 Astra (OpenAI)
+- Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞 (OpenAI)
+- 群体、单体、留言板与 Artifactory：让群体对话何时才有帮助？ (Hugging Face)
+- 从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 (Hugging Face)
+- 2026 年 5 月 GitHub 安全事件的最新进展 (GitHub Blog)</description>
+    </item>
+    <item>
       <title>2026-12-13 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-13/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-13/</guid>
@@ -209,22 +225,6 @@
 - Hebbia借助GPT-6 Astra在金融研究中取得改进 (OpenAI)
 - AI能帮助科学家识别有前景的候选药物吗？ (OpenAI)
 - The Download：活体肝脏、十亿美元电池交易与AI炒作 (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-11-21 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-11-21/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-21/</guid>
-      <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今日焦点在 AI 与资本市场：AI 股抛售令纳斯达克回吐 2026 年全部涨幅，Anthropic 上市次日承压。研究侧，有论文提出语言模型可重写自身权重，MIT 科技评论解读 AI 最被误解图表的重大更新。OpenAI 则发布应对对抗性蒸馏、MedChemBench 及 ChatGPT 性能工程等内容。
-
-- ClawDOS：面向 DOS 的 AI 编程智能体 (Hacker News)
-- AI 领域最被误解的图表迎来重大更新 (MIT Technology Review)
-- 语言模型能够重写自身权重 (Hacker News)
-- AI 抛售拖累 Anthropic 上市次日，纳斯达克回吐 2026 年全部涨幅 (Hacker News)
-- 应对对抗性蒸馏 (OpenAI)
-- Hebbia 借助 GPT-6 Astra 提升金融研究表现 (OpenAI)
-- AI 能帮科学家识别有前景的药物候选吗？ (OpenAI)
-- 每日速递：存活的肝脏、十亿美元电池交易与 AI 炒作 (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

@@ -42543,7 +42543,9 @@
       "descEn": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent c",
       "pushedAt": "2026-11-18",
       "ecosystems": [
-        "chatgpt"
+        "claude-code",
+        "chatgpt",
+        "gemini-qwen"
       ],
       "pluginRole": "cli"
     },
@@ -47284,7 +47286,7 @@
       "name": "Ai Pose Gallery Zh",
       "repo": "anhao/ai-pose-gallery-zh",
       "homepage": "https://ai-pose-gallery.anhao.app",
-      "category": "ai-agents",
+      "category": "ai-models",
       "desc": "面向需要姿势参考的 AI 创作者的中文版静态姿势图库，含 1439 组、2878 张图片。",
       "tags": [
         "ai-art",
@@ -53648,6 +53650,821 @@
       "cloud": "",
       "descEn": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
       "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "claude-code-skills",
+      "name": "Claude Code Skills",
+      "repo": "VoltAgent/claude-code-skills",
+      "homepage": "https://getdesign.md/design-md-pro",
+      "category": "learning-lists",
+      "desc": "面向使用 Claude Code、Cursor 等工具的开发者，收录官方团队与社区的 1000+ 智能体技能。",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "awesome-list",
+        "claude-code"
+      ],
+      "seed": {
+        "stars": 38056,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "gemini-qwen",
+        "coding-agents",
+        "workflows"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "rustyfiles",
+      "name": "Rustyfiles",
+      "repo": "gelenmedya/rustyfiles",
+      "homepage": "https://rustyfiles.com",
+      "category": "dev-tools",
+      "desc": "Windows 与 macOS 的 Rust 文件管理器，支持标签页、双窗格。",
+      "tags": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative"
+      ],
+      "seed": {
+        "stars": 8444,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Ru",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "apple-design-skill",
+      "name": "Apple Design Skill",
+      "repo": "dickwu/apple-design-skill",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "面向跨平台开发者，依据 Apple HIG 审查 UI/UX 设计。",
+      "tags": [
+        "apple-hig",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "seed": {
+        "stars": 8096,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "cli",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "netcatty",
+      "name": "Netcatty",
+      "repo": "binaricat/Netcatty",
+      "homepage": "https://netcatty.app",
+      "category": "dev-frameworks",
+      "desc": "Netcatty 把 SSH 工作区、SFTP 和终端整合在一起，方便开发者管理远程服务器。",
+      "tags": [
+        "electron",
+        "electron-app",
+        "radix-ui",
+        "react"
+      ],
+      "seed": {
+        "stars": 8001,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "SSH workspace, SFTP, and terminals in one",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "trpc",
+      "name": "Trpc",
+      "repo": "trpc/trpc",
+      "homepage": "https://tRPC.io",
+      "category": "dev-frameworks",
+      "desc": "面向 API 开发者的框架，让端到端类型安全的 API 更易实现。",
+      "tags": [
+        "api",
+        "next",
+        "nextjs",
+        "prisma"
+      ],
+      "seed": {
+        "stars": 41016,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+      "pushedAt": "2026-12-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "styled-components",
+      "name": "Styled Components",
+      "repo": "styled-components/styled-components",
+      "homepage": "https://styled-components.com",
+      "category": "dev-frameworks",
+      "desc": "面向 React 开发者：用一套 API 为服务端组件、流式 SSR 和 React Native 编写快速、表现力强的样式。",
+      "tags": [
+        "css",
+        "css-in-js",
+        "react",
+        "reactnative"
+      ],
+      "seed": {
+        "stars": 41002,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API.",
+      "pushedAt": "2026-12-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "ruoyi-vue-pro",
+      "name": "Ruoyi Vue Pro",
+      "repo": "YunaiV/ruoyi-vue-pro",
+      "homepage": "https://doc.iocoder.cn/",
+      "category": "infra-security",
+      "desc": "面向需要搭建多租户后台系统的开发者，基于 Spring Boot 与 Vue，提供权限管理、工作流与小程序支持。",
+      "tags": [
+        "flowable",
+        "mybatis-plus",
+        "mysql",
+        "redis"
+      ],
+      "seed": {
+        "stars": 40973,
+        "language": "Java"
+      },
+      "usage": [
+        "selfhost",
+        "online"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A Spring Boot and Vue admin system for developers building multi-tenant backends, with RBAC permissions, workflows, and mini-program support.",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [
+        "workflows"
+      ],
+      "pluginRole": "workflow"
+    },
+    {
+      "id": "hyprland",
+      "name": "Hyprland",
+      "repo": "hyprwm/Hyprland",
+      "homepage": "https://hypr.land",
+      "category": "dev-tools",
+      "desc": "Hyprland 是面向希望高度自定义且不牺牲外观的用户的动态平铺 Wayland 合成器。",
+      "tags": [
+        "compositor",
+        "cpp26",
+        "wayland",
+        "wayland-compositor"
+      ],
+      "seed": {
+        "stars": 40968,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "vue2-elm",
+      "name": "Vue2 Elm",
+      "repo": "bailicangdu/vue2-elm",
+      "homepage": "https://cangdu.org/elm/",
+      "category": "dev-frameworks",
+      "desc": "一个基于 vue2 和 vuex 构建的 45 页大型单页应用，适合开发者参考多页面 Vue2 项目的结构。",
+      "tags": [
+        "es2015",
+        "flex",
+        "sass",
+        "vue"
+      ],
+      "seed": {
+        "stars": 40930,
+        "language": "Vue"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A large single page application with 45 pages built on vue2 and vuex, useful for developers studying a multi-page Vue2 project structure.",
+      "pushedAt": "2025-04-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "polars",
+      "name": "Polars",
+      "repo": "pola-rs/polars",
+      "homepage": "https://docs.pola.rs",
+      "category": "dev-tools",
+      "desc": "用 Rust 编写的快速 DataFrame 查询引擎，面向需要查询表格数据的开发者。",
+      "tags": [
+        "arrow",
+        "dataframe",
+        "dataframe-library",
+        "dataframes"
+      ],
+      "seed": {
+        "stars": 40835,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Extremely fast Query Engine for DataFrames, written in Rust",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "tidb",
+      "name": "Tidb",
+      "repo": "pingcap/tidb",
+      "homepage": "https://www.tidb.io/",
+      "category": "ai-agents",
+      "desc": "面向负载难以预测的智能体应用，TiDB 提供 ACID 保障，支持事务、分析与向量搜索。",
+      "tags": [
+        "agent",
+        "agent-context",
+        "agent-memory",
+        "agentic"
+      ],
+      "seed": {
+        "stars": 40832,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbo",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "chatglm-6b",
+      "name": "ChatGLM 6B",
+      "repo": "zai-org/ChatGLM-6B",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "ChatGLM-6B 是开源双语对话语言模型，供开发者构建对话类应用。",
+      "tags": [],
+      "seed": {
+        "stars": 40802,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "ChatGLM-6B is an open bilingual dialogue language model for developers building conversational applications.",
+      "pushedAt": "2024-06-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "chakra-ui",
+      "name": "Chakra Ui",
+      "repo": "chakra-ui/chakra-ui",
+      "homepage": "https://chakra-ui.com",
+      "category": "dev-frameworks",
+      "desc": "Chakra UI 是一个组件系统，面向希望更快构建 SaaS 产品的开发者。",
+      "tags": [
+        "a11y",
+        "accessible",
+        "ark-ui",
+        "chakra-ui"
+      ],
+      "seed": {
+        "stars": 40796,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "online",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "tailscale",
+      "name": "Tailscale",
+      "repo": "tailscale/tailscale",
+      "homepage": "https://tailscale.com",
+      "category": "infra-security",
+      "desc": "为需要安全连接设备的团队和开发者，Tailscale 提供基于 WireGuard 与双因素认证的网络连接。",
+      "tags": [
+        "2fa",
+        "oauth",
+        "sso",
+        "tailscale"
+      ],
+      "seed": {
+        "stars": 40770,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The easiest, most secure way to use WireGuard and 2FA.",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "repo": "halo-dev/halo",
+      "homepage": "https://www.halo.run",
+      "category": "writing-knowledge",
+      "desc": "Halo 是一款易用的开源建站工具，适用于个人博客、知识库、企业官网和在线商城。",
+      "tags": [
+        "blog",
+        "blog-engine",
+        "cms",
+        "content-management-system"
+      ],
+      "seed": {
+        "stars": 40673,
+        "language": "Java"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Halo is an easy-to-use open-source website building tool for personal blogs, knowledge bases, corporate sites, and online stores.",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "50projects50days",
+      "name": "50projects50days",
+      "repo": "bradtraversy/50projects50days",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "一套用 HTML、CSS 和 JavaScript 编写的 50 多个迷你网页项目，为学习者提供动手练习素材。",
+      "tags": [],
+      "seed": {
+        "stars": 40623,
+        "language": "CSS"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "50+ mini web projects using HTML, CSS & JS",
+      "pushedAt": "2025-02-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "github-chinese",
+      "name": "Github Chinese",
+      "repo": "maboloshi/github-chinese",
+      "homepage": "https://maboloshi.github.io/github-chinese/",
+      "category": "dev-tools",
+      "desc": "一个把 GitHub 界面翻译成中文的插件，适合更习惯中文界面的用户。",
+      "tags": [
+        "github",
+        "greasyfork",
+        "macaque",
+        "tampermonkey"
+      ],
+      "seed": {
+        "stars": 40619,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "extension"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A plugin that translates the GitHub interface into Chinese for users who prefer a Chinese UI.",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "searxng",
+      "name": "Searxng",
+      "repo": "searxng/searxng",
+      "homepage": "https://docs.searxng.org",
+      "category": "dev-tools",
+      "desc": "SearXNG 是免费元搜索引擎，面向注重隐私的用户，聚合多个搜索服务与数据库的结果，不追踪或分析用户。",
+      "tags": [
+        "bing",
+        "brave",
+        "degoogle",
+        "duckduckgo"
+      ],
+      "seed": {
+        "stars": 40490,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.",
+      "pushedAt": "2026-12-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "fiber",
+      "name": "Fiber",
+      "repo": "gofiber/fiber",
+      "homepage": "https://gofiber.io",
+      "category": "dev-frameworks",
+      "desc": "面向 Go 开发者、借鉴 Express 风格的 Web 框架。",
+      "tags": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber"
+      ],
+      "seed": {
+        "stars": 40480,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "⚡️ Express inspired web framework written in Go",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-english-ebooks",
+      "name": "Awesome English Ebooks",
+      "repo": "hehonghui/awesome-english-ebooks",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "为想读英语杂志的读者提供免费下载，涵盖经济学人、纽约客、卫报、连线、大西洋月刊等，支持epub、mobi、pdf格式，每周更新。",
+      "tags": [
+        "download",
+        "ebooks",
+        "economist",
+        "economist-ebooks"
+      ],
+      "seed": {
+        "stars": 40458,
+        "language": "CSS"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Readers who want English magazines such as The Economist, The New Yorker, The Guardian, Wired and The Atlantic can download free epub, mobi and pdf files, updated weekly.",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "shellcheck",
+      "name": "Shellcheck",
+      "repo": "koalaman/shellcheck",
+      "homepage": "https://www.shellcheck.net",
+      "category": "dev-tools",
+      "desc": "ShellCheck 是一款面向 shell 脚本编写者的静态分析工具。",
+      "tags": [
+        "bash",
+        "developer-tools",
+        "haskell",
+        "linter"
+      ],
+      "seed": {
+        "stars": 40456,
+        "language": "Haskell"
+      },
+      "usage": [
+        "selfhost",
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "ShellCheck, a static analysis tool for shell scripts",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "wrk",
+      "name": "Wrk",
+      "repo": "wg/wrk",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "一款现代 HTTP 基准测试工具，面向需要衡量 Web 服务负载处理能力的开发者。",
+      "tags": [],
+      "seed": {
+        "stars": 40430,
+        "language": "C"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Modern HTTP benchmarking tool",
+      "pushedAt": "2023-12-30",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "repo": "vadimdemedes/ink",
+      "homepage": "https://term.ink",
+      "category": "dev-frameworks",
+      "desc": "Ink 让开发者用 React 组件构建交互式命令行应用。",
+      "tags": [
+        "cli",
+        "command-line",
+        "flexbox",
+        "interactive"
+      ],
+      "seed": {
+        "stars": 40387,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🌈 React for interactive command-line apps",
+      "pushedAt": "2026-11-24",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "esbuild",
+      "name": "Esbuild",
+      "repo": "evanw/esbuild",
+      "homepage": "https://esbuild.github.io/",
+      "category": "dev-frameworks",
+      "desc": "面向需要快速构建和依赖打包的 Web 开发者的快速打包工具。",
+      "tags": [
+        "bundler",
+        "commonjs",
+        "compiler",
+        "css"
+      ],
+      "seed": {
+        "stars": 40334,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An extremely fast bundler for the web",
+      "pushedAt": "2026-08-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "video-js",
+      "name": "Video.js",
+      "repo": "videojs/video.js",
+      "homepage": "https://videojs.org",
+      "category": "dev-frameworks",
+      "desc": "Video.js v10 是面向开发者的开源媒体播放器框架，用于在 HTML 和 React 中构建媒体播放功能。",
+      "tags": [
+        "dash",
+        "hls",
+        "html",
+        "html5"
+      ],
+      "seed": {
+        "stars": 40311,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Video.js v10 - open source media player framework for HTML and React.",
+      "pushedAt": "2026-12-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "insomnia",
+      "name": "Insomnia",
+      "repo": "Kong/insomnia",
+      "homepage": "https://insomnia.rest",
+      "category": "dev-frameworks",
+      "desc": "供开发者使用的开源跨平台 API 客户端，支持 GraphQL、REST、WebSockets、SSE 和 gRPC，并提供云端、本地和 Git 存储。",
+      "tags": [
+        "api",
+        "api-client",
+        "api-design",
+        "curl"
+      ],
+      "seed": {
+        "stars": 40224,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-deepseek-integration",
+      "name": "Awesome Deepseek Integration",
+      "repo": "deepseek-ai/awesome-deepseek-integration",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向希望将 DeepSeek API 集成到常用软件中的开发者的学习清单。",
+      "tags": [
+        "awesome",
+        "deepseek"
+      ],
+      "seed": {
+        "stars": 40181,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Integrate the DeepSeek API into popular software",
+      "pushedAt": "2026-11-13",
+      "ecosystems": [
+        "deepseek"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "dioxus",
+      "name": "Dioxus",
+      "repo": "DioxusLabs/dioxus",
+      "homepage": "https://dioxuslabs.com",
+      "category": "dev-frameworks",
+      "desc": "Dioxus 是面向开发者的全栈应用框架，可用一套代码构建 Web、桌面和移动应用。",
+      "tags": [
+        "android",
+        "css",
+        "desktop",
+        "html"
+      ],
+      "seed": {
+        "stars": 40146,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Fullstack app framework for web, desktop, and mobile.",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "chattts",
+      "name": "ChatTTS",
+      "repo": "2noise/ChatTTS",
+      "homepage": "https://2noise.com",
+      "category": "ai-agents",
+      "desc": "面向日常对话场景的生成式语音模型，适合需要为对话生成语音的用户。",
+      "tags": [
+        "agent",
+        "chat",
+        "chatgpt",
+        "chattts"
+      ],
+      "seed": {
+        "stars": 40066,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A generative speech model for daily dialogue.",
+      "pushedAt": "2026-04-10",
+      "ecosystems": [
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "everyone-can-use-english",
+      "name": "Everyone Can Use English",
+      "repo": "ZuodaoTech/everyone-can-use-english",
+      "homepage": "https://1000h.org",
+      "category": "dev-tools",
+      "desc": "一个名为「人人都能用英语」的开发工具，面向希望在工作中使用英语的英语学习者。",
+      "tags": [],
+      "seed": {
+        "stars": 40058,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A dev tool called Everyone Can Use English that helps English learners who want to use English in their work.",
+      "pushedAt": "2026-06-29",
       "ecosystems": [],
       "pluginRole": ""
     }
