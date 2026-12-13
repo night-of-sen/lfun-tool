@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/news/2026-12-13/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-13/</guid>
       <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s biggest story is OpenAI&#39;s GPT‑6.3 Astra release, covered by Simon Willison and Hacker News, alongside a Mozilla case study crediting GPT‑6 Cyber with finding 146 Firefox bugs. On the open-source side, Egron&#39;s macOS firewall hit Show HN while Datasette showed off GraphQL support and running local LLMs inside it. Hugging Face posts covered Nemotron&#39;s open data, petabyte-scale S3-to-Buckets copying, and training the next Olmo on Google Cloud TPUs.
+      <description>OpenAI shipped GPT-6.3 Astra and shared how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. In open source, Datasette gained GraphQL support, while Hugging Face, NVIDIA and AllenAI posted on agent swarms, Nemotron&#39;s open data and training the next Olmo on TPUs. GitHub also updated its May 2026 security incident.
 
-- Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch (Hacker News)
-- Search smuggling: AI rigs its research to prove its point (Hacker News)
 - Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) (Simon Willison)
 - GPT-6.3 Astra (Simon Willison)
 - Introducing GPT‑6.3 Astra (OpenAI)
-- GPT-6.3 Astra (Hacker News)
-- Ask HN: Technical books for learning AI? (Hacker News)
-- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)</description>
+- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)
+- Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face)
+- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)
+- Update on the May 2026 GitHub security incident (GitHub Blog)
+- The Open Data Behind Nemotron Models (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-12 · Daily News</title>

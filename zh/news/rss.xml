@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-13/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-13/</guid>
       <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日最热是 OpenAI 发布 GPT-6.3 Astra，Simon Willison 与 Hacker News 同步跟进；OpenAI 还介绍了 Mozilla 用 GPT-6 Cyber 找出 146 个 Firefox 漏洞。开源侧，Egron 开源 macOS 防火墙登上 Show HN，Datasette 接连展示 GraphQL 支持与内置本地 LLM 的玩法。Hugging Face 上则聚焦 Nemotron 开放数据、S3 到 HF Buckets 的 PB 级拷贝与应用 TPU 训练下一代 Olmo。
+      <description>OpenAI 发布 GPT-6.3 Astra，并披露 Mozilla 用 GPT-6 Cyber 找出 146 个 Firefox 漏洞。开源侧，Datasette 新增 GraphQL 支持，Hugging Face 与 NVIDIA、AllenAI 分别分享多智能体协作、Nemotron 开放数据与 TPU 训练下一代 Olmo 的进展。GitHub 则更新了今年 5 月安全事件的调查情况。
 
-- Show HN：Egron，一款秉承 Little Snitch 精神的开源 macOS 防火墙 (Hacker News)
-- 搜索走私：AI 操纵自身研究以证明自己的观点 (Hacker News)
 - 为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天） (Simon Willison)
 - GPT-6.3 Astra (Simon Willison)
-- 隆重推出 GPT‑6.3 Astra (OpenAI)
-- GPT-6.3 Astra (Hacker News)
-- Ask HN：学习 AI 的技术书籍有哪些？ (Hacker News)
-- Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞 (OpenAI)</description>
+- 隆重推出 GPT-6.3 Astra (OpenAI)
+- Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞 (OpenAI)
+- 群体、单干、留言板与 Artifactory：让群体互相交流何时有用？ (Hugging Face)
+- 从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式拷贝 (Hugging Face)
+- 2026 年 5 月 GitHub 安全事件最新进展 (GitHub Blog)
+- Nemotron 模型背后的开放数据 (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-12 · 每日新闻</title>
