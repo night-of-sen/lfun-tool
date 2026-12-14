@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-14/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-14/</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日 OpenAI 发布 GPT‑6.3 Astra，并公布 Mozilla 借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞的案例。开源与工具侧，Datasette 新增 GraphQL 支持，Hugging Face 展示了 PB 级 S3 流式复制与 Nemotron 模型背后的开放数据；此外还有面向开放权重模型的确定性 BitTorrent 打包规范与 GitHub 安全事件更新。
+      <description>今日 HN 关注 OXIL 在 64GB M1 Max 上 24 秒冷恢复 100 万 token 上下文，以及 Rails-formal 用 TLA+ 为 Rails 并发设计建模；工具侧有开源 SKILL.md 校验器和让 agent 录制工作视频的 shot-scraper video。模型方面，DeepSeek-v4.1-Flash-1214 更新被提及，Simon Willison 则评价 GPT-6.3 Astra 在视频与 3D 建模上表现出色。
 
-- 面向开放权重模型的确定性 BitTorrent 信息哈希 (Hacker News)
-- 为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天） (Simon Willison)
-- GPT-6.3 Astra (Simon Willison)
-- 隆重推出 GPT‑6.3 Astra (OpenAI)
-- Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞 (OpenAI)
-- 群体、单体、留言板与 Artifactory：让群体对话何时才有帮助？ (Hugging Face)
-- 从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 (Hugging Face)
-- 2026 年 5 月 GitHub 安全事件的最新进展 (GitHub Blog)</description>
+- Ask HN：你如何应对 AI 焦虑？ (Hacker News)
+- OXIL：在 64GB M1 Max 上 24 秒冷恢复 100 万 token 的 LLM 上下文 (Hacker News)
+- Rails-formal：Ruby on Rails 并发设计的 TLA+ 模型 (Hacker News)
+- Show HN：开源 SKILL.md 检查工具，每条规则都引用文档 (Hacker News)
+- DeepSeek-v4.1-Flash-1214 (Hacker News)
+- shot-scraper video：帮助 agent 为工作过程录制视频 (Simon Willison)
+- GPT-6.3 Astra 在视频创作与 3D 建模上表现出色 (Simon Willison)
+- GitHub 可用性报告：2026 年 11 月 (GitHub Blog)</description>
     </item>
     <item>
       <title>2026-12-13 · 每日新闻</title>

@@ -1,340 +1,100 @@
 {
-  "updatedAt": "2026-12-13T16:33:01.278Z",
+  "updatedAt": "2026-12-14T15:37:13.331Z",
   "days": [
     {
       "date": "2026-12-14",
       "items": [
         {
-          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-          "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "title": "Ask HN: How do you deal with AI anxiety?",
+          "link": "https://news.ycombinator.com/item?id=50890747",
           "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [],
+          "zhTitle": "Ask HN：你如何应对 AI 焦虑？",
+          "zh": "HN 讨论：如何应对 AI 带来的焦虑情绪。",
+          "en": "Ask HN thread on coping with AI-driven anxiety."
+        },
+        {
+          "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+          "link": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [],
+          "zhTitle": "OXIL：在 64GB M1 Max 上 24 秒冷恢复 100 万 token 的 LLM 上下文",
+          "zh": "OXIL 架构文档：在 64GB M1 Max 上，24 秒内冷恢复 100 万 token 的 LLM 上下文。",
+          "en": "OXIL architecture doc: cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max."
+        },
+        {
+          "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+          "link": "https://github.com/rafaelfranca/rails-formal",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [],
+          "zhTitle": "Rails-formal：Ruby on Rails 并发设计的 TLA+ 模型",
+          "zh": "用于 Ruby on Rails 并发设计建模的 TLA+ 模型项目。",
+          "en": "TLA+ models of concurrent designs for Ruby on Rails."
+        },
+        {
+          "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+          "link": "https://github.com/skillland-io/skill-validator",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Show HN：开源 SKILL.md 检查工具，每条规则都引用文档",
+          "zh": "开源 SKILL.md 校验器，每条规则均引用官方文档。",
+          "en": "Open-source SKILL.md linter where every rule quotes the docs."
+        },
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [
+            "deepseek"
+          ],
+          "zhTitle": "DeepSeek-v4.1-Flash-1214",
+          "zh": "DeepSeek 更新日志页面，涉及 DeepSeek-v4.1-Flash-1214 模型。",
+          "en": "DeepSeek update log covering the DeepSeek-v4.1-Flash-1214 model."
+        },
+        {
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "source": "Simon Willison",
           "date": "2026-12-13",
           "ecosystems": [],
-          "zhTitle": "面向开放权重模型的确定性 BitTorrent 信息哈希",
-          "zh": "为开放权重模型提供确定性种子哈希的打包规范。",
-          "en": "A packing spec giving open-weight models deterministic BitTorrent infohashes."
+          "zhTitle": "shot-scraper video：帮助 agent 为工作过程录制视频",
+          "zh": "shot-scraper 新增视频功能，可让 agent 录制其工作过程。",
+          "en": "shot-scraper video lets agents record videos of their work."
         },
         {
-          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-          "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
           "source": "Simon Willison",
-          "date": "2026-12-11",
-          "ecosystems": [],
-          "zhTitle": "为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天）",
-          "zh": "Datasette 新增 GraphQL 支持，可由 Agent 组装查询。",
-          "en": "Datasette gains GraphQL support, with queries assembled via Datasette Agent."
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-          "source": "Simon Willison",
-          "date": "2026-12-11",
+          "date": "2026-12-13",
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "GPT-6.3 Astra",
-          "zh": "Simon Willison 发布关于 GPT-6.3 Astra 的文章。",
-          "en": "Simon Willison publishes a post on GPT-6.3 Astra."
+          "zhTitle": "GPT-6.3 Astra 在视频创作与 3D 建模上表现出色",
+          "zh": "评测：GPT-6.3 Astra 在视频生成和 3D 建模方面很强。",
+          "en": "GPT-6.3 Astra is strong at video creation and 3D modeling."
         },
         {
-          "title": "Introducing GPT‑6.3 Astra",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "OpenAI",
-          "date": "2026-12-11",
-          "ecosystems": [
-            "chatgpt"
-          ],
-          "zhTitle": "隆重推出 GPT‑6.3 Astra",
-          "zh": "OpenAI 正式发布 GPT‑6.3 Astra。",
-          "en": "OpenAI announces GPT-6.3 Astra."
-        },
-        {
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "source": "OpenAI",
-          "date": "2026-12-11",
-          "ecosystems": [
-            "chatgpt"
-          ],
-          "zhTitle": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
-          "zh": "Mozilla 借助 GPT-6 Cyber 找出 146 个 Firefox 缺陷。",
-          "en": "How Mozilla used GPT-6 Cyber to uncover 146 Firefox bugs."
-        },
-        {
-          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "link": "https://huggingface.co/blog/training-swarms-part-2",
-          "source": "Hugging Face",
-          "date": "2026-12-11",
-          "ecosystems": [
-            "local-llm"
-          ],
-          "zhTitle": "群体、单体、留言板与 Artifactory：让群体对话何时才有帮助？",
-          "zh": "Hugging Face 探讨多智能体群体通信何时带来收益。",
-          "en": "Hugging Face asks when letting a swarm of agents talk actually helps."
-        },
-        {
-          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "link": "https://huggingface.co/blog/hf-s3ream",
-          "source": "Hugging Face",
-          "date": "2026-12-11",
-          "ecosystems": [
-            "local-llm"
-          ],
-          "zhTitle": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
-          "zh": "Hugging Face 介绍 S3 到 Buckets 的 PB 级流式复制。",
-          "en": "Streaming petabyte-scale copies from Amazon S3 into Hugging Face Buckets."
-        },
-        {
-          "title": "Update on the May 2026 GitHub security incident",
-          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "title": "GitHub availability report: November 2026",
+          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
           "source": "GitHub Blog",
           "date": "2026-12-10",
           "ecosystems": [],
-          "zhTitle": "2026 年 5 月 GitHub 安全事件的最新进展",
-          "zh": "GitHub 通报 2026 年 5 月安全事件的最新情况。",
-          "en": "GitHub shares an update on the May 2026 security incident."
-        },
-        {
-          "title": "The Open Data Behind Nemotron Models",
-          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "source": "Hugging Face",
-          "date": "2026-12-10",
-          "ecosystems": [
-            "local-llm"
-          ],
-          "zhTitle": "Nemotron 模型背后的开放数据",
-          "zh": "NVIDIA 介绍支撑 Nemotron 模型的开放数据。",
-          "en": "NVIDIA on the open data behind its Nemotron models."
+          "zhTitle": "GitHub 可用性报告：2026 年 11 月",
+          "zh": "GitHub 发布 2026 年 11 月服务可用性报告。",
+          "en": "GitHub's November 2026 availability report."
         }
       ],
-      "toolsNew": [
-        {
-          "id": "claude-code-skills",
-          "name": "Claude Code Skills",
-          "repo": "VoltAgent/claude-code-skills",
-          "stars": 38056
-        },
-        {
-          "id": "rustyfiles",
-          "name": "Rustyfiles",
-          "repo": "gelenmedya/rustyfiles",
-          "stars": 8466
-        },
-        {
-          "id": "apple-design-skill",
-          "name": "Apple Design Skill",
-          "repo": "dickwu/apple-design-skill",
-          "stars": 8096
-        },
-        {
-          "id": "netcatty",
-          "name": "Netcatty",
-          "repo": "binaricat/Netcatty",
-          "stars": 8001
-        },
-        {
-          "id": "trpc",
-          "name": "Trpc",
-          "repo": "trpc/trpc",
-          "stars": 41016
-        },
-        {
-          "id": "styled-components",
-          "name": "Styled Components",
-          "repo": "styled-components/styled-components",
-          "stars": 41002
-        },
-        {
-          "id": "ruoyi-vue-pro",
-          "name": "Ruoyi Vue Pro",
-          "repo": "YunaiV/ruoyi-vue-pro",
-          "stars": 40973
-        },
-        {
-          "id": "hyprland",
-          "name": "Hyprland",
-          "repo": "hyprwm/Hyprland",
-          "stars": 40968
-        },
-        {
-          "id": "vue2-elm",
-          "name": "Vue2 Elm",
-          "repo": "bailicangdu/vue2-elm",
-          "stars": 40930
-        },
-        {
-          "id": "polars",
-          "name": "Polars",
-          "repo": "pola-rs/polars",
-          "stars": 40835
-        },
-        {
-          "id": "tidb",
-          "name": "Tidb",
-          "repo": "pingcap/tidb",
-          "stars": 40832
-        },
-        {
-          "id": "chatglm-6b",
-          "name": "ChatGLM 6B",
-          "repo": "zai-org/ChatGLM-6B",
-          "stars": 40802
-        },
-        {
-          "id": "chakra-ui",
-          "name": "Chakra Ui",
-          "repo": "chakra-ui/chakra-ui",
-          "stars": 40796
-        },
-        {
-          "id": "tailscale",
-          "name": "Tailscale",
-          "repo": "tailscale/tailscale",
-          "stars": 40770
-        },
-        {
-          "id": "halo",
-          "name": "Halo",
-          "repo": "halo-dev/halo",
-          "stars": 40673
-        },
-        {
-          "id": "50projects50days",
-          "name": "50projects50days",
-          "repo": "bradtraversy/50projects50days",
-          "stars": 40623
-        },
-        {
-          "id": "github-chinese",
-          "name": "Github Chinese",
-          "repo": "maboloshi/github-chinese",
-          "stars": 40619
-        },
-        {
-          "id": "searxng",
-          "name": "Searxng",
-          "repo": "searxng/searxng",
-          "stars": 40492
-        },
-        {
-          "id": "fiber",
-          "name": "Fiber",
-          "repo": "gofiber/fiber",
-          "stars": 40480
-        },
-        {
-          "id": "awesome-english-ebooks",
-          "name": "Awesome English Ebooks",
-          "repo": "hehonghui/awesome-english-ebooks",
-          "stars": 40458
-        },
-        {
-          "id": "shellcheck",
-          "name": "Shellcheck",
-          "repo": "koalaman/shellcheck",
-          "stars": 40456
-        },
-        {
-          "id": "wrk",
-          "name": "Wrk",
-          "repo": "wg/wrk",
-          "stars": 40430
-        },
-        {
-          "id": "ink",
-          "name": "Ink",
-          "repo": "vadimdemedes/ink",
-          "stars": 40387
-        },
-        {
-          "id": "esbuild",
-          "name": "Esbuild",
-          "repo": "evanw/esbuild",
-          "stars": 40334
-        },
-        {
-          "id": "video-js",
-          "name": "Video.js",
-          "repo": "videojs/video.js",
-          "stars": 40311
-        },
-        {
-          "id": "insomnia",
-          "name": "Insomnia",
-          "repo": "Kong/insomnia",
-          "stars": 40224
-        },
-        {
-          "id": "awesome-deepseek-integration",
-          "name": "Awesome Deepseek Integration",
-          "repo": "deepseek-ai/awesome-deepseek-integration",
-          "stars": 40181
-        },
-        {
-          "id": "dioxus",
-          "name": "Dioxus",
-          "repo": "DioxusLabs/dioxus",
-          "stars": 40146
-        },
-        {
-          "id": "chattts",
-          "name": "ChatTTS",
-          "repo": "2noise/ChatTTS",
-          "stars": 40066
-        },
-        {
-          "id": "everyone-can-use-english",
-          "name": "Everyone Can Use English",
-          "repo": "ZuodaoTech/everyone-can-use-english",
-          "stars": 40058
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "trpc",
-          "name": "Trpc",
-          "repo": "trpc/trpc",
-          "stars": 41016,
-          "gain": 41016
-        },
-        {
-          "id": "styled-components",
-          "name": "Styled Components",
-          "repo": "styled-components/styled-components",
-          "stars": 41002,
-          "gain": 41002
-        },
-        {
-          "id": "ruoyi-vue-pro",
-          "name": "Ruoyi Vue Pro",
-          "repo": "YunaiV/ruoyi-vue-pro",
-          "stars": 40973,
-          "gain": 40973
-        },
-        {
-          "id": "hyprland",
-          "name": "Hyprland",
-          "repo": "hyprwm/Hyprland",
-          "stars": 40968,
-          "gain": 40968
-        },
-        {
-          "id": "vue2-elm",
-          "name": "Vue2 Elm",
-          "repo": "bailicangdu/vue2-elm",
-          "stars": 40930,
-          "gain": 40930
-        },
-        {
-          "id": "polars",
-          "name": "Polars",
-          "repo": "pola-rs/polars",
-          "stars": 40835,
-          "gain": 40835
-        }
-      ],
-      "rollupZh": "今日 OpenAI 发布 GPT‑6.3 Astra，并公布 Mozilla 借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞的案例。开源与工具侧，Datasette 新增 GraphQL 支持，Hugging Face 展示了 PB 级 S3 流式复制与 Nemotron 模型背后的开放数据；此外还有面向开放权重模型的确定性 BitTorrent 打包规范与 GitHub 安全事件更新。",
-      "rollupEn": "OpenAI released GPT-6.3 Astra and detailed how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. On the open-source side, Datasette added GraphQL support, Hugging Face covered petabyte-scale S3 streaming copies and the open data behind Nemotron, alongside a deterministic BitTorrent packing spec for open-weight models and a GitHub security incident update.",
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日 HN 关注 OXIL 在 64GB M1 Max 上 24 秒冷恢复 100 万 token 上下文，以及 Rails-formal 用 TLA+ 为 Rails 并发设计建模；工具侧有开源 SKILL.md 校验器和让 agent 录制工作视频的 shot-scraper video。模型方面，DeepSeek-v4.1-Flash-1214 更新被提及，Simon Willison 则评价 GPT-6.3 Astra 在视频与 3D 建模上表现出色。",
+      "rollupEn": "Today's HN highlights OXIL cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max and rails-formal modeling Rails concurrency in TLA+, plus an open-source SKILL.md linter and shot-scraper video for agents. Also noted: the DeepSeek-v4.1-Flash-1214 update and Simon Willison's take that GPT-6.3 Astra excels at video creation and 3D modeling.",
       "failures": []
     },
     {

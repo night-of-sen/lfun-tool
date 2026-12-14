@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/news/2026-12-14/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-14/</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI released GPT-6.3 Astra and detailed how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. On the open-source side, Datasette added GraphQL support, Hugging Face covered petabyte-scale S3 streaming copies and the open data behind Nemotron, alongside a deterministic BitTorrent packing spec for open-weight models and a GitHub security incident update.
+      <description>Today&#39;s HN highlights OXIL cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max and rails-formal modeling Rails concurrency in TLA+, plus an open-source SKILL.md linter and shot-scraper video for agents. Also noted: the DeepSeek-v4.1-Flash-1214 update and Simon Willison&#39;s take that GPT-6.3 Astra excels at video creation and 3D modeling.
 
-- Deterministic BitTorrent Infohashes for Open-Weight Models (Hacker News)
-- Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) (Simon Willison)
-- GPT-6.3 Astra (Simon Willison)
-- Introducing GPT‑6.3 Astra (OpenAI)
-- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)
-- Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face)
-- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)
-- Update on the May 2026 GitHub security incident (GitHub Blog)</description>
+- Ask HN: How do you deal with AI anxiety? (Hacker News)
+- OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max (Hacker News)
+- Rails-formal: TLA+ models of concurrent designs in Ruby on Rails (Hacker News)
+- Show HN: An open-source linter for SKILL.md where every rule quotes the docs (Hacker News)
+- DeepSeek-v4.1-Flash-1214 (Hacker News)
+- shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) (Simon Willison)
+- GPT-6.3 Astra is a beast at video creation and 3D modeling (Simon Willison)
+- GitHub availability report: November 2026 (GitHub Blog)</description>
     </item>
     <item>
       <title>2026-12-13 · Daily News</title>
