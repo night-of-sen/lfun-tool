@@ -13941,5 +13941,215 @@
     "source": "README.md",
     "rawLength": 22623,
     "fetchedAt": "2026-12-13T16:29:54.581Z"
+  },
+  "gorm": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1841,
+    "fetchedAt": "2026-12-14T17:57:21.317Z"
+  },
+  "styleguide": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4918,
+    "fetchedAt": "2026-12-14T17:57:21.950Z"
+  },
+  "mindshub": {
+    "summary": "MindsHub is an agent workspace for completing knowledge work and developing software, with open-source agent harnesses and a choice of models.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8804,
+    "fetchedAt": "2026-12-14T17:57:21.950Z"
+  },
+  "googletest": {
+    "summary": "GoogleTest follows Google's Foundational C++ Support Policy. See this table for a list of currently supported versions of compilers, platforms, and build tools.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5270,
+    "fetchedAt": "2026-12-14T17:57:21.950Z"
+  },
+  "sglang": {
+    "summary": "SGLang is an open-source inference framework for large language, vision-language, and diffusion models, optimized for agentic workloads, large-scale serving, and RL rollouts. SGLang Diffusion is its built-in engine for image, video, audio, and action generation, included in this repository and the s…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9352,
+    "fetchedAt": "2026-12-14T17:57:21.950Z"
+  },
+  "metasploit-framework": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3038,
+    "fetchedAt": "2026-12-14T17:57:21.951Z"
+  },
+  "spacedrive": {
+    "summary": "Spacedrive is open personal data infrastructure. It turns the storage you control into one private filesystem across your devices, drives, servers, and the clouds you choose.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14854,
+    "fetchedAt": "2026-12-14T17:57:21.951Z"
+  },
+  "google-research": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1007,
+    "fetchedAt": "2026-12-14T17:57:22.497Z"
+  },
+  "devdocs": {
+    "summary": "DevDocs combines multiple developer documentations in a clean and organized web UI with instant search, offline support, mobile version, dark theme, keyboard shortcuts, and more.",
+    "docker": "docker run --name devdocs -d -p 9292:9292 ghcr.io/freecodecamp/devdocs:latest",
+    "source": "README.md",
+    "rawLength": 11946,
+    "fetchedAt": "2026-12-14T17:57:22.497Z"
+  },
+  "quivr": {
+    "summary": "Quivr is an open-source engine that turns incoming documents and images into search and alerts. Send content through the HTTP API or connect a source and let Quivr collect it. Plugins read file formats, prepare content for search and check new documents against your alert rules.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2607,
+    "fetchedAt": "2026-12-14T17:57:22.497Z"
+  },
+  "revokemsgpatcher": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3120,
+    "fetchedAt": "2026-12-14T17:57:22.497Z"
+  },
+  "retrieval-based-voice-conversion-webui": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7879,
+    "fetchedAt": "2026-12-14T17:57:22.497Z"
+  },
+  "leveldb": {
+    "summary": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10483,
+    "fetchedAt": "2026-12-14T17:57:22.497Z"
+  },
+  "deep-learning-papers-reading-roadmap": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 35282,
+    "fetchedAt": "2026-12-14T17:57:23.092Z"
+  },
+  "fastchat": {
+    "summary": "FastChat is an open platform for training, serving, and evaluating large language model based chatbots. - FastChat powers Chatbot Arena (lmarena.ai), serving over 10 million chat requests for 70+ LLMs. - Chatbot Arena has collected over 1.5M human votes from side-by-side LLM battles to compile an on…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 20101,
+    "fetchedAt": "2026-12-14T17:57:23.092Z"
+  },
+  "folo": {
+    "summary": "Folo is an open-source AI RSS reader that brings everything you follow into one calm timeline, then helps you read it. Follow blogs, news sites, newsletters, podcasts, video channels and social feeds in one place, ask AI about what you read, get a digest of your day, and let summaries and translatio…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 15191,
+    "fetchedAt": "2026-12-14T17:57:23.092Z"
+  },
+  "bark": {
+    "summary": "Bark is a transformer-based text-to-audio model created by Suno. Bark can generate highly realistic, multilingual speech as well as other audio - including music, background noise and simple sound effects. The model can also produce nonverbal communications like laughing, sighing and crying. To supp…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14975,
+    "fetchedAt": "2026-12-14T17:57:23.092Z"
+  },
+  "xyflow": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5857,
+    "fetchedAt": "2026-12-14T17:57:23.092Z"
+  },
+  "tiptap": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8011,
+    "fetchedAt": "2026-12-14T17:57:23.092Z"
+  },
+  "compose": {
+    "summary": "",
+    "docker": "services:\n  web:\n    build: .\n    ports:\n      - \"5000:5000\"\n    volumes:\n      - .:/code\n  redis:\n    image: redis",
+    "source": "README.md",
+    "rawLength": 3532,
+    "fetchedAt": "2026-12-14T17:57:36.876Z"
+  },
+  "engineering-blogs": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 23751,
+    "fetchedAt": "2026-12-14T17:57:36.876Z"
+  },
+  "python-cheatsheet": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 149916,
+    "fetchedAt": "2026-12-14T17:57:36.876Z"
+  },
+  "vodka": {
+    "summary": "VODKA (by skuza) is a high-performance standalone Windows x64 fork of larp, an Xbox Series compatibility layer. It runs the title from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 31795,
+    "fetchedAt": "2026-12-14T17:57:48.151Z"
+  },
+  "nvdriver": {
+    "summary": "nvdriver (nvidiars.ko) is a clean-room, open-source #![nostd] Rust Linux kernel driver for NVIDIA GPUs. The goal is a full drop-in replacement for NVIDIA's proprietary kernel driver across core Linux hardware support, CUDA compute, 3D graphics (Vulkan/OpenGL), and Linux desktop video output (Wayland…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 76203,
+    "fetchedAt": "2026-12-14T17:57:48.151Z"
+  },
+  "luna-translator": {
+    "summary": "Luna Translator is evolving around a model-agnostic simultaneous interpreting core (one Go streaming relay /ws/translate + unified protocol) into a full-scenario open-source solution covering meetings, calls, OBS livestreams, 1-to-N lectures, face-to-face conversations, and post-session workflows.",
+    "docker": "cp .env.example .env\n# Set DEMO_MODE=false and add LUNA_API_KEY (recommended — sign up for ~10 min free quota), OPENAI_API_KEY, or GEMINI_API_KEY in .env\n# Fastest start (pre-built multi-arch GHCR images, linux/amd64 + linux/arm64):\ndocker compose -f compose.yaml -f compose.images.yaml up -d\n# Or build locally from source: ./start.sh",
+    "source": "README.md",
+    "rawLength": 58600,
+    "fetchedAt": "2026-12-14T17:57:48.151Z"
+  },
+  "llm-asm": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 20984,
+    "fetchedAt": "2026-12-14T17:57:48.151Z"
+  },
+  "serpantinum": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7395,
+    "fetchedAt": "2026-12-14T17:57:48.151Z"
+  },
+  "harbor": {
+    "summary": "Harbor is a framework from the creators of Terminal-Bench for evaluating and optimizing agents and language models. You can use Harbor to:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3003,
+    "fetchedAt": "2026-12-14T17:58:51.681Z"
+  },
+  "jetbrains-cc-gui": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8348,
+    "fetchedAt": "2026-12-14T17:58:51.681Z"
+  },
+  "bookorbit": {
+    "summary": "BookOrbit organizes your books and lets you enjoy them anywhere: on iPhone, iPad, Apple Watch, Android, the web, Kobo, or KOReader. Your reading progress, highlights, and status stay synchronized, so you can start a chapter in one place and continue in another.",
+    "docker": "docker compose up -d",
+    "source": "README.md",
+    "rawLength": 22625,
+    "fetchedAt": "2026-12-14T17:58:51.681Z"
   }
 }

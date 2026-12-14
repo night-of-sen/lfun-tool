@@ -39322,7 +39322,7 @@
     {
       "id": "research-starter-kit",
       "name": "Research Starter Kit",
-      "repo": "LAMDA-NeSy/Research-Starter-Kit",
+      "repo": "NJUAgent/Research-Starter-Kit",
       "homepage": "",
       "category": "learning-lists",
       "desc": "面向科研新手，帮助掌握开展研究和撰写论文的基本流程。",
@@ -41486,6 +41486,8 @@
       "descEn": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
       "pushedAt": "2026-11-12",
       "ecosystems": [
+        "claude-code",
+        "chatgpt",
         "coding-agents"
       ],
       "pluginRole": "skill"
@@ -48223,7 +48225,7 @@
     {
       "id": "stickman-video-director",
       "name": "Stickman Video Director",
-      "repo": "kaomei/stickman-video-director",
+      "repo": "doorlessai/stickman-video-director",
       "homepage": "https://telegram.me/stickmanskill",
       "category": "ai-agents",
       "desc": "面向无真人出镜的 YouTube、Shorts 和 TikTok 创作者：开源 AI Agent Skill，可把脚本转成带配音、字幕和音效的动画火柴人视频。",
@@ -48516,7 +48518,7 @@
     {
       "id": "mailflare",
       "name": "Mailflare",
-      "repo": "hieunc229/mailflare",
+      "repo": "coworkinc/mailflare",
       "homepage": "https://mailflare.co",
       "category": "marketing-growth",
       "desc": "Mailflare 是面向专业人士与团队的开源邮件与工作区工具。",
@@ -54465,6 +54467,801 @@
       "cloud": "",
       "descEn": "A dev tool called Everyone Can Use English that helps English learners who want to use English in their work.",
       "pushedAt": "2026-06-29",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "vodka",
+      "name": "Vodka",
+      "repo": "skuza-oss/vodka",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向 Windows 用户，Vodka 是 skuza 开发的 D3D12 兼容层与桌面启动器。",
+      "tags": [],
+      "seed": {
+        "stars": 9530,
+        "language": "HLSL"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "nvdriver",
+      "name": "Nvdriver",
+      "repo": "nvdriver/nvdriver",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向 Linux 用户的内核驱动，Rust 洁净室实现，兼容 580/620 软件栈。",
+      "tags": [
+        "cuda",
+        "drm",
+        "gpu-driver",
+        "linux-kernel"
+      ],
+      "seed": {
+        "stars": 8700,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "luna-translator",
+      "name": "Luna Translator",
+      "repo": "VUILabsAI/Luna-Translator",
+      "homepage": "https://simultrans.vuilabs.ai/welcome/en/?utm_source=github",
+      "category": "ai-agents",
+      "desc": "开源实时语音到语音同声传译工具，面向 Web、iOS、macOS、Android 用户，支持多种 API。",
+      "tags": [
+        "ai-translator",
+        "audio-translation",
+        "bilingual-subtitles",
+        "live-captions"
+      ],
+      "seed": {
+        "stars": 8590,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Andro",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [
+        "chatgpt",
+        "gemini-qwen"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "llm-asm",
+      "name": "Llm.asm",
+      "repo": "alesha-pro/llm.asm",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向想在单张 RTX 3090 上以裸机 UEFI Ring-0 运行 Qwen4-35B-A3B 的开发者，无需 Linux、CUDA 或操作系统。",
+      "tags": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu"
+      ],
+      "seed": {
+        "stars": 8039,
+        "language": "Assembly"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB V",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [
+        "gemini-qwen"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "serpantinum",
+      "name": "Serpantinum",
+      "repo": "ilyamiro/serpantinum",
+      "homepage": "https://serpantinum.dev/",
+      "category": "dev-tools",
+      "desc": "Serpantinum 是给 Wayland 合成器用户用的 shell，为 Wayland 合成器提供 shell 层。",
+      "tags": [
+        "desktop-environment",
+        "desktop-shell",
+        "hyprland",
+        "niri"
+      ],
+      "seed": {
+        "stars": 8036,
+        "language": "QML"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A shell for wayland compositors",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor",
+      "repo": "harbor-framework/harbor",
+      "homepage": "https://harborframework.com/",
+      "category": "dev-tools",
+      "desc": "面向构建智能体的开发者，Harbor 提供用于评估和改进智能体的框架。",
+      "tags": [
+        "evals",
+        "rl-environments",
+        "terminal-bench"
+      ],
+      "seed": {
+        "stars": 8028,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Framework for evaluating and improving agents",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "jetbrains-cc-gui",
+      "name": "Jetbrains Cc Gui",
+      "repo": "zhukunpenglinyutong/jetbrains-cc-gui",
+      "homepage": "https://plugins.jetbrains.com/plugin/29342-cc-gui-claude-or-codex-",
+      "category": "dev-tools",
+      "desc": "一款 JetBrains 插件，为 Claude Code 与 Codex 提供图形界面，面向 JetBrains IDE 用户。",
+      "tags": [],
+      "seed": {
+        "stars": 8007,
+        "language": "Java"
+      },
+      "usage": [
+        "cli",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Jetbrains Claude Code and Codex GUI Plugin",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": "cli"
+    },
+    {
+      "id": "bookorbit",
+      "name": "Bookorbit",
+      "repo": "bookorbit/bookorbit",
+      "homepage": "https://bookorbit.app",
+      "category": "video-media",
+      "desc": "BookOrbit 为读者提供一个专属的阅读空间。",
+      "tags": [
+        "audiobook-player",
+        "digital-library",
+        "docker",
+        "ebook-reader"
+      ],
+      "seed": {
+        "stars": 8003,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "BookOrbit: Your Reading Space",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "gorm",
+      "name": "Gorm",
+      "repo": "go-gorm/gorm",
+      "homepage": "https://gorm.io",
+      "category": "dev-frameworks",
+      "desc": "Golang 开发者可借助 Gorm 这一 ORM 库，它旨在做到开发者友好。",
+      "tags": [
+        "go",
+        "golang",
+        "gorm",
+        "orm"
+      ],
+      "seed": {
+        "stars": 40027,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "pushedAt": "2026-12-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "styleguide",
+      "name": "Styleguide",
+      "repo": "google/styleguide",
+      "homepage": "https://google.github.io/styleguide/",
+      "category": "dev-tools",
+      "desc": "为 Google 发起的开源项目的贡献者与维护者提供风格指南，便于统一约定。",
+      "tags": [
+        "cpplint",
+        "style-guide",
+        "styleguide"
+      ],
+      "seed": {
+        "stars": 39946,
+        "language": "Emacs Lisp"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Style guides for Google-originated open-source projects",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "mindshub",
+      "name": "Mindshub",
+      "repo": "mindsdb/mindshub",
+      "homepage": "https://mindshub.ai",
+      "category": "ai-agents",
+      "desc": "为希望让开源模型帮助完成任务的用户提供统一工作空间。",
+      "tags": [
+        "agents",
+        "ai",
+        "anton",
+        "artificial-inteligence"
+      ],
+      "seed": {
+        "stars": 39911,
+        "language": "Makefile"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The unified workspace where open-source models get things done for you.",
+      "pushedAt": "2026-11-25",
+      "ecosystems": [],
+      "pluginRole": "cli"
+    },
+    {
+      "id": "googletest",
+      "name": "Googletest",
+      "repo": "google/googletest",
+      "homepage": "https://google.github.io/googletest/",
+      "category": "dev-frameworks",
+      "desc": "GoogleTest 是测试与模拟框架，供开发者编写并运行代码测试使用。",
+      "tags": [],
+      "seed": {
+        "stars": 39878,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "GoogleTest - Google Testing and Mocking Framework",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "sglang",
+      "name": "Sglang",
+      "repo": "sgl-project/sglang",
+      "homepage": "https://sglang.io",
+      "category": "dev-frameworks",
+      "desc": "面向需要部署大语言模型和多模态模型的团队，SGLang 提供高性能的服务框架。",
+      "tags": [
+        "attention",
+        "blackwell",
+        "cuda",
+        "deepseek"
+      ],
+      "seed": {
+        "stars": 39834,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [
+        "deepseek",
+        "local-llm"
+      ],
+      "pluginRole": "runtime"
+    },
+    {
+      "id": "metasploit-framework",
+      "name": "Metasploit Framework",
+      "repo": "rapid7/metasploit-framework",
+      "homepage": "https://www.metasploit.com/",
+      "category": "dev-frameworks",
+      "desc": "Metasploit Framework 是 dev-tools 分类下的工具，所给描述未提供更多信息。",
+      "tags": [
+        "hacktoberfest"
+      ],
+      "seed": {
+        "stars": 39825,
+        "language": "Ruby"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Metasploit Framework",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "spacedrive",
+      "name": "Spacedrive",
+      "repo": "spacedriveapp/spacedrive",
+      "homepage": "https://spacedrive.com",
+      "category": "infra-security",
+      "desc": "Spacedrive 是开源跨平台文件浏览器，基于 Rust 编写的虚拟分布式文件系统，供用户浏览和管理文件。",
+      "tags": [
+        "cross-platform",
+        "distributed-systems",
+        "encryption",
+        "file-manager"
+      ],
+      "seed": {
+        "stars": 39814,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "google-research",
+      "name": "Google Research",
+      "repo": "google-research/google-research",
+      "homepage": "https://research.google",
+      "category": "ai-models",
+      "desc": "Google Research 在 AI agents 分类下的条目，描述未说明适用人群或所解决的问题。",
+      "tags": [
+        "ai",
+        "machine-learning",
+        "research"
+      ],
+      "seed": {
+        "stars": 39738,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Google Research",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "devdocs",
+      "name": "Devdocs",
+      "repo": "freeCodeCamp/devdocs",
+      "homepage": "https://devdocs.io",
+      "category": "dev-tools",
+      "desc": "一款用于浏览 API 文档的工具，面向需要查阅 API 参考的开发者。",
+      "tags": [
+        "api-documentation",
+        "app",
+        "devdocs",
+        "developer-tools"
+      ],
+      "seed": {
+        "stars": 39718,
+        "language": "Ruby"
+      },
+      "usage": [
+        "selfhost",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "API Documentation Browser",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "quivr",
+      "name": "Quivr",
+      "repo": "The-Vibe-Company/quivr",
+      "homepage": "https://www.thevibecompany.co/en/portfolio/quivr",
+      "category": "ai-agents",
+      "desc": "面向需要把持续内容流转化为搜索与监控的用户，提供持久化摄取、混合搜索、告警及插件。",
+      "tags": [
+        "ai",
+        "api",
+        "chatbot",
+        "chatgpt"
+      ],
+      "seed": {
+        "stars": 39695,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [
+        "chatgpt"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "revokemsgpatcher",
+      "name": "RevokeMsgPatcher",
+      "repo": "huiyadanli/RevokeMsgPatcher",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向 PC 版微信/QQ/TIM 用户的十六进制编辑补丁，让撤回的消息仍可见。",
+      "tags": [
+        "hex-editor",
+        "patch",
+        "pc",
+        "qq"
+      ],
+      "seed": {
+        "stars": 39647,
+        "language": "C#"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A hex editor patch for PC WeChat, QQ and TIM that keeps recalled messages visible.",
+      "pushedAt": "2026-11-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "retrieval-based-voice-conversion-webui",
+      "name": "Retrieval Based Voice Conversion WebUI",
+      "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+      "homepage": "",
+      "category": "video-media",
+      "desc": "面向语音转换用户，该 WebUI 可用不超过 10 分钟的语音数据训练 VC 模型。",
+      "tags": [
+        "audio-analysis",
+        "change",
+        "conversational-ai",
+        "conversion"
+      ],
+      "seed": {
+        "stars": 39627,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Easily train a good VC model with voice data <= 10 mins!",
+      "pushedAt": "2026-08-04",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "leveldb",
+      "name": "Leveldb",
+      "repo": "google/leveldb",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "Google 出品的快速键值存储库，面向需要字符串键到字符串值有序映射的开发者。",
+      "tags": [],
+      "seed": {
+        "stars": 39613,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.",
+      "pushedAt": "2026-11-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "deep-learning-papers-reading-roadmap",
+      "name": "Deep Learning Papers Reading Roadmap",
+      "repo": "floodsung/Deep-Learning-Papers-Reading-Roadmap",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向想学深度学习的读者，提供论文阅读路线图，帮助理清该读哪些论文。",
+      "tags": [
+        "deep-learning"
+      ],
+      "seed": {
+        "stars": 39592,
+        "language": "Python"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech!",
+      "pushedAt": "2022-11-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "fastchat",
+      "name": "FastChat",
+      "repo": "lm-sys/FastChat",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "FastChat 是面向开发者的开源平台，用于训练、部署和评估大语言模型。",
+      "tags": [],
+      "seed": {
+        "stars": 39554,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena.",
+      "pushedAt": "2026-05-01",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "folo",
+      "name": "Folo",
+      "repo": "RSSNext/Folo",
+      "homepage": "https://app.folo.is",
+      "category": "ai-agents",
+      "desc": "面向订阅 RSS 源的用户，Folo 是一款 AI RSS 阅读器，用 AI 辅助阅读。",
+      "tags": [
+        "ai",
+        "reader",
+        "rss",
+        "rss-reader"
+      ],
+      "seed": {
+        "stars": 39490,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🧡 Folo is the AI RSS Reader",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "bark",
+      "name": "Bark",
+      "repo": "suno-ai/bark",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "一个文本提示生成音频的模型，适合需要根据文字描述生成音频的开发者使用。",
+      "tags": [],
+      "seed": {
+        "stars": 39411,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🔊 Text-Prompted Generative Audio Model",
+      "pushedAt": "2024-08-19",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "xyflow",
+      "name": "Xyflow",
+      "repo": "xyflow/xyflow",
+      "homepage": "https://xyflow.com",
+      "category": "design-creativity",
+      "desc": "面向 React、Svelte 和 Vue 开发者的开源库，用于构建基于节点的界面，开箱即用且可定制。",
+      "tags": [
+        "flowchart",
+        "graph",
+        "javascript",
+        "node-based-ui"
+      ],
+      "seed": {
+        "stars": 39386,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow.dev) and Vue (https:",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "tiptap",
+      "name": "Tiptap",
+      "repo": "ueberdosis/tiptap",
+      "homepage": "https://tiptap.dev",
+      "category": "dev-tools",
+      "desc": "面向 Web 开发者的无头富文本编辑器框架，用于自行搭建编辑界面。",
+      "tags": [
+        "editor",
+        "javascript",
+        "js",
+        "prosemirror"
+      ],
+      "seed": {
+        "stars": 39301,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The headless rich text editor framework for web artisans.",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "compose",
+      "name": "Compose",
+      "repo": "docker/compose",
+      "homepage": "https://docs.docker.com/compose/",
+      "category": "infra-security",
+      "desc": "供需要运行多个容器的开发者使用，Compose 配合 Docker 定义并运行多容器应用。",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "go",
+        "golang"
+      ],
+      "seed": {
+        "stars": 39213,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Define and run multi-container applications with Docker",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "engineering-blogs",
+      "name": "Engineering Blogs",
+      "repo": "kilimchoi/engineering-blogs",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向开发者，这份工程博客清单汇总了值得关注的博客来源，便于查找和关注。",
+      "tags": [
+        "engineering-blogs",
+        "lists",
+        "programming-blogs",
+        "software-development"
+      ],
+      "seed": {
+        "stars": 39137,
+        "language": "Ruby"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A curated list of engineering blogs",
+      "pushedAt": "2024-08-21",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "python-cheatsheet",
+      "name": "Python Cheatsheet",
+      "repo": "gto76/python-cheatsheet",
+      "homepage": "https://gto76.github.io/python-cheatsheet/",
+      "category": "learning-lists",
+      "desc": "一份全面的 Python 速查表，适合需要快速查阅的学习者。",
+      "tags": [
+        "cheatsheet",
+        "python",
+        "python-cheatsheet",
+        "reference"
+      ],
+      "seed": {
+        "stars": 39108,
+        "language": "Python"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Comprehensive Python Cheatsheet",
+      "pushedAt": "2026-07-29",
       "ecosystems": [],
       "pluginRole": ""
     }

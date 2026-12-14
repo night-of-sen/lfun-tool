@@ -7,6 +7,20 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-15 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-15/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-15/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights: OpenAI partners with NORAD for the NORAD Tracks Santa experience, while open source sees Grad, a post-training stack, and AgentJam for agent-to-agent communication, plus ngrok&#39;s survey of three million open-weight models. OSAI Defense also launched a campaign against ID checks for open models.
+
+- OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” (OpenAI)
+- Show HN: Grad – open-source post-training stack for developers (Hacker News)
+- 3M open-weight models, and what&#39;s inside one (Hacker News)
+- Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets (Hacker News)
+- Tell Congress: No ID Checks for Open Models – OSAI Defense (Hacker News)
+- Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-14 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-14/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-14/</guid>
@@ -209,22 +223,6 @@
 - The most misunderstood graph in AI just got a major update (MIT Technology Review)
 - Maintainers don&amp;#8217;t need more AI bug reports. They need fixes. (GitHub Blog)
 - Building the Agent Host Protocol for sessions that continue across devices (GitHub Blog)</description>
-    </item>
-    <item>
-      <title>2026-11-22 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-11-22/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-22/</guid>
-      <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today’s highlights center on AI power, governance, and safety: Anthropic’s 2028 power mix is 87% gas and 11% coal, Pandex offers official European law for AI agents over MCP, and OpenAI addresses adversarial distillation. On the technical side, MIT Technology Review covers a major update to AI’s most misunderstood graph, Hebbia reports financial-research gains with GPT-6 Astra, and GitHub focuses on maintainer fixes and a cross-device Agent Host Protocol.
-
-- 87% of the Anthropic power will come from gas and 11% from coal in 2028 (Hacker News)
-- The Mythology of Conscious AI (Hacker News)
-- Pandex – Official European Law for AI Agents, over MCP (Hacker News)
-- The most misunderstood graph in AI just got a major update (MIT Technology Review)
-- Combatting adversarial distillation (OpenAI)
-- Hebbia sees improvements in financial research with GPT-6 Astra (OpenAI)
-- Can AI help scientists identify promising drug candidates? (OpenAI)
-- The Download: a living liver, a billion-dollar battery deal, and AI hype (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

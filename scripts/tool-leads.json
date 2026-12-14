@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:31:08.499Z",
+  "generatedAt": "2026-12-14T18:00:20.326Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -7968,6 +7968,126 @@
     "apple-design-skill": {
       "en": "A design reviewer for developers building Flutter, Tauri, Electron, or React Native apps, checking UI/UX against Apple HIG inside Claude Code, Cursor, or Codex.",
       "zh": "面向跨平台开发者，依据 Apple HIG 审查 UI/UX 设计。"
+    },
+    "gorm": {
+      "en": "Golang developers can use Gorm, an ORM library aimed at being developer friendly.",
+      "zh": "Golang 开发者可借助 Gorm 这一 ORM 库，它旨在做到开发者友好。"
+    },
+    "googletest": {
+      "en": "GoogleTest is a testing and mocking framework for developers who need to write and run tests for their code.",
+      "zh": "GoogleTest 是测试与模拟框架，供开发者编写并运行代码测试使用。"
+    },
+    "mindshub": {
+      "en": "A unified workspace for users who want open-source models to get things done for them.",
+      "zh": "为希望让开源模型帮助完成任务的用户提供统一工作空间。"
+    },
+    "sglang": {
+      "en": "For teams deploying LLMs and multimodal models, SGLang is a serving framework focused on high-performance inference.",
+      "zh": "面向需要部署大语言模型和多模态模型的团队，SGLang 提供高性能的服务框架。"
+    },
+    "styleguide": {
+      "en": "Provides style guides for contributors and maintainers of Google-originated open-source projects to follow shared conventions.",
+      "zh": "为 Google 发起的开源项目的贡献者与维护者提供风格指南，便于统一约定。"
+    },
+    "metasploit-framework": {
+      "en": "Metasploit Framework is a tool listed under the dev-tools category; the given description provides no further details.",
+      "zh": "Metasploit Framework 是 dev-tools 分类下的工具，所给描述未提供更多信息。"
+    },
+    "google-research": {
+      "en": "A Google Research entry listed under AI agents; the description gives no further detail on audience or problems solved.",
+      "zh": "Google Research 在 AI agents 分类下的条目，描述未说明适用人群或所解决的问题。"
+    },
+    "devdocs": {
+      "en": "A browser for API documentation, aimed at developers who need to look up API references.",
+      "zh": "一款用于浏览 API 文档的工具，面向需要查阅 API 参考的开发者。"
+    },
+    "spacedrive": {
+      "en": "Spacedrive is an open source cross-platform file explorer for users who browse and manage files, powered by a virtual distributed filesystem written in Rust.",
+      "zh": "Spacedrive 是开源跨平台文件浏览器，基于 Rust 编写的虚拟分布式文件系统，供用户浏览和管理文件。"
+    },
+    "revokemsgpatcher": {
+      "en": "A hex editor patch for PC WeChat, QQ and TIM that keeps recalled messages visible.",
+      "zh": "面向 PC 版微信/QQ/TIM 用户的十六进制编辑补丁，让撤回的消息仍可见。"
+    },
+    "leveldb": {
+      "en": "A fast key-value storage library from Google for developers who need an ordered mapping from string keys to string values.",
+      "zh": "Google 出品的快速键值存储库，面向需要字符串键到字符串值有序映射的开发者。"
+    },
+    "retrieval-based-voice-conversion-webui": {
+      "en": "For voice-conversion users, this WebUI lets you train a VC model with under 10 minutes of voice data.",
+      "zh": "面向语音转换用户，该 WebUI 可用不超过 10 分钟的语音数据训练 VC 模型。"
+    },
+    "deep-learning-papers-reading-roadmap": {
+      "en": "A deep learning paper reading roadmap for anyone eager to learn the field, helping newcomers decide which papers to read.",
+      "zh": "面向想学深度学习的读者，提供论文阅读路线图，帮助理清该读哪些论文。"
+    },
+    "quivr": {
+      "en": "An open-source engine for teams that need to turn continuous content streams into search and monitoring with durable ingestion, hybrid search, alerts, and plugins.",
+      "zh": "面向需要把持续内容流转化为搜索与监控的用户，提供持久化摄取、混合搜索、告警及插件。"
+    },
+    "fastchat": {
+      "en": "FastChat is an open platform for developers to train, serve, and evaluate large language models.",
+      "zh": "FastChat 是面向开发者的开源平台，用于训练、部署和评估大语言模型。"
+    },
+    "bark": {
+      "en": "A text-prompted generative audio model for developers who want to generate audio from text descriptions.",
+      "zh": "一个文本提示生成音频的模型，适合需要根据文字描述生成音频的开发者使用。"
+    },
+    "folo": {
+      "en": "An AI RSS reader for people who follow RSS feeds and want AI help with their reading.",
+      "zh": "面向订阅 RSS 源的用户，Folo 是一款 AI RSS 阅读器，用 AI 辅助阅读。"
+    },
+    "tiptap": {
+      "en": "A headless rich text editor framework for web developers who want to build custom editing interfaces.",
+      "zh": "面向 Web 开发者的无头富文本编辑器框架，用于自行搭建编辑界面。"
+    },
+    "xyflow": {
+      "en": "Open source libraries for React, Svelte and Vue developers who need to build node-based user interfaces, ready out of the box and customizable.",
+      "zh": "面向 React、Svelte 和 Vue 开发者的开源库，用于构建基于节点的界面，开箱即用且可定制。"
+    },
+    "python-cheatsheet": {
+      "en": "A comprehensive Python cheatsheet for learners who want a quick reference.",
+      "zh": "一份全面的 Python 速查表，适合需要快速查阅的学习者。"
+    },
+    "compose": {
+      "en": "For developers running multiple containers, Compose lets you define and run multi-container applications with Docker.",
+      "zh": "供需要运行多个容器的开发者使用，Compose 配合 Docker 定义并运行多容器应用。"
+    },
+    "engineering-blogs": {
+      "en": "For developers and technical readers, this curated list gathers engineering blogs to find sources worth following.",
+      "zh": "面向开发者，这份工程博客清单汇总了值得关注的博客来源，便于查找和关注。"
+    },
+    "serpantinum": {
+      "en": "Serpantinum is a shell for Wayland compositors, aimed at users who run a Wayland compositor.",
+      "zh": "Serpantinum 是给 Wayland 合成器用户用的 shell，为 Wayland 合成器提供 shell 层。"
+    },
+    "vodka": {
+      "en": "Vodka is a D3D12 Xbox Series compatibility layer and desktop launcher by skuza, aimed at Windows users.",
+      "zh": "面向 Windows 用户，Vodka 是 skuza 开发的 D3D12 兼容层与桌面启动器。"
+    },
+    "harbor": {
+      "en": "For developers building agents, Harbor offers a framework for evaluating and improving them.",
+      "zh": "面向构建智能体的开发者，Harbor 提供用于评估和改进智能体的框架。"
+    },
+    "jetbrains-cc-gui": {
+      "en": "A JetBrains plugin that provides a graphical interface for Claude Code and Codex, aimed at JetBrains IDE users.",
+      "zh": "一款 JetBrains 插件，为 Claude Code 与 Codex 提供图形界面，面向 JetBrains IDE 用户。"
+    },
+    "bookorbit": {
+      "en": "BookOrbit gives readers a dedicated space for their reading.",
+      "zh": "BookOrbit 为读者提供一个专属的阅读空间。"
+    },
+    "luna-translator": {
+      "en": "An open-source real-time speech-to-speech interpreting tool for users on Web, iOS, macOS and Android, with support for multiple APIs.",
+      "zh": "开源实时语音到语音同声传译工具，面向 Web、iOS、macOS、Android 用户，支持多种 API。"
+    },
+    "nvdriver": {
+      "en": "A clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell to Blackwell), compatible with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS.",
+      "zh": "面向 Linux 用户的内核驱动，Rust 洁净室实现，兼容 580/620 软件栈。"
+    },
+    "llm-asm": {
+      "en": "For developers who want bare-metal AI: it runs Qwen4-35B-A3B on a single RTX 3090 via UEFI Ring-0, pure x86-64 NASM and SM86 SASS.",
+      "zh": "面向想在单张 RTX 3090 上以裸机 UEFI Ring-0 运行 Qwen4-35B-A3B 的开发者，无需 Linux、CUDA 或操作系统。"
     }
   }
 }

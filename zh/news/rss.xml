@@ -7,6 +7,20 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-15 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-15/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-15/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻：OpenAI 与 NORAD 合作升级圣诞老人追踪活动；开源方面出现面向开发者的后训练栈 Grad 与 Agent 间通信工具 AgentJam，ngrok 则盘点约 300 万个开放权重模型。同时，OSAI Defense 发起反对对开放模型进行身份核查的立法倡议。
+
+- OpenAI 与北美防空司令部为“北美防空司令部追踪圣诞老人”增添节日魔力 (OpenAI)
+- Show HN：Grad——面向开发者的开源后训练技术栈 (Hacker News)
+- 300 万个开放权重模型，以及其中一个的内部结构 (Hacker News)
+- 橙剂暴露与越南老兵更高的骨髓增生异常综合征风险相关 (Hacker News)
+- 呼吁国会：不要对开放模型进行身份核查——OSAI Defense (Hacker News)
+- Launch HN：AgentJam（YC W25）——让你的智能体与网上任何智能体对话 (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-14 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-14/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-14/</guid>
@@ -209,22 +223,6 @@
 - AI 领域最被误解的那张图迎来重大更新 (MIT Technology Review)
 - 维护者不需要更多 AI 生成的 bug 报告，他们需要修复 (GitHub Blog)
 - 构建 Agent Host 协议，让会话跨设备延续 (GitHub Blog)</description>
-    </item>
-    <item>
-      <title>2026-11-22 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-11-22/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-22/</guid>
-      <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻围绕AI的能源、治理与安全展开：Anthropic 2028年电力结构显示87%来自天然气、11%来自煤炭，Pandex提供基于MCP的AI代理欧洲官方法律，OpenAI讨论应对对抗性蒸馏。技术进展方面，MIT解读AI中最被误解图表的重大更新，Hebbia借助GPT-6 Astra改进金融研究，GitHub关注维护者负担与跨设备Agent会话协议。
-
-- 2028年，Anthropic 87%的电力将来自天然气，11%来自煤炭 (Hacker News)
-- 有意识AI的神话 (Hacker News)
-- Pandex——基于MCP的AI代理欧洲官方法律 (Hacker News)
-- AI中最被误解的图表刚刚获得重大更新 (MIT Technology Review)
-- 应对对抗性蒸馏 (OpenAI)
-- Hebbia借助GPT-6 Astra在金融研究中取得改进 (OpenAI)
-- AI能帮助科学家识别有前景的候选药物吗？ (OpenAI)
-- The Download：活体肝脏、十亿美元电池交易与AI炒作 (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

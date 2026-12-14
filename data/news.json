@@ -1,6 +1,302 @@
 {
-  "updatedAt": "2026-12-14T15:37:13.331Z",
+  "updatedAt": "2026-12-14T18:02:29.803Z",
   "days": [
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "link": "https://openai.com/index/norad-tracks-santa-2026",
+          "source": "OpenAI",
+          "date": "2026-12-14",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "OpenAI 与北美防空司令部为“北美防空司令部追踪圣诞老人”增添节日魔力",
+          "zh": "OpenAI 与 NORAD 合作升级圣诞老人追踪活动。",
+          "en": "OpenAI and NORAD team up to power the NORAD Tracks Santa holiday experience."
+        },
+        {
+          "title": "Show HN: Grad – open-source post-training stack for developers",
+          "link": "https://github.com/gradiated/grad",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [],
+          "zhTitle": "Show HN：Grad——面向开发者的开源后训练技术栈",
+          "zh": "面向开发者的开源后训练（post-training）工具栈 Grad。",
+          "en": "Grad is an open-source post-training stack aimed at developers."
+        },
+        {
+          "title": "3M open-weight models, and what's inside one",
+          "link": "https://ngrok.com/blog/open-weight-models",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [],
+          "zhTitle": "300 万个开放权重模型，以及其中一个的内部结构",
+          "zh": "ngrok 博客盘点约 300 万个开放权重模型及单个模型内部构成。",
+          "en": "ngrok blog surveys three million open-weight models and looks inside one of them."
+        },
+        {
+          "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
+          "link": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [],
+          "zhTitle": "橙剂暴露与越南老兵更高的骨髓增生异常综合征风险相关",
+          "zh": "研究称橙剂暴露与越南老兵骨髓增生异常综合征风险升高相关。",
+          "en": "Study links Agent Orange exposure to higher myelodysplastic syndrome risk in Vietnam veterans."
+        },
+        {
+          "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
+          "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [],
+          "zhTitle": "呼吁国会：不要对开放模型进行身份核查——OSAI Defense",
+          "zh": "OSAI Defense 发起活动，反对针对开放模型的身份证核查立法。",
+          "en": "OSAI Defense campaign urges Congress to reject ID checks for open models."
+        },
+        {
+          "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+          "link": "https://agentjam.com",
+          "source": "Hacker News",
+          "date": "2026-12-14",
+          "ecosystems": [],
+          "zhTitle": "Launch HN：AgentJam（YC W25）——让你的智能体与网上任何智能体对话",
+          "zh": "AgentJam 让用户的 Agent 能与网页上的任意 Agent 通信。",
+          "en": "AgentJam lets your agent talk to any agent on the web."
+        }
+      ],
+      "toolsNew": [
+        {
+          "id": "vodka",
+          "name": "Vodka",
+          "repo": "skuza-oss/vodka",
+          "stars": 9549
+        },
+        {
+          "id": "nvdriver",
+          "name": "Nvdriver",
+          "repo": "nvdriver/nvdriver",
+          "stars": 8701
+        },
+        {
+          "id": "luna-translator",
+          "name": "Luna Translator",
+          "repo": "VUILabsAI/Luna-Translator",
+          "stars": 8592
+        },
+        {
+          "id": "llm-asm",
+          "name": "Llm.asm",
+          "repo": "alesha-pro/llm.asm",
+          "stars": 8042
+        },
+        {
+          "id": "serpantinum",
+          "name": "Serpantinum",
+          "repo": "ilyamiro/serpantinum",
+          "stars": 8037
+        },
+        {
+          "id": "harbor",
+          "name": "Harbor",
+          "repo": "harbor-framework/harbor",
+          "stars": 8028
+        },
+        {
+          "id": "jetbrains-cc-gui",
+          "name": "Jetbrains Cc Gui",
+          "repo": "zhukunpenglinyutong/jetbrains-cc-gui",
+          "stars": 8007
+        },
+        {
+          "id": "bookorbit",
+          "name": "Bookorbit",
+          "repo": "bookorbit/bookorbit",
+          "stars": 8004
+        },
+        {
+          "id": "gorm",
+          "name": "Gorm",
+          "repo": "go-gorm/gorm",
+          "stars": 40027
+        },
+        {
+          "id": "styleguide",
+          "name": "Styleguide",
+          "repo": "google/styleguide",
+          "stars": 39946
+        },
+        {
+          "id": "mindshub",
+          "name": "Mindshub",
+          "repo": "mindsdb/mindshub",
+          "stars": 39911
+        },
+        {
+          "id": "googletest",
+          "name": "Googletest",
+          "repo": "google/googletest",
+          "stars": 39878
+        },
+        {
+          "id": "sglang",
+          "name": "Sglang",
+          "repo": "sgl-project/sglang",
+          "stars": 39834
+        },
+        {
+          "id": "metasploit-framework",
+          "name": "Metasploit Framework",
+          "repo": "rapid7/metasploit-framework",
+          "stars": 39825
+        },
+        {
+          "id": "spacedrive",
+          "name": "Spacedrive",
+          "repo": "spacedriveapp/spacedrive",
+          "stars": 39814
+        },
+        {
+          "id": "google-research",
+          "name": "Google Research",
+          "repo": "google-research/google-research",
+          "stars": 39738
+        },
+        {
+          "id": "devdocs",
+          "name": "Devdocs",
+          "repo": "freeCodeCamp/devdocs",
+          "stars": 39718
+        },
+        {
+          "id": "quivr",
+          "name": "Quivr",
+          "repo": "The-Vibe-Company/quivr",
+          "stars": 39695
+        },
+        {
+          "id": "revokemsgpatcher",
+          "name": "RevokeMsgPatcher",
+          "repo": "huiyadanli/RevokeMsgPatcher",
+          "stars": 39647
+        },
+        {
+          "id": "retrieval-based-voice-conversion-webui",
+          "name": "Retrieval Based Voice Conversion WebUI",
+          "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+          "stars": 39627
+        },
+        {
+          "id": "leveldb",
+          "name": "Leveldb",
+          "repo": "google/leveldb",
+          "stars": 39613
+        },
+        {
+          "id": "deep-learning-papers-reading-roadmap",
+          "name": "Deep Learning Papers Reading Roadmap",
+          "repo": "floodsung/Deep-Learning-Papers-Reading-Roadmap",
+          "stars": 39592
+        },
+        {
+          "id": "fastchat",
+          "name": "FastChat",
+          "repo": "lm-sys/FastChat",
+          "stars": 39554
+        },
+        {
+          "id": "folo",
+          "name": "Folo",
+          "repo": "RSSNext/Folo",
+          "stars": 39489
+        },
+        {
+          "id": "bark",
+          "name": "Bark",
+          "repo": "suno-ai/bark",
+          "stars": 39411
+        },
+        {
+          "id": "xyflow",
+          "name": "Xyflow",
+          "repo": "xyflow/xyflow",
+          "stars": 39386
+        },
+        {
+          "id": "tiptap",
+          "name": "Tiptap",
+          "repo": "ueberdosis/tiptap",
+          "stars": 39301
+        },
+        {
+          "id": "compose",
+          "name": "Compose",
+          "repo": "docker/compose",
+          "stars": 39213
+        },
+        {
+          "id": "engineering-blogs",
+          "name": "Engineering Blogs",
+          "repo": "kilimchoi/engineering-blogs",
+          "stars": 39137
+        },
+        {
+          "id": "python-cheatsheet",
+          "name": "Python Cheatsheet",
+          "repo": "gto76/python-cheatsheet",
+          "stars": 39108
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "gorm",
+          "name": "Gorm",
+          "repo": "go-gorm/gorm",
+          "stars": 40027,
+          "gain": 40027
+        },
+        {
+          "id": "styleguide",
+          "name": "Styleguide",
+          "repo": "google/styleguide",
+          "stars": 39946,
+          "gain": 39946
+        },
+        {
+          "id": "mindshub",
+          "name": "Mindshub",
+          "repo": "mindsdb/mindshub",
+          "stars": 39911,
+          "gain": 39911
+        },
+        {
+          "id": "googletest",
+          "name": "Googletest",
+          "repo": "google/googletest",
+          "stars": 39878,
+          "gain": 39878
+        },
+        {
+          "id": "sglang",
+          "name": "Sglang",
+          "repo": "sgl-project/sglang",
+          "stars": 39834,
+          "gain": 39834
+        },
+        {
+          "id": "metasploit-framework",
+          "name": "Metasploit Framework",
+          "repo": "rapid7/metasploit-framework",
+          "stars": 39825,
+          "gain": 39825
+        }
+      ],
+      "rollupZh": "今日要闻：OpenAI 与 NORAD 合作升级圣诞老人追踪活动；开源方面出现面向开发者的后训练栈 Grad 与 Agent 间通信工具 AgentJam，ngrok 则盘点约 300 万个开放权重模型。同时，OSAI Defense 发起反对对开放模型进行身份核查的立法倡议。",
+      "rollupEn": "Today's highlights: OpenAI partners with NORAD for the NORAD Tracks Santa experience, while open source sees Grad, a post-training stack, and AgentJam for agent-to-agent communication, plus ngrok's survey of three million open-weight models. OSAI Defense also launched a campaign against ID checks for open models.",
+      "failures": []
+    },
     {
       "date": "2026-12-14",
       "items": [
@@ -8483,377 +8779,6 @@
       ],
       "rollupZh": "今日要闻：Anthropic 解析智能体记忆的组成部分，谷歌发布 Gemini Omni 1.2 Flash，OpenAI 推出 GPT‑6 Cyber 并公布与 Hacktron 的漏洞排查合作。GitHub Octoverse 显示 2026 年提交与推送创新高，开发者加速转向智能体构建；MIT 科技评论则关注得州 AI 数据中心热潮的脆弱性与能源政策转向。",
       "rollupEn": "Today's highlights: Anthropic breaks down agent memory, Google releases Gemini Omni 1.2 Flash, and OpenAI introduces GPT‑6 Cyber alongside a Hacktron security partnership. GitHub's Octoverse shows 2026 commits and pushes hitting new highs as developers build with agents, while MIT Technology Review examines Texas's fragile AI data center boom and shifting energy policy.",
-      "failures": []
-    },
-    {
-      "date": "2026-11-06",
-      "items": [
-        {
-          "title": "App Store 2026 in numbers: AI, pricing, abandoned apps",
-          "link": "https://obelisk.club/research/app-store-2026",
-          "source": "Hacker News",
-          "date": "2026-11-06",
-          "zhTitle": "App Store 2026 数据盘点：AI、定价与被弃应用",
-          "zh": "报告以数据盘点 2026 年 App Store 的 AI、定价与弃用应用趋势。",
-          "en": "A data review of the 2026 App Store: AI, pricing, and abandoned apps."
-        },
-        {
-          "title": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
-          "link": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
-          "source": "Hacker News",
-          "date": "2026-11-05",
-          "zhTitle": "库班称 Facebook 明知故犯投放 AI 深度伪造诈骗广告；文件显示相关欺诈收入达 160 亿美元",
-          "zh": "库班指 Facebook 明知是 AI 深度伪造诈骗广告仍投放，文件称涉 160 亿美元。",
-          "en": "Cuban says Facebook knowingly runs AI deepfake scam ads; docs cite $16B fraud revenue."
-        },
-        {
-          "title": "Claude Code sends your email address to websites",
-          "link": "https://github.com/anthropics/claude-code/issues/107757",
-          "source": "Hacker News",
-          "date": "2026-11-05",
-          "zhTitle": "Claude Code 会把你的邮箱地址发送给网站",
-          "zh": "GitHub 议题称 Claude Code 会将用户邮箱地址发送给所访问网站。",
-          "en": "A GitHub issue reports Claude Code sends your email address to websites."
-        },
-        {
-          "title": "Cult.fit builds operational muscle with Codex",
-          "link": "https://openai.com/index/cultfit-builds-with-codex",
-          "source": "OpenAI",
-          "date": "2026-11-05",
-          "zhTitle": "Cult.fit 借助 Codex 打造运营能力",
-          "zh": "OpenAI 介绍 Cult.fit 如何用 Codex 建设运营能力。",
-          "en": "Cult.fit builds operational muscle with Codex, per OpenAI."
-        },
-        {
-          "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
-          "link": "https://github.com/rivet-dev/rivet",
-          "source": "Hacker News",
-          "date": "2026-11-05",
-          "zhTitle": "Launch HN：Rivet（YC W23）——在 S3 上扩展与编排智能体",
-          "zh": "Rivet 在 HN 发布，主打在 S3 上扩展和编排 AI 智能体。",
-          "en": "Launch HN: Rivet (YC W23) scales and orchestrates agents on S3."
-        },
-        {
-          "title": "Australian universities are creating AI-native graduates",
-          "link": "https://openai.com/index/australian-universities-ai-native-graduates",
-          "source": "OpenAI",
-          "date": "2026-11-05",
-          "zhTitle": "澳大利亚高校正在培养 AI 原生毕业生",
-          "zh": "OpenAI 介绍澳大利亚高校培养 AI 原生毕业生的做法。",
-          "en": "Australian universities are creating AI-native graduates, per OpenAI."
-        },
-        {
-          "title": "The Download: Texas’s fragile AI boom and energy policy shifts",
-          "link": "https://www.technologyreview.com/2026/11/05/1144908/the-download-texas-fragile-ai-boom-us-energy-policy/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-05",
-          "zhTitle": "The Download：得州脆弱的 AI 热潮与能源政策转向",
-          "zh": "The Download 关注得州脆弱的 AI 热潮与美国能源政策变化。",
-          "en": "The Download: Texas's fragile AI boom and shifting US energy policy."
-        },
-        {
-          "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-          "link": "https://openai.com/index/introducing-gpt-6-cyber",
-          "source": "OpenAI",
-          "date": "2026-11-05",
-          "zhTitle": "GPT‑6 Cyber：推进对齐网络安全智能体的前沿",
-          "zh": "OpenAI 发布 GPT‑6 Cyber，推进对齐的网络安全智能体。",
-          "en": "GPT-6 Cyber aims to advance the frontier of aligned cybersecurity agents."
-        },
-        {
-          "title": "Merge builds product and business tools with OpenAI technology",
-          "link": "https://openai.com/index/merge-builds-with-openai",
-          "source": "OpenAI",
-          "date": "2026-11-05",
-          "zhTitle": "Merge 借助 OpenAI 技术打造产品与业务工具",
-          "zh": "OpenAI 介绍 Merge 如何用其技术构建产品与业务工具。",
-          "en": "Merge builds product and business tools with OpenAI technology."
-        },
-        {
-          "title": "Setting a new standard for responsible AI infrastructure",
-          "link": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-          "source": "OpenAI",
-          "date": "2026-11-05",
-          "zhTitle": "为负责任 AI 基础设施设立新标准",
-          "zh": "OpenAI 发文提出负责任 AI 基础设施建设的新标准。",
-          "en": "Setting a new standard for responsible AI infrastructure."
-        },
-        {
-          "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
-          "link": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-04",
-          "zhTitle": "得州曾是 AI 数据中心建设的新中心，如今或已告吹",
-          "zh": "得州曾为 AI 数据中心建设新中心，如今这一势头可能终结。",
-          "en": "Texas was the new epicenter of AI data center buildout—that may be kaput."
-        },
-        {
-          "title": "Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
-          "link": "https://www.linum.ai/field-notes/pjit-21k",
-          "source": "Hacker News",
-          "date": "2026-11-04",
-          "zhTitle": "Show HN：一个仅用约 2 万美元训练的文生图模型（Apache 2.0 权重）",
-          "zh": "有人以约 2 万美元训练出文生图模型，权重按 Apache 2.0 开放。",
-          "en": "Show HN: a decent text-to-image model trained for ~$20K, Apache 2.0 weights."
-        },
-        {
-          "title": "The Download: controlling AI agents and &#8220;Super Intelligence&#8221; loyalty tests",
-          "link": "https://www.technologyreview.com/2026/11/03/1147940/the-download-controlling-ai-agents-trump-super-intelligence/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-03",
-          "zhTitle": "The Download：管控 AI 智能体，以及“超级智能”忠诚度测试",
-          "zh": "The Download 讨论如何管控 AI 智能体与“超级智能”忠诚度测试。",
-          "en": "The Download: controlling AI agents and \"Super Intelligence\" loyalty tests."
-        },
-        {
-          "title": "How “reverse game theory” could keep AI agents in check",
-          "link": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-03",
-          "zhTitle": "“逆向博弈论”如何约束 AI 智能体",
-          "zh": "文章探讨用“逆向博弈论”与机制设计来约束 AI 智能体。",
-          "en": "How \"reverse game theory\" could keep AI agents in check."
-        },
-        {
-          "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-          "link": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-          "source": "GitHub Blog",
-          "date": "2026-10-28",
-          "zhTitle": "Octoverse：2026 年开发者用智能体构建，提交与推送创新高",
-          "zh": "Octoverse 报告称 2026 年开发者借智能体开发，提交与推送创新高。",
-          "en": "Octoverse: commits and pushes hit new highs in 2026 as developers build with agents."
-        },
-        {
-          "title": "The bridge to agent-scale Git infrastructure",
-          "link": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
-          "source": "GitHub Blog",
-          "date": "2026-10-21",
-          "zhTitle": "通往智能体规模 Git 基础设施的桥梁",
-          "zh": "GitHub 介绍为支撑智能体规模而进行的 Git 基础设施架构优化。",
-          "en": "The bridge to agent-scale Git infrastructure, per GitHub engineering."
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "experiential",
-          "name": "Experiential",
-          "repo": "experientiallabs/experiential",
-          "stars": 15002
-        },
-        {
-          "id": "rusttraining",
-          "name": "RustTraining",
-          "repo": "microsoft/RustTraining",
-          "stars": 14997
-        },
-        {
-          "id": "apify-mcp-server",
-          "name": "Apify Mcp Server",
-          "repo": "apify/apify-mcp-server",
-          "stars": 14996
-        },
-        {
-          "id": "openmythos",
-          "name": "OpenMythos",
-          "repo": "kyegomez/OpenMythos",
-          "stars": 14924
-        },
-        {
-          "id": "autoresearchclaw",
-          "name": "AutoResearchClaw",
-          "repo": "aiming-lab/AutoResearchClaw",
-          "stars": 14827
-        },
-        {
-          "id": "jailbreaks",
-          "name": "Jailbreaks",
-          "repo": "togg53192-cmd/jailbreaks",
-          "stars": 14825
-        },
-        {
-          "id": "waoowaoo",
-          "name": "Waoowaoo",
-          "repo": "waooAI/waoowaoo",
-          "stars": 14796
-        },
-        {
-          "id": "awesome-zhuiju-free",
-          "name": "Awesome Zhuiju Free",
-          "repo": "laoma528/awesome-zhuiju-free",
-          "stars": 14763
-        },
-        {
-          "id": "edit",
-          "name": "Edit",
-          "repo": "microsoft/edit",
-          "stars": 14759
-        },
-        {
-          "id": "csm",
-          "name": "Csm",
-          "repo": "SesameAILabs/csm",
-          "stars": 14743
-        },
-        {
-          "id": "winhance",
-          "name": "Winhance",
-          "repo": "memstechtips/Winhance",
-          "stars": 14704
-        },
-        {
-          "id": "palmier-pro",
-          "name": "Palmier Pro",
-          "repo": "palmier-io/palmier-pro",
-          "stars": 14695
-        },
-        {
-          "id": "memu",
-          "name": "MemU",
-          "repo": "NevaMind-AI/memU",
-          "stars": 14607
-        },
-        {
-          "id": "vggt",
-          "name": "Vggt",
-          "repo": "facebookresearch/vggt",
-          "stars": 14601
-        },
-        {
-          "id": "aperant",
-          "name": "Aperant",
-          "repo": "AndyMik90/Aperant",
-          "stars": 14594
-        },
-        {
-          "id": "concat",
-          "name": "Concat",
-          "repo": "jub0t/Concat",
-          "stars": 14566
-        },
-        {
-          "id": "agent-framework",
-          "name": "Agent Framework",
-          "repo": "microsoft/agent-framework",
-          "stars": 14557
-        },
-        {
-          "id": "ax",
-          "name": "Ax",
-          "repo": "google/ax",
-          "stars": 14544
-        },
-        {
-          "id": "hermes-desktop",
-          "name": "Hermes Desktop",
-          "repo": "fathah/hermes-desktop",
-          "stars": 14538
-        },
-        {
-          "id": "cactus",
-          "name": "Cactus",
-          "repo": "cactus-compute/cactus",
-          "stars": 14497
-        },
-        {
-          "id": "peach",
-          "name": "Peach",
-          "repo": "peach-mitao/peach",
-          "stars": 14480
-        },
-        {
-          "id": "claudecodeui",
-          "name": "Claudecodeui",
-          "repo": "siteboon/claudecodeui",
-          "stars": 14470
-        },
-        {
-          "id": "semantica",
-          "name": "Semantica",
-          "repo": "semantica-agi/semantica",
-          "stars": 14455
-        },
-        {
-          "id": "ace-step-1-5",
-          "name": "ACE Step 1.5",
-          "repo": "ace-step/ACE-Step-1.5",
-          "stars": 14432
-        },
-        {
-          "id": "garden-skills",
-          "name": "Garden Skills",
-          "repo": "ConardLi/garden-skills",
-          "stars": 14425
-        },
-        {
-          "id": "genericagent",
-          "name": "GenericAgent",
-          "repo": "lsdefine/GenericAgent",
-          "stars": 14396
-        },
-        {
-          "id": "solidcraft",
-          "name": "Solidcraft",
-          "repo": "tangency-labs/solidcraft",
-          "stars": 14357
-        },
-        {
-          "id": "ai-research-skills",
-          "name": "AI Research SKILLs",
-          "repo": "Orchestra-Research/AI-Research-SKILLs",
-          "stars": 14309
-        },
-        {
-          "id": "how-to-live-better",
-          "name": "How To Live Better",
-          "repo": "cdyforever/how-to-live-better",
-          "stars": 14283
-        },
-        {
-          "id": "maptoposter",
-          "name": "Maptoposter",
-          "repo": "originalankur/maptoposter",
-          "stars": 14276
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "experiential",
-          "name": "Experiential",
-          "repo": "experientiallabs/experiential",
-          "stars": 15002,
-          "gain": 15002
-        },
-        {
-          "id": "rusttraining",
-          "name": "RustTraining",
-          "repo": "microsoft/RustTraining",
-          "stars": 14997,
-          "gain": 14997
-        },
-        {
-          "id": "apify-mcp-server",
-          "name": "Apify Mcp Server",
-          "repo": "apify/apify-mcp-server",
-          "stars": 14996,
-          "gain": 14996
-        },
-        {
-          "id": "openmythos",
-          "name": "OpenMythos",
-          "repo": "kyegomez/OpenMythos",
-          "stars": 14924,
-          "gain": 14924
-        },
-        {
-          "id": "autoresearchclaw",
-          "name": "AutoResearchClaw",
-          "repo": "aiming-lab/AutoResearchClaw",
-          "stars": 14827,
-          "gain": 14827
-        }
-      ],
-      "rollupZh": "今日，OpenAI 一端连发多项更新：GPT‑6 Cyber 面向对齐的网络安全智能体，并公布 Cult.fit、Merge 等企业用例与负责任 AI 基础设施标准。开发者侧，GitHub Octoverse 显示 2026 年提交与推送创新高，智能体成为主要构建方式，同时 Claude Code 被指泄露邮箱地址。政策与风险方面，得州 AI 数据中心热潮或告终结，库班则指控 Facebook 明知故犯投放 AI 深度伪造诈骗广告。",
-      "rollupEn": "OpenAI had a busy day: GPT-6 Cyber targets aligned cybersecurity agents, alongside enterprise case studies from Cult.fit and Merge and a new responsible-AI infrastructure standard. On the developer side, GitHub's Octoverse shows commits and pushes hitting new highs in 2026 as agents take over building, while Claude Code was reported to leak email addresses. Elsewhere, Texas's AI data center boom may be over, and Mark Cuban accused Facebook of knowingly running AI deepfake scam ads.",
       "failures": []
     }
   ]
