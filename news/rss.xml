@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-16 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-16/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-16/</guid>
+      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today OpenAI published &#39;The judgement bubble&#39; and &#39;Dynamic Weird Machine Programming,&#39; reported accelerating AI use alongside a widening company gap, and a preprint claims it solved Beal&#39;s Conjecture. On the open-source side, NVIDIA, IBM and Hugging Face offered tabular foundation models, browser-based Diffusers.js generation, and smaller Phonon TTS models, while GitHub and Meesho showed coding-agent energy savings and PR review use.
+
+- NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (Hugging Face)
+- The judgement bubble (OpenAI)
+- Dynamic Weird Machine Programming (OpenAI)
+- ChatGPT: Chat, Work and Codex now share usage limits (Hacker News)
+- The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB (Hacker News)
+- How GitHub Copilot Fusion can save energy on coding agent tasks (GitHub Blog)
+- Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face)
+- HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-15 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-15/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-15/</guid>
@@ -208,21 +224,6 @@
 - A legendary philosopher isn’t buying Anthropic’s consciousness argument (MIT Technology Review)
 - &quot;Dario is hyping the dangers so OSS models are illegal and he stays in control&quot; (Hacker News)
 - The Download: AI’s judgment problem and carbon removal’s crop threat (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-11-23 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-11-23/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-23/</guid>
-      <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights include Z.ai&#39;s GLM-5.4, its first Loop Transformer, pitched at generalized coding. On the open-source side, GitHub Blog argues maintainers need fixes rather than more AI bug reports, and details an Agent Host Protocol for sessions that continue across devices. Also featured: a beginner&#39;s guide to local AI, a game where you play an LLM&#39;s subagent, and MIT Technology Review&#39;s update on AI&#39;s most misunderstood graph.
-
-- GLM-5.4: Toward Generalized Coding with Our First Loop Transformer (Hacker News)
-- A Beginner&#39;s Guide to Local AI with Inkling, Qwen, and Unsloth (Hacker News)
-- Show HN: I built a game where you are an LLM&#39;s subagent (Hacker News)
-- Perplexity and Intelligence (OpenAI)
-- The most misunderstood graph in AI just got a major update (MIT Technology Review)
-- Maintainers don&amp;#8217;t need more AI bug reports. They need fixes. (GitHub Blog)
-- Building the Agent Host Protocol for sessions that continue across devices (GitHub Blog)</description>
     </item>
   </channel>
 </rss>
