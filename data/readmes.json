@@ -14151,5 +14151,215 @@
     "source": "README.md",
     "rawLength": 22625,
     "fetchedAt": "2026-12-14T17:58:51.681Z"
+  },
+  "harness-2": {
+    "summary": "Harness Open Source represents a massive investment in the next generation of Drone. Where Drone focused solely on continuous integration, Harness adds source code hosting, developer environments (gitspaces), and artifact registries; providing teams with an end-to-end, open source DevOps platform.",
+    "docker": "docker run -d \\\n  -p 3000:3000 \\\n  -p 3022:3022 \\\n  -v /var/run/docker.sock:/var/run/docker.sock \\\n  -v /tmp/harness:/data \\\n  --name harness \\\n  --restart always \\\n  harness/harness",
+    "source": "README.md",
+    "rawLength": 7758,
+    "fetchedAt": "2026-12-15T22:07:15.236Z"
+  },
+  "pdfmathtranslate": {
+    "summary": "",
+    "docker": "docker pull byaidu/pdf2zh\n   docker run -d -p 7860:7860 byaidu/pdf2zh",
+    "source": "README.md",
+    "rawLength": 23166,
+    "fetchedAt": "2026-12-15T22:07:15.729Z"
+  },
+  "open-generative-ai": {
+    "summary": "Open Generative AI is a free, open-source AI image, video, cinema, and lip sync studio that brings creative workflows to everyone. No content filters, no prompt rejections, no guardrails — just full creative freedom. Powered by Muapi.ai, it supports text-to-image, image-to-image, text-to-video, imag…",
+    "docker": "git clone --recurse-submodules https://github.com/Anil-matcha/Open-Generative-AI.git\ncd Open-Generative-AI\n\n# If you already cloned without --recurse-submodules, run this once:\n# git submodule update --init --recursive\n\ndocker compose up --build",
+    "source": "README.md",
+    "rawLength": 39074,
+    "fetchedAt": "2026-12-15T22:07:15.729Z"
+  },
+  "preact": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14876,
+    "fetchedAt": "2026-12-15T22:07:15.729Z"
+  },
+  "ant-design-pro": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6619,
+    "fetchedAt": "2026-12-15T22:07:15.729Z"
+  },
+  "servo": {
+    "summary": "Servo is a prototype web browser engine written in the Rust language. It is currently developed on 64-bit macOS, 64-bit Linux, 64-bit Windows, 64-bit OpenHarmony, and Android.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4573,
+    "fetchedAt": "2026-12-15T22:07:15.729Z"
+  },
+  "tesseract-js": {
+    "summary": "Tesseract.js is a javascript library that gets words in almost any language out of images. (Demo)",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11163,
+    "fetchedAt": "2026-12-15T22:07:15.729Z"
+  },
+  "materialize": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4298,
+    "fetchedAt": "2026-12-15T22:07:16.231Z"
+  },
+  "cli-4": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4883,
+    "fetchedAt": "2026-12-15T22:07:16.231Z"
+  },
+  "langchain-chatchat": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16814,
+    "fetchedAt": "2026-12-15T22:07:16.231Z"
+  },
+  "rufus": {
+    "summary": "Rufus is an OSI compliant Open Source project. You are entitled to download and use the freely available Visual Studio Community Edition to build, run or develop for Rufus. As per the Visual Studio Community Edition license, this applies regardless of whether you are an individual or a corporate use…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4126,
+    "fetchedAt": "2026-12-15T22:07:16.231Z"
+  },
+  "glance": {
+    "summary": "Glance can also be installed through the following 3rd party channels: Proxmox VE Helper Script NixOS package Hostinger Coolify.io Podway Simafri CoreHost Weeny Cloud NodeRings",
+    "docker": "docker compose up -d",
+    "source": "README.md",
+    "rawLength": 14867,
+    "fetchedAt": "2026-12-15T22:07:16.231Z"
+  },
+  "mpv": {
+    "summary": "mpv is a free (as in freedom) media player for the command line. It supports a wide variety of media file formats, audio and video codecs, and subtitle types.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8717,
+    "fetchedAt": "2026-12-15T22:07:16.231Z"
+  },
+  "istio": {
+    "summary": "Istio is an open source service mesh that layers transparently onto existing distributed applications. Istio’s powerful features provide a uniform and more efficient way to secure, connect, and monitor services. Istio is the path to load balancing, service-to-service authentication, and monitoring –…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7374,
+    "fetchedAt": "2026-12-15T22:07:16.718Z"
+  },
+  "aspnetcore": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6797,
+    "fetchedAt": "2026-12-15T22:07:16.718Z"
+  },
+  "firecracker": {
+    "summary": "Firecracker is an open source virtualization technology that is purpose-built for creating and managing secure, multi-tenant container and function-based services that provide serverless operational models. Firecracker runs workloads in lightweight virtual machines, called microVMs, which combine th…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9861,
+    "fetchedAt": "2026-12-15T22:07:16.718Z"
+  },
+  "openvoice": {
+    "summary": "OpenVoice has been powering the instant voice cloning capability of myshell.ai since May 2023. Until Nov 2023, the voice cloning model has been used tens of millions of times by users worldwide, and witnessed the explosive user growth on the platform.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3120,
+    "fetchedAt": "2026-12-15T22:07:16.718Z"
+  },
+  "data-science-for-beginners": {
+    "summary": "For course or setup questions, ask in the dedicated Discord channel. For a reproducible lesson or sample defect, open an issue with the lesson, steps and environment versions; do not include credentials or private data.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 29421,
+    "fetchedAt": "2026-12-15T22:07:16.718Z"
+  },
+  "keycloak": {
+    "summary": "Keycloak provides user federation, strong authentication, user management, fine-grained authorization, and more.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4410,
+    "fetchedAt": "2026-12-15T22:07:16.718Z"
+  },
+  "interview": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 87693,
+    "fetchedAt": "2026-12-15T22:07:17.238Z"
+  },
+  "hello-python": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12750,
+    "fetchedAt": "2026-12-15T22:07:17.238Z"
+  },
+  "v": {
+    "summary": "v symlink preserves shared compiler temporary files, including the directory selected by VTMP.",
+    "docker": "docker run --rm -it -v \"$PWD\":/src -w /src thevlang/vlang:latest",
+    "source": "README.md",
+    "rawLength": 28468,
+    "fetchedAt": "2026-12-15T22:07:17.238Z"
+  },
+  "deeplearningbook-chinese": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6420,
+    "fetchedAt": "2026-12-15T22:07:17.238Z"
+  },
+  "coursera-ml-andrewng-notes": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1482,
+    "fetchedAt": "2026-12-15T22:07:17.238Z"
+  },
+  "mpandroidchart": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6705,
+    "fetchedAt": "2026-12-15T22:07:17.238Z"
+  },
+  "rekcarc-tsc-uht": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3397,
+    "fetchedAt": "2026-12-15T22:07:23.424Z"
+  },
+  "mediapipe": {
+    "summary": "MediaPipe Solutions provides a suite of libraries and tools for you to quickly apply artificial intelligence (AI) and machine learning (ML) techniques in your applications. You can plug these solutions into your applications immediately, customize them to your needs, and use them across multiple dev…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8294,
+    "fetchedAt": "2026-12-15T22:07:23.424Z"
+  },
+  "rscode": {
+    "summary": "RSCode checks the selected language pack at 7124 of 7693 detected UI sites (92.6%). A command in the palette and the same command in a menu count separately. Across 5588 distinct English messages, 5349 have at least one lookup.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16742,
+    "fetchedAt": "2026-12-15T22:07:23.424Z"
+  },
+  "f-ck-data-brokers": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 40670,
+    "fetchedAt": "2026-12-15T22:08:25.847Z"
+  },
+  "blender-skills": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10331,
+    "fetchedAt": "2026-12-15T22:08:25.847Z"
   }
 }

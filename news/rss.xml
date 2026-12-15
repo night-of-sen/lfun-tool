@@ -11,12 +11,12 @@
       <link>https://lfun.cloud/news/2026-12-16/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-16/</guid>
       <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today OpenAI published &#39;The judgement bubble&#39; and &#39;Dynamic Weird Machine Programming,&#39; reported accelerating AI use alongside a widening company gap, and a preprint claims it solved Beal&#39;s Conjecture. On the open-source side, NVIDIA, IBM and Hugging Face offered tabular foundation models, browser-based Diffusers.js generation, and smaller Phonon TTS models, while GitHub and Meesho showed coding-agent energy savings and PR review use.
+      <description>Today OpenAI published &quot;The judgement bubble&quot; and &quot;Dynamic weird machine programming,&quot; while a paper claims OpenAI solved Beal&#39;s Conjecture. Open source saw new tabular foundation models from NVIDIA and IBM Research, Diffusers.js for in-browser generation, and 12–22 MB TTS models. On the engineering side, GitHub highlighted energy savings for coding agents, Perplexity added a browser to its Agent API, and a developer complained the OpenAI/Anthropic SDKs add 75 MB to a Go binary.
 
+- CVS&#39;s Mandatory Prescription App Trains AI/sells ads based on your health info (Hacker News)
 - NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (Hugging Face)
 - The judgement bubble (OpenAI)
 - Dynamic Weird Machine Programming (OpenAI)
-- ChatGPT: Chat, Work and Codex now share usage limits (Hacker News)
 - The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB (Hacker News)
 - How GitHub Copilot Fusion can save energy on coding agent tasks (GitHub Blog)
 - Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face)

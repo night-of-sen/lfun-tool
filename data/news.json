@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-15T20:18:46.015Z",
+  "updatedAt": "2026-12-15T22:12:22.881Z",
   "days": [
     {
       "date": "2026-12-16",
       "items": [
+        {
+          "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+          "link": "https://www.health100.com/phr_privacy_policy",
+          "source": "Hacker News",
+          "date": "2026-12-15",
+          "ecosystems": [],
+          "zhTitle": "CVS 强制处方 App 依据你的健康信息训练 AI 并出售广告",
+          "zh": "该隐私政策称 CVS 强制处方 App 用健康信息训练 AI 并投广告",
+          "en": "According to this privacy policy, CVS's mandatory prescription app trains AI and sells ads using health info."
+        },
         {
           "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
           "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -13,8 +23,8 @@
             "local-llm"
           ],
           "zhTitle": "NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习",
-          "zh": "英伟达发布 Kumo-Labs 表格语言预测模型，支持表格上下文学习。",
-          "en": "NVIDIA Kumo-Labs tabular language prediction model brings tabular in-context learning to LLMs."
+          "zh": "英伟达发布 Kumo-Labs 表格语言预测模型，支持表格上下文学习",
+          "en": "NVIDIA introduces its Kumo-Labs tabular language prediction model, bringing tabular in-context learning to LLMs."
         },
         {
           "title": "The judgement bubble",
@@ -25,8 +35,8 @@
             "chatgpt"
           ],
           "zhTitle": "判断力泡沫",
-          "zh": "OpenAI 发布一篇题为《判断力泡沫》的文章。",
-          "en": "OpenAI publishes a piece titled 'The judgement bubble.'"
+          "zh": "OpenAI 发布题为《判断力泡沫》的文章",
+          "en": "OpenAI publishes an article titled \"The judgement bubble.\""
         },
         {
           "title": "Dynamic Weird Machine Programming",
@@ -37,20 +47,8 @@
             "chatgpt"
           ],
           "zhTitle": "动态怪异机器编程",
-          "zh": "OpenAI 发布关于动态怪异机器编程的文章。",
-          "en": "OpenAI publishes an article on dynamic weird machine programming."
-        },
-        {
-          "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-          "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "source": "Hacker News",
-          "date": "2026-12-15",
-          "ecosystems": [
-            "chatgpt"
-          ],
-          "zhTitle": "ChatGPT：Chat、Work 与 Codex 现在共用使用额度",
-          "zh": "ChatGPT 的 Chat、Work 与 Codex 现共享使用额度。",
-          "en": "ChatGPT's Chat, Work and Codex now share usage limits."
+          "zh": "OpenAI 发布《动态怪异机器编程》一文",
+          "en": "OpenAI publishes a piece on dynamic weird machine programming."
         },
         {
           "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
@@ -61,9 +59,9 @@
             "claude-code",
             "chatgpt"
           ],
-          "zhTitle": "Anthropic 与 OpenAI SDK 让我的 Go 二进制体积涨了 75 MB",
-          "zh": "作者称引入两家 SDK 使 Go 二进制增大 75MB。",
-          "en": "Author says Anthropic and OpenAI SDKs inflated a Go binary by 75 MB."
+          "zhTitle": "Anthropic 与 OpenAI 的 SDK 让我的 Go 二进制体积增加 75MB",
+          "zh": "开发者称引入两家 SDK 后 Go 二进制膨胀 75MB",
+          "en": "A developer says adding the Anthropic and OpenAI SDKs grew his Go binary by 75 MB."
         },
         {
           "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -73,9 +71,9 @@
           "ecosystems": [
             "coding-agents"
           ],
-          "zhTitle": "GitHub Copilot Fusion 如何在编码智能体任务中节省能耗",
-          "zh": "GitHub 介绍 Copilot Fusion 在编码智能体任务中省能的方法。",
-          "en": "GitHub explains how Copilot Fusion can save energy on coding agent tasks."
+          "zhTitle": "GitHub Copilot Fusion 如何为编码智能体任务节省能耗",
+          "zh": "GitHub 介绍 Copilot Fusion 在编程智能体任务中的节能效果",
+          "en": "GitHub explains how Copilot Fusion can reduce energy use in coding agent tasks."
         },
         {
           "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -86,9 +84,9 @@
             "claude-code",
             "local-llm"
           ],
-          "zhTitle": "Ash 用 8GB Jetson 驱动真实机械臂，技能来自仿真学习",
-          "zh": "Ash 仅靠 8GB Jetson 驱动真实机械臂，技能在仿真中习得。",
-          "en": "Ash drives a real robot arm from an 8 GB Jetson with simulation-learned skills."
+          "zhTitle": "Ash 用 8GB Jetson 驱动真实机械臂，技能学自仿真",
+          "zh": "Ash 在 8GB Jetson 上以仿真习得技能操控真实机械臂",
+          "en": "Ash drives a real robot arm from an 8 GB Jetson using skills learned in simulation."
         },
         {
           "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
@@ -96,9 +94,9 @@
           "source": "Hacker News",
           "date": "2026-12-15",
           "ecosystems": [],
-          "zhTitle": "HarnessKG：面向 LLM 上下文工程的可演化超图记忆",
-          "zh": "论文提出 HarnessKG，用可演化超图记忆做上下文工程。",
-          "en": "Paper proposes HarnessKG, an evolving hypergraph memory for LLM context engineering."
+          "zhTitle": "HarnessKG：面向 LLM 上下文工程的演进式超图记忆",
+          "zh": "论文提出用于 LLM 上下文工程的演进式超图记忆 HarnessKG",
+          "en": "A paper proposes HarnessKG, evolving hypergraph memory for LLM context engineering."
         },
         {
           "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
@@ -108,18 +106,18 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "OpenAI 解决了比尔猜想 [PDF]",
-          "zh": "一篇预印本论文宣称 OpenAI 已解决比尔猜想。",
-          "en": "A preprint claims OpenAI has solved Beal's Conjecture."
+          "zhTitle": "OpenAI 解决了比尔猜想",
+          "zh": "OpenAI 宣布解决比尔猜想并发布论文 PDF",
+          "en": "OpenAI claims to have solved Beal's Conjecture, posting a paper PDF."
         },
         {
-          "title": "Perplexity: The Browser in the Agent API",
+          "title": "Browser in the Agent API",
           "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
           "source": "Hacker News",
           "date": "2026-12-15",
           "ecosystems": [],
-          "zhTitle": "Perplexity：Agent API 中的浏览器",
-          "zh": "Perplexity 在其 Agent API 中推出浏览器能力。",
+          "zhTitle": "Agent API 中的浏览器",
+          "zh": "Perplexity 在 Agent API 中推出浏览器功能",
           "en": "Perplexity introduces a browser inside its Agent API."
         },
         {
@@ -131,8 +129,8 @@
             "local-llm"
           ],
           "zhTitle": "构建稳健且领域自适应的表格基础模型",
-          "zh": "IBM 研究介绍稳健、领域自适应的表格基础模型 RAD-TFM。",
-          "en": "IBM Research presents RAD-TFM for robust, domain-adapted tabular foundation models."
+          "zh": "IBM Research 介绍鲁棒、领域自适应的表格基础模型 RAD-TFM",
+          "en": "IBM Research presents RAD-TFM, robust and domain-adapted tabular foundation models."
         },
         {
           "title": "How Meesho lets AI clear low-risk pull requests",
@@ -142,9 +140,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "Meesho 如何用 AI 处理低风险 Pull Request",
-          "zh": "Meesho 用 Codex 让 AI 处理低风险 PR。",
-          "en": "Meesho uses Codex to let AI clear low-risk pull requests."
+          "zhTitle": "Meesho 如何让 AI 处理低风险拉取请求",
+          "zh": "Meesho 用 AI 自动处理低风险拉取请求审查",
+          "en": "How Meesho uses AI to clear low-risk pull requests."
         },
         {
           "title": "AI use is accelerating. So is the gap between companies.",
@@ -154,9 +152,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "AI 使用加速，企业间差距也在扩大",
-          "zh": "OpenAI 指出 AI 使用加速，企业间差距同步扩大。",
-          "en": "OpenAI says AI use is accelerating, and so is the corporate gap."
+          "zhTitle": "AI 使用正在加速，企业之间的差距也在扩大",
+          "zh": "OpenAI 文章指出 AI 使用加速，企业间差距同步扩大",
+          "en": "OpenAI argues AI use is accelerating—and so is the gap between companies."
         },
         {
           "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -166,9 +164,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "推出 Diffusers.js：在浏览器本地生成图像、视频与音乐",
-          "zh": "Diffusers.js 支持在浏览器本地生成图像、视频与音乐。",
-          "en": "Diffusers.js enables local image, video and music generation in the browser."
+          "zhTitle": "推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
+          "zh": "Diffusers.js 让浏览器本地生成图像、视频与音乐",
+          "en": "Introducing Diffusers.js for local image, video and music generation in the browser."
         },
         {
           "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
@@ -178,15 +176,239 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "Phonon 更小巧：开源三个 12MB 至 22MB 的文本转语音模型",
-          "zh": "Phonon 开源三个体积 12MB–22MB 的文本转语音模型。",
-          "en": "Phonon open-sources three text-to-speech models weighing 12–22 MB."
+          "zhTitle": "Phonon 变小了：开源三款 12MB 至 22MB 的文本转语音模型",
+          "zh": "Phonon 开源三款体积 12–22MB 的文本转语音模型",
+          "en": "Phonon open-sources three text-to-speech models ranging from 12 MB to 22 MB."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日 OpenAI 连发《判断力泡沫》与动态怪异机器编程文章，并称 AI 使用加速但企业差距扩大；另有预印本宣称其解决比尔猜想。开源侧英伟达、IBM 与 Hugging Face 分别推出表格预测与基础模型、浏览器端 Diffusers.js 生成工具及更小的 Phonon 语音模型。GitHub、Meesho 则展示编码智能体的节能与 PR 审查实践。",
-      "rollupEn": "Today OpenAI published 'The judgement bubble' and 'Dynamic Weird Machine Programming,' reported accelerating AI use alongside a widening company gap, and a preprint claims it solved Beal's Conjecture. On the open-source side, NVIDIA, IBM and Hugging Face offered tabular foundation models, browser-based Diffusers.js generation, and smaller Phonon TTS models, while GitHub and Meesho showed coding-agent energy savings and PR review use.",
+      "toolsNew": [
+        {
+          "id": "rscode",
+          "name": "Rscode",
+          "repo": "rokartur/rscode",
+          "stars": 10733
+        },
+        {
+          "id": "f-ck-data-brokers",
+          "name": "F Ck Data Brokers",
+          "repo": "gary23w/f-ck_data_brokers",
+          "stars": 9194
+        },
+        {
+          "id": "blender-skills",
+          "name": "Blender Skills",
+          "repo": "arjun988/blender-skills",
+          "stars": 8089
+        },
+        {
+          "id": "harness-2",
+          "name": "Harness",
+          "repo": "harness/harness",
+          "stars": 39102
+        },
+        {
+          "id": "pdfmathtranslate",
+          "name": "PDFMathTranslate",
+          "repo": "PDFMathTranslate/PDFMathTranslate",
+          "stars": 39063
+        },
+        {
+          "id": "open-generative-ai",
+          "name": "Open Generative AI",
+          "repo": "Anil-matcha/Open-Generative-AI",
+          "stars": 39051
+        },
+        {
+          "id": "preact",
+          "name": "Preact",
+          "repo": "preactjs/preact",
+          "stars": 39048
+        },
+        {
+          "id": "ant-design-pro",
+          "name": "Ant Design Pro",
+          "repo": "ant-design/ant-design-pro",
+          "stars": 39034
+        },
+        {
+          "id": "servo",
+          "name": "Servo",
+          "repo": "servo/servo",
+          "stars": 38915
+        },
+        {
+          "id": "tesseract-js",
+          "name": "Tesseract.js",
+          "repo": "naptha/tesseract.js",
+          "stars": 38903
+        },
+        {
+          "id": "materialize",
+          "name": "Materialize",
+          "repo": "Dogfalo/materialize",
+          "stars": 38759
+        },
+        {
+          "id": "cli-4",
+          "name": "Cli",
+          "repo": "httpie/cli",
+          "stars": 38758
+        },
+        {
+          "id": "langchain-chatchat",
+          "name": "Langchain Chatchat",
+          "repo": "chatchat-space/Langchain-Chatchat",
+          "stars": 38721
+        },
+        {
+          "id": "rufus",
+          "name": "Rufus",
+          "repo": "pbatard/rufus",
+          "stars": 38706
+        },
+        {
+          "id": "glance",
+          "name": "Glance",
+          "repo": "glanceapp/glance",
+          "stars": 38671
+        },
+        {
+          "id": "mpv",
+          "name": "Mpv",
+          "repo": "mpv-player/mpv",
+          "stars": 38606
+        },
+        {
+          "id": "istio",
+          "name": "Istio",
+          "repo": "istio/istio",
+          "stars": 38594
+        },
+        {
+          "id": "aspnetcore",
+          "name": "Aspnetcore",
+          "repo": "dotnet/aspnetcore",
+          "stars": 38580
+        },
+        {
+          "id": "firecracker",
+          "name": "Firecracker",
+          "repo": "firecracker-microvm/firecracker",
+          "stars": 38526
+        },
+        {
+          "id": "openvoice",
+          "name": "OpenVoice",
+          "repo": "myshell-ai/OpenVoice",
+          "stars": 38445
+        },
+        {
+          "id": "data-science-for-beginners",
+          "name": "Data Science For Beginners",
+          "repo": "microsoft/Data-Science-For-Beginners",
+          "stars": 38401
+        },
+        {
+          "id": "keycloak",
+          "name": "Keycloak",
+          "repo": "keycloak/keycloak",
+          "stars": 38390
+        },
+        {
+          "id": "interview",
+          "name": "Interview",
+          "repo": "huihut/interview",
+          "stars": 38340
+        },
+        {
+          "id": "hello-python",
+          "name": "Hello Python",
+          "repo": "mouredev/Hello-Python",
+          "stars": 38272
+        },
+        {
+          "id": "v",
+          "name": "V",
+          "repo": "vlang/v",
+          "stars": 38258
+        },
+        {
+          "id": "deeplearningbook-chinese",
+          "name": "Deeplearningbook Chinese",
+          "repo": "exacity/deeplearningbook-chinese",
+          "stars": 38211
+        },
+        {
+          "id": "coursera-ml-andrewng-notes",
+          "name": "Coursera ML AndrewNg Notes",
+          "repo": "fengdu78/Coursera-ML-AndrewNg-Notes",
+          "stars": 38193
+        },
+        {
+          "id": "mpandroidchart",
+          "name": "MPAndroidChart",
+          "repo": "PhilJay/MPAndroidChart",
+          "stars": 38181
+        },
+        {
+          "id": "rekcarc-tsc-uht",
+          "name": "REKCARC TSC UHT",
+          "repo": "PKUanonym/REKCARC-TSC-UHT",
+          "stars": 38180
+        },
+        {
+          "id": "mediapipe",
+          "name": "Mediapipe",
+          "repo": "google-ai-edge/mediapipe",
+          "stars": 38179
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "harness-2",
+          "name": "Harness",
+          "repo": "harness/harness",
+          "stars": 39102,
+          "gain": 39102
+        },
+        {
+          "id": "pdfmathtranslate",
+          "name": "PDFMathTranslate",
+          "repo": "PDFMathTranslate/PDFMathTranslate",
+          "stars": 39063,
+          "gain": 39063
+        },
+        {
+          "id": "open-generative-ai",
+          "name": "Open Generative AI",
+          "repo": "Anil-matcha/Open-Generative-AI",
+          "stars": 39051,
+          "gain": 39051
+        },
+        {
+          "id": "preact",
+          "name": "Preact",
+          "repo": "preactjs/preact",
+          "stars": 39048,
+          "gain": 39048
+        },
+        {
+          "id": "ant-design-pro",
+          "name": "Ant Design Pro",
+          "repo": "ant-design/ant-design-pro",
+          "stars": 39034,
+          "gain": 39034
+        },
+        {
+          "id": "servo",
+          "name": "Servo",
+          "repo": "servo/servo",
+          "stars": 38915,
+          "gain": 38915
+        }
+      ],
+      "rollupZh": "今日要闻：OpenAI 发布《判断力泡沫》《动态怪异机器编程》两篇文章，并有消息称其解决了比尔猜想。开源方面，英伟达、IBM Research 与 Hugging Face 社区放出表格基础模型、浏览器端 Diffusers.js 及 12–22MB 的小型 TTS 模型。工程侧，GitHub 谈编程智能体节能，Perplexity 为 Agent API 加入浏览器，也有开发者吐槽 OpenAI/Anthropic SDK 让 Go 二进制膨胀 75MB。",
+      "rollupEn": "Today OpenAI published \"The judgement bubble\" and \"Dynamic weird machine programming,\" while a paper claims OpenAI solved Beal's Conjecture. Open source saw new tabular foundation models from NVIDIA and IBM Research, Diffusers.js for in-browser generation, and 12–22 MB TTS models. On the engineering side, GitHub highlighted energy savings for coding agents, Perplexity added a browser to its Agent API, and a developer complained the OpenAI/Anthropic SDKs add 75 MB to a Go binary.",
       "failures": []
     },
     {

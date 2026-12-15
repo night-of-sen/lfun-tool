@@ -4841,9 +4841,10 @@
       "descEn": "Open-source SEO monitoring. GSC + Site Crawler + Core Web Vitals in one dashboard.",
       "pushedAt": "2026-09-05",
       "ecosystems": [
+        "mcp",
         "rag-memory"
       ],
-      "pluginRole": "rag"
+      "pluginRole": "mcp"
     },
     {
       "id": "free-ai-scheduler",
@@ -7525,7 +7526,7 @@
     {
       "id": "perplexica",
       "name": "Perplexica",
-      "repo": "ItzCrazyKns/Perplexica",
+      "repo": "ItzCrazyKns/Vane",
       "homepage": "",
       "category": "ai-agents",
       "desc": "开源 AI 搜索，答案带来源引用，Perplexity 的替代",
@@ -17351,7 +17352,7 @@
     {
       "id": "understand-anything",
       "name": "Understand Anything",
-      "repo": "Egonex-AI/Understand-Anything",
+      "repo": "KnowifyLab/Understand-Anything",
       "homepage": "https://understand-anything.com/",
       "category": "dev-tools",
       "desc": "能教人的图胜于用来炫技的图——将任何代码转化为可探索、搜索和提问的交互式知识图谱，适用于 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等。",
@@ -42521,7 +42522,7 @@
     {
       "id": "openbot-2",
       "name": "Openbot",
-      "repo": "nightly-labs/openbot",
+      "repo": "openbot-hub/openbot",
       "homepage": "https://openbot.run/",
       "category": "ai-agents",
       "desc": "面向需要长期 AI 协作的用户：本地桌面同时运行 Codex、Claude、Grok，共享文件、任务队列与浏览器控制。",
@@ -55262,6 +55263,831 @@
       "cloud": "",
       "descEn": "Comprehensive Python Cheatsheet",
       "pushedAt": "2026-07-29",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "rscode",
+      "name": "Rscode",
+      "repo": "rokartur/rscode",
+      "homepage": "rscode.app",
+      "category": "dev-tools",
+      "desc": "面向希望在 Rust 中使用重新构建的 Visual Studio Code 的开发者。",
+      "tags": [],
+      "seed": {
+        "stars": 10726,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Visual Studio Code, rebuilt in Rust",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "f-ck-data-brokers",
+      "name": "F Ck Data Brokers",
+      "repo": "gary23w/f-ck_data_brokers",
+      "homepage": "https://agent.garrettstimpson.ca/remove",
+      "category": "dev-tools",
+      "desc": "帮助用户向数据经纪商发送退出与删除请求的免费开源 Python 脚本。",
+      "tags": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion"
+      ],
+      "seed": {
+        "stars": 9181,
+        "language": "Python"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "blender-skills",
+      "name": "Blender Skills",
+      "repo": "arjun988/blender-skills",
+      "homepage": "https://blender-skills.vercel.app",
+      "category": "ai-agents",
+      "desc": "面向 AI 编程助手，94 个 Blender 技能经 MCP 打通粗模到引擎导出。",
+      "tags": [
+        "3d-models",
+        "agent",
+        "agent-skills",
+        "blender"
+      ],
+      "seed": {
+        "stars": 8088,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "pushedAt": "2026-12-10",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "mcp",
+        "coding-agents"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "harness-2",
+      "name": "Harness",
+      "repo": "harness/harness",
+      "homepage": "https://www.harness.io/open-source",
+      "category": "dev-tools",
+      "desc": "面向开发者的端到端平台，涵盖源码管理、CI/CD 流水线、托管开发环境与制品仓库。",
+      "tags": [
+        "build-automation",
+        "build-pipelines",
+        "ci",
+        "ci-cd"
+      ],
+      "seed": {
+        "stars": 39102,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost",
+        "online"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pdfmathtranslate",
+      "name": "PDFMathTranslate",
+      "repo": "PDFMathTranslate/PDFMathTranslate",
+      "homepage": "https://pdf2zh.com",
+      "category": "dev-tools",
+      "desc": "面向科研人员与翻译者，基于 AI 完整保留排版进行 PDF 论文全文双语翻译。",
+      "tags": [
+        "chinese",
+        "document",
+        "edit",
+        "english"
+      ],
+      "seed": {
+        "stars": 39063,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "cli",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For researchers and translators, it translates full scientific PDF papers bilingually while preserving layout, with Google, DeepL, Ollama, and OpenAI support.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [
+        "chatgpt",
+        "local-llm"
+      ],
+      "pluginRole": "runtime"
+    },
+    {
+      "id": "open-generative-ai",
+      "name": "Open Generative AI",
+      "repo": "Anil-matcha/Open-Generative-AI",
+      "homepage": "https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai",
+      "category": "ai-models",
+      "desc": "面向需要免费图像与视频生成的创作者，自托管、MIT 许可，支持 800+ 模型，无内容过滤。",
+      "tags": [
+        "ai-image-generation",
+        "ai-video-generation",
+        "fal-ai-alternative",
+        "generative-ai"
+      ],
+      "seed": {
+        "stars": 39051,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "selfhost",
+        "online"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "preact",
+      "name": "Preact",
+      "repo": "preactjs/preact",
+      "homepage": "https://preactjs.com",
+      "category": "dev-frameworks",
+      "desc": "面向需要轻量级 React 替代方案的开发者，提供相同现代 API、组件与虚拟 DOM。",
+      "tags": [
+        "components",
+        "dom",
+        "jsx",
+        "preact"
+      ],
+      "seed": {
+        "stars": 39048,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "ant-design-pro",
+      "name": "Ant Design Pro",
+      "repo": "ant-design/ant-design-pro",
+      "homepage": "https://pro.ant.design",
+      "category": "dev-frameworks",
+      "desc": "面向希望像专业人士一样使用 Ant Design 的开发者。",
+      "tags": [
+        "admin",
+        "ant-design",
+        "antd",
+        "antv"
+      ],
+      "seed": {
+        "stars": 39034,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro!",
+      "pushedAt": "2026-12-11",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "servo",
+      "name": "Servo",
+      "repo": "servo/servo",
+      "homepage": "https://servo.org",
+      "category": "productivity",
+      "desc": "面向需要在应用中嵌入 Web 技术的开发者，Servo 提供轻量、高性能的选择。",
+      "tags": [
+        "browser",
+        "rust",
+        "servo",
+        "web"
+      ],
+      "seed": {
+        "stars": 38915,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "tesseract-js",
+      "name": "Tesseract.js",
+      "repo": "naptha/tesseract.js",
+      "homepage": "http://tesseract.projectnaptha.com/",
+      "category": "ai-models",
+      "desc": "Tesseract.js 是纯 JavaScript 的 OCR 工具，支持 100 多种语言，供需要文本识别的开发者使用。",
+      "tags": [
+        "deep-learning",
+        "javascript",
+        "ocr",
+        "tesseract"
+      ],
+      "seed": {
+        "stars": 38903,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Pure Javascript OCR for more than 100 Languages 📖🎉🖥",
+      "pushedAt": "2026-05-17",
+      "ecosystems": [
+        "rag-memory"
+      ],
+      "pluginRole": "rag"
+    },
+    {
+      "id": "materialize",
+      "name": "Materialize",
+      "repo": "Dogfalo/materialize",
+      "homepage": "https://materializecss.com",
+      "category": "design-creativity",
+      "desc": "Materialize 是基于 Material Design 的 CSS 框架，面向希望在网页项目中应用 Material Design 风格的开发者。",
+      "tags": [
+        "css",
+        "css-framework",
+        "design",
+        "framework"
+      ],
+      "seed": {
+        "stars": 38759,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Materialize, a CSS Framework based on Material Design",
+      "pushedAt": "2026-08-20",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "cli-4",
+      "name": "Cli",
+      "repo": "httpie/cli",
+      "homepage": "https://httpie.io",
+      "category": "dev-tools",
+      "desc": "给终端调试 API 的开发者：命令行 HTTP 客户端，支持 JSON、颜色、会话、下载与插件。",
+      "tags": [
+        "api",
+        "api-client",
+        "api-testing",
+        "cli"
+      ],
+      "seed": {
+        "stars": 38758,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🥧 HTTPie CLI — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
+      "pushedAt": "2024-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "langchain-chatchat",
+      "name": "Langchain Chatchat",
+      "repo": "chatchat-space/Langchain-Chatchat",
+      "homepage": "",
+      "category": "marketing-growth",
+      "desc": "面向本地知识库 LLM 应用开发者，提供 RAG 与 Agent 应用支持。",
+      "tags": [
+        "chatbot",
+        "chatchat",
+        "chatglm",
+        "chatgpt"
+      ],
+      "seed": {
+        "stars": 38721,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For developers building local knowledge-based LLM apps, Langchain-Chatchat offers RAG and Agent applications with Langchain and models like ChatGLM, Qwen, and Llama.",
+      "pushedAt": "2025-11-10",
+      "ecosystems": [
+        "chatgpt",
+        "gemini-qwen",
+        "rag-memory",
+        "workflows"
+      ],
+      "pluginRole": "workflow"
+    },
+    {
+      "id": "rufus",
+      "name": "Rufus",
+      "repo": "pbatard/rufus",
+      "homepage": "https://rufus.ie",
+      "category": "dev-tools",
+      "desc": "面向需要格式化 USB 驱动器的用户，Rufus 是一款可靠的 USB 格式化工具。",
+      "tags": [
+        "bios",
+        "boot",
+        "bootable-drives",
+        "freedos"
+      ],
+      "seed": {
+        "stars": 38706,
+        "language": "C"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The Reliable USB Formatting Utility",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "glance",
+      "name": "Glance",
+      "repo": "glanceapp/glance",
+      "homepage": "",
+      "category": "infra-security",
+      "desc": "面向希望自托管面板、把各类订阅源集中到一处的用户。",
+      "tags": [
+        "aggregator",
+        "dashboard",
+        "docker",
+        "feed-reader"
+      ],
+      "seed": {
+        "stars": 38671,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A self-hosted dashboard that puts all your feeds in one place",
+      "pushedAt": "2026-12-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "mpv",
+      "name": "Mpv",
+      "repo": "mpv-player/mpv",
+      "homepage": "https://mpv.io",
+      "category": "video-media",
+      "desc": "面向习惯在终端操作的用户，Mpv 是一个命令行媒体播放器。",
+      "tags": [
+        "audio",
+        "c",
+        "ffmpeg",
+        "mplayer"
+      ],
+      "seed": {
+        "stars": 38606,
+        "language": "C"
+      },
+      "usage": [
+        "cli",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🎥 Command line media player",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "istio",
+      "name": "Istio",
+      "repo": "istio/istio",
+      "homepage": "https://istio.io",
+      "category": "dev-tools",
+      "desc": "面向运行服务的团队，Istio 帮助连接、保护、控制并观测服务。",
+      "tags": [
+        "api-management",
+        "circuit-breaker",
+        "consul",
+        "enforce-policies"
+      ],
+      "seed": {
+        "stars": 38594,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Connect, secure, control, and observe services.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "aspnetcore",
+      "name": "Aspnetcore",
+      "repo": "dotnet/aspnetcore",
+      "homepage": "https://asp.net",
+      "category": "dev-frameworks",
+      "desc": "面向开发者的跨平台 .NET 框架，可用于在 Windows、Mac 或 Linux 上构建现代云端 Web 应用。",
+      "tags": [
+        "aspnetcore",
+        "dotnet",
+        "hacktoberfest",
+        "help-wanted"
+      ],
+      "seed": {
+        "stars": 38580,
+        "language": "C#"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "firecracker",
+      "name": "Firecracker",
+      "repo": "firecracker-microvm/firecracker",
+      "homepage": "http://firecracker-microvm.io",
+      "category": "dev-tools",
+      "desc": "面向 serverless 计算场景，Firecracker 提供安全且快速的 microVM。",
+      "tags": [
+        "containers",
+        "minimalist",
+        "open-source",
+        "oversubscription"
+      ],
+      "seed": {
+        "stars": 38525,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Secure and fast microVMs for serverless computing.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "openvoice",
+      "name": "OpenVoice",
+      "repo": "myshell-ai/OpenVoice",
+      "homepage": "https://research.myshell.ai/open-voice",
+      "category": "ai-models",
+      "desc": "OpenVoice 是 MIT 与 MyShell 推出的音频基础模型，支持即时语音克隆。",
+      "tags": [
+        "text-to-speech",
+        "tts",
+        "voice-clone",
+        "zero-shot-tts"
+      ],
+      "seed": {
+        "stars": 38445,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Instant voice cloning by MIT and MyShell. Audio foundation model.",
+      "pushedAt": "2025-04-19",
+      "ecosystems": [
+        "local-llm"
+      ],
+      "pluginRole": "runtime"
+    },
+    {
+      "id": "data-science-for-beginners",
+      "name": "Data Science For Beginners",
+      "repo": "microsoft/Data-Science-For-Beginners",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向想学数据科学的人群，提供10周、20课的学习内容。",
+      "tags": [
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "microsoft-for-beginners"
+      ],
+      "seed": {
+        "stars": 38400,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "10 Weeks, 20 Lessons, Data Science for All!",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "keycloak",
+      "name": "Keycloak",
+      "repo": "keycloak/keycloak",
+      "homepage": "https://www.keycloak.org",
+      "category": "dev-tools",
+      "desc": "面向构建现代应用与服务的开发者，开源的身份与访问管理工具。",
+      "tags": [
+        "keycloak",
+        "oidc",
+        "saml"
+      ],
+      "seed": {
+        "stars": 38389,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open Source Identity and Access Management For Modern Applications and Services",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "interview",
+      "name": "Interview",
+      "repo": "huihut/interview",
+      "homepage": "https://interview.huihut.com",
+      "category": "learning-lists",
+      "desc": "面向 C/C++ 求职者与初学者的面试知识总结，涵盖语言、程序库、数据结构、算法、系统、网络等基础内容。",
+      "tags": [
+        "algorithm",
+        "c",
+        "cpp",
+        "data-structures"
+      ],
+      "seed": {
+        "stars": 38340,
+        "language": "C++"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A C/C++ interview knowledge summary for job seekers and beginners, covering language, libraries, data structures, algorithms, systems, and networks.",
+      "pushedAt": "2026-09-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "hello-python",
+      "name": "Hello Python",
+      "repo": "mouredev/Hello-Python",
+      "homepage": "https://mouredev.link/python",
+      "category": "dev-frameworks",
+      "desc": "零基础 Python 课程：100节课、代码、项目与聊天群，含基础、前后端、测试与AI。",
+      "tags": [
+        "backend",
+        "chatgpt",
+        "chatgpt-api",
+        "fastapi"
+      ],
+      "seed": {
+        "stars": 38272,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, bac",
+      "pushedAt": "2025-08-11",
+      "ecosystems": [
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "v",
+      "name": "V",
+      "repo": "vlang/v",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向需要开发可维护软件的开发者：支持C代码自动翻译，自编译不到1秒，无库依赖。",
+      "tags": [
+        "compiler",
+        "language",
+        "programming-language",
+        "v"
+      ],
+      "seed": {
+        "stars": 38258,
+        "language": "V"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vl",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "deeplearningbook-chinese",
+      "name": "Deeplearningbook Chinese",
+      "repo": "exacity/deeplearningbook-chinese",
+      "homepage": "https://exacity.github.io/deeplearningbook-chinese",
+      "category": "dev-tools",
+      "desc": "《深度学习》一书的中文译本，供中文读者学习深度学习使用。",
+      "tags": [],
+      "seed": {
+        "stars": 38211,
+        "language": "TeX"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Deep Learning Book Chinese Translation",
+      "pushedAt": "2019-12-03",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "coursera-ml-andrewng-notes",
+      "name": "Coursera ML AndrewNg Notes",
+      "repo": "fengdu78/Coursera-ML-AndrewNg-Notes",
+      "homepage": "",
+      "category": "ai-models",
+      "desc": "面向学习吴恩达机器学习课程的人，提供个人整理的课程笔记，便于复习。",
+      "tags": [
+        "coursera",
+        "machine-learning"
+      ],
+      "seed": {
+        "stars": 38193,
+        "language": "HTML"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Personal notes on Andrew Ng's machine learning course, for learners who want to review the course material.",
+      "pushedAt": "2026-10-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "mpandroidchart",
+      "name": "MPAndroidChart",
+      "repo": "PhilJay/MPAndroidChart",
+      "homepage": "https://philjay.cc/mpandroidchart",
+      "category": "design-creativity",
+      "desc": "面向 Android 开发者的图表库，支持折线、柱状、饼、雷达、气泡和K线图，并具备缩放、平移与动画。",
+      "tags": [
+        "android",
+        "chart",
+        "graph",
+        "java"
+      ],
+      "seed": {
+        "stars": 38181,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.",
+      "pushedAt": "2026-10-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "rekcarc-tsc-uht",
+      "name": "REKCARC TSC UHT",
+      "repo": "PKUanonym/REKCARC-TSC-UHT",
+      "homepage": "https://rekcarc-tsc-uht.readthedocs.io/",
+      "category": "learning-lists",
+      "desc": "面向清华大学计算机系学生的课程攻略，汇总选课与学习经验。",
+      "tags": [
+        "computer-science",
+        "course",
+        "course-assignment",
+        "course-project"
+      ],
+      "seed": {
+        "stars": 38180,
+        "language": "HTML"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A course guide for students taking computer science courses at Tsinghua University, collected by the department community.",
+      "pushedAt": "2026-11-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "mediapipe",
+      "name": "Mediapipe",
+      "repo": "google-ai-edge/mediapipe",
+      "homepage": "https://ai.google.dev/edge/mediapipe",
+      "category": "video-media",
+      "desc": "Mediapipe 为处理实时与流媒体场景的开发者提供跨平台、可定制的机器学习方案。",
+      "tags": [
+        "android",
+        "audio-processing",
+        "c-plus-plus",
+        "calculator"
+      ],
+      "seed": {
+        "stars": 38179,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Cross-platform, customizable ML solutions for live and streaming media.",
+      "pushedAt": "2026-12-15",
       "ecosystems": [],
       "pluginRole": ""
     }
