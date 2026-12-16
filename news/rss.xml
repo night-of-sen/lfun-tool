@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/news/2026-12-16/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-16/</guid>
       <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s theme is the gap between benchmarks and deployment: ten years after &quot;stop training radiologists,&quot; AI still fails 81–93% of full CT reports. On models, new DeepSeek Flash gained 12 points on the Artificial Analysis Coding Agent Index, while an open letter urges Congress to protect open-source and open-weight AI. Open-source tooling also leaned local: LocalGPT, Diffusers.js and Phonon&#39;s small TTS models.
+      <description>A benchmark finds AI still fails 81-93% of full CT reports, while new DeepSeek Flash gains 12 points on a coding agent index, alongside Gemini Decision 2 and NVIDIA&#39;s tabular prediction model. On the open-source side, a foundation urges Congress to protect open-weight AI, Simon Willison ships Datasette Agent sandboxes, and Phonon open-sources three small TTS models.
 
 - 10 years after &quot;stop training radiologists&quot;, AI fails 81-93% of full CT reports (Hacker News)
 - New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index (Hacker News)
-- Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server (Hacker News)
 - AI attack tools are making margin calls on tech debt (Hacker News)
 - We call upon Congress to protect open source and open-weight A.I. (Hacker News)
 - How Deutsche Telekom turns conversation into connection (OpenAI)
 - Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) (Simon Willison)
-- datasette-agent-sandbox-sprites 0.1a0 (Simon Willison)</description>
+- datasette-agent-sandbox-sprites 0.1a0 (Simon Willison)
+- datasette-agent-sandbox 0.1a0 (Simon Willison)</description>
     </item>
     <item>
       <title>2026-12-15 · Daily News</title>

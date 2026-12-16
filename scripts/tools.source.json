@@ -49963,9 +49963,7 @@
       "cloud": "",
       "descEn": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
       "pushedAt": "2026-12-08",
-      "ecosystems": [
-        "openclaw"
-      ],
+      "ecosystems": [],
       "pluginRole": ""
     },
     {
@@ -56087,6 +56085,818 @@
       "scene": "",
       "cloud": "",
       "descEn": "Cross-platform, customizable ML solutions for live and streaming media.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "freefall",
+      "name": "Freefall",
+      "repo": "walidboulanouar/freefall",
+      "homepage": "freefall.run",
+      "category": "ai-agents",
+      "desc": "面向想在 macOS 上用语音和屏幕交互操作电脑的用户的开源智能体，支持任意模型。",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini"
+      ],
+      "seed": {
+        "stars": 14032,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [
+        "chatgpt",
+        "gemini-qwen",
+        "browser-gui"
+      ],
+      "pluginRole": "browser"
+    },
+    {
+      "id": "tailremote",
+      "name": "Tailremote",
+      "repo": "LewisOrton/tailremote",
+      "homepage": "https://tailremote.com",
+      "category": "dev-tools",
+      "desc": "为需要远程桌面的用户提供 0.5 MB 原生主机，支持 macOS、Windows 和 Omarchy，经 Tailscale 或局域网低延迟连接。",
+      "tags": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency"
+      ],
+      "seed": {
+        "stars": 8446,
+        "language": "C"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "mochy-music",
+      "name": "Mochy Music",
+      "repo": "realidkroo/Mochy-Music",
+      "homepage": "https://mochy.fun/",
+      "category": "video-media",
+      "desc": "Mochy Music 是一款现代、简洁的音乐播放器，适合想轻松播放音乐的用户。",
+      "tags": [
+        "music",
+        "music-player",
+        "player",
+        "player-video"
+      ],
+      "seed": {
+        "stars": 8154,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A modern, cool, sleek music player. made with <3",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "impress-js",
+      "name": "Impress.js",
+      "repo": "impress/impress.js",
+      "homepage": "http://impress.js.org",
+      "category": "dev-frameworks",
+      "desc": "面向开发者的演示框架，用现代浏览器的 CSS3 变换与过渡制作演示，灵感来自 prezi.com。",
+      "tags": [],
+      "seed": {
+        "stars": 38148,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "It's a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com.",
+      "pushedAt": "2026-07-23",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-shell",
+      "name": "Awesome Shell",
+      "repo": "alebcay/awesome-shell",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "一份精选命令行框架、工具集、指南与小工具的清单，供开发者查阅参考。",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "bash",
+        "cli"
+      ],
+      "seed": {
+        "stars": 38113,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.",
+      "pushedAt": "2025-08-28",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code",
+      "name": "500 AI Machine Learning Deep Learning Computer Vision NLP Projects With Code",
+      "repo": "ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "收录 500 个带代码的 AI、机器学习、深度学习、计算机视觉与 NLP 项目，供需要项目示例的学习者参考。",
+      "tags": [
+        "artificial-intelligence",
+        "artificial-intelligence-projects",
+        "awesome",
+        "computer-vision"
+      ],
+      "seed": {
+        "stars": 38110,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "500 AI Machine learning Deep learning Computer vision NLP Projects with code",
+      "pushedAt": "2026-09-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "textual",
+      "name": "Textual",
+      "repo": "Textualize/textual",
+      "homepage": "https://textual.textualize.io/",
+      "category": "dev-frameworks",
+      "desc": "面向想用简单 Python API 在终端和浏览器中构建用户界面的开发者。",
+      "tags": [
+        "cli",
+        "framework",
+        "python",
+        "rich"
+      ],
+      "seed": {
+        "stars": 37917,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The lean application framework for Python. Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser.",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "casaos",
+      "name": "CasaOS",
+      "repo": "IceWhaleTech/CasaOS",
+      "homepage": "https://casaos.zimaspace.com",
+      "category": "infra-security",
+      "desc": "CasaOS 是一个开源的个人云系统，简单易用且设计优雅。",
+      "tags": [
+        "casaos",
+        "docker",
+        "golang",
+        "home-automation"
+      ],
+      "seed": {
+        "stars": 37874,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.",
+      "pushedAt": "2026-11-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "freecodecamp-cn",
+      "name": "Freecodecamp.cn",
+      "repo": "FreeCodeCampChina/freecodecamp.cn",
+      "homepage": "https://fcc.asia/",
+      "category": "dev-tools",
+      "desc": "面向想学编程的人的开源代码库与课程，同时帮助非营利组织。",
+      "tags": [
+        "career",
+        "certification",
+        "cn-freecodecamp",
+        "community"
+      ],
+      "seed": {
+        "stars": 37791,
+        "language": "CSS"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "FCC China open source codebase and curriculum. Learn to code and help nonprofits.",
+      "pushedAt": "2023-07-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "taro",
+      "name": "Taro",
+      "repo": "NervJS/taro",
+      "homepage": "https://docs.taro.zone/",
+      "category": "dev-frameworks",
+      "desc": "Taro让开发者用React或Vue一套代码开发多端小程序、H5等应用。",
+      "tags": [
+        "javascript",
+        "jquery",
+        "nerv",
+        "nervjs"
+      ],
+      "seed": {
+        "stars": 37785,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Taro lets developers use React or Vue to build multi-platform mini programs, H5 and React Native apps from one codebase.",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "wtfjs",
+      "name": "Wtfjs",
+      "repo": "denysdovhan/wtfjs",
+      "homepage": "http://bit.ly/wtfjavascript",
+      "category": "dev-tools",
+      "desc": "面向 JavaScript 开发者和学习者的趣味、刁钻示例合集，供阅读和探索。",
+      "tags": [
+        "book",
+        "handbook",
+        "javascript",
+        "js"
+      ],
+      "seed": {
+        "stars": 37690,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🤪 A list of funny and tricky JavaScript examples",
+      "pushedAt": "2026-10-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "1panel",
+      "name": "1Panel",
+      "repo": "1Panel-dev/1Panel",
+      "homepage": "https://1panel.cn",
+      "category": "ai-models",
+      "desc": "面向 AI 服务器用户的开源 Linux 服务器管理面板与轻量 AI 管理平台。",
+      "tags": [
+        "agent",
+        "deepseek-harness",
+        "docker",
+        "docker-ui"
+      ],
+      "seed": {
+        "stars": 37671,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An open-source Linux server management panel and lightweight AI management platform for operators of AI servers.",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [
+        "deepseek"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "arthas",
+      "name": "Arthas",
+      "repo": "alibaba/arthas",
+      "homepage": "https://arthas.aliyun.com/",
+      "category": "ai-agents",
+      "desc": "阿里巴巴推出的 Java 诊断工具，帮助开发者排查 Java 应用问题。",
+      "tags": [
+        "agent",
+        "alibaba",
+        "arthas",
+        "classloader"
+      ],
+      "seed": {
+        "stars": 37653,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A Java diagnostic tool from Alibaba for developers troubleshooting Java applications.",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "agentscope",
+      "name": "Agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "homepage": "https://docs.agentscope.io/",
+      "category": "ai-agents",
+      "desc": "Agentscope 面向智能体开发者，用于构建并运行可见、可理解、可信赖的智能体。",
+      "tags": [
+        "agent",
+        "chatbot",
+        "large-language-models",
+        "llm"
+      ],
+      "seed": {
+        "stars": 37621,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Build and run agents you can see, understand and trust.",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "one-api",
+      "name": "One Api",
+      "repo": "songquanpeng/one-api",
+      "homepage": "https://oneapi.justsong.cn/",
+      "category": "marketing-growth",
+      "desc": "One Api 为需管理多模型 API 的团队提供统一适配与 key 管理及二次分发。",
+      "tags": [
+        "api",
+        "api-gateway",
+        "azure-openai-api",
+        "chatgpt"
+      ],
+      "seed": {
+        "stars": 37576,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For teams managing multiple LLM providers, One API unifies them behind one API and handles key management and redistribution.",
+      "pushedAt": "2026-01-09",
+      "ecosystems": [
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "fastify",
+      "name": "Fastify",
+      "repo": "fastify/fastify",
+      "homepage": "https://www.fastify.dev",
+      "category": "dev-frameworks",
+      "desc": "面向 Node.js 开发者的低开销 Web 框架，用于构建 Web 服务。",
+      "tags": [
+        "fastify",
+        "fastify-core",
+        "hacktoberfest",
+        "nodejs"
+      ],
+      "seed": {
+        "stars": 37525,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Fast and low overhead web framework, for Node.js",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-docker",
+      "name": "Awesome Docker",
+      "repo": "veggiemonk/awesome-docker",
+      "homepage": "https://average.joe.dev/awesome-docker/",
+      "category": "learning-lists",
+      "desc": "面向需要查找 Docker 学习资料与项目的用户，汇总 Docker 资源与项目清单。",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "container",
+        "docker"
+      ],
+      "seed": {
+        "stars": 37386,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": ":whale: A curated list of Docker resources and projects",
+      "pushedAt": "2026-12-05",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "clone-wars",
+      "name": "Clone Wars",
+      "repo": "GorvGoyl/Clone-Wars",
+      "homepage": "https://gourav.io/clone-wars",
+      "category": "ai-agents",
+      "desc": "供开发者参考：收录100多个热门网站的开源克隆，可看源码、演示、技术栈和星标。",
+      "tags": [
+        "airbnb",
+        "clone",
+        "instagram",
+        "netflix"
+      ],
+      "seed": {
+        "stars": 37383,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "100+ open-source clones of popular sites like Airbnb, Amazon, Instagram, Netflix, Tiktok, Spotify, Whatsapp, Youtube etc. See source code, demo links, tech stack, github stars.",
+      "pushedAt": "2024-08-06",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "wails",
+      "name": "Wails",
+      "repo": "wailsapp/wails",
+      "homepage": "https://wails.io",
+      "category": "dev-frameworks",
+      "desc": "Wails 让开发者使用 Go 创建美观的应用程序。",
+      "tags": [
+        "angular",
+        "desktop-application",
+        "go",
+        "golang"
+      ],
+      "seed": {
+        "stars": 37371,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Create beautiful applications using Go",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "marked",
+      "name": "Marked",
+      "repo": "markedjs/marked",
+      "homepage": "https://marked.js.org",
+      "category": "dev-tools",
+      "desc": "为需要快速转换 Markdown 的开发者提供解析与编译，注重速度。",
+      "tags": [
+        "commonmark",
+        "compiler",
+        "gfm",
+        "hacktoberfest"
+      ],
+      "seed": {
+        "stars": 37365,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A markdown parser and compiler. Built for speed.",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pytorch-image-models",
+      "name": "Pytorch Image Models",
+      "repo": "huggingface/pytorch-image-models",
+      "homepage": "https://huggingface.co/docs/timm",
+      "category": "dev-tools",
+      "desc": "面向图像模型开发者，提供 PyTorch 图像骨干网络及训练、评估、推理、导出脚本与预训练权重。",
+      "tags": [
+        "augmix",
+        "convnext",
+        "distributed-training",
+        "efficientnet"
+      ],
+      "seed": {
+        "stars": 37357,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Visi",
+      "pushedAt": "2026-12-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "utm",
+      "name": "UTM",
+      "repo": "utmapp/UTM",
+      "homepage": "https://getutm.app",
+      "category": "mobile-iot",
+      "desc": "UTM 面向 iOS 和 macOS 用户，提供虚拟机功能。",
+      "tags": [
+        "apple",
+        "emulation",
+        "ios",
+        "jailbreak"
+      ],
+      "seed": {
+        "stars": 37356,
+        "language": "Swift"
+      },
+      "usage": [
+        "mobile",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Virtual machines for iOS and macOS",
+      "pushedAt": "2026-11-18",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "open-assistant",
+      "name": "Open Assistant",
+      "repo": "LAION-AI/Open-Assistant",
+      "homepage": "https://open-assistant.io",
+      "category": "ai-agents",
+      "desc": "面向需要通过对话处理任务、与第三方系统交互并动态检索信息的用户。",
+      "tags": [
+        "ai",
+        "assistant",
+        "chatgpt",
+        "discord-bot"
+      ],
+      "seed": {
+        "stars": 37339,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so.",
+      "pushedAt": "2024-08-17",
+      "ecosystems": [
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "tutorials",
+      "name": "Tutorials",
+      "repo": "eugenp/tutorials",
+      "homepage": "https://bit.ly/github-ls",
+      "category": "dev-frameworks",
+      "desc": "面向想入门 Spring Boot 3 的开发者的一份教程。",
+      "tags": [],
+      "seed": {
+        "stars": 37298,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Getting Started with Spring Boot 3:",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "rustfs",
+      "name": "Rustfs",
+      "repo": "rustfs/rustfs",
+      "homepage": "https://rustfs.com/download/",
+      "category": "ai-agents",
+      "desc": "面向需要 S3 兼容对象存储的团队，RustFS 开源，并支持与 MinIO、Ceph 等平台迁移和共存。",
+      "tags": [
+        "ai-native",
+        "ai-storage",
+        "amazon-s3",
+        "bigdata"
+      ],
+      "seed": {
+        "stars": 37289,
+        "language": "Rust"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pnpm",
+      "name": "Pnpm",
+      "repo": "pnpm/pnpm",
+      "homepage": "https://pnpm.io",
+      "category": "dev-tools",
+      "desc": "面向开发者的包管理器，特点是速度快、节省磁盘空间。",
+      "tags": [
+        "dependency-manager",
+        "install",
+        "javascript",
+        "modules"
+      ],
+      "seed": {
+        "stars": 37272,
+        "language": "Rust"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Fast, disk space efficient package manager",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "smarttube",
+      "name": "SmartTube",
+      "repo": "yuliskov/SmartTube",
+      "homepage": "https://smarttubeapp.github.io",
+      "category": "mobile-iot",
+      "desc": "让 Android TV 用户按自己的规则浏览媒体内容。",
+      "tags": [
+        "android",
+        "android-tv",
+        "android-tv-box",
+        "java"
+      ],
+      "seed": {
+        "stars": 37265,
+        "language": "Java"
+      },
+      "usage": [
+        "mobile"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Browse media content with your own rules on Android TV",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "interview-internal-reference",
+      "name": "Interview Internal Reference",
+      "repo": "0voice/interview_internal_reference",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "为阿里、腾讯、百度、美团、头条等技术面试备考者汇总题目、答案与专家分析。",
+      "tags": [
+        "cpu",
+        "high-performance",
+        "interview",
+        "mongodb"
+      ],
+      "seed": {
+        "stars": 37227,
+        "language": "Python"
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For job seekers preparing for tech interviews at Alibaba, Tencent, Baidu, Meituan and Toutiao, offering 2025 interview questions, answers and expert analysis.",
+      "pushedAt": "2025-10-22",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "wtfpython",
+      "name": "Wtfpython",
+      "repo": "satwikkansal/wtfpython",
+      "homepage": "",
+      "category": "writing-knowledge",
+      "desc": "Wtfpython 是写作知识类资源，面向对 Python 意外表现感到困惑的读者。",
+      "tags": [
+        "documentation",
+        "gotchas",
+        "interview-questions",
+        "pitfalls"
+      ],
+      "seed": {
+        "stars": 37170,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "What the f*ck Python? 😱",
+      "pushedAt": "2026-01-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "just",
+      "name": "Just",
+      "repo": "casey/just",
+      "homepage": "https://just.systems",
+      "category": "dev-tools",
+      "desc": "面向需要简单方式运行命令的开发者的命令运行器。",
+      "tags": [],
+      "seed": {
+        "stars": 37114,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🤖 Just a command runner",
       "pushedAt": "2026-12-15",
       "ecosystems": [],
       "pluginRole": ""

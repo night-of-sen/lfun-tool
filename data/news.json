@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:20:59.640Z",
+  "updatedAt": "2026-12-16T13:55:23.991Z",
   "days": [
     {
       "date": "2026-12-16",
@@ -10,9 +10,9 @@
           "source": "Hacker News",
           "date": "2026-12-16",
           "ecosystems": [],
-          "zhTitle": "距“别再培训放射科医生”十年后，AI 在完整 CT 报告上失败率达 81-93%",
-          "zh": "AI 生成完整 CT 报告时失败率高达 81%–93%。",
-          "en": "Ten years after the \"stop training radiologists\" claim, AI still fails 81–93% of full CT reports."
+          "zhTitle": "“停止训练放射科医生”十年后，AI 在完整 CT 报告上失败率达 81-93%",
+          "zh": "十年后，AI 完整 CT 报告仍有 81-93% 失败率。",
+          "en": "A decade on, AI still fails 81-93% of full CT radiology reports."
         },
         {
           "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
@@ -24,21 +24,8 @@
             "coding-agents"
           ],
           "zhTitle": "新版 DeepSeek Flash 在 Artificial Analysis 编码智能体指数上提升 12 分",
-          "zh": "DeepSeek Flash 在编码智能体评测指数上升 12 分。",
-          "en": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index."
-        },
-        {
-          "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-          "link": "https://github.com/yazinsai/localgpt",
-          "source": "Hacker News",
-          "date": "2026-12-16",
-          "ecosystems": [
-            "chatgpt",
-            "local-llm"
-          ],
-          "zhTitle": "Show HN：LocalGPT——面向自有 LLM 服务器的 ChatGPT 风格 iOS/Android 应用",
-          "zh": "开源移动应用，可连接自建 LLM 服务器作聊天客户端。",
-          "en": "LocalGPT: a ChatGPT-style iOS/Android app that connects to your own LLM server."
+          "zh": "DeepSeek Flash 编码智能体指数提升 12 分。",
+          "en": "New DeepSeek Flash adds 12 points on the Artificial Analysis coding agent index."
         },
         {
           "title": "AI attack tools are making margin calls on tech debt",
@@ -46,8 +33,8 @@
           "source": "Hacker News",
           "date": "2026-12-16",
           "ecosystems": [],
-          "zhTitle": "AI 攻击工具正对技术债发出追加保证金通知",
-          "zh": "AI 攻击工具让长期未还的技术债被迫“补缴”。",
+          "zhTitle": "AI 攻击工具正在对技术债发出追加保证金通知",
+          "zh": "AI 攻击工具让技术债的代价提前到来。",
           "en": "AI attack tools are making margin calls on accumulated tech debt."
         },
         {
@@ -57,8 +44,8 @@
           "date": "2026-12-16",
           "ecosystems": [],
           "zhTitle": "我们呼吁国会保护开源与开放权重 AI",
-          "zh": "公开信呼吁美国国会保护开源与开放权重 AI 模型。",
-          "en": "An open letter calling on Congress to protect open-source and open-weight AI."
+          "zh": "开放智能基金会呼吁美国国会保护开放模型。",
+          "en": "Open Intelligence Foundation urges Congress to protect open-source and open-weight AI."
         },
         {
           "title": "How Deutsche Telekom turns conversation into connection",
@@ -68,9 +55,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "德国电信如何把对话转化为连接",
-          "zh": "德国电信客户案例：以对话交互建立客户连接。",
-          "en": "How Deutsche Telekom turns conversation into connection, an OpenAI customer story."
+          "zhTitle": "德国电信如何把对话变成连接",
+          "zh": "OpenAI 案例：德国电信以对话式 AI 增强连接。",
+          "en": "OpenAI customer story on Deutsche Telekom turning conversation into connection."
         },
         {
           "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -78,9 +65,9 @@
           "source": "Simon Willison",
           "date": "2026-12-15",
           "ecosystems": [],
-          "zhTitle": "用 Fly Sprites 为 Datasette Agent 打造沙箱化代码执行环境（Advent 第 15 天）",
-          "zh": "演示如何用 Fly Sprites 为 Datasette Agent 提供沙箱执行。",
-          "en": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent."
+          "zhTitle": "用 Fly Sprites 为 Datasette Agent 构建沙箱化代码执行环境（Advent 第15天）",
+          "zh": "Simon Willison 用 Fly Sprites 做沙箱代码执行。",
+          "en": "Simon Willison uses Fly Sprites as a sandboxed code execution environment for Datasette Agent."
         },
         {
           "title": "datasette-agent-sandbox-sprites 0.1a0",
@@ -89,8 +76,8 @@
           "date": "2026-12-15",
           "ecosystems": [],
           "zhTitle": "datasette-agent-sandbox-sprites 0.1a0 发布",
-          "zh": "Datasette Agent 的 Fly Sprites 沙箱插件发布 0.1a0 预览版。",
-          "en": "Preview release 0.1a0 of the Datasette Agent Sprites sandbox plugin."
+          "zh": "Datasette Agent 的 Sprites 沙箱插件发布 0.1a0。",
+          "en": "Sandbox Sprites plugin for Datasette Agent released at 0.1a0."
         },
         {
           "title": "datasette-agent-sandbox 0.1a0",
@@ -99,8 +86,20 @@
           "date": "2026-12-15",
           "ecosystems": [],
           "zhTitle": "datasette-agent-sandbox 0.1a0 发布",
-          "zh": "Datasette Agent 沙箱插件 0.1a0 预览版发布。",
-          "en": "Preview release 0.1a0 of the Datasette Agent sandbox plugin."
+          "zh": "Datasette Agent 沙箱插件 0.1a0 版本发布。",
+          "en": "Datasette Agent sandbox plugin version 0.1a0 released."
+        },
+        {
+          "title": "Gemini Decision 2",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "source": "Hacker News",
+          "date": "2026-12-15",
+          "ecosystems": [
+            "gemini-qwen"
+          ],
+          "zhTitle": "Gemini Decision 2",
+          "zh": "谷歌发布 Gemini Decision 2。",
+          "en": "Google releases Gemini Decision 2."
         },
         {
           "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -110,8 +109,8 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "英伟达 Kumo-Labs 表格语言预测模型：把表格上下文学习引入 LLM",
-          "zh": "英伟达推出表格语言预测模型，为 LLM 带来表格上下文学习。",
+          "zhTitle": "NVIDIA Kumo-Labs 表格语言预测模型为 LLM 带来表格上下文学习",
+          "zh": "英伟达推出表格语言预测模型，支持上下文学习。",
           "en": "NVIDIA's Kumo-Labs tabular language prediction model brings tabular in-context learning to LLMs."
         },
         {
@@ -123,8 +122,8 @@
             "chatgpt"
           ],
           "zhTitle": "动态怪异机器编程",
-          "zh": "OpenAI 刊文探讨“动态怪异机器编程”。",
-          "en": "OpenAI writes about dynamic weird machine programming."
+          "zh": "OpenAI 发文探讨动态怪异机器编程。",
+          "en": "OpenAI publishes a post on dynamic weird machine programming."
         },
         {
           "title": "The judgement bubble",
@@ -135,8 +134,8 @@
             "chatgpt"
           ],
           "zhTitle": "判断力泡沫",
-          "zh": "OpenAI 刊文讨论所谓“判断力泡沫”。",
-          "en": "OpenAI publishes a piece titled \"The judgement bubble.\""
+          "zh": "OpenAI 刊文探讨“判断力泡沫”。",
+          "en": "OpenAI examines what it calls the judgement bubble."
         },
         {
           "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -147,8 +146,8 @@
             "coding-agents"
           ],
           "zhTitle": "GitHub Copilot Fusion 如何在编码智能体任务中节省能耗",
-          "zh": "介绍 Copilot Fusion 在编码智能体任务上的节能方式。",
-          "en": "How GitHub Copilot Fusion can save energy on coding agent tasks."
+          "zh": "Copilot Fusion 可降低编码智能体任务能耗。",
+          "en": "GitHub explains how Copilot Fusion can save energy on coding agent tasks."
         },
         {
           "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -159,9 +158,9 @@
             "claude-code",
             "local-llm"
           ],
-          "zhTitle": "Ash 仅用 8 GB Jetson 驱动真实机械臂，技能来自仿真学习",
-          "zh": "8GB Jetson 驱动真实机械臂，技能由仿真训练迁移而来。",
-          "en": "Ash drives a real robot arm from an 8 GB Jetson with skills learned in simulation."
+          "zhTitle": "Ash 在 8GB Jetson 上驱动真实机械臂，技能来自仿真学习",
+          "zh": "8GB Jetson 以仿真习得技能驱动真实机械臂。",
+          "en": "Ash drives a real robot arm from an 8 GB Jetson using simulation-learned skills."
         },
         {
           "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -172,8 +171,8 @@
             "local-llm"
           ],
           "zhTitle": "构建稳健且领域自适应的表格基础模型",
-          "zh": "IBM Research 分享稳健、领域自适应表格基础模型 RAD-TFM。",
-          "en": "Building robust, domain-adapted tabular foundation models, from IBM Research."
+          "zh": "IBM 研究提出稳健领域自适应表格基础模型。",
+          "en": "IBM Research presents RAD-TFM, robust and domain-adapted tabular foundation models."
         },
         {
           "title": "How Meesho lets AI clear low-risk pull requests",
@@ -183,9 +182,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "Meesho 如何让 AI 清理低风险 Pull Request",
-          "zh": "Meesho 借助 Codex 处理低风险 PR 的代码审查。",
-          "en": "How Meesho lets AI clear low-risk pull requests with Codex."
+          "zhTitle": "Meesho 如何让 AI 处理低风险 Pull Request",
+          "zh": "Meesho 用 Codex 自动清理低风险 PR。",
+          "en": "Meesho uses Codex to clear low-risk pull requests."
         },
         {
           "title": "AI use is accelerating. So is the gap between companies.",
@@ -195,9 +194,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "AI 使用正在加速，企业之间的差距也在拉大",
-          "zh": "企业 AI 采用加速，公司间能力差距同步扩大。",
-          "en": "AI use is accelerating—and so is the gap between companies."
+          "zhTitle": "AI 应用正在加速，企业之间的差距也在拉大",
+          "zh": "OpenAI 称企业 AI 使用加速但差距扩大。",
+          "en": "OpenAI says enterprise AI use is accelerating, and so is the gap between companies."
         },
         {
           "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -207,9 +206,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "推出 Diffusers.js：在浏览器中本地生成图像、视频与音乐",
-          "zh": "Diffusers.js 可在浏览器本地生成图像、视频和音乐。",
-          "en": "Introducing Diffusers.js for local image, video and music generation in the browser."
+          "zhTitle": "推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
+          "zh": "Diffusers.js 支持浏览器本地生成图像视频音乐。",
+          "en": "Diffusers.js enables local image, video, and music generation in the browser."
         },
         {
           "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
@@ -219,15 +218,239 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "Phonon 更小：开源三个 12 MB 至 22 MB 的文本转语音模型",
-          "zh": "开源三个体积 12–22MB 的小型文本转语音模型。",
-          "en": "Phonon open-sources three compact text-to-speech models ranging from 12 MB to 22 MB."
+          "zhTitle": "Phonon 更小：开源三款 12MB 至 22MB 的语音合成模型",
+          "zh": "Phonon 开源三款 12–22MB 语音合成模型。",
+          "en": "Phonon open-sources three text-to-speech models sized 12 MB to 22 MB."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日焦点是评测与落地的落差：距“别再培训放射科医生”十年后，AI 在完整 CT 报告上仍有 81–93% 失败率。模型侧，新版 DeepSeek Flash 在 Artificial Analysis 编码智能体指数上提升 12 分，超百人联署公开信呼吁美国国会保护开源与开放权重模型。开源工具方面，LocalGPT、Diffusers.js 与 Phonon 小型 TTS 模型把推理能力带到本地与浏览器。",
-      "rollupEn": "Today's theme is the gap between benchmarks and deployment: ten years after \"stop training radiologists,\" AI still fails 81–93% of full CT reports. On models, new DeepSeek Flash gained 12 points on the Artificial Analysis Coding Agent Index, while an open letter urges Congress to protect open-source and open-weight AI. Open-source tooling also leaned local: LocalGPT, Diffusers.js and Phonon's small TTS models.",
+      "toolsNew": [
+        {
+          "id": "freefall",
+          "name": "Freefall",
+          "repo": "walidboulanouar/freefall",
+          "stars": 14173
+        },
+        {
+          "id": "tailremote",
+          "name": "Tailremote",
+          "repo": "LewisOrton/tailremote",
+          "stars": 8458
+        },
+        {
+          "id": "mochy-music",
+          "name": "Mochy Music",
+          "repo": "realidkroo/Mochy-Music",
+          "stars": 8154
+        },
+        {
+          "id": "impress-js",
+          "name": "Impress.js",
+          "repo": "impress/impress.js",
+          "stars": 38148
+        },
+        {
+          "id": "awesome-shell",
+          "name": "Awesome Shell",
+          "repo": "alebcay/awesome-shell",
+          "stars": 38113
+        },
+        {
+          "id": "500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code",
+          "name": "500 AI Machine Learning Deep Learning Computer Vision NLP Projects With Code",
+          "repo": "ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+          "stars": 38110
+        },
+        {
+          "id": "textual",
+          "name": "Textual",
+          "repo": "Textualize/textual",
+          "stars": 37917
+        },
+        {
+          "id": "casaos",
+          "name": "CasaOS",
+          "repo": "IceWhaleTech/CasaOS",
+          "stars": 37874
+        },
+        {
+          "id": "freecodecamp-cn",
+          "name": "Freecodecamp.cn",
+          "repo": "FreeCodeCampChina/freecodecamp.cn",
+          "stars": 37791
+        },
+        {
+          "id": "taro",
+          "name": "Taro",
+          "repo": "NervJS/taro",
+          "stars": 37785
+        },
+        {
+          "id": "wtfjs",
+          "name": "Wtfjs",
+          "repo": "denysdovhan/wtfjs",
+          "stars": 37690
+        },
+        {
+          "id": "1panel",
+          "name": "1Panel",
+          "repo": "1Panel-dev/1Panel",
+          "stars": 37671
+        },
+        {
+          "id": "arthas",
+          "name": "Arthas",
+          "repo": "alibaba/arthas",
+          "stars": 37653
+        },
+        {
+          "id": "agentscope",
+          "name": "Agentscope",
+          "repo": "agentscope-ai/agentscope",
+          "stars": 37623
+        },
+        {
+          "id": "one-api",
+          "name": "One Api",
+          "repo": "songquanpeng/one-api",
+          "stars": 37577
+        },
+        {
+          "id": "fastify",
+          "name": "Fastify",
+          "repo": "fastify/fastify",
+          "stars": 37525
+        },
+        {
+          "id": "awesome-docker",
+          "name": "Awesome Docker",
+          "repo": "veggiemonk/awesome-docker",
+          "stars": 37386
+        },
+        {
+          "id": "clone-wars",
+          "name": "Clone Wars",
+          "repo": "GorvGoyl/Clone-Wars",
+          "stars": 37383
+        },
+        {
+          "id": "wails",
+          "name": "Wails",
+          "repo": "wailsapp/wails",
+          "stars": 37371
+        },
+        {
+          "id": "marked",
+          "name": "Marked",
+          "repo": "markedjs/marked",
+          "stars": 37365
+        },
+        {
+          "id": "pytorch-image-models",
+          "name": "Pytorch Image Models",
+          "repo": "huggingface/pytorch-image-models",
+          "stars": 37357
+        },
+        {
+          "id": "utm",
+          "name": "UTM",
+          "repo": "utmapp/UTM",
+          "stars": 37356
+        },
+        {
+          "id": "open-assistant",
+          "name": "Open Assistant",
+          "repo": "LAION-AI/Open-Assistant",
+          "stars": 37339
+        },
+        {
+          "id": "tutorials",
+          "name": "Tutorials",
+          "repo": "eugenp/tutorials",
+          "stars": 37298
+        },
+        {
+          "id": "rustfs",
+          "name": "Rustfs",
+          "repo": "rustfs/rustfs",
+          "stars": 37290
+        },
+        {
+          "id": "pnpm",
+          "name": "Pnpm",
+          "repo": "pnpm/pnpm",
+          "stars": 37272
+        },
+        {
+          "id": "smarttube",
+          "name": "SmartTube",
+          "repo": "yuliskov/SmartTube",
+          "stars": 37265
+        },
+        {
+          "id": "interview-internal-reference",
+          "name": "Interview Internal Reference",
+          "repo": "0voice/interview_internal_reference",
+          "stars": 37227
+        },
+        {
+          "id": "wtfpython",
+          "name": "Wtfpython",
+          "repo": "satwikkansal/wtfpython",
+          "stars": 37170
+        },
+        {
+          "id": "just",
+          "name": "Just",
+          "repo": "casey/just",
+          "stars": 37114
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "impress-js",
+          "name": "Impress.js",
+          "repo": "impress/impress.js",
+          "stars": 38148,
+          "gain": 38148
+        },
+        {
+          "id": "awesome-shell",
+          "name": "Awesome Shell",
+          "repo": "alebcay/awesome-shell",
+          "stars": 38113,
+          "gain": 38113
+        },
+        {
+          "id": "500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code",
+          "name": "500 AI Machine Learning Deep Learning Computer Vision NLP Projects With Code",
+          "repo": "ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+          "stars": 38110,
+          "gain": 38110
+        },
+        {
+          "id": "textual",
+          "name": "Textual",
+          "repo": "Textualize/textual",
+          "stars": 37917,
+          "gain": 37917
+        },
+        {
+          "id": "casaos",
+          "name": "CasaOS",
+          "repo": "IceWhaleTech/CasaOS",
+          "stars": 37874,
+          "gain": 37874
+        },
+        {
+          "id": "freecodecamp-cn",
+          "name": "Freecodecamp.cn",
+          "repo": "FreeCodeCampChina/freecodecamp.cn",
+          "stars": 37791,
+          "gain": 37791
+        }
+      ],
+      "rollupZh": "今日要闻：一项基准显示 AI 在完整 CT 报告上失败率仍达 81-93%；新版 DeepSeek Flash 编码智能体指数提升 12 分，Gemini Decision 2 与英伟达表格预测模型相继发布。开源方面，开放智能基金会呼吁国会保护开放权重 AI，Simon Willison 发布 Datasette Agent 沙箱插件，Phonon 开源三款小型语音合成模型。",
+      "rollupEn": "A benchmark finds AI still fails 81-93% of full CT reports, while new DeepSeek Flash gains 12 points on a coding agent index, alongside Gemini Decision 2 and NVIDIA's tabular prediction model. On the open-source side, a foundation urges Congress to protect open-weight AI, Simon Willison ships Datasette Agent sandboxes, and Phonon open-sources three small TTS models.",
       "failures": []
     },
     {

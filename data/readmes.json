@@ -14361,5 +14361,215 @@
     "source": "README.md",
     "rawLength": 10331,
     "fetchedAt": "2026-12-15T22:08:25.847Z"
+  },
+  "impress-js": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8103,
+    "fetchedAt": "2026-12-16T13:50:17.259Z"
+  },
+  "awesome-shell": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 43236,
+    "fetchedAt": "2026-12-16T13:50:17.847Z"
+  },
+  "500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code": {
+    "summary": "500 AI Machine learning Deep learning Computer vision NLP Projects with code !!!",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16530,
+    "fetchedAt": "2026-12-16T13:50:17.847Z"
+  },
+  "textual": {
+    "summary": "Textual's API combines modern Python with the best of developments from the web world, for a lean app development experience. De-coupled components and an advanced testing framework ensure you can maintain your app for the long-term.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5973,
+    "fetchedAt": "2026-12-16T13:50:17.847Z"
+  },
+  "casaos": {
+    "summary": "CasaOS fully supports ZimaBoard, Intel NUC, and Raspberry Pi. Also, more computers and development boards and fully compatible with Ubuntu, Debian, Raspberry Pi OS, and CentOS with one-liner installation.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 19145,
+    "fetchedAt": "2026-12-16T13:50:17.847Z"
+  },
+  "freecodecamp-cn": {
+    "summary": "freeCodeCamp is a friendly open source community where you learn to code and help nonprofits.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3832,
+    "fetchedAt": "2026-12-16T13:50:17.847Z"
+  },
+  "taro": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8335,
+    "fetchedAt": "2026-12-16T13:50:17.847Z"
+  },
+  "wtfjs": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 72201,
+    "fetchedAt": "2026-12-16T13:50:18.468Z"
+  },
+  "1panel": {
+    "summary": "1Panel OSS is free forever. 1Panel Pro and Ent adds features built for teams and production workloads:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6332,
+    "fetchedAt": "2026-12-16T13:50:18.468Z"
+  },
+  "arthas": {
+    "summary": "Arthas allows developers to troubleshoot production issues for Java applications without modifying code or restarting servers.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 20647,
+    "fetchedAt": "2026-12-16T13:50:18.468Z"
+  },
+  "agentscope": {
+    "summary": "AgentScope 2.0 is a production-ready, easy-to-use agent framework with essential abstractions that keep up with rising model capability.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14657,
+    "fetchedAt": "2026-12-16T13:50:18.468Z"
+  },
+  "one-api": {
+    "summary": "",
+    "docker": "# 使用 SQLite 的部署命令：\ndocker run --name one-api -d --restart always -p 3000:3000 -e TZ=Asia/Shanghai -v /home/ubuntu/data/one-api:/data justsong/one-api\n# 使用 MySQL 的部署命令，在上面的基础上添加 `-e SQL_DSN=\"root:123456@tcp(localhost:3306)/oneapi\"`，请自行修改数据库连接参数，不清楚如何修改请参见下面环境变量一节。\n# 例如：\ndocker run --name one-api -d --restart always -p 3000:3000 -e SQL_DSN=\"root:123456@tcp(localhost:3306)/oneapi\" -e TZ=Asia/Shanghai -v /home/ubuntu/data/one-api:/data justsong/one-api",
+    "source": "README.md",
+    "rawLength": 17927,
+    "fetchedAt": "2026-12-16T13:50:18.468Z"
+  },
+  "fastify": {
+    "summary": "Fastify's partner, HeroDevs, provides commercial security fixes for all unsupported versions at [https://herodevs.com/support/fastify-nes][hd-link]. Fastify's supported version matrix is available in the [Long Term Support][lts-link] documentation.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16462,
+    "fetchedAt": "2026-12-16T13:50:18.468Z"
+  },
+  "awesome-docker": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 70207,
+    "fetchedAt": "2026-12-16T13:50:19.060Z"
+  },
+  "clone-wars": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 138002,
+    "fetchedAt": "2026-12-16T13:50:19.060Z"
+  },
+  "wails": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7652,
+    "fetchedAt": "2026-12-16T13:50:19.060Z"
+  },
+  "marked": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3479,
+    "fetchedAt": "2026-12-16T13:50:19.060Z"
+  },
+  "pytorch-image-models": {
+    "summary": "PyTorch Image Models (timm) is a collection of image models, layers, utilities, optimizers, schedulers, data-loaders / augmentations, and reference training / validation scripts that aim to pull together a wide variety of SOTA models with ability to reproduce ImageNet training results.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 43309,
+    "fetchedAt": "2026-12-16T13:50:19.060Z"
+  },
+  "utm": {
+    "summary": "UTM/QEMU requires dynamic code generation (JIT) for maximum performance. JIT on iOS devices require either a jailbroken device, or one of the various workarounds found for specific versions of iOS (see \"Install\" for more details).",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4309,
+    "fetchedAt": "2026-12-16T13:50:19.060Z"
+  },
+  "open-assistant": {
+    "summary": "",
+    "docker": "docker compose --profile ci up --build --attach-dependencies",
+    "source": "README.md",
+    "rawLength": 9283,
+    "fetchedAt": "2026-12-16T13:50:19.759Z"
+  },
+  "tutorials": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5777,
+    "fetchedAt": "2026-12-16T13:50:19.759Z"
+  },
+  "rustfs": {
+    "summary": "RustFS is a high-performance, distributed object storage system built in Rust—one of the most loved programming languages worldwide. RustFS combines the simplicity of MinIO with the memory safety and raw performance of Rust. It offers broad S3 API compatibility for supported features, is completely…",
+    "docker": "# Create data and logs directories\nmkdir -p data logs\n\n# Change the owner of these directories\nchown -R 10001:10001 data logs\n\n# Using latest version\ndocker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest\n\n# Using specific version\ndocker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:1.0.5",
+    "source": "README.md",
+    "rawLength": 25710,
+    "fetchedAt": "2026-12-16T13:50:19.759Z"
+  },
+  "pnpm": {
+    "summary": "pnpm uses a content-addressable filesystem to store all files from all module directories on a disk. When using npm, if you have 100 projects using lodash, you will have 100 copies of lodash on disk. With pnpm, lodash will be stored in a content-addressable storage, so:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16304,
+    "fetchedAt": "2026-12-16T13:50:19.759Z"
+  },
+  "smarttube": {
+    "summary": "SmartTube is a free and open-source media client for Android TVs and TV boxes. It allows you to browse and play content from various public sources in a TV-optimized interface.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 31884,
+    "fetchedAt": "2026-12-16T13:50:19.759Z"
+  },
+  "interview-internal-reference": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 254490,
+    "fetchedAt": "2026-12-16T13:50:19.759Z"
+  },
+  "wtfpython": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 124961,
+    "fetchedAt": "2026-12-16T13:50:29.484Z"
+  },
+  "just": {
+    "summary": "Just can be installed using your favorite package manager, by downloading pre-built binaries, or building from source with cargo install just.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 167114,
+    "fetchedAt": "2026-12-16T13:50:29.484Z"
+  },
+  "freefall": {
+    "summary": "Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the b…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 43192,
+    "fetchedAt": "2026-12-16T13:50:29.484Z"
+  },
+  "tailremote": {
+    "summary": "TailRemote is an opinionated, open-source (not open-contribution) project maintained clean-room, so external pull requests and suggested code patches or implementations are not needed or accepted (PRs are closed automatically). What genuinely helps is opening an Issue with clear bug reports and repr…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16895,
+    "fetchedAt": "2026-12-16T13:51:32.957Z"
+  },
+  "mochy-music": {
+    "summary": "Mochy builds fine without these, only the matching feature is switched off. Put them in local.properties (it is never committed):",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16907,
+    "fetchedAt": "2026-12-16T13:51:32.957Z"
   }
 }

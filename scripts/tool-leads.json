@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:09:44.153Z",
+  "generatedAt": "2026-12-16T13:52:46.469Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8208,6 +8208,126 @@
     "blender-skills": {
       "en": "For Cursor, Claude Code, Kiro and Codex users, 94 MCP-powered Blender skills cover a workflow from blockout to engine export.",
       "zh": "面向 AI 编程助手，94 个 Blender 技能经 MCP 打通粗模到引擎导出。"
+    },
+    "500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code": {
+      "en": "A list of 500 AI, machine learning, deep learning, computer vision and NLP projects with code, for learners seeking project examples.",
+      "zh": "收录 500 个带代码的 AI、机器学习、深度学习、计算机视觉与 NLP 项目，供需要项目示例的学习者参考。"
+    },
+    "textual": {
+      "en": "For Python developers building terminal and browser user interfaces through a simple Python API.",
+      "zh": "面向想用简单 Python API 在终端和浏览器中构建用户界面的开发者。"
+    },
+    "casaos": {
+      "en": "CasaOS is an open-source personal cloud system that is simple, easy to use, and elegant.",
+      "zh": "CasaOS 是一个开源的个人云系统，简单易用且设计优雅。"
+    },
+    "awesome-shell": {
+      "en": "A curated list of command-line frameworks, toolkits, guides and gizmos for developers seeking shell tools.",
+      "zh": "一份精选命令行框架、工具集、指南与小工具的清单，供开发者查阅参考。"
+    },
+    "impress-js": {
+      "en": "A presentation framework for developers building slide decks with CSS3 transforms and transitions, inspired by prezi.com.",
+      "zh": "面向开发者的演示框架，用现代浏览器的 CSS3 变换与过渡制作演示，灵感来自 prezi.com。"
+    },
+    "freecodecamp-cn": {
+      "en": "Open source codebase and curriculum for people who want to learn to code, also helping nonprofits.",
+      "zh": "面向想学编程的人的开源代码库与课程，同时帮助非营利组织。"
+    },
+    "arthas": {
+      "en": "A Java diagnostic tool from Alibaba for developers troubleshooting Java applications.",
+      "zh": "阿里巴巴推出的 Java 诊断工具，帮助开发者排查 Java 应用问题。"
+    },
+    "taro": {
+      "en": "Taro lets developers use React or Vue to build multi-platform mini programs, H5 and React Native apps from one codebase.",
+      "zh": "Taro让开发者用React或Vue一套代码开发多端小程序、H5等应用。"
+    },
+    "1panel": {
+      "en": "An open-source Linux server management panel and lightweight AI management platform for operators of AI servers.",
+      "zh": "面向 AI 服务器用户的开源 Linux 服务器管理面板与轻量 AI 管理平台。"
+    },
+    "wtfjs": {
+      "en": "A collection of funny and tricky JavaScript examples for developers and learners to read and explore.",
+      "zh": "面向 JavaScript 开发者和学习者的趣味、刁钻示例合集，供阅读和探索。"
+    },
+    "awesome-docker": {
+      "en": "A curated list of Docker resources and projects for people looking for Docker learning material and tooling.",
+      "zh": "面向需要查找 Docker 学习资料与项目的用户，汇总 Docker 资源与项目清单。"
+    },
+    "agentscope": {
+      "en": "Agentscope is for developers who build agents: it lets you build and run agents you can see, understand and trust.",
+      "zh": "Agentscope 面向智能体开发者，用于构建并运行可见、可理解、可信赖的智能体。"
+    },
+    "fastify": {
+      "en": "A fast, low-overhead web framework for Node.js developers building web services.",
+      "zh": "面向 Node.js 开发者的低开销 Web 框架，用于构建 Web 服务。"
+    },
+    "one-api": {
+      "en": "For teams managing multiple LLM providers, One API unifies them behind one API and handles key management and redistribution.",
+      "zh": "One Api 为需管理多模型 API 的团队提供统一适配与 key 管理及二次分发。"
+    },
+    "marked": {
+      "en": "A markdown parser and compiler built for speed, for developers who need to convert markdown quickly.",
+      "zh": "为需要快速转换 Markdown 的开发者提供解析与编译，注重速度。"
+    },
+    "clone-wars": {
+      "en": "For developers seeking reference implementations, Clone Wars collects 100+ open-source clones of popular sites with source code, demos, tech stack, and GitHub stars.",
+      "zh": "供开发者参考：收录100多个热门网站的开源克隆，可看源码、演示、技术栈和星标。"
+    },
+    "wails": {
+      "en": "Wails lets developers create beautiful applications using Go.",
+      "zh": "Wails 让开发者使用 Go 创建美观的应用程序。"
+    },
+    "utm": {
+      "en": "UTM provides virtual machines for iOS and macOS users who need to run them on those platforms.",
+      "zh": "UTM 面向 iOS 和 macOS 用户，提供虚拟机功能。"
+    },
+    "tutorials": {
+      "en": "A tutorial for developers who want to get started with Spring Boot 3.",
+      "zh": "面向想入门 Spring Boot 3 的开发者的一份教程。"
+    },
+    "pytorch-image-models": {
+      "en": "For developers building image models, it collects PyTorch image encoders and backbones with train, eval, inference, export scripts and pretrained weights.",
+      "zh": "面向图像模型开发者，提供 PyTorch 图像骨干网络及训练、评估、推理、导出脚本与预训练权重。"
+    },
+    "rustfs": {
+      "en": "For teams needing S3-compatible object storage, RustFS is open-source and supports migration from and coexistence with platforms like MinIO and Ceph.",
+      "zh": "面向需要 S3 兼容对象存储的团队，RustFS 开源，并支持与 MinIO、Ceph 等平台迁移和共存。"
+    },
+    "pnpm": {
+      "en": "A package manager for developers that aims to be fast and efficient with disk space.",
+      "zh": "面向开发者的包管理器，特点是速度快、节省磁盘空间。"
+    },
+    "open-assistant": {
+      "en": "A chat-based assistant for users who need to handle tasks, interact with third-party systems, and retrieve information dynamically.",
+      "zh": "面向需要通过对话处理任务、与第三方系统交互并动态检索信息的用户。"
+    },
+    "smarttube": {
+      "en": "Lets Android TV users browse media content following their own rules.",
+      "zh": "让 Android TV 用户按自己的规则浏览媒体内容。"
+    },
+    "just": {
+      "en": "A command runner for developers who want a simple way to run commands.",
+      "zh": "面向需要简单方式运行命令的开发者的命令运行器。"
+    },
+    "interview-internal-reference": {
+      "en": "For job seekers preparing for tech interviews at Alibaba, Tencent, Baidu, Meituan and Toutiao, offering 2025 interview questions, answers and expert analysis.",
+      "zh": "为阿里、腾讯、百度、美团、头条等技术面试备考者汇总题目、答案与专家分析。"
+    },
+    "freefall": {
+      "en": "Open-source macOS voice and screen agent that works with any model, for users who want to operate their computer by talking.",
+      "zh": "面向想在 macOS 上用语音和屏幕交互操作电脑的用户的开源智能体，支持任意模型。"
+    },
+    "wtfpython": {
+      "en": "A writing-knowledge resource named Wtfpython, for readers curious about Python's surprising behaviors.",
+      "zh": "Wtfpython 是写作知识类资源，面向对 Python 意外表现感到困惑的读者。"
+    },
+    "mochy-music": {
+      "en": "Mochy Music is a modern, sleek music player for people who want a simple way to play their music.",
+      "zh": "Mochy Music 是一款现代、简洁的音乐播放器，适合想轻松播放音乐的用户。"
+    },
+    "tailremote": {
+      "en": "A lightweight 0.5 MB remote desktop host for macOS, Windows and Omarchy, offering low-latency access over Tailscale or LAN.",
+      "zh": "为需要远程桌面的用户提供 0.5 MB 原生主机，支持 macOS、Windows 和 Omarchy，经 Tailscale 或局域网低延迟连接。"
     }
   }
 }

@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-16/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-16/</guid>
       <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日焦点是评测与落地的落差：距“别再培训放射科医生”十年后，AI 在完整 CT 报告上仍有 81–93% 失败率。模型侧，新版 DeepSeek Flash 在 Artificial Analysis 编码智能体指数上提升 12 分，超百人联署公开信呼吁美国国会保护开源与开放权重模型。开源工具方面，LocalGPT、Diffusers.js 与 Phonon 小型 TTS 模型把推理能力带到本地与浏览器。
+      <description>今日要闻：一项基准显示 AI 在完整 CT 报告上失败率仍达 81-93%；新版 DeepSeek Flash 编码智能体指数提升 12 分，Gemini Decision 2 与英伟达表格预测模型相继发布。开源方面，开放智能基金会呼吁国会保护开放权重 AI，Simon Willison 发布 Datasette Agent 沙箱插件，Phonon 开源三款小型语音合成模型。
 
-- 距“别再培训放射科医生”十年后，AI 在完整 CT 报告上失败率达 81-93% (Hacker News)
+- “停止训练放射科医生”十年后，AI 在完整 CT 报告上失败率达 81-93% (Hacker News)
 - 新版 DeepSeek Flash 在 Artificial Analysis 编码智能体指数上提升 12 分 (Hacker News)
-- Show HN：LocalGPT——面向自有 LLM 服务器的 ChatGPT 风格 iOS/Android 应用 (Hacker News)
-- AI 攻击工具正对技术债发出追加保证金通知 (Hacker News)
+- AI 攻击工具正在对技术债发出追加保证金通知 (Hacker News)
 - 我们呼吁国会保护开源与开放权重 AI (Hacker News)
-- 德国电信如何把对话转化为连接 (OpenAI)
-- 用 Fly Sprites 为 Datasette Agent 打造沙箱化代码执行环境（Advent 第 15 天） (Simon Willison)
-- datasette-agent-sandbox-sprites 0.1a0 发布 (Simon Willison)</description>
+- 德国电信如何把对话变成连接 (OpenAI)
+- 用 Fly Sprites 为 Datasette Agent 构建沙箱化代码执行环境（Advent 第15天） (Simon Willison)
+- datasette-agent-sandbox-sprites 0.1a0 发布 (Simon Willison)
+- datasette-agent-sandbox 0.1a0 发布 (Simon Willison)</description>
     </item>
     <item>
       <title>2026-12-15 · 每日新闻</title>
