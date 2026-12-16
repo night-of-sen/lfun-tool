@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-16/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-16/</guid>
       <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻：OpenAI 发布《判断力泡沫》《动态怪异机器编程》两篇文章，并有消息称其解决了比尔猜想。开源方面，英伟达、IBM Research 与 Hugging Face 社区放出表格基础模型、浏览器端 Diffusers.js 及 12–22MB 的小型 TTS 模型。工程侧，GitHub 谈编程智能体节能，Perplexity 为 Agent API 加入浏览器，也有开发者吐槽 OpenAI/Anthropic SDK 让 Go 二进制膨胀 75MB。
+      <description>今日焦点是评测与落地的落差：距“别再培训放射科医生”十年后，AI 在完整 CT 报告上仍有 81–93% 失败率。模型侧，新版 DeepSeek Flash 在 Artificial Analysis 编码智能体指数上提升 12 分，超百人联署公开信呼吁美国国会保护开源与开放权重模型。开源工具方面，LocalGPT、Diffusers.js 与 Phonon 小型 TTS 模型把推理能力带到本地与浏览器。
 
-- CVS 强制处方 App 依据你的健康信息训练 AI 并出售广告 (Hacker News)
-- NVIDIA Kumo-Labs 表格语言预测模型：为 LLM 带来表格上下文学习 (Hugging Face)
-- 判断力泡沫 (OpenAI)
-- 动态怪异机器编程 (OpenAI)
-- Anthropic 与 OpenAI 的 SDK 让我的 Go 二进制体积增加 75MB (Hacker News)
-- GitHub Copilot Fusion 如何为编码智能体任务节省能耗 (GitHub Blog)
-- Ash 用 8GB Jetson 驱动真实机械臂，技能学自仿真 (Hugging Face)
-- HarnessKG：面向 LLM 上下文工程的演进式超图记忆 (Hacker News)</description>
+- 距“别再培训放射科医生”十年后，AI 在完整 CT 报告上失败率达 81-93% (Hacker News)
+- 新版 DeepSeek Flash 在 Artificial Analysis 编码智能体指数上提升 12 分 (Hacker News)
+- Show HN：LocalGPT——面向自有 LLM 服务器的 ChatGPT 风格 iOS/Android 应用 (Hacker News)
+- AI 攻击工具正对技术债发出追加保证金通知 (Hacker News)
+- 我们呼吁国会保护开源与开放权重 AI (Hacker News)
+- 德国电信如何把对话转化为连接 (OpenAI)
+- 用 Fly Sprites 为 Datasette Agent 打造沙箱化代码执行环境（Advent 第 15 天） (Simon Willison)
+- datasette-agent-sandbox-sprites 0.1a0 发布 (Simon Willison)</description>
     </item>
     <item>
       <title>2026-12-15 · 每日新闻</title>

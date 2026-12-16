@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/news/2026-12-16/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-16/</guid>
       <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today OpenAI published &quot;The judgement bubble&quot; and &quot;Dynamic weird machine programming,&quot; while a paper claims OpenAI solved Beal&#39;s Conjecture. Open source saw new tabular foundation models from NVIDIA and IBM Research, Diffusers.js for in-browser generation, and 12–22 MB TTS models. On the engineering side, GitHub highlighted energy savings for coding agents, Perplexity added a browser to its Agent API, and a developer complained the OpenAI/Anthropic SDKs add 75 MB to a Go binary.
+      <description>Today&#39;s theme is the gap between benchmarks and deployment: ten years after &quot;stop training radiologists,&quot; AI still fails 81–93% of full CT reports. On models, new DeepSeek Flash gained 12 points on the Artificial Analysis Coding Agent Index, while an open letter urges Congress to protect open-source and open-weight AI. Open-source tooling also leaned local: LocalGPT, Diffusers.js and Phonon&#39;s small TTS models.
 
-- CVS&#39;s Mandatory Prescription App Trains AI/sells ads based on your health info (Hacker News)
-- NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (Hugging Face)
-- The judgement bubble (OpenAI)
-- Dynamic Weird Machine Programming (OpenAI)
-- The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB (Hacker News)
-- How GitHub Copilot Fusion can save energy on coding agent tasks (GitHub Blog)
-- Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face)
-- HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering (Hacker News)</description>
+- 10 years after &quot;stop training radiologists&quot;, AI fails 81-93% of full CT reports (Hacker News)
+- New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index (Hacker News)
+- Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server (Hacker News)
+- AI attack tools are making margin calls on tech debt (Hacker News)
+- We call upon Congress to protect open source and open-weight A.I. (Hacker News)
+- How Deutsche Telekom turns conversation into connection (OpenAI)
+- Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) (Simon Willison)
+- datasette-agent-sandbox-sprites 0.1a0 (Simon Willison)</description>
     </item>
     <item>
       <title>2026-12-15 · Daily News</title>
