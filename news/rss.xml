@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-17 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-17/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Debate centers on AI&#39;s scientific ethics: a post condemns Alpöge and Anthropic&#39;s anti-scientific behavior, an MIT page adds further theorems beyond the 41 dropped results, and fast.ai warns AI undermines decades of problem-solving research. On the product side, Google introduced Gemini Live 1 and Duplex 1, Hugging Face shipped tokenizers v1.0.0 and a security memo series, OpenAI shared how Brex uses Daybreak to speed security reviews, and GitHub explained using evals to improve Copilot.
+
+- Condemn Alpöge and Anthropic&#39;s anti-scientific behavior (Hacker News)
+- Show HN: I&#39;m 80 and built a wisdom playground with AI (Hacker News)
+- Gemini Live 1 and Gemini Live Duplex 1 (Hacker News)
+- Further theorems beyond the 41 dropped by Alpöge–Anon–Claude (Hacker News)
+- How to use evals to make GitHub Copilot more effective (GitHub Blog)
+- AI undermines decades of research on effective problem solving (Hacker News)
+- Hugging Face Memo Series (Hugging Face)
+- How Brex is testing Daybreak to speed up security reviews (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-16 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-16/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-16/</guid>
@@ -208,22 +224,6 @@
 - Honeypots that hack the hacking agent back (Hacker News)
 - Intuit and OpenAI build NightFalcon to secure complex workflows (OpenAI)
 - Rethinking governance for AI at scale (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-11-24 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-11-24/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-11-24/</guid>
-      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights center on the costs and governance of AI: one analysis asks whether cheaper tokens can cover massive capex, while another looks at gas power demand from data center growth. Debates over model consciousness and open-source control intensified, with LeCun accusing Dario of hyping risks, and GitHub reminded maintainers they need fixes, not more AI bug reports.
-
-- The Download: AI’s gas power boom and a consciousness reality check (MIT Technology Review)
-- LLM agents work for their parent companies, not for you (Hacker News)
-- Jevons Paradox in AI: Cheaper Tokens Won&#39;t Pay for Capex (Hacker News)
-- Declare is a UI language for you and your AI (Hacker News)
-- OpenAI and Cisco introduce Shirudo (OpenAI)
-- A legendary philosopher isn’t buying Anthropic’s consciousness argument (MIT Technology Review)
-- &quot;Dario is hyping the dangers so OSS models are illegal and he stays in control&quot; (Hacker News)
-- The Download: AI’s judgment problem and carbon removal’s crop threat (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

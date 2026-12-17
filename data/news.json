@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-16T13:55:23.991Z",
+  "updatedAt": "2026-12-17T07:14:29.453Z",
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+          "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+          "source": "Hacker News",
+          "date": "2026-12-17",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "谴责 Alpöge 与 Anthropic 的反科学行为",
+          "zh": "一篇文章抨击 Alpöge 与 Anthropic 的反科学做法，登上 Hacker News。",
+          "en": "A post condemning Alpöge and Anthropic's anti-scientific behavior hits Hacker News."
+        },
+        {
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "link": "https://wisdomtable.ai/",
+          "source": "Hacker News",
+          "date": "2026-12-16",
+          "ecosystems": [],
+          "zhTitle": "Show HN：我 80 岁了，用 AI 搭建了一个智慧游乐场",
+          "zh": "一位 80 岁开发者用 AI 做出智慧游乐场项目。",
+          "en": "An 80-year-old builder created a wisdom playground powered by AI."
+        },
+        {
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "source": "Hacker News",
+          "date": "2026-12-16",
+          "ecosystems": [
+            "gemini-qwen"
+          ],
+          "zhTitle": "Gemini Live 1 与 Gemini Live Duplex 1",
+          "zh": "谷歌博客介绍 Gemini Live 1 和 Gemini Live Duplex 1 模型。",
+          "en": "Google's blog introduces the Gemini Live 1 and Gemini Live Duplex 1 models."
+        },
+        {
+          "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+          "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+          "source": "Hacker News",
+          "date": "2026-12-16",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Alpöge–Anon–Claude 弃置的 41 条之外的更多定理",
+          "zh": "MIT 页面列出该组合丢弃的 41 条结果之外的更多定理。",
+          "en": "An MIT page lists further theorems beyond the 41 dropped by Alpöge–Anon–Claude."
+        },
+        {
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "source": "GitHub Blog",
+          "date": "2026-12-16",
+          "ecosystems": [
+            "coding-agents"
+          ],
+          "zhTitle": "如何用评估让 GitHub Copilot 更有效",
+          "zh": "GitHub 博客讲解如何借助 evals 提升 Copilot 的表现。",
+          "en": "GitHub explains how to use evals to make Copilot more effective."
+        },
+        {
+          "title": "AI undermines decades of research on effective problem solving",
+          "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "source": "Hacker News",
+          "date": "2026-12-16",
+          "ecosystems": [],
+          "zhTitle": "AI 正削弱数十年的有效问题解决研究",
+          "zh": "fast.ai 文章认为 AI 冲击了数十年的问题解决研究成果。",
+          "en": "fast.ai argues AI undermines decades of research on effective problem solving."
+        },
+        {
+          "title": "Hugging Face Memo Series",
+          "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "source": "Hugging Face",
+          "date": "2026-12-16",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "Hugging Face 备忘录系列（安全）",
+          "zh": "Hugging Face 发布安全主题的备忘录系列文章。",
+          "en": "Hugging Face launches a memo series focused on security."
+        },
+        {
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "source": "OpenAI",
+          "date": "2026-12-16",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "Brex 如何测试 Daybreak 以加速安全审查",
+          "zh": "OpenAI 客户故事介绍 Brex 用 Daybreak 加快安全审查。",
+          "en": "OpenAI customer story: Brex tests Daybreak to speed up security reviews."
+        },
+        {
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "link": "https://huggingface.co/blog/tokenizers-v1-release",
+          "source": "Hugging Face",
+          "date": "2026-12-16",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "tokenizers v1.0.0：更快、更准确、随处可用",
+          "zh": "Hugging Face 发布 tokenizers v1.0.0，主打更快、正确、通用。",
+          "en": "Hugging Face releases tokenizers v1.0.0: faster, correct, everywhere."
+        }
+      ],
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日热议围绕 AI 科学伦理与研究方法：有文章谴责 Alpöge 与 Anthropic 的反科学做法，MIT 页面继续列出被弃 41 条定理之外的更多结果，fast.ai 则警告 AI 正削弱数十年问题解决研究。产品侧，谷歌发布 Gemini Live 1 与 Duplex 1，Hugging Face 推出 tokenizers v1.0.0 与安全备忘录系列，OpenAI 分享 Brex 用 Daybreak 加速安全审查的案例，GitHub 讲解如何用 evals 提升 Copilot 效果。",
+      "rollupEn": "Debate centers on AI's scientific ethics: a post condemns Alpöge and Anthropic's anti-scientific behavior, an MIT page adds further theorems beyond the 41 dropped results, and fast.ai warns AI undermines decades of problem-solving research. On the product side, Google introduced Gemini Live 1 and Duplex 1, Hugging Face shipped tokenizers v1.0.0 and a security memo series, OpenAI shared how Brex uses Daybreak to speed security reviews, and GitHub explained using evals to improve Copilot.",
+      "failures": []
+    },
     {
       "date": "2026-12-16",
       "items": [
@@ -8552,341 +8666,6 @@
       ],
       "rollupZh": "今日要闻：MIT科技评论认为 AI 有益气候的论据仍未成立，同时有作者质疑 AI 泡沫是否存在；GitHub 报告称 2026 年开发者用智能体开发，提交与推送量创新高，并介绍支撑智能体规模的 Git 基础设施。OpenAI 则公布与 Hacktron 的漏洞排查合作，以及评估 AI 智能体做湿实验室科研的方法。",
       "rollupEn": "Today: MIT Technology Review says the climate case for AI has not been made, while one author doubts the AI bubble exists. GitHub reports 2026 commits and pushes hitting new highs as developers build with agents, and outlines Git infrastructure for agent scale. OpenAI shared a Hacktron vulnerability-hunting partnership and a way to measure AI agents doing wet-lab science.",
-      "failures": []
-    },
-    {
-      "date": "2026-11-08",
-      "items": [
-        {
-          "title": "Agent memory needs its OpenTelemetry moment",
-          "link": "https://www.lorekit.io/blog/open-agent-memory-format",
-          "source": "Hacker News",
-          "date": "2026-11-08",
-          "zhTitle": "智能体记忆需要属于它的 OpenTelemetry 时刻",
-          "zh": "文章呼吁为智能体记忆建立统一的开放格式，类比 OpenTelemetry。",
-          "en": "Post argues agent memory needs a shared open format, akin to OpenTelemetry."
-        },
-        {
-          "title": "Goodbye Claude, Hello Pi",
-          "link": "https://caleb.software/posts/claude-to-pi.html",
-          "source": "Hacker News",
-          "date": "2026-11-08",
-          "zhTitle": "告别 Claude，你好 Pi",
-          "zh": "一位开发者撰文讲述从 Claude 转向 Pi 的使用经历。",
-          "en": "A developer writes about switching from Claude to Pi."
-        },
-        {
-          "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-          "link": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-          "source": "Hacker News",
-          "date": "2026-11-07",
-          "zhTitle": "Claude Code 的“不再询问”选项在 1,122 个公开 GitHub 文件中泄露密码",
-          "zh": "研究称 Claude Code 的“不再询问”导致密码出现在 1,122 个公开文件中。",
-          "en": "Research says Claude Code's \"Don't Ask Again\" exposed passwords in 1,122 public GitHub files."
-        },
-        {
-          "title": "The end of Microsoft Research's AI Frontiers group",
-          "link": "https://hunch.net/?p=13764006",
-          "source": "Hacker News",
-          "date": "2026-11-07",
-          "zhTitle": "微软研究院 AI Frontiers 团队的终结",
-          "zh": "一篇博文谈及微软研究院 AI Frontiers 小组的结束。",
-          "en": "A blog post discusses the end of Microsoft Research's AI Frontiers group."
-        },
-        {
-          "title": "The Download: a humanoid cleans house and Samsung builds for the AI boom",
-          "link": "https://www.technologyreview.com/2026/11/06/1148154/the-download-humanoid-robot-cleaner-samsung-ai-chip-boom/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-06",
-          "zhTitle": "The Download：人形机器人打扫房间，三星为 AI 热潮布局",
-          "zh": "本期简讯：人形机器人做家务，三星为 AI 热潮加码芯片。",
-          "en": "Newsletter covers a humanoid robot cleaning house and Samsung building for the AI boom."
-        },
-        {
-          "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-          "link": "https://openai.com/index/partnering-with-hacktron",
-          "source": "OpenAI",
-          "date": "2026-11-06",
-          "zhTitle": "与 Hacktron 合作寻找 OpenAI 系统中的漏洞",
-          "zh": "OpenAI 宣布与 Hacktron 合作排查其系统中的漏洞。",
-          "en": "OpenAI announces a partnership with Hacktron to find vulnerabilities in its systems."
-        },
-        {
-          "title": "Measuring how AI agents handle everyday wet-lab science",
-          "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-          "source": "OpenAI",
-          "date": "2026-11-06",
-          "zhTitle": "衡量 AI 智能体如何处理日常湿实验室科研",
-          "zh": "OpenAI 介绍衡量 AI 智能体完成日常湿实验室工作的评测方法。",
-          "en": "OpenAI describes measuring how AI agents handle everyday wet-lab science."
-        },
-        {
-          "title": "Cult.fit builds operational muscle with Codex",
-          "link": "https://openai.com/index/cultfit-builds-with-codex",
-          "source": "OpenAI",
-          "date": "2026-11-05",
-          "zhTitle": "Cult.fit 借助 Codex 打造运营能力",
-          "zh": "Cult.fit 使用 Codex 强化其运营能力。",
-          "en": "Cult.fit uses Codex to build operational strength."
-        },
-        {
-          "title": "Australian universities are creating AI-native graduates",
-          "link": "https://openai.com/index/australian-universities-ai-native-graduates",
-          "source": "OpenAI",
-          "date": "2026-11-05",
-          "zhTitle": "澳大利亚高校正在培养 AI 原生毕业生",
-          "zh": "澳大利亚多所高校借助 AI 培养“AI 原生”毕业生。",
-          "en": "Australian universities are creating AI-native graduates."
-        },
-        {
-          "title": "The Download: Texas’s fragile AI boom and energy policy shifts",
-          "link": "https://www.technologyreview.com/2026/11/05/1144908/the-download-texas-fragile-ai-boom-us-energy-policy/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-05",
-          "zhTitle": "The Download：得州脆弱的 AI 热潮与能源政策转变",
-          "zh": "本期简讯：得州 AI 热潮的脆弱性与美国能源政策变化。",
-          "en": "Newsletter on Texas's fragile AI boom and shifting US energy policy."
-        },
-        {
-          "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-          "link": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-          "source": "GitHub Blog",
-          "date": "2026-10-28",
-          "zhTitle": "Octoverse：2026 年开发者用智能体构建，提交与推送量创新高",
-          "zh": "GitHub 报告称 2026 年提交和推送量创新高，开发者广泛使用智能体。",
-          "en": "GitHub Octoverse reports record commits and pushes in 2026 as developers build with agents."
-        },
-        {
-          "title": "The bridge to agent-scale Git infrastructure",
-          "link": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
-          "source": "GitHub Blog",
-          "date": "2026-10-21",
-          "zhTitle": "通往智能体规模 Git 基础设施的桥梁",
-          "zh": "GitHub 工程博客介绍面向智能体规模的 Git 基础设施改造。",
-          "en": "GitHub engineering post on building Git infrastructure at agent scale."
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "lemo-opuscar",
-          "name": "Lemo Opuscar",
-          "repo": "lemomo-ai/lemo-opuscar",
-          "stars": 13531
-        },
-        {
-          "id": "nxnative",
-          "name": "Nxnative",
-          "repo": "seedds/nxnative",
-          "stars": 13507
-        },
-        {
-          "id": "no-ai-slop",
-          "name": "No Ai Slop",
-          "repo": "petergyang/no-ai-slop",
-          "stars": 13232
-        },
-        {
-          "id": "rybbit",
-          "name": "Rybbit",
-          "repo": "rybbit-io/rybbit",
-          "stars": 13217
-        },
-        {
-          "id": "cubesandbox",
-          "name": "CubeSandbox",
-          "repo": "TencentCloud/CubeSandbox",
-          "stars": 13191
-        },
-        {
-          "id": "yue",
-          "name": "YuE",
-          "repo": "multimodal-art-projection/YuE",
-          "stars": 13176
-        },
-        {
-          "id": "train-llm-from-scratch",
-          "name": "Train Llm From Scratch",
-          "repo": "FareedKhan-dev/train-llm-from-scratch",
-          "stars": 13165
-        },
-        {
-          "id": "ian-xiaohei-illustrations",
-          "name": "Ian Xiaohei Illustrations",
-          "repo": "helloianneo/ian-xiaohei-illustrations",
-          "stars": 13125
-        },
-        {
-          "id": "claude-code-system-prompts",
-          "name": "Claude Code System Prompts",
-          "repo": "Piebald-AI/claude-code-system-prompts",
-          "stars": 13108
-        },
-        {
-          "id": "patent-disclosure-skill",
-          "name": "Patent Disclosure Skill",
-          "repo": "handsomestWei/patent-disclosure-skill",
-          "stars": 13105
-        },
-        {
-          "id": "hydradb",
-          "name": "Hydradb",
-          "repo": "hydra-db/hydradb",
-          "stars": 13075
-        },
-        {
-          "id": "horizon",
-          "name": "Horizon",
-          "repo": "Thysrael/Horizon",
-          "stars": 13065
-        },
-        {
-          "id": "liteparse",
-          "name": "Liteparse",
-          "repo": "run-llama/liteparse",
-          "stars": 13013
-        },
-        {
-          "id": "oomwoo",
-          "name": "Oomwoo",
-          "repo": "makerspet/oomwoo",
-          "stars": 13010
-        },
-        {
-          "id": "all-in-rag",
-          "name": "All In Rag",
-          "repo": "datawhalechina/all-in-rag",
-          "stars": 12945
-        },
-        {
-          "id": "fluidvoice",
-          "name": "FluidVoice",
-          "repo": "altic-dev/FluidVoice",
-          "stars": 12894
-        },
-        {
-          "id": "vimax",
-          "name": "ViMax",
-          "repo": "HKUDS/ViMax",
-          "stars": 12871
-        },
-        {
-          "id": "portless",
-          "name": "Portless",
-          "repo": "vercel-labs/portless",
-          "stars": 12868
-        },
-        {
-          "id": "claude-relay-service",
-          "name": "Claude Relay Service",
-          "repo": "Wei-Shaw/claude-relay-service",
-          "stars": 12793
-        },
-        {
-          "id": "opensre",
-          "name": "Opensre",
-          "repo": "Tracer-Cloud/opensre",
-          "stars": 12759
-        },
-        {
-          "id": "pocketflow-tutorial-codebase-knowledge",
-          "name": "PocketFlow Tutorial Codebase Knowledge",
-          "repo": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-          "stars": 12744
-        },
-        {
-          "id": "trellis-2",
-          "name": "TRELLIS.2",
-          "repo": "microsoft/TRELLIS.2",
-          "stars": 12723
-        },
-        {
-          "id": "ironclaw",
-          "name": "Ironclaw",
-          "repo": "nearai/ironclaw",
-          "stars": 12715
-        },
-        {
-          "id": "chandra",
-          "name": "Chandra",
-          "repo": "datalab-to/chandra",
-          "stars": 12695
-        },
-        {
-          "id": "openchamber",
-          "name": "Openchamber",
-          "repo": "openchamber/openchamber",
-          "stars": 12688
-        },
-        {
-          "id": "claude-context",
-          "name": "Claude Context",
-          "repo": "zilliztech/claude-context",
-          "stars": 12676
-        },
-        {
-          "id": "hrm",
-          "name": "HRM",
-          "repo": "sapientinc/HRM",
-          "stars": 12667
-        },
-        {
-          "id": "thaw",
-          "name": "Thaw",
-          "repo": "thaw-app/Thaw",
-          "stars": 12610
-        },
-        {
-          "id": "awesome-free-llm-apis",
-          "name": "Awesome Free Llm Apis",
-          "repo": "mnfst/awesome-free-llm-apis",
-          "stars": 12598
-        },
-        {
-          "id": "mcp-chrome",
-          "name": "Mcp Chrome",
-          "repo": "hangwin/mcp-chrome",
-          "stars": 12536
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "lemo-opuscar",
-          "name": "Lemo Opuscar",
-          "repo": "lemomo-ai/lemo-opuscar",
-          "stars": 13531,
-          "gain": 13531
-        },
-        {
-          "id": "nxnative",
-          "name": "Nxnative",
-          "repo": "seedds/nxnative",
-          "stars": 13507,
-          "gain": 13507
-        },
-        {
-          "id": "no-ai-slop",
-          "name": "No Ai Slop",
-          "repo": "petergyang/no-ai-slop",
-          "stars": 13232,
-          "gain": 13232
-        },
-        {
-          "id": "rybbit",
-          "name": "Rybbit",
-          "repo": "rybbit-io/rybbit",
-          "stars": 13217,
-          "gain": 13217
-        },
-        {
-          "id": "cubesandbox",
-          "name": "CubeSandbox",
-          "repo": "TencentCloud/CubeSandbox",
-          "stars": 13191,
-          "gain": 13191
-        }
-      ],
-      "rollupZh": "今日要闻：GitHub 的 Octoverse 报告显示 2026 年提交与推送量创新高，开发者正大规模使用智能体，GitHub 同时推进面向智能体规模的 Git 基础设施。安全方面，有研究称 Claude Code 的“不再询问”选项导致密码泄露在 1,122 个公开 GitHub 文件中，OpenAI 则宣布与 Hacktron 合作排查自身系统漏洞。此外，微软研究院 AI Frontiers 团队传出结束，MIT 科技评论关注人形机器人与得州 AI 热潮。",
-      "rollupEn": "Today's highlights: GitHub's Octoverse reports record commits and pushes in 2026 as developers build with agents, alongside work on agent-scale Git infrastructure. On security, research says Claude Code's \"Don't Ask Again\" leaked passwords into 1,122 public GitHub files, while OpenAI is partnering with Hacktron to find vulnerabilities in its systems. Also noted: the end of Microsoft Research's AI Frontiers group, and MIT Technology Review on humanoid robots and Texas's AI boom.",
       "failures": []
     }
   ]

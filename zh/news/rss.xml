@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-17 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-17/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日热议围绕 AI 科学伦理与研究方法：有文章谴责 Alpöge 与 Anthropic 的反科学做法，MIT 页面继续列出被弃 41 条定理之外的更多结果，fast.ai 则警告 AI 正削弱数十年问题解决研究。产品侧，谷歌发布 Gemini Live 1 与 Duplex 1，Hugging Face 推出 tokenizers v1.0.0 与安全备忘录系列，OpenAI 分享 Brex 用 Daybreak 加速安全审查的案例，GitHub 讲解如何用 evals 提升 Copilot 效果。
+
+- 谴责 Alpöge 与 Anthropic 的反科学行为 (Hacker News)
+- Show HN：我 80 岁了，用 AI 搭建了一个智慧游乐场 (Hacker News)
+- Gemini Live 1 与 Gemini Live Duplex 1 (Hacker News)
+- Alpöge–Anon–Claude 弃置的 41 条之外的更多定理 (Hacker News)
+- 如何用评估让 GitHub Copilot 更有效 (GitHub Blog)
+- AI 正削弱数十年的有效问题解决研究 (Hacker News)
+- Hugging Face 备忘录系列（安全） (Hugging Face)
+- Brex 如何测试 Daybreak 以加速安全审查 (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-16 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-16/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-16/</guid>
@@ -208,22 +224,6 @@
 - 能反制黑客智能体的蜜罐 (Hacker News)
 - Intuit与OpenAI构建NightFalcon保障复杂工作流 (OpenAI)
 - 重新思考大规模AI治理 (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-11-24 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-11-24/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-11-24/</guid>
-      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今日焦点围绕 AI 的代价与治理：有分析质疑更便宜的 token 能否覆盖巨额资本开支，也有报道关注数据中心扩张带来的燃气发电热潮。与此同时，关于模型意识与开源控制的争论升温，LeCun 公开指责 Dario 夸大风险；GitHub 则提醒维护者需要的是修复而非更多 AI 缺陷报告。
-
-- 《下载》：AI 带动的燃气发电热潮与一场意识议题的现实检验 (MIT Technology Review)
-- LLM 智能体为母公司效力，而不是为你 (Hacker News)
-- AI 中的杰文斯悖论：更便宜的 token 无法覆盖资本开支 (Hacker News)
-- Declare：为你和你的 AI 打造的 UI 语言 (Hacker News)
-- OpenAI 与思科推出 Shirudo (OpenAI)
-- 一位著名哲学家并不认同 Anthropic 的意识论证 (MIT Technology Review)
-- “Dario 夸大危险，是为了让开源模型非法、自己保持控制” (Hacker News)
-- 《下载》：AI 的判断力问题与碳移除对农作物的威胁 (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>
