@@ -14571,5 +14571,215 @@
     "source": "README.md",
     "rawLength": 16907,
     "fetchedAt": "2026-12-16T13:51:32.957Z"
+  },
+  "mise": {
+    "summary": "mise (pronounced \"meez\", short for mise-en-place) manages a project's dev tools, environment variables, and tasks from one mise.toml that works across your shell, editor, and CI:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14155,
+    "fetchedAt": "2026-12-17T08:52:25.548Z"
+  },
+  "graphrag": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5085,
+    "fetchedAt": "2026-12-17T08:52:29.207Z"
+  },
+  "solid": {
+    "summary": "Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivity. Declare your state and use it throughout your app — when a piece of state changes, only the code that depends on it…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14021,
+    "fetchedAt": "2026-12-17T08:52:29.207Z"
+  },
+  "javafamily": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 17487,
+    "fetchedAt": "2026-12-17T08:52:29.207Z"
+  },
+  "shadowsocks-android": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3936,
+    "fetchedAt": "2026-12-17T08:52:29.207Z"
+  },
+  "leetcode-company-wise-problems": {
+    "summary": "",
+    "docker": "",
+    "source": "Readme.md",
+    "rawLength": 316,
+    "fetchedAt": "2026-12-17T08:52:29.207Z"
+  },
+  "mockingbird": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 15351,
+    "fetchedAt": "2026-12-17T08:52:29.207Z"
+  },
+  "sillytavern": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 267,
+    "fetchedAt": "2026-12-17T08:52:29.715Z"
+  },
+  "leetcode-2": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16616,
+    "fetchedAt": "2026-12-17T08:52:29.715Z"
+  },
+  "motion": {
+    "summary": "Motion+ adds example and Motion UI source, MotionScore performance audits and CSS spring generation for your agent.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7176,
+    "fetchedAt": "2026-12-17T08:52:29.715Z"
+  },
+  "jax": {
+    "summary": "JAX is a Python library for accelerator-oriented array computation and program transformation, designed for high-performance numerical computing and large-scale machine learning.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10639,
+    "fetchedAt": "2026-12-17T08:52:29.715Z"
+  },
+  "typeorm": {
+    "summary": "TypeORM is an ORM that can run in Node.js, Browser, Cordova, Ionic, React Native, NativeScript, Expo, and Electron platforms and can be used with TypeScript and JavaScript (ES2023). Its goal is to always support the latest JavaScript features and provide additional features that help you to develop…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10697,
+    "fetchedAt": "2026-12-17T08:52:29.715Z"
+  },
+  "date-fns": {
+    "summary": "date-fns provides the most comprehensive, yet simple and consistent toolset for manipulating JavaScript dates in a browser & Node.js",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2121,
+    "fetchedAt": "2026-12-17T08:52:29.715Z"
+  },
+  "vault": {
+    "summary": "Vault is a tool for securely accessing secrets. A secret is anything that you want to tightly control access to, such as API keys, passwords, certificates, and more. Vault provides a unified interface to any secret, while providing tight access control and recording a detailed audit log.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12557,
+    "fetchedAt": "2026-12-17T08:52:30.251Z"
+  },
+  "freecad": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4953,
+    "fetchedAt": "2026-12-17T08:52:30.251Z"
+  },
+  "seaweedfs": {
+    "summary": "SeaweedFS is a simple and highly scalable distributed file system. There are two objectives:",
+    "docker": "docker run -p 8333:8333 -v weed-data:/data \\\n  -e AWS_ACCESS_KEY_ID=admin \\\n  -e AWS_SECRET_ACCESS_KEY=secret \\\n  -e S3_BUCKET=my-bucket \\\n  chrislusf/seaweedfs",
+    "source": "README.md",
+    "rawLength": 38573,
+    "fetchedAt": "2026-12-17T08:52:30.251Z"
+  },
+  "drizzle-orm": {
+    "summary": "Drizzle supports every PostgreSQL, MySQL and SQLite database, including serverless ones like Turso, Neon, Xata, PlanetScale, Cloudflare D1, FlyIO LiteFS, Vercel Postgres, Supabase and AWS Data API. No bells and whistles, no Rust binaries, no serverless adapters, everything just works out of the box.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3242,
+    "fetchedAt": "2026-12-17T08:52:30.251Z"
+  },
+  "hanlp": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 30164,
+    "fetchedAt": "2026-12-17T08:52:30.251Z"
+  },
+  "955-wlb": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 2788,
+    "fetchedAt": "2026-12-17T08:52:30.251Z"
+  },
+  "timesfm": {
+    "summary": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11560,
+    "fetchedAt": "2026-12-17T08:52:30.952Z"
+  },
+  "og-aws": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 379685,
+    "fetchedAt": "2026-12-17T08:52:30.952Z"
+  },
+  "howtolivelonger": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1040,
+    "fetchedAt": "2026-12-17T08:52:30.952Z"
+  },
+  "docs": {
+    "summary": "",
+    "docker": "docker run -p 3000:3000 docs",
+    "source": "README.md",
+    "rawLength": 2767,
+    "fetchedAt": "2026-12-17T08:52:30.952Z"
+  },
+  "sheetjs": {
+    "summary": "SheetJS Pro offers solutions beyond data processing: Edit complex templates with ease; let out your inner Picasso with styling; make custom sheets with images/graphs/PivotTables; evaluate formula expressions and port calculations to web apps; automate common spreadsheet tasks, and much more!",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1921,
+    "fetchedAt": "2026-12-17T08:52:30.952Z"
+  },
+  "node-2": {
+    "summary": "",
+    "docker": "docker compose up -d --build",
+    "source": "README.md",
+    "rawLength": 16268,
+    "fetchedAt": "2026-12-17T08:52:30.952Z"
+  },
+  "zsh-autosuggestions": {
+    "summary": "ZSHAUTOSUGGESTSTRATEGY is an array that specifies how suggestions should be generated. The strategies in the array are tried successively until a suggestion is found. There are currently three built-in strategies to choose from:",
+    "docker": "docker run -it -v $PWD:/zsh-autosuggestions zsh-autosuggestions-test make test",
+    "source": "README.md",
+    "rawLength": 10585,
+    "fetchedAt": "2026-12-17T08:52:47.143Z"
+  },
+  "czkawka": {
+    "summary": "Czkawka (tch•kav•ka (IPA: [ˈʧ̑kafka]), \"hiccup\" in Polish) older gtk4 GUI frontend, superseded by Krokiet. Version 12.0 is the last released version - no new binaries will be provided. New users and existing users are encouraged to switch to Krokiet.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 15000,
+    "fetchedAt": "2026-12-17T08:52:47.144Z"
+  },
+  "game-anything": {
+    "summary": "Games can also offer AI agents a training environment under the same rules. See AI Practice.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 57266,
+    "fetchedAt": "2026-12-17T08:53:49.409Z"
+  },
+  "pstack": {
+    "summary": "pstack is a folder of plain Agent Skills (skills/ /SKILL.md). You don't need Cursor. The skills CLI installs them into Claude Code, Codex, Pi, Cursor, OpenCode, Antigravity, and other agents:",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 33785,
+    "fetchedAt": "2026-12-17T08:53:49.409Z"
+  },
+  "libreget": {
+    "summary": "LibreGet is not signed with a paid certificate, so each system shows a warning the first time. This is normal for open source desktop apps and you handle it once.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 59914,
+    "fetchedAt": "2026-12-17T08:53:49.409Z"
   }
 }

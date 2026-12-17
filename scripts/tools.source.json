@@ -52238,7 +52238,7 @@
       "name": "CPlusPlusThings",
       "repo": "Light-City/CPlusPlusThings",
       "homepage": "https://light-city.github.io/stories_things/",
-      "category": "dev-tools",
+      "category": "learning-lists",
       "desc": "C++那些事面向想学习 C++ 的开发者，整理相关的 C++ 内容。",
       "tags": [
         "cplusplus",
@@ -56561,7 +56561,7 @@
       "name": "Clone Wars",
       "repo": "GorvGoyl/Clone-Wars",
       "homepage": "https://gourav.io/clone-wars",
-      "category": "ai-agents",
+      "category": "learning-lists",
       "desc": "供开发者参考：收录100多个热门网站的开源克隆，可看源码、演示、技术栈和星标。",
       "tags": [
         "airbnb",
@@ -56897,6 +56897,788 @@
       "scene": "",
       "cloud": "",
       "descEn": "🤖 Just a command runner",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "game-anything",
+      "name": "Game Anything",
+      "repo": "HKUDS/Game-Anything",
+      "homepage": "https://agx.cool",
+      "category": "ai-agents",
+      "desc": "一个 ai-agents 类开源工具，口号为“玩游戏，学任何东西”，面向希望边玩边学的人。",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech"
+      ],
+      "seed": {
+        "stars": 8121,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Game-Anything: Play Games. Learn Anything",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pstack",
+      "name": "Pstack",
+      "repo": "backnotprop/pstack",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "为使用 Claude、Codex、Pi、Antigravity 的开发者提供技能与原则，支持严谨的 AI 辅助工程。",
+      "tags": [
+        "agent-skills",
+        "agentskills",
+        "ai-agents",
+        "antigravity"
+      ],
+      "seed": {
+        "stars": 8011,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [
+        "chatgpt"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "libreget",
+      "name": "Libreget",
+      "repo": "OpenSelena/libreget",
+      "homepage": "https://t.me/OpenSelena",
+      "category": "productivity",
+      "desc": "为需要保存视频、音乐与学习平台资源的用户提供下载管理器与离线媒体工具箱，支持 1,800+ 站点。",
+      "tags": [
+        "downloadmanager",
+        "gui",
+        "hacktoberfest",
+        "homebrew"
+      ],
+      "seed": {
+        "stars": 8008,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open-source download manager & offline media toolbox for YouTube, music, social media, learning platforms & 1,800+ sites. Built with Tauri 2.0, Rust & Svelte.",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "mise",
+      "name": "Mise",
+      "repo": "jdx/mise",
+      "homepage": "https://mise.jdx.dev",
+      "category": "dev-tools",
+      "desc": "面向需要管理开发工具、环境变量和任务运行的开发者。",
+      "tags": [],
+      "seed": {
+        "stars": 37124,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "dev tools, env vars, task runner",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "graphrag",
+      "name": "Graphrag",
+      "repo": "microsoft/graphrag",
+      "homepage": "https://microsoft.github.io/graphrag/",
+      "category": "ai-agents",
+      "desc": "面向需要图结构检索增强生成的开发者，提供模块化 RAG 系统。",
+      "tags": [
+        "gpt",
+        "gpt-4",
+        "gpt4",
+        "graphrag"
+      ],
+      "seed": {
+        "stars": 37122,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [
+        "chatgpt",
+        "rag-memory"
+      ],
+      "pluginRole": "rag"
+    },
+    {
+      "id": "solid",
+      "name": "Solid",
+      "repo": "solidjs/solid",
+      "homepage": "https://solidjs.com",
+      "category": "dev-frameworks",
+      "desc": "面向构建用户界面的开发者，Solid 是一个声明式、高效且灵活的 JavaScript 库。",
+      "tags": [
+        "declarative",
+        "fine-grained",
+        "javascript",
+        "jsx"
+      ],
+      "seed": {
+        "stars": 37116,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "javafamily",
+      "name": "JavaFamily",
+      "repo": "AobingJava/JavaFamily",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "面向Java程序员的学习与面试指南，梳理多数Java程序员需掌握的核心知识。",
+      "tags": [
+        "interview",
+        "java",
+        "java8",
+        "jvm"
+      ],
+      "seed": {
+        "stars": 36954,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A Java interview and learning guide covering core knowledge most Java programmers need to master.",
+      "pushedAt": "2025-11-03",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "shadowsocks-android",
+      "name": "Shadowsocks Android",
+      "repo": "shadowsocks/shadowsocks-android",
+      "homepage": "",
+      "category": "mobile-iot",
+      "desc": "面向需要在手机上使用 Shadowsocks 的用户，提供 Android 客户端。",
+      "tags": [
+        "android",
+        "shadowsocks"
+      ],
+      "seed": {
+        "stars": 36890,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "mobile"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A shadowsocks client for Android",
+      "pushedAt": "2026-08-09",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "leetcode-company-wise-problems",
+      "name": "Leetcode Company Wise Problems",
+      "repo": "liquidslr/leetcode-company-wise-problems",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "帮助面试备考者按公司查看 LeetCode 题目，每个 CSV 对应一家公司。",
+      "tags": [
+        "amazon-interview",
+        "google-interview",
+        "interview",
+        "meta-interview"
+      ],
+      "seed": {
+        "stars": 36867,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Lists of company wise questions. Every csv file in the companies directory corresponds to a list of questions on leetcode for a specific company based on the leetcode company tags.",
+      "pushedAt": "2026-10-21",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "mockingbird",
+      "name": "MockingBird",
+      "repo": "babysor/MockingBird",
+      "homepage": "",
+      "category": "ai-models",
+      "desc": "面向需要语音克隆的开发者：MockingBird 可在5秒内克隆声音，实时生成任意语音。",
+      "tags": [
+        "ai",
+        "deep-learning",
+        "pytorch",
+        "speech"
+      ],
+      "seed": {
+        "stars": 36847,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time",
+      "pushedAt": "2026-03-03",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "sillytavern",
+      "name": "SillyTavern",
+      "repo": "SillyTavern/SillyTavern",
+      "homepage": "https://sillytavern.app",
+      "category": "ai-agents",
+      "desc": "面向高级用户的 LLM 前端，为直接对接大模型提供界面。",
+      "tags": [
+        "ai",
+        "chat",
+        "llm"
+      ],
+      "seed": {
+        "stars": 36839,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "LLM Frontend for Power Users.",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "leetcode-2",
+      "name": "Leetcode",
+      "repo": "doocs/leetcode",
+      "homepage": "https://leetcode.doocs.org",
+      "category": "dev-tools",
+      "desc": "面向面试准备者，提供多种编程语言的 LeetCode、《剑指 Offer》与《程序员面试金典》题解。",
+      "tags": [
+        "algorithms",
+        "cpp",
+        "csharp",
+        "golang"
+      ],
+      "seed": {
+        "stars": 36820,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For developers preparing for interviews: solutions to LeetCode and interview question collections in many programming languages.",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "motion",
+      "name": "Motion",
+      "repo": "motiondivision/motion",
+      "homepage": "https://motion.dev",
+      "category": "dev-frameworks",
+      "desc": "面向 React 和 JavaScript 开发者的动画库，用于在界面中加入动画效果。",
+      "tags": [
+        "animation",
+        "animation-js",
+        "motion",
+        "react"
+      ],
+      "seed": {
+        "stars": 36806,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A modern animation library for React and JavaScript",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "jax",
+      "name": "Jax",
+      "repo": "jax-ml/jax",
+      "homepage": "https://docs.jax.dev",
+      "category": "dev-tools",
+      "desc": "面向 Python+NumPy 用户，Jax 提供可组合变换，用于微分、向量化并将程序 JIT 编译到 GPU/TPU。",
+      "tags": [
+        "jax"
+      ],
+      "seed": {
+        "stars": 36793,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "typeorm",
+      "name": "Typeorm",
+      "repo": "typeorm/typeorm",
+      "homepage": "http://typeorm.io",
+      "category": "infra-security",
+      "desc": "为 Node.js 开发者提供 TypeScript 与 JavaScript ORM，支持 PostgreSQL、MySQL、SQLite 等多种数据库。",
+      "tags": [
+        "active-record",
+        "cockroachdb",
+        "data-mapper",
+        "database"
+      ],
+      "seed": {
+        "stars": 36703,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "date-fns",
+      "name": "Date Fns",
+      "repo": "date-fns/date-fns",
+      "homepage": "https://date-fns.org",
+      "category": "dev-tools",
+      "desc": "面向 JavaScript 开发者，提供现代化的日期工具函数。",
+      "tags": [
+        "date",
+        "date-fns",
+        "hacktoberfest",
+        "javascript"
+      ],
+      "seed": {
+        "stars": 36668,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "⏳ Modern JavaScript date utility library ⌛️",
+      "pushedAt": "2026-10-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "vault",
+      "name": "Vault",
+      "repo": "hashicorp/vault",
+      "homepage": "https://developer.hashicorp.com/vault",
+      "category": "dev-tools",
+      "desc": "面向需要管理敏感凭据的团队，Vault 提供密钥管理、加密即服务与特权访问管理。",
+      "tags": [
+        "go",
+        "secrets",
+        "vault"
+      ],
+      "seed": {
+        "stars": 36644,
+        "language": "Go"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A tool for secrets management, encryption as a service, and privileged access management",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "repo": "FreeCAD/FreeCAD",
+      "homepage": "https://www.freecad.org",
+      "category": "dev-tools",
+      "desc": "面向工程师和爱好者，FreeCAD 是一款免费开源、跨平台的三维参数化建模工具。",
+      "tags": [
+        "3d",
+        "3d-printing",
+        "architecture",
+        "bim"
+      ],
+      "seed": {
+        "stars": 36642,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "seaweedfs",
+      "name": "Seaweedfs",
+      "repo": "seaweedfs/seaweedfs",
+      "homepage": "https://seaweedfs.com",
+      "category": "dev-tools",
+      "desc": "SeaweedFS 是分布式存储系统，面向需要管理海量文件的团队，支持 S3 对象存储、文件系统和 Iceberg、Lance 桶。",
+      "tags": [
+        "blob-storage",
+        "cloud-drive",
+        "distributed-file-system",
+        "distributed-storage"
+      ],
+      "seed": {
+        "stars": 36627,
+        "language": "Go"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) dis",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "drizzle-orm",
+      "name": "Drizzle Orm",
+      "repo": "drizzle-team/drizzle-orm",
+      "homepage": "https://orm.drizzle.team",
+      "category": "infra-security",
+      "desc": "Drizzle ORM 是面向开发者的 ORM 工具，归类于 infra-security，用于对象关系映射。",
+      "tags": [
+        "bunjs",
+        "mysql",
+        "nodejs",
+        "orm"
+      ],
+      "seed": {
+        "stars": 36558,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "ORM",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "hanlp",
+      "name": "HanLP",
+      "repo": "hankcs/HanLP",
+      "homepage": "https://hanlp.hankcs.com/",
+      "category": "dev-tools",
+      "desc": "面向中文文本处理开发者，HanLP 提供分词、词性标注、句法分析、摘要与分类等功能。",
+      "tags": [
+        "dependency-parser",
+        "hanlp",
+        "named-entity-recognition",
+        "natural-language-processing"
+      ],
+      "seed": {
+        "stars": 36554,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For developers building Chinese NLP pipelines, HanLP offers tasks from segmentation and tagging to parsing, summarization, and text classification.",
+      "pushedAt": "2026-12-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "955-wlb",
+      "name": "955.WLB",
+      "repo": "formulahendry/955.WLB",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "一份 955 不加班的公司名单，供关注工作与生活平衡的求职者参考。",
+      "tags": [],
+      "seed": {
+        "stars": 36459,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A list of companies that follow 955 working hours, for people seeking work-life balance.",
+      "pushedAt": "2025-02-03",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "timesfm",
+      "name": "Timesfm",
+      "repo": "google-research/timesfm",
+      "homepage": "https://research.google/blog/a-decoder-only-foundation-model-for-time-series-forecasting/",
+      "category": "dev-tools",
+      "desc": "为需要时间序列预测的开发者提供 Google Research 的预训练基础模型 TimesFM。",
+      "tags": [],
+      "seed": {
+        "stars": 36457,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "pushedAt": "2026-11-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "og-aws",
+      "name": "Og Aws",
+      "repo": "open-guides/og-aws",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向开发者和学习者的 Amazon Web Services 实用指南，用于了解和使用 AWS。",
+      "tags": [],
+      "seed": {
+        "stars": 36453,
+        "language": "Shell"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "📙 Amazon Web Services — a practical guide",
+      "pushedAt": "2024-08-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "howtolivelonger",
+      "name": "HowToLiveLonger",
+      "repo": "geekan/HowToLiveLonger",
+      "homepage": "https://geekan.github.io/HowToLiveLonger/",
+      "category": "dev-tools",
+      "desc": "面向程序员的指南，帮助每个人活得更长、更健康、更快乐，提供8种语言版本。",
+      "tags": [
+        "github-pages",
+        "health",
+        "livelonger",
+        "longevity"
+      ],
+      "seed": {
+        "stars": 36410,
+        "language": "HTML"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A Programmer’s Guide to Longevity | Helping everyone live a longer, healthier, happier life. Available in 8 languages.",
+      "pushedAt": "2026-10-22",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "docs",
+      "name": "Docs",
+      "repo": "inkonchain/docs",
+      "homepage": "https://docs.inkonchain.com",
+      "category": "dev-tools",
+      "desc": "Ink 的文档，面向使用 Ink 的开发者，用于查阅参考资料。",
+      "tags": [],
+      "seed": {
+        "stars": 36372,
+        "language": "MDX"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Ink Documentation",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "sheetjs",
+      "name": "Sheetjs",
+      "repo": "SheetJS/sheetjs",
+      "homepage": "https://sheetjs.com/",
+      "category": "dev-frameworks",
+      "desc": "SheetJS 是面向开发者的电子表格数据工具包，新主页已迁移。",
+      "tags": [
+        "angular",
+        "bun",
+        "csv",
+        "data"
+      ],
+      "seed": {
+        "stars": 36336,
+        "language": ""
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs",
+      "pushedAt": "2024-04-18",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "node-2",
+      "name": "Node",
+      "repo": "inkonchain/node",
+      "homepage": "https://docs.inkonchain.com",
+      "category": "dev-tools",
+      "desc": "面向希望运行 Ink 节点的开发者的操作指引。",
+      "tags": [],
+      "seed": {
+        "stars": 36325,
+        "language": "Shell"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "How to run an Ink Node",
+      "pushedAt": "2026-10-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "zsh-autosuggestions",
+      "name": "Zsh Autosuggestions",
+      "repo": "zsh-users/zsh-autosuggestions",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向想要 fish 风格自动建议的 zsh 用户，为 zsh 提供类似 fish 的自动建议。",
+      "tags": [
+        "autocomplete",
+        "autosuggest",
+        "fish",
+        "shell"
+      ],
+      "seed": {
+        "stars": 36267,
+        "language": "Shell"
+      },
+      "usage": [
+        "selfhost",
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Fish-like autosuggestions for zsh",
+      "pushedAt": "2025-06-24",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "czkawka",
+      "name": "Czkawka",
+      "repo": "qarmin/czkawka",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "一款多功能应用，帮用户查找重复文件、空文件夹和相似图片等。",
+      "tags": [
+        "cleaner",
+        "duplicates",
+        "multiplatform",
+        "optimization"
+      ],
+      "seed": {
+        "stars": 36267,
+        "language": "Rust"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "pushedAt": "2026-12-15",
       "ecosystems": [],
       "pluginRole": ""

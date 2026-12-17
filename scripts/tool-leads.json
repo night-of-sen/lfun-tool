@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:52:46.469Z",
+  "generatedAt": "2026-12-17T08:55:05.490Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8328,6 +8328,126 @@
     "tailremote": {
       "en": "A lightweight 0.5 MB remote desktop host for macOS, Windows and Omarchy, offering low-latency access over Tailscale or LAN.",
       "zh": "为需要远程桌面的用户提供 0.5 MB 原生主机，支持 macOS、Windows 和 Omarchy，经 Tailscale 或局域网低延迟连接。"
+    },
+    "solid": {
+      "en": "For developers building user interfaces, Solid is a declarative, efficient and flexible JavaScript library.",
+      "zh": "面向构建用户界面的开发者，Solid 是一个声明式、高效且灵活的 JavaScript 库。"
+    },
+    "javafamily": {
+      "en": "A Java interview and learning guide covering core knowledge most Java programmers need to master.",
+      "zh": "面向Java程序员的学习与面试指南，梳理多数Java程序员需掌握的核心知识。"
+    },
+    "mise": {
+      "en": "For developers managing dev tools, environment variables, and task running.",
+      "zh": "面向需要管理开发工具、环境变量和任务运行的开发者。"
+    },
+    "graphrag": {
+      "en": "A modular graph-based RAG system for developers building retrieval-augmented generation applications.",
+      "zh": "面向需要图结构检索增强生成的开发者，提供模块化 RAG 系统。"
+    },
+    "shadowsocks-android": {
+      "en": "An Android client for Shadowsocks, for mobile users who need a Shadowsocks client on their phones.",
+      "zh": "面向需要在手机上使用 Shadowsocks 的用户，提供 Android 客户端。"
+    },
+    "sillytavern": {
+      "en": "A frontend for LLMs aimed at power users who want a direct interface to the models.",
+      "zh": "面向高级用户的 LLM 前端，为直接对接大模型提供界面。"
+    },
+    "motion": {
+      "en": "An animation library for React and JavaScript developers who want to add motion to their interfaces.",
+      "zh": "面向 React 和 JavaScript 开发者的动画库，用于在界面中加入动画效果。"
+    },
+    "jax": {
+      "en": "For Python and NumPy developers, Jax provides composable transformations to differentiate, vectorize, and JIT-compile programs to GPU or TPU.",
+      "zh": "面向 Python+NumPy 用户，Jax 提供可组合变换，用于微分、向量化并将程序 JIT 编译到 GPU/TPU。"
+    },
+    "leetcode-2": {
+      "en": "For developers preparing for interviews: solutions to LeetCode and interview question collections in many programming languages.",
+      "zh": "面向面试准备者，提供多种编程语言的 LeetCode、《剑指 Offer》与《程序员面试金典》题解。"
+    },
+    "leetcode-company-wise-problems": {
+      "en": "For interview-preparing job seekers, it lists LeetCode questions per company in CSV files by company tags, updated 20 Oct, 2025.",
+      "zh": "帮助面试备考者按公司查看 LeetCode 题目，每个 CSV 对应一家公司。"
+    },
+    "mockingbird": {
+      "en": "For developers who need voice cloning, MockingBird clones a voice in 5 seconds to generate arbitrary speech in real-time.",
+      "zh": "面向需要语音克隆的开发者：MockingBird 可在5秒内克隆声音，实时生成任意语音。"
+    },
+    "date-fns": {
+      "en": "For JavaScript developers, a modern library of date utility functions.",
+      "zh": "面向 JavaScript 开发者，提供现代化的日期工具函数。"
+    },
+    "freecad": {
+      "en": "For engineers and hobbyists, FreeCAD is a free, open-source, multiplatform 3D parametric modeler for building and editing designs.",
+      "zh": "面向工程师和爱好者，FreeCAD 是一款免费开源、跨平台的三维参数化建模工具。"
+    },
+    "vault": {
+      "en": "For teams that must control sensitive credentials, Vault provides secrets management, encryption as a service, and privileged access management.",
+      "zh": "面向需要管理敏感凭据的团队，Vault 提供密钥管理、加密即服务与特权访问管理。"
+    },
+    "seaweedfs": {
+      "en": "SeaweedFS is a distributed storage system for S3 object storage, file systems, Iceberg and Lance buckets, scaling horizontally to billions of files.",
+      "zh": "SeaweedFS 是分布式存储系统，面向需要管理海量文件的团队，支持 S3 对象存储、文件系统和 Iceberg、Lance 桶。"
+    },
+    "typeorm": {
+      "en": "For Node.js developers writing TypeScript or JavaScript, it provides ORM access to PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.",
+      "zh": "为 Node.js 开发者提供 TypeScript 与 JavaScript ORM，支持 PostgreSQL、MySQL、SQLite 等多种数据库。"
+    },
+    "drizzle-orm": {
+      "en": "Drizzle ORM is an ORM tool for developers who need object-relational mapping, listed under infra-security.",
+      "zh": "Drizzle ORM 是面向开发者的 ORM 工具，归类于 infra-security，用于对象关系映射。"
+    },
+    "955-wlb": {
+      "en": "A list of companies that follow 955 working hours, for people seeking work-life balance.",
+      "zh": "一份 955 不加班的公司名单，供关注工作与生活平衡的求职者参考。"
+    },
+    "hanlp": {
+      "en": "For developers building Chinese NLP pipelines, HanLP offers tasks from segmentation and tagging to parsing, summarization, and text classification.",
+      "zh": "面向中文文本处理开发者，HanLP 提供分词、词性标注、句法分析、摘要与分类等功能。"
+    },
+    "howtolivelonger": {
+      "en": "A longevity guide for programmers, offering content to help everyone live a longer, healthier, happier life, available in 8 languages.",
+      "zh": "面向程序员的指南，帮助每个人活得更长、更健康、更快乐，提供8种语言版本。"
+    },
+    "og-aws": {
+      "en": "A practical guide to Amazon Web Services for developers and learners who want to understand and use AWS.",
+      "zh": "面向开发者和学习者的 Amazon Web Services 实用指南，用于了解和使用 AWS。"
+    },
+    "timesfm": {
+      "en": "For developers needing time-series forecasting, TimesFM is a pretrained foundation model from Google Research.",
+      "zh": "为需要时间序列预测的开发者提供 Google Research 的预训练基础模型 TimesFM。"
+    },
+    "docs": {
+      "en": "Documentation for Ink, intended for developers who need reference material while working with Ink.",
+      "zh": "Ink 的文档，面向使用 Ink 的开发者，用于查阅参考资料。"
+    },
+    "node-2": {
+      "en": "A guide for developers who want to run an Ink node.",
+      "zh": "面向希望运行 Ink 节点的开发者的操作指引。"
+    },
+    "czkawka": {
+      "en": "A multifunctional app for users who need to find duplicates, empty folders, similar images and more.",
+      "zh": "一款多功能应用，帮用户查找重复文件、空文件夹和相似图片等。"
+    },
+    "zsh-autosuggestions": {
+      "en": "For zsh users who want fish-like autosuggestions, this tool brings fish-like autosuggestions to zsh.",
+      "zh": "面向想要 fish 风格自动建议的 zsh 用户，为 zsh 提供类似 fish 的自动建议。"
+    },
+    "game-anything": {
+      "en": "Game-Anything is an ai-agents open-source tool with the tagline \"Play Games. Learn Anything\", for people who want to learn through games.",
+      "zh": "一个 ai-agents 类开源工具，口号为“玩游戏，学任何东西”，面向希望边玩边学的人。"
+    },
+    "sheetjs": {
+      "en": "SheetJS is a spreadsheet data toolkit for developers; its new home is git.sheetjs.com/SheetJS/sheetjs.",
+      "zh": "SheetJS 是面向开发者的电子表格数据工具包，新主页已迁移。"
+    },
+    "pstack": {
+      "en": "Pstack offers skills and principles for rigorous AI-assisted engineering, used with Claude, Codex, Pi, and Antigravity.",
+      "zh": "为使用 Claude、Codex、Pi、Antigravity 的开发者提供技能与原则，支持严谨的 AI 辅助工程。"
+    },
+    "libreget": {
+      "en": "A download manager and offline media toolbox for people saving videos, music and courses from YouTube, social media, learning platforms and 1,800+ sites.",
+      "zh": "为需要保存视频、音乐与学习平台资源的用户提供下载管理器与离线媒体工具箱，支持 1,800+ 站点。"
     }
   }
 }
