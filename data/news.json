@@ -1,9 +1,21 @@
 {
-  "updatedAt": "2026-12-18T06:32:59.397Z",
+  "updatedAt": "2026-12-18T08:49:41.329Z",
   "days": [
     {
       "date": "2026-12-18",
       "items": [
+        {
+          "title": "llm-openai-via-codex 0.1a1",
+          "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+          "source": "Simon Willison",
+          "date": "2026-12-18",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "llm-openai-via-codex 0.1a1",
+          "zh": "Simon Willison 发布通过 Codex 调用 OpenAI 的新插件初版。",
+          "en": "Simon Willison releases an alpha plugin that routes OpenAI calls via Codex."
+        },
         {
           "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
           "link": "https://github.com/web-casa/divemakeup",
@@ -12,9 +24,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "开源约 30 MB 的 Go 语言 OpenAI Skydive 替代品",
-          "zh": "一个约 30 MB 的开源 Go 项目，意在替代 OpenAI Skydive。",
-          "en": "Open-source ~30 MB Go project pitched as an alternative to OpenAI Skydive."
+          "zhTitle": "OpenAI Skydive 的开源 Go 替代方案，仅约 30 MB",
+          "zh": "一个约 30 MB 的 Go 开源项目，自称可替代 OpenAI Skydive。",
+          "en": "A ~30 MB open-source Go project positioned as an OpenAI Skydive alternative."
         },
         {
           "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -24,9 +36,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示语言为何重要",
-          "zh": "NVIDIA 讲解阿拉伯语 ASR 中提示语言选择为何关键。",
-          "en": "NVIDIA explains why prompt language matters for Arabic ASR with Nemotron 3.5 Transcribe."
+          "zhTitle": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：为何提示语言很关键",
+          "zh": "英伟达博客探讨阿拉伯语语音识别中提示词语言选择的影响。",
+          "en": "NVIDIA examines why prompt language choice matters for Arabic speech recognition."
         },
         {
           "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
@@ -35,7 +47,7 @@
           "date": "2026-12-18",
           "ecosystems": [],
           "zhTitle": "Relic-Y2K：知识截止于 1999 年 12 月 31 日的新模型",
-          "zh": "新模型 Relic-Y2K 的知识截止日期为 1999 年底。",
+          "zh": "新发布模型 Relic-Y2K，其知识截止日期设为 1999 年底。",
           "en": "Relic-Y2K is a new model whose knowledge cutoff is 31 December 1999."
         },
         {
@@ -46,19 +58,9 @@
           "ecosystems": [
             "coding-agents"
           ],
-          "zhTitle": "GitHub Copilot Fusion 如何选模型，及 Copilot Day 的其他问答",
-          "zh": "GitHub 详解 Copilot Fusion 的模型选择机制并回答相关问题。",
-          "en": "GitHub details how Copilot Fusion picks models and answers Copilot Day questions."
-        },
-        {
-          "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-          "link": "https://www.workatastartup.com/jobs/131519",
-          "source": "Hacker News",
-          "date": "2026-12-17",
-          "ecosystems": [],
-          "zhTitle": "Sprites（YC W22）在旧金山招聘 AI harness 工程师",
-          "zh": "Sprites 在旧金山招聘 AI harness 工程师。",
-          "en": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco."
+          "zhTitle": "GitHub Copilot Fusion 如何选择模型，以及 Copilot Day 的更多问答",
+          "zh": "GitHub 解释 Copilot Fusion 的模型选择机制并回答相关提问。",
+          "en": "GitHub explains how Copilot Fusion picks models and answers related questions."
         },
         {
           "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -69,8 +71,8 @@
             "local-llm"
           ],
           "zhTitle": "为 Molmo 3 在 vLLM 中加入分割与无文本指向能力",
-          "zh": "AI2 为 Molmo 3 的 vLLM 支持新增分割与无文本指向。",
-          "en": "AllenAI adds segmentation and text-free pointing to vLLM for Molmo 3."
+          "zh": "艾伦人工智能研究所为 vLLM 扩展 Molmo 3 的分割与指向支持。",
+          "en": "AllenAI adds segmentation and text-free pointing for Molmo 3 in vLLM."
         },
         {
           "title": "Mistral 5 Nano and Flash",
@@ -79,8 +81,8 @@
           "date": "2026-12-17",
           "ecosystems": [],
           "zhTitle": "Mistral 5 Nano 与 Flash",
-          "zh": "Mistral 发布 Mistral 5 Nano 与 Flash。",
-          "en": "Mistral releases Mistral 5 Nano and Flash."
+          "zh": "Mistral 发布 Mistral 5 Nano 与 Flash 两款模型。",
+          "en": "Mistral releases the Mistral 5 Nano and Flash models."
         },
         {
           "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -91,8 +93,8 @@
             "local-llm"
           ],
           "zhTitle": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
-          "zh": "IBM 发布 Granite Switch 4.1.2，用于增强前沿模型。",
-          "en": "IBM releases Granite Switch 4.1.2 to augment frontier models."
+          "zh": "IBM 介绍 Granite Switch 4.1.2 如何为前沿模型提供增强。",
+          "en": "IBM details how Granite Switch 4.1.2 augments frontier models."
         },
         {
           "title": "Claude Conjectures",
@@ -102,9 +104,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Claude Conjectures",
-          "zh": "Anthropic 上线 Claude Conjectures 页面。",
-          "en": "Anthropic publishes its Claude Conjectures page."
+          "zhTitle": "Claude 的猜想",
+          "zh": "Anthropic 发布 Claude Conjectures 相关页面内容。",
+          "en": "Anthropic publishes a page titled Claude Conjectures."
         },
         {
           "title": "Global post-election report",
@@ -115,8 +117,8 @@
             "chatgpt"
           ],
           "zhTitle": "全球选举后报告",
-          "zh": "OpenAI 发布全球选举后报告。",
-          "en": "OpenAI publishes its global post-election report."
+          "zh": "OpenAI 发布一份全球选举后报告。",
+          "en": "OpenAI publishes a global post-election report."
         },
         {
           "title": "PerfectTed is making AI everyone’s advantage",
@@ -126,9 +128,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "PerfectTed 让 AI 成为每个人的优势",
-          "zh": "OpenAI 客户案例：PerfectTed 借助 AI 获得优势。",
-          "en": "OpenAI customer story on how PerfectTed uses AI to its advantage."
+          "zhTitle": "PerfectTed 让 AI 成为每个团队的优势",
+          "zh": "OpenAI 客户案例介绍 PerfectTed 如何用 AI 提升业务。",
+          "en": "OpenAI customer story on how PerfectTed puts AI to work."
         },
         {
           "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -138,9 +140,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "测绘 AI 评估生态：专业性、可及性与开放性",
-          "zh": "一篇博客梳理 AI 评估生态的专业性、可及性与开放性。",
-          "en": "A blog post maps the AI evaluation ecosystem across expertise, access and openness."
+          "zhTitle": "绘制 AI 评测生态系统图谱：专业性、可及性与开放性",
+          "zh": "一篇博客梳理 AI 评测生态中的专业性、可及性与开放性。",
+          "en": "A blog mapping expertise, access and openness in AI evaluation."
         },
         {
           "title": "SmolSwarm: learning to collaborate through self-distillation",
@@ -151,14 +153,202 @@
             "local-llm"
           ],
           "zhTitle": "SmolSwarm：通过自蒸馏学习协作",
-          "zh": "SmolSwarm 通过自蒸馏让模型学会协作。",
-          "en": "SmolSwarm: learning to collaborate through self-distillation."
+          "zh": "SmolSwarm 研究多条小模型通过自蒸馏学会协作的方法。",
+          "en": "SmolSwarm explores learning to collaborate through self-distillation."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日要闻包括 Mistral 发布 Mistral 5 Nano 与 Flash，IBM 推出 Granite Switch 4.1.2 以增强前沿模型，以及知识截止于 1999 年的新模型 Relic-Y2K 引发关注。开源侧有一个约 30 MB 的 Go 语言 OpenAI Skydive 替代品，Hugging Face 上则有阿拉伯语 ASR、Molmo 3 的 vLLM 支持与 AI 评估生态图谱等文章。",
-      "rollupEn": "Today's highlights include Mistral's Mistral 5 Nano and Flash, IBM's Granite Switch 4.1.2 for augmenting frontier models, and Relic-Y2K, a model with a 1999 knowledge cutoff. On the open-source side, a ~30 MB Go alternative to OpenAI Skydive appeared, alongside Hugging Face posts on Arabic ASR, Molmo 3 vLLM support and mapping the AI evaluation ecosystem.",
+      "toolsNew": [
+        {
+          "id": "basalt",
+          "name": "Basalt",
+          "repo": "jesdga95/basalt",
+          "stars": 8135
+        },
+        {
+          "id": "demolab",
+          "name": "Demolab",
+          "repo": "google-gemini/demolab",
+          "stars": 8038
+        },
+        {
+          "id": "mlx-lm",
+          "name": "Mlx Lm",
+          "repo": "ml-explore/mlx-lm",
+          "stars": 8009
+        },
+        {
+          "id": "how-to-ask-questions-the-smart-way",
+          "name": "How To Ask Questions The Smart Way",
+          "repo": "ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
+          "stars": 36203
+        },
+        {
+          "id": "ntfy",
+          "name": "Ntfy",
+          "repo": "binwiederhier/ntfy",
+          "stars": 36167
+        },
+        {
+          "id": "bulletproof-react",
+          "name": "Bulletproof React",
+          "repo": "alan2207/bulletproof-react",
+          "stars": 36144
+        },
+        {
+          "id": "kitty",
+          "name": "Kitty",
+          "repo": "kovidgoyal/kitty",
+          "stars": 36130
+        },
+        {
+          "id": "hello-algorithm",
+          "name": "Hello Algorithm",
+          "repo": "geekxh/hello-algorithm",
+          "stars": 36110
+        },
+        {
+          "id": "qdrant",
+          "name": "Qdrant",
+          "repo": "qdrant/qdrant",
+          "stars": 36080
+        },
+        {
+          "id": "lerna",
+          "name": "Lerna",
+          "repo": "lerna/lerna",
+          "stars": 36027
+        },
+        {
+          "id": "raylib",
+          "name": "Raylib",
+          "repo": "raysan5/raylib",
+          "stars": 36019
+        },
+        {
+          "id": "awesome-sysadmin",
+          "name": "Awesome Sysadmin",
+          "repo": "awesome-foss/awesome-sysadmin",
+          "stars": 35970
+        },
+        {
+          "id": "awesome-cto",
+          "name": "Awesome Cto",
+          "repo": "kuchin/awesome-cto",
+          "stars": 35875
+        },
+        {
+          "id": "web-check",
+          "name": "Web Check",
+          "repo": "lissy93/web-check",
+          "stars": 35846
+        },
+        {
+          "id": "draggan",
+          "name": "DragGAN",
+          "repo": "XingangPan/DragGAN",
+          "stars": 35809
+        },
+        {
+          "id": "lottie-android",
+          "name": "Lottie Android",
+          "repo": "airbnb/lottie-android",
+          "stars": 35804
+        },
+        {
+          "id": "vim-plug",
+          "name": "Vim Plug",
+          "repo": "junegunn/vim-plug",
+          "stars": 35793
+        },
+        {
+          "id": "btop",
+          "name": "Btop",
+          "repo": "aristocratos/btop",
+          "stars": 35767
+        },
+        {
+          "id": "awesome-react-native",
+          "name": "Awesome React Native",
+          "repo": "jondot/awesome-react-native",
+          "stars": 35717
+        },
+        {
+          "id": "koa",
+          "name": "Koa",
+          "repo": "koajs/koa",
+          "stars": 35668
+        },
+        {
+          "id": "python-2",
+          "name": "Python",
+          "repo": "geekcomputers/Python",
+          "stars": 35552
+        },
+        {
+          "id": "framework",
+          "name": "Framework",
+          "repo": "laravel/framework",
+          "stars": 35424
+        },
+        {
+          "id": "husky",
+          "name": "Husky",
+          "repo": "typicode/husky",
+          "stars": 35421
+        },
+        {
+          "id": "happy-llm",
+          "name": "Happy Llm",
+          "repo": "datawhalechina/happy-llm",
+          "stars": 35367
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "how-to-ask-questions-the-smart-way",
+          "name": "How To Ask Questions The Smart Way",
+          "repo": "ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
+          "stars": 36203,
+          "gain": 36203
+        },
+        {
+          "id": "ntfy",
+          "name": "Ntfy",
+          "repo": "binwiederhier/ntfy",
+          "stars": 36167,
+          "gain": 36167
+        },
+        {
+          "id": "bulletproof-react",
+          "name": "Bulletproof React",
+          "repo": "alan2207/bulletproof-react",
+          "stars": 36144,
+          "gain": 36144
+        },
+        {
+          "id": "kitty",
+          "name": "Kitty",
+          "repo": "kovidgoyal/kitty",
+          "stars": 36130,
+          "gain": 36130
+        },
+        {
+          "id": "hello-algorithm",
+          "name": "Hello Algorithm",
+          "repo": "geekxh/hello-algorithm",
+          "stars": 36110,
+          "gain": 36110
+        },
+        {
+          "id": "qdrant",
+          "name": "Qdrant",
+          "repo": "qdrant/qdrant",
+          "stars": 36080,
+          "gain": 36080
+        }
+      ],
+      "rollupZh": "今日要闻包括 Mistral 发布 Mistral 5 Nano 与 Flash，以及知识截止于 1999 年的模型 Relic-Y2K 引发关注。工程侧，vLLM 为 Molmo 3 加入分割与无文本指向能力，Simon Willison 推出通过 Codex 调用 OpenAI 的插件。此外，IBM 的 Granite Switch 4.1.2 与 SmolSwarm 自蒸馏协作研究也值得一看。",
+      "rollupEn": "Mistral released Mistral 5 Nano and Flash, while Relic-Y2K drew attention for its 1999 knowledge cutoff. On the engineering side, vLLM added segmentation and text-free pointing for Molmo 3, and Simon Willison shipped a plugin routing OpenAI calls via Codex. IBM's Granite Switch 4.1.2 and SmolSwarm's self-distillation collaboration work also stood out.",
       "failures": []
     },
     {

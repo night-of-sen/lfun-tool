@@ -11,13 +11,13 @@
       <link>https://lfun.cloud/zh/news/2026-12-18/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-18/</guid>
       <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻包括 Mistral 发布 Mistral 5 Nano 与 Flash，IBM 推出 Granite Switch 4.1.2 以增强前沿模型，以及知识截止于 1999 年的新模型 Relic-Y2K 引发关注。开源侧有一个约 30 MB 的 Go 语言 OpenAI Skydive 替代品，Hugging Face 上则有阿拉伯语 ASR、Molmo 3 的 vLLM 支持与 AI 评估生态图谱等文章。
+      <description>今日要闻包括 Mistral 发布 Mistral 5 Nano 与 Flash，以及知识截止于 1999 年的模型 Relic-Y2K 引发关注。工程侧，vLLM 为 Molmo 3 加入分割与无文本指向能力，Simon Willison 推出通过 Codex 调用 OpenAI 的插件。此外，IBM 的 Granite Switch 4.1.2 与 SmolSwarm 自蒸馏协作研究也值得一看。
 
-- 开源约 30 MB 的 Go 语言 OpenAI Skydive 替代品 (Hacker News)
-- 用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示语言为何重要 (Hugging Face)
+- llm-openai-via-codex 0.1a1 (Simon Willison)
+- OpenAI Skydive 的开源 Go 替代方案，仅约 30 MB (Hacker News)
+- 用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：为何提示语言很关键 (Hugging Face)
 - Relic-Y2K：知识截止于 1999 年 12 月 31 日的新模型 (Hacker News)
-- GitHub Copilot Fusion 如何选模型，及 Copilot Day 的其他问答 (GitHub Blog)
-- Sprites（YC W22）在旧金山招聘 AI harness 工程师 (Hacker News)
+- GitHub Copilot Fusion 如何选择模型，以及 Copilot Day 的更多问答 (GitHub Blog)
 - 为 Molmo 3 在 vLLM 中加入分割与无文本指向能力 (Hugging Face)
 - Mistral 5 Nano 与 Flash (Hacker News)
 - Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 (Hugging Face)</description>

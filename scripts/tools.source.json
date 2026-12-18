@@ -57468,7 +57468,7 @@
       "name": "955.WLB",
       "repo": "formulahendry/955.WLB",
       "homepage": "",
-      "category": "dev-tools",
+      "category": "learning-lists",
       "desc": "一份 955 不加班的公司名单，供关注工作与生活平衡的求职者参考。",
       "tags": [],
       "seed": {
@@ -57682,6 +57682,633 @@
       "pushedAt": "2026-12-15",
       "ecosystems": [],
       "pluginRole": ""
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "repo": "jesdga95/basalt",
+      "homepage": "https://basaltllm.com",
+      "category": "dev-tools",
+      "desc": "面向在 NVIDIA Blackwell 上本地运行推理的用户的本地推理引擎。",
+      "tags": [],
+      "seed": {
+        "stars": 8133,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Local inference engine optimized for NVIDIA Blackwell",
+      "pushedAt": "2026-12-18",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "demolab",
+      "name": "Demolab",
+      "repo": "google-gemini/demolab",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向需要搭建或复现 Gemini 模型演示的开发者，提供可复用的 skills、提示词与脚本。",
+      "tags": [],
+      "seed": {
+        "stars": 8038,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "pushedAt": "2026-12-08",
+      "ecosystems": [
+        "gemini-qwen"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "mlx-lm",
+      "name": "Mlx Lm",
+      "repo": "ml-explore/mlx-lm",
+      "homepage": "",
+      "category": "ai-models",
+      "desc": "面向希望用 MLX 运行大语言模型的用户，提供一种运行方式。",
+      "tags": [
+        "llms",
+        "mlx"
+      ],
+      "seed": {
+        "stars": 8009,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Run LLMs with MLX",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [
+        "local-llm"
+      ],
+      "pluginRole": "runtime"
+    },
+    {
+      "id": "how-to-ask-questions-the-smart-way",
+      "name": "How To Ask Questions The Smart Way",
+      "repo": "ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "由 Eric S. Raymond 撰写的指南，帮助开发者和用户正确提出技术问题以获得满意答案。",
+      "tags": [
+        "rtfm",
+        "stfw",
+        "translation"
+      ],
+      "seed": {
+        "stars": 36203,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A guide by Eric S. Raymond for developers and users on asking technical questions correctly to get satisfactory answers.",
+      "pushedAt": "2025-01-01",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "ntfy",
+      "name": "Ntfy",
+      "repo": "binwiederhier/ntfy",
+      "homepage": "https://ntfy.sh",
+      "category": "dev-tools",
+      "desc": "面向开发者：通过 PUT/POST 请求向手机或桌面发送推送通知。",
+      "tags": [
+        "curl",
+        "notifications",
+        "ntfy",
+        "ntfysh"
+      ],
+      "seed": {
+        "stars": 36167,
+        "language": "Go"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Send push notifications to your phone or desktop using PUT/POST",
+      "pushedAt": "2026-12-18",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "bulletproof-react",
+      "name": "Bulletproof React",
+      "repo": "alan2207/bulletproof-react",
+      "homepage": "",
+      "category": "dev-frameworks",
+      "desc": "面向构建生产环境 React 应用的开发者，Bulletproof React 提供简单、可扩展的架构来组织代码库。",
+      "tags": [
+        "react",
+        "react-applications",
+        "react-architecture-patterns",
+        "react-best-practice"
+      ],
+      "seed": {
+        "stars": 36144,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🛡️ ⚛️ A simple, scalable, and powerful architecture for building production ready React applications.",
+      "pushedAt": "2026-05-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "kitty",
+      "name": "Kitty",
+      "repo": "kovidgoyal/kitty",
+      "homepage": "https://sw.kovidgoyal.net/kitty/",
+      "category": "dev-tools",
+      "desc": "面向常驻终端的用户：跨平台、基于 GPU，快速且功能丰富的终端。",
+      "tags": [
+        "c",
+        "go",
+        "golang",
+        "golang-application"
+      ],
+      "seed": {
+        "stars": 36130,
+        "language": "Python"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
+      "pushedAt": "2026-12-18",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "hello-algorithm",
+      "name": "Hello Algorithm",
+      "repo": "geekxh/hello-algorithm",
+      "homepage": "https://www.lintcode.com/chat-gpt?utm_source=tf-github-xhGPT",
+      "category": "dev-tools",
+      "desc": "面向算法初学者的训练资源，包含大厂面经、力扣图解、开源电子书和技术思维导图四部分。",
+      "tags": [
+        "algorithms",
+        "dynamic-programming",
+        "interview-questions",
+        "leetcode"
+      ],
+      "seed": {
+        "stars": 36110,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Algorithm training for beginners, covering interview experience, illustrated LeetCode solutions, open-source ebooks, and technical mind maps.",
+      "pushedAt": "2023-06-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "qdrant",
+      "name": "Qdrant",
+      "repo": "qdrant/qdrant",
+      "homepage": "https://qdrant.tech",
+      "category": "ai-agents",
+      "desc": "Qdrant 是面向AI的向量数据库与搜索引擎，支持大规模向量检索，另有云服务。",
+      "tags": [
+        "ai-search",
+        "ai-search-engine",
+        "embeddings-similarity",
+        "hnsw"
+      ],
+      "seed": {
+        "stars": 36080,
+        "language": "Rust"
+      },
+      "usage": [
+        "selfhost",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+      "pushedAt": "2026-12-18",
+      "ecosystems": [
+        "rag-memory"
+      ],
+      "pluginRole": "rag"
+    },
+    {
+      "id": "lerna",
+      "name": "Lerna",
+      "repo": "lerna/lerna",
+      "homepage": "https://lerna.js.org",
+      "category": "dev-tools",
+      "desc": "面向同仓库多包的开发者，Lerna 是管理和发布 JavaScript/TypeScript 包的构建系统。",
+      "tags": [
+        "lerna",
+        "monorepo",
+        "npm",
+        "package"
+      ],
+      "seed": {
+        "stars": 36027,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "raylib",
+      "name": "Raylib",
+      "repo": "raysan5/raylib",
+      "homepage": "http://www.raylib.com",
+      "category": "mobile-iot",
+      "desc": "一个简单易用的库，让想体验游戏编程的人享受编程过程。",
+      "tags": [
+        "android",
+        "c",
+        "embedded",
+        "esp32"
+      ],
+      "seed": {
+        "stars": 36019,
+        "language": "C"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A simple and easy-to-use library to enjoy videogames programming",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-sysadmin",
+      "name": "Awesome Sysadmin",
+      "repo": "awesome-foss/awesome-sysadmin",
+      "homepage": "https://sysadmin.awesome-selfhosted.net",
+      "category": "learning-lists",
+      "desc": "整理好的开源系统管理员资源清单，方便运维人员集中查找相关工具与参考资料。",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "devops",
+        "list"
+      ],
+      "seed": {
+        "stars": 35970,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A curated list of amazingly awesome open-source sysadmin resources.",
+      "pushedAt": "2026-10-22",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-cto",
+      "name": "Awesome Cto",
+      "repo": "kuchin/awesome-cto",
+      "homepage": "",
+      "category": "learning-lists",
+      "desc": "为以初创企业为主的首席技术官整理的观点鲜明的资源清单。",
+      "tags": [
+        "architecture",
+        "awesome",
+        "awesome-list",
+        "cto"
+      ],
+      "seed": {
+        "stars": 35875,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups",
+      "pushedAt": "2026-03-02",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "web-check",
+      "name": "Web Check",
+      "repo": "lissy93/web-check",
+      "homepage": "https://web-check.xyz",
+      "category": "infra-security",
+      "desc": "一款一体化 OSINT 工具，供需要分析网站的用户使用。",
+      "tags": [
+        "osint",
+        "privacy",
+        "security",
+        "security-tools"
+      ],
+      "seed": {
+        "stars": 35846,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🕵️‍♂️ All-in-one OSINT tool for analysing any website",
+      "pushedAt": "2026-12-13",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "draggan",
+      "name": "DragGAN",
+      "repo": "XingangPan/DragGAN",
+      "homepage": "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+      "category": "design-creativity",
+      "desc": "DragGAN 官方代码发布，源自 SIGGRAPH 2023，面向设计与创意方向。",
+      "tags": [
+        "artificial-intelligence",
+        "generative-adversarial-network",
+        "generative-models",
+        "image-manipulation"
+      ],
+      "seed": {
+        "stars": 35809,
+        "language": "Python"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Official Code for DragGAN (SIGGRAPH 2023)",
+      "pushedAt": "2024-05-18",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "lottie-android",
+      "name": "Lottie Android",
+      "repo": "airbnb/lottie-android",
+      "homepage": "http://airbnb.io/lottie/",
+      "category": "ai-agents",
+      "desc": "帮助开发者在 Android、iOS、Web 和 React Native 上原生渲染 After Effects 动画。",
+      "tags": [
+        "after-effects",
+        "airbnb",
+        "android",
+        "animation"
+      ],
+      "seed": {
+        "stars": 35804,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Render After Effects animations natively on Android and iOS, Web, and React Native",
+      "pushedAt": "2026-02-15",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "vim-plug",
+      "name": "Vim Plug",
+      "repo": "junegunn/vim-plug",
+      "homepage": "https://junegunn.github.io/vim-plug/",
+      "category": "dev-tools",
+      "desc": "Vim Plug 是一个极简的 Vim 插件管理器，面向需要管理插件的 Vim 用户。",
+      "tags": [
+        "vim"
+      ],
+      "seed": {
+        "stars": 35793,
+        "language": "Vim Script"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": ":hibiscus: Minimalist Vim Plugin Manager",
+      "pushedAt": "2026-11-07",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "btop",
+      "name": "Btop",
+      "repo": "aristocratos/btop",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向需要查看系统资源使用情况的用户的一款资源监视工具。",
+      "tags": [],
+      "seed": {
+        "stars": 35767,
+        "language": "C++"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A monitor of resources",
+      "pushedAt": "2026-12-16",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "awesome-react-native",
+      "name": "Awesome React Native",
+      "repo": "jondot/awesome-react-native",
+      "homepage": "http://www.awesome-react-native.com",
+      "category": "learning-lists",
+      "desc": "面向 React Native 开发者，汇集组件、资讯、工具与学习资料。",
+      "tags": [
+        "awesome-list",
+        "mobile",
+        "react",
+        "react-native"
+      ],
+      "seed": {
+        "stars": 35717,
+        "language": ""
+      },
+      "usage": [
+        "list"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Awesome React Native components, news, tools, and learning material!",
+      "pushedAt": "2026-08-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "koa",
+      "name": "Koa",
+      "repo": "koajs/koa",
+      "homepage": "https://koajs.com",
+      "category": "dev-tools",
+      "desc": "Koa 为 Node.js 开发者提供使用 ES2017 async 函数的中间件。",
+      "tags": [
+        "koa"
+      ],
+      "seed": {
+        "stars": 35668,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Expressive middleware for node.js using ES2017 async functions",
+      "pushedAt": "2026-12-18",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "python-2",
+      "name": "Python",
+      "repo": "geekcomputers/Python",
+      "homepage": "http://www.thegeekblog.co.uk",
+      "category": "dev-tools",
+      "desc": "一个 Python 示例集合，供想查看 Python 示例代码的开发者参考。",
+      "tags": [],
+      "seed": {
+        "stars": 35552,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "My Python Examples",
+      "pushedAt": "2026-11-30",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "framework",
+      "name": "Framework",
+      "repo": "laravel/framework",
+      "homepage": "https://laravel.com",
+      "category": "dev-frameworks",
+      "desc": "面向 Web 开发者，Laravel 是一个语法表达力强、写法优雅的 Web 应用框架。",
+      "tags": [
+        "framework",
+        "laravel",
+        "php"
+      ],
+      "seed": {
+        "stars": 35424,
+        "language": "PHP"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Laravel is a web application framework with expressive, elegant syntax.",
+      "pushedAt": "2026-12-17",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "husky",
+      "name": "Husky",
+      "repo": "typicode/husky",
+      "homepage": "https://typicode.github.io/husky",
+      "category": "dev-tools",
+      "desc": "一款让 Git hooks 变得简单的工具，面向希望简化钩子配置的开发者。",
+      "tags": [
+        "commit",
+        "git",
+        "hooks",
+        "pre-commit"
+      ],
+      "seed": {
+        "stars": 35421,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "cli"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Git hooks made easy 🐶 woof!",
+      "pushedAt": "2026-03-19",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "happy-llm",
+      "name": "Happy Llm",
+      "repo": "datawhalechina/happy-llm",
+      "homepage": "https://datawhalechina.github.io/happy-llm/",
+      "category": "ai-agents",
+      "desc": "面向想从零开始构建大模型的开发者，Happy Llm 提供从零构建大模型的学习内容。",
+      "tags": [
+        "agent",
+        "llm",
+        "rag"
+      ],
+      "seed": {
+        "stars": 35367,
+        "language": "Jupyter Notebook"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "For learners who want to build a large model from scratch, Happy Llm walks through the process step by step.",
+      "pushedAt": "2026-12-15",
+      "ecosystems": [
+        "rag-memory"
+      ],
+      "pluginRole": "rag"
     }
   ]
 }

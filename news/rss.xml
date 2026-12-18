@@ -11,13 +11,13 @@
       <link>https://lfun.cloud/news/2026-12-18/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-18/</guid>
       <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights include Mistral&#39;s Mistral 5 Nano and Flash, IBM&#39;s Granite Switch 4.1.2 for augmenting frontier models, and Relic-Y2K, a model with a 1999 knowledge cutoff. On the open-source side, a ~30 MB Go alternative to OpenAI Skydive appeared, alongside Hugging Face posts on Arabic ASR, Molmo 3 vLLM support and mapping the AI evaluation ecosystem.
+      <description>Mistral released Mistral 5 Nano and Flash, while Relic-Y2K drew attention for its 1999 knowledge cutoff. On the engineering side, vLLM added segmentation and text-free pointing for Molmo 3, and Simon Willison shipped a plugin routing OpenAI calls via Codex. IBM&#39;s Granite Switch 4.1.2 and SmolSwarm&#39;s self-distillation collaboration work also stood out.
 
+- llm-openai-via-codex 0.1a1 (Simon Willison)
 - Open-source ~30 MB Go alternative to OpenAI Skydive (Hacker News)
 - Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (Hugging Face)
 - Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999 (Hacker News)
 - How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day (GitHub Blog)
-- Sprites (YC W22) is hiring an AI harness engineer in San Francisco (Hacker News)
 - Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face)
 - Mistral 5 Nano and Flash (Hacker News)
 - Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face)</description>

@@ -14781,5 +14781,173 @@
     "source": "README.md",
     "rawLength": 59914,
     "fetchedAt": "2026-12-17T08:53:49.409Z"
+  },
+  "how-to-ask-questions-the-smart-way": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 35495,
+    "fetchedAt": "2026-12-18T08:44:49.954Z"
+  },
+  "ntfy": {
+    "summary": "ntfy (pronounced \"notify\") is a simple HTTP-based pub-sub notification service. With ntfy, you can send notifications to your phone or desktop via scripts from any computer, without having to sign up or pay any fees. If you'd like to run your own instance of the service, you can easily do so since n…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 34669,
+    "fetchedAt": "2026-12-18T08:44:59.594Z"
+  },
+  "bulletproof-react": {
+    "summary": "React is an excellent tool for building front-end applications. It has a diverse ecosystem with hundreds of great libraries for literally anything you might need. However, being forced to make so many choices can be overwhelming. It is also very flexible, you can write React applications in any way…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4537,
+    "fetchedAt": "2026-12-18T08:44:59.594Z"
+  },
+  "kitty": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-18T08:44:59.594Z",
+    "missing": true
+  },
+  "hello-algorithm": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13685,
+    "fetchedAt": "2026-12-18T08:44:59.594Z"
+  },
+  "qdrant": {
+    "summary": "Qdrant (read: quadrant) is a vector similarity search engine and vector database. It provides a production-ready service with a convenient API to store, search, and manage points—vectors with an additional payload. Qdrant is tailored for extended filtering support, making it useful for all sorts of…",
+    "docker": "docker run -p 6333:6333 qdrant/qdrant",
+    "source": "README.md",
+    "rawLength": 11534,
+    "fetchedAt": "2026-12-18T08:44:59.594Z"
+  },
+  "lerna": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6012,
+    "fetchedAt": "2026-12-18T08:44:59.594Z"
+  },
+  "raylib": {
+    "summary": "raylib is highly inspired by Borland BGI graphics lib and by XNA framework and it's especially well suited for prototyping, tooling, graphical applications, embedded systems and education.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11101,
+    "fetchedAt": "2026-12-18T08:45:06.976Z"
+  },
+  "awesome-sysadmin": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 76626,
+    "fetchedAt": "2026-12-18T08:45:06.976Z"
+  },
+  "awesome-cto": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 29776,
+    "fetchedAt": "2026-12-18T08:45:06.976Z"
+  },
+  "web-check": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-18T08:45:06.976Z",
+    "missing": true
+  },
+  "draggan": {
+    "summary": "",
+    "docker": "# before you build the docker container, make sure you have cloned this repo, and downloaded the pretrained model by `python scripts/download_model.py`.\ndocker build . -t draggan:latest  \ndocker run -p 7860:7860 -v \"$PWD\":/workspace/src -it draggan:latest bash\n# (Use GPU)if you want to utilize your Nvidia gpu to accelerate in docker, please add command tag `--gpus all`, like:\n#   docker run --gpus all  -p 7860:7860 -v \"$PWD\":/workspace/src -it draggan:latest bash\n\ncd src && python visualizer_drag_gradio.py --listen",
+    "source": "README.md",
+    "rawLength": 5884,
+    "fetchedAt": "2026-12-18T08:45:06.976Z"
+  },
+  "lottie-android": {
+    "summary": "Lottie is a mobile library for Android and iOS that parses Adobe After Effects animations exported as json with Bodymovin and renders them natively on mobile!",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3697,
+    "fetchedAt": "2026-12-18T08:45:06.976Z"
+  },
+  "vim-plug": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16052,
+    "fetchedAt": "2026-12-18T08:45:10.925Z"
+  },
+  "btop": {
+    "summary": "Btop++ uses the same theme files as bpytop and bashtop (some color values missing in bashtop themes).",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 51656,
+    "fetchedAt": "2026-12-18T08:45:10.926Z"
+  },
+  "awesome-react-native": {
+    "summary": "Awesome React Native is a curated list of the best libraries, tools, and learning resources for building React Native apps today. Every entry is checked for maintenance and relevance — if it's here, it works with modern React Native. PRs are welcome, see contributing.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 28676,
+    "fetchedAt": "2026-12-18T08:45:10.926Z"
+  },
+  "koa": {
+    "summary": "Koa provides a Request object as the request property of the Context. Koa's Request object provides helpful methods for working with http requests which delegate to an IncomingMessage from the node http module.",
+    "docker": "",
+    "source": "Readme.md",
+    "rawLength": 16902,
+    "fetchedAt": "2026-12-18T08:45:10.926Z"
+  },
+  "python-2": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9060,
+    "fetchedAt": "2026-12-18T08:45:10.926Z"
+  },
+  "framework": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3854,
+    "fetchedAt": "2026-12-18T08:45:10.926Z"
+  },
+  "husky": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 33,
+    "fetchedAt": "2026-12-18T08:45:17.991Z"
+  },
+  "happy-llm": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7922,
+    "fetchedAt": "2026-12-18T08:45:17.991Z"
+  },
+  "basalt": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11993,
+    "fetchedAt": "2026-12-18T08:46:21.666Z"
+  },
+  "demolab": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4371,
+    "fetchedAt": "2026-12-18T08:46:21.666Z"
+  },
+  "mlx-lm": {
+    "summary": "MLX LM is a Python package for generating text and fine-tuning large language models on Apple silicon with MLX.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9673,
+    "fetchedAt": "2026-12-18T08:46:21.666Z"
   }
 }
