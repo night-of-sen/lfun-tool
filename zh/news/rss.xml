@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-18 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-18/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻包括 Mistral 发布 Mistral 5 Nano 与 Flash，IBM 推出 Granite Switch 4.1.2 以增强前沿模型，以及知识截止于 1999 年的新模型 Relic-Y2K 引发关注。开源侧有一个约 30 MB 的 Go 语言 OpenAI Skydive 替代品，Hugging Face 上则有阿拉伯语 ASR、Molmo 3 的 vLLM 支持与 AI 评估生态图谱等文章。
+
+- 开源约 30 MB 的 Go 语言 OpenAI Skydive 替代品 (Hacker News)
+- 用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示语言为何重要 (Hugging Face)
+- Relic-Y2K：知识截止于 1999 年 12 月 31 日的新模型 (Hacker News)
+- GitHub Copilot Fusion 如何选模型，及 Copilot Day 的其他问答 (GitHub Blog)
+- Sprites（YC W22）在旧金山招聘 AI harness 工程师 (Hacker News)
+- 为 Molmo 3 在 vLLM 中加入分割与无文本指向能力 (Hugging Face)
+- Mistral 5 Nano 与 Flash (Hacker News)
+- Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 (Hugging Face)</description>
+    </item>
+    <item>
       <title>2026-12-17 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-17/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-17/</guid>
@@ -208,22 +224,6 @@
 - 为加州公职人员扩大 AI 使用权限 (OpenAI)
 - The Download：吸气式卫星与 AI 接管制药业 (MIT Technology Review)
 - AI 正如何从内部劫持制药业 (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-12-04 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-04/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻：MIT Technology Review关注AI在制药业的内部影响与规模化治理；OpenAI相关动态涉及融资压力、对齐衡量和前沿智能需求。开发者社区则讨论无线程Actor模型、AI编程安全与反制黑客智能体的蜜罐。
-
-- AI如何从内部劫持制药业 (MIT Technology Review)
-- 无线程的操作系统：Actor模型 (Hacker News)
-- 生成式AI之后的知识债务 (Hacker News)
-- OpenAI融资遇阻：“泡沫已泄气” (Hacker News)
-- 我离开大厂，用AI做开发 (Hacker News)
-- 能反制黑客智能体的蜜罐 (Hacker News)
-- Intuit与OpenAI构建NightFalcon保障复杂工作流 (OpenAI)
-- 重新思考大规模AI治理 (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

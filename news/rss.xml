@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-18 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-18/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights include Mistral&#39;s Mistral 5 Nano and Flash, IBM&#39;s Granite Switch 4.1.2 for augmenting frontier models, and Relic-Y2K, a model with a 1999 knowledge cutoff. On the open-source side, a ~30 MB Go alternative to OpenAI Skydive appeared, alongside Hugging Face posts on Arabic ASR, Molmo 3 vLLM support and mapping the AI evaluation ecosystem.
+
+- Open-source ~30 MB Go alternative to OpenAI Skydive (Hacker News)
+- Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (Hugging Face)
+- Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999 (Hacker News)
+- How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day (GitHub Blog)
+- Sprites (YC W22) is hiring an AI harness engineer in San Francisco (Hacker News)
+- Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face)
+- Mistral 5 Nano and Flash (Hacker News)
+- Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face)</description>
+    </item>
+    <item>
       <title>2026-12-17 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-17/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-17/</guid>
@@ -208,22 +224,6 @@
 - Expanding AI access for California’s public servants (OpenAI)
 - The Download: Air-breathing satellites and AI&amp;#8217;s drug industry takeover (MIT Technology Review)
 - Here’s how AI is hijacking the drug industry from the inside (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-12-04 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-04/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today’s highlights: MIT Technology Review examines AI’s impact inside the drug industry and governance at scale, while OpenAI-related items cover funding pressure, alignment measurement, and demand for frontier intelligence. Developer discussions focus on a threadless Actor Model OS, secure AI-assisted coding, and honeypots that counter hacking agents.
-
-- Here’s how AI is hijacking the drug industry from the inside (MIT Technology Review)
-- An OS with no threads: The Actor Model (Hacker News)
-- Intellectual Debt After Generative AI (Hacker News)
-- OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot; (Hacker News)
-- I quit big tech to build with AI (Hacker News)
-- Honeypots that hack the hacking agent back (Hacker News)
-- Intuit and OpenAI build NightFalcon to secure complex workflows (OpenAI)
-- Rethinking governance for AI at scale (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>
