@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-19 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-19/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-19/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s focus: Anthropic expanded AI research safeguards while OpenAI launched GPT-Live-1.2 with full-duplex video and discussed human oversight of agent-mediated research; on security, Redis confirmed a GitHub breach affecting a package signing key. Open-source chatter centered on helping improve open models, plus a Show HN running a 95B model at 107.9 tok/s on one RTX 3090.
+
+- Ask HN: How can one help improve open models? (Hacker News)
+- Expanding our safeguards on AI research (Hacker News)
+- Three bugs in Anthropic&#39;s verified Rattle parser (Hacker News)
+- Redis confirms GitHub breach: Hijacked accounts hit signing key (Hacker News)
+- Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (Hacker News)
+- Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)
+- How we built Intelligent UI in ChatGPT (OpenAI)
+- Introducing GPT-Live-1.2 with full-duplex video (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-18 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-18/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-18/</guid>
@@ -208,22 +224,6 @@
 - Joint statement from OpenAI and Anthropic on recent advances in cryptography (OpenAI)
 - Expanding AI access for California’s public servants (OpenAI)
 - The Download: Air-breathing satellites and AI&amp;#8217;s drug industry takeover (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-12-05 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-05/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-05/</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights include an OpenAI preprint said to disprove the smooth four-dimensional Poincaré conjecture and discussion of its matrix-multiplication work. Anthropic explains capability measurement, while IEEE Spectrum reports Claude still falls for old jailbreaks. AI also pushes deeper into the drug industry and government services, with new OpenAI customer cases.
-
-- OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf] (Hacker News)
-- My OpenAI Dot made a discovery without me asking (Hacker News)
-- OpenAI&#39;s matrix multiplication paper solved a harder problem in computer science (Hacker News)
-- Measuring model capabilities for pacing the frontier (Hacker News)
-- Claude still falls for old jailbreak exploits (Hacker News)
-- Expanding AI access for California’s public servants (OpenAI)
-- The Download: Air-breathing satellites and AI&amp;#8217;s drug industry takeover (MIT Technology Review)
-- Here’s how AI is hijacking the drug industry from the inside (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

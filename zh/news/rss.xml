@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-19 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-19/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-19/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日焦点：Anthropic 扩大 AI 研究防护措施，OpenAI 发布支持全双工视频的 GPT-Live-1.2 并谈智能体研究的人类监督；安全方面，Redis 确认 GitHub 入侵影响包签名密钥。开源侧，社区热议如何助力开放模型，更有单张 RTX 3090 跑 95B 模型达 107.9 tok/s 的展示。
+
+- Ask HN：如何为改进开放模型出一份力？ (Hacker News)
+- 扩大我们对 AI 研究的防护措施 (Hacker News)
+- Anthropic 已验证 Rattle 解析器中的三个 bug (Hacker News)
+- Redis 确认 GitHub 遭入侵：被劫持账户影响签名密钥 (Hacker News)
+- Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s (Hacker News)
+- 保持人在回路：衡量人类对智能体介导的 AI 研究的监督 (OpenAI)
+- 我们如何打造 ChatGPT 的 Intelligent UI (OpenAI)
+- 推出 GPT-Live-1.2，支持全双工视频 (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-18 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-18/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-18/</guid>
@@ -208,22 +224,6 @@
 - OpenAI与Anthropic关于密码学最新进展的联合声明 (OpenAI)
 - 扩大加州公务员的AI使用权限 (OpenAI)
 - The Download：吸气式卫星与AI对制药业的接管 (MIT Technology Review)</description>
-    </item>
-    <item>
-      <title>2026-12-05 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-05/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-05/</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日焦点是一篇据称证伪光滑四维庞加莱猜想的 OpenAI 预印本论文，以及围绕其矩阵乘法研究的讨论。Anthropic 谈如何衡量模型能力，IEEE Spectrum 则指出 Claude 仍会被旧越狱手段攻破。此外，AI 正深入制药业与政府服务，多家企业公布了与 OpenAI 的合作案例。
-
-- OpenAI：光滑四维庞加莱猜想被证伪 [pdf] (Hacker News)
-- 我的 OpenAI Dot 未经要求就有了一个发现 (Hacker News)
-- OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 (Hacker News)
-- 衡量模型能力以把控前沿节奏 (Hacker News)
-- Claude 仍会被旧版越狱手段攻破 (Hacker News)
-- 为加州公职人员扩大 AI 使用权限 (OpenAI)
-- The Download：吸气式卫星与 AI 接管制药业 (MIT Technology Review)
-- AI 正如何从内部劫持制药业 (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>
