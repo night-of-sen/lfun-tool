@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-19/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-19/</guid>
       <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日焦点：Anthropic 扩大 AI 研究防护措施，OpenAI 发布支持全双工视频的 GPT-Live-1.2 并谈智能体研究的人类监督；安全方面，Redis 确认 GitHub 入侵影响包签名密钥。开源侧，社区热议如何助力开放模型，更有单张 RTX 3090 跑 95B 模型达 107.9 tok/s 的展示。
+      <description>今日焦点包括 Anthropic 扩大 AI 研究保障措施，以及 OpenAI 连发多条更新，涉及 Intelligent UI、GPT-Live-1.2 全双工视频和人类对智能体研究的监督。开源与社区方面，Redis 确认 GitHub 入侵事件，有人展示单卡 RTX 3090 达 107.9 tok/s 的运行方案，Qwen4 发布单一 LoRA 适配器。
 
-- Ask HN：如何为改进开放模型出一份力？ (Hacker News)
-- 扩大我们对 AI 研究的防护措施 (Hacker News)
-- Anthropic 已验证 Rattle 解析器中的三个 bug (Hacker News)
-- Redis 确认 GitHub 遭入侵：被劫持账户影响签名密钥 (Hacker News)
-- Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s (Hacker News)
-- 保持人在回路：衡量人类对智能体介导的 AI 研究的监督 (OpenAI)
-- 我们如何打造 ChatGPT 的 Intelligent UI (OpenAI)
-- 推出 GPT-Live-1.2，支持全双工视频 (OpenAI)</description>
+- Ask HN：如何帮助改进开放模型？ (Hacker News)
+- 扩大我们对 AI 研究的保障措施 (Hacker News)
+- Anthropic 已验证的 Rattle 解析器中的三个 bug (Hacker News)
+- Redis 确认 GitHub 被入侵：被劫持账户影响签名密钥 (Hacker News)
+- Show HN：单张 RTX 3090 上以 107.9 tok/s 运行 Mistral 5 Nano（95B） (Hacker News)
+- 保持在环：衡量人类对智能体介导的 AI 研究的监督 (OpenAI)
+- 我们如何在 ChatGPT 中构建 Intelligent UI (OpenAI)
+- 推出支持全双工视频的 GPT-Live-1.2 (OpenAI)</description>
     </item>
     <item>
       <title>2026-12-18 · 每日新闻</title>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:47:30.937Z",
+  "generatedAt": "2026-12-19T08:26:56.005Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8544,6 +8544,10 @@
     "mlx-lm": {
       "en": "For users who want to run LLMs with MLX, this tool provides a way to run them.",
       "zh": "面向希望用 MLX 运行大语言模型的用户，提供一种运行方式。"
+    },
+    "all-uncensored-ai": {
+      "en": "Lets users run a free, offline, uncensored AI on computer or phone with one command that sets up a model in Ollama.",
+      "zh": "给想在电脑或手机本地运行私密 AI 的用户：一条命令在 Ollama 中检查设备并安装模型。"
     }
   }
 }

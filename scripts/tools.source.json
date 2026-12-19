@@ -21877,10 +21877,13 @@
       "descEn": "An open-source AI coding agent that lives in your terminal.",
       "pushedAt": "2026-10-21",
       "ecosystems": [
+        "claude-code",
+        "chatgpt",
         "gemini-qwen",
+        "mcp",
         "coding-agents"
       ],
-      "pluginRole": "cli"
+      "pluginRole": "mcp"
     },
     {
       "id": "vorssaint-utils",
@@ -58309,6 +58312,36 @@
         "rag-memory"
       ],
       "pluginRole": "rag"
+    },
+    {
+      "id": "all-uncensored-ai",
+      "name": "All Uncensored Ai",
+      "repo": "51bodila/all-uncensored-ai",
+      "homepage": "https://0xcodila.com/uncensored-ai/",
+      "category": "ai-models",
+      "desc": "给想在电脑或手机本地运行私密 AI 的用户：一条命令在 Ollama 中检查设备并安装模型。",
+      "tags": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm"
+      ],
+      "seed": {
+        "stars": 8011,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "pushedAt": "2026-12-18",
+      "ecosystems": [
+        "local-llm"
+      ],
+      "pluginRole": "runtime"
     }
   ]
 }

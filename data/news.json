@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:09:51.415Z",
+  "updatedAt": "2026-12-19T08:28:52.175Z",
   "days": [
     {
       "date": "2026-12-19",
@@ -10,9 +10,9 @@
           "source": "Hacker News",
           "date": "2026-12-19",
           "ecosystems": [],
-          "zhTitle": "Ask HN：如何为改进开放模型出一份力？",
-          "zh": "Hacker News 讨论普通人如何参与开放模型改进。",
-          "en": "Hacker News thread on how individuals can help improve open models."
+          "zhTitle": "Ask HN：如何帮助改进开放模型？",
+          "zh": "Hacker News 网友讨论如何为改进开放模型出力。",
+          "en": "Hacker News asks how individuals can help improve open models."
         },
         {
           "title": "Expanding our safeguards on AI research",
@@ -20,8 +20,8 @@
           "source": "Hacker News",
           "date": "2026-12-19",
           "ecosystems": [],
-          "zhTitle": "扩大我们对 AI 研究的防护措施",
-          "zh": "Anthropic 宣布扩大对 AI 研究的保障措施。",
+          "zhTitle": "扩大我们对 AI 研究的保障措施",
+          "zh": "Anthropic 宣布扩大其 AI 研究相关的保障措施。",
           "en": "Anthropic announces expanded safeguards on AI research."
         },
         {
@@ -32,9 +32,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Anthropic 已验证 Rattle 解析器中的三个 bug",
-          "zh": "博客指出该已验证解析器存在三个 bug。",
-          "en": "Blog post identifies three bugs in Anthropic's verified Rattle parser."
+          "zhTitle": "Anthropic 已验证的 Rattle 解析器中的三个 bug",
+          "zh": "博文指出 Anthropic 经验证的 Rattle 解析器存在三个 bug。",
+          "en": "A blog post reports three bugs in Anthropic's verified Rattle parser."
         },
         {
           "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
@@ -42,9 +42,9 @@
           "source": "Hacker News",
           "date": "2026-12-18",
           "ecosystems": [],
-          "zhTitle": "Redis 确认 GitHub 遭入侵：被劫持账户影响签名密钥",
-          "zh": "Redis 证实 GitHub 入侵事件波及包签名密钥。",
-          "en": "Redis confirms GitHub breach where hijacked accounts affected a package signing key."
+          "zhTitle": "Redis 确认 GitHub 被入侵：被劫持账户影响签名密钥",
+          "zh": "Redis 确认 GitHub 入侵事件，被劫持账户波及签名密钥。",
+          "en": "Redis confirms GitHub breach where hijacked accounts affected the signing key."
         },
         {
           "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
@@ -52,9 +52,9 @@
           "source": "Hacker News",
           "date": "2026-12-18",
           "ecosystems": [],
-          "zhTitle": "Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s",
-          "zh": "开源项目展示 3090 单卡上的推理速度。",
-          "en": "Show HN project reports 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)."
+          "zhTitle": "Show HN：单张 RTX 3090 上以 107.9 tok/s 运行 Mistral 5 Nano（95B）",
+          "zh": "该项目称单张 RTX 3090 跑 95B 模型达 107.9 tok/s。",
+          "en": "Project claims 107.9 tok/s running a 95B model on one RTX 3090."
         },
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -64,9 +64,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "保持人在回路：衡量人类对智能体介导的 AI 研究的监督",
-          "zh": "OpenAI 探讨如何衡量人类对智能体研究的监督。",
-          "en": "OpenAI examines measuring human oversight of agent-mediated AI research."
+          "zhTitle": "保持在环：衡量人类对智能体介导的 AI 研究的监督",
+          "zh": "OpenAI 发文衡量人类对智能体驱动的 AI 研究的监督。",
+          "en": "OpenAI measures human oversight of agent-mediated AI research."
         },
         {
           "title": "How we built Intelligent UI in ChatGPT",
@@ -76,8 +76,8 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "我们如何打造 ChatGPT 的 Intelligent UI",
-          "zh": "OpenAI 介绍 ChatGPT 智能界面的构建方式。",
+          "zhTitle": "我们如何在 ChatGPT 中构建 Intelligent UI",
+          "zh": "OpenAI 介绍 ChatGPT 中 Intelligent UI 的构建方式。",
           "en": "OpenAI explains how it built the Intelligent UI in ChatGPT."
         },
         {
@@ -88,8 +88,8 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "推出 GPT-Live-1.2，支持全双工视频",
-          "zh": "OpenAI 发布支持全双工视频的 GPT-Live-1.2。",
+          "zhTitle": "推出支持全双工视频的 GPT-Live-1.2",
+          "zh": "OpenAI 发布带全双工视频能力的 GPT-Live-1.2。",
           "en": "OpenAI introduces GPT-Live-1.2 with full-duplex video."
         },
         {
@@ -100,9 +100,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "一家小型财富管理公司如何把 ChatGPT、Codex 和 dots 用起来",
-          "zh": "客户案例：小财富公司应用 ChatGPT、Codex 与 dots。",
-          "en": "Customer story: a small wealth firm uses ChatGPT, Codex and dots."
+          "zhTitle": "一家小型财富管理公司如何用 ChatGPT、Codex 和 dots 开展工作",
+          "zh": "OpenAI 案例介绍小型财富管理公司如何使用其工具。",
+          "en": "OpenAI case study on a small wealth firm using its tools."
         },
         {
           "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -113,8 +113,8 @@
             "chatgpt"
           ],
           "zhTitle": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%",
-          "zh": "Qodo 借助该方案提速代码审查并省一半 token。",
-          "en": "Qodo reviews code 1.5x as fast with 50% fewer tokens."
+          "zh": "OpenAI 案例称 Qodo 代码审查更快且更省 token。",
+          "en": "OpenAI case study says Qodo reviews code faster with fewer tokens."
         },
         {
           "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -125,15 +125,65 @@
             "gemini-qwen",
             "local-llm"
           ],
-          "zhTitle": "最精良的 Qwen4 harness 适配器：单一 LoRA 适配器覆盖各推理层级的智能体编码",
-          "zh": "Qwen 发布单 LoRA 适配器，适配各推理层级的智能体编码。",
-          "en": "Qwen releases a single LoRA adapter for efficient agentic coding across reasoning levels."
+          "zhTitle": "Qwen4 harness 适配器：单个 LoRA 适配器在各推理级别实现高效智能体编程",
+          "zh": "HF 博文介绍用单个 LoRA 适配器覆盖各推理级别的方案。",
+          "en": "Hugging Face post on a single LoRA adapter for agentic coding."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日焦点：Anthropic 扩大 AI 研究防护措施，OpenAI 发布支持全双工视频的 GPT-Live-1.2 并谈智能体研究的人类监督；安全方面，Redis 确认 GitHub 入侵影响包签名密钥。开源侧，社区热议如何助力开放模型，更有单张 RTX 3090 跑 95B 模型达 107.9 tok/s 的展示。",
-      "rollupEn": "Today's focus: Anthropic expanded AI research safeguards while OpenAI launched GPT-Live-1.2 with full-duplex video and discussed human oversight of agent-mediated research; on security, Redis confirmed a GitHub breach affecting a package signing key. Open-source chatter centered on helping improve open models, plus a Show HN running a 95B model at 107.9 tok/s on one RTX 3090.",
+      "toolsNew": [
+        {
+          "id": "all-uncensored-ai",
+          "name": "All Uncensored Ai",
+          "repo": "51bodila/all-uncensored-ai",
+          "stars": 8014
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "all-uncensored-ai",
+          "name": "All Uncensored Ai",
+          "repo": "51bodila/all-uncensored-ai",
+          "stars": 8014,
+          "gain": 8014
+        },
+        {
+          "id": "freefall",
+          "name": "Freefall",
+          "repo": "walidboulanouar/freefall",
+          "stars": 31686,
+          "gain": 3965
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 195194,
+          "gain": 2060
+        },
+        {
+          "id": "dsh-go",
+          "name": "Dsh Go",
+          "repo": "ccch1mneyyy/dsh-Go",
+          "stars": 64278,
+          "gain": 1911
+        },
+        {
+          "id": "argus",
+          "name": "Argus",
+          "repo": "Ray-lea/Argus",
+          "stars": 26611,
+          "gain": 1491
+        },
+        {
+          "id": "skills",
+          "name": "Skills",
+          "repo": "mattpocock/skills",
+          "stars": 352378,
+          "gain": 1091
+        }
+      ],
+      "rollupZh": "今日焦点包括 Anthropic 扩大 AI 研究保障措施，以及 OpenAI 连发多条更新，涉及 Intelligent UI、GPT-Live-1.2 全双工视频和人类对智能体研究的监督。开源与社区方面，Redis 确认 GitHub 入侵事件，有人展示单卡 RTX 3090 达 107.9 tok/s 的运行方案，Qwen4 发布单一 LoRA 适配器。",
+      "rollupEn": "Today's highlights include Anthropic expanding AI research safeguards and OpenAI's updates on Intelligent UI, GPT-Live-1.2 full-duplex video, and human oversight of agent research. In open source and security, Redis confirmed a GitHub breach, a project demoed 107.9 tok/s on one RTX 3090, and Qwen4 shared a single LoRA adapter.",
       "failures": []
     },
     {
