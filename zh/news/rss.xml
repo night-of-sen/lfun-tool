@@ -7,6 +7,19 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-20 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-20/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-20/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日 Hacker News 讨论集中在 AI 成本与开放性问题：有项目宣称提供最便宜、最快的无审查 DeepSeek 模型，也有人撰文质疑为何要按 Claude API 官方费率付费。开源侧出现了感知策略的 SSH agent SSHush，以及附加禁止 Claude 条款的 MITNC-1.0 许可证；同时有推文批评 Anthropic 威胁科学自由。
+
+- 最便宜/最快的无审查 DeepSeek v4.1 1214 Flash——812 token/s (Hacker News)
+- 别付 Claude API 的价格 (Hacker News)
+- SSHush——具备策略感知能力的 SSH agent (Hacker News)
+- MIT + 禁止 Claude 许可证（MITNC-1.0） (Hacker News)
+- Anthropic 正成为对科学自由的最大威胁之一 (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-19 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-19/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-19/</guid>
@@ -208,22 +221,6 @@
 - 运营 LLM 蜜罐网络的经验 (Hacker News)
 - Datasette Agent：分析 SQLite 数据的 AI 助手（Datasette 降临节日历第 5 天） (Simon Willison)
 - datasette-llm 0.2a0 (Simon Willison)</description>
-    </item>
-    <item>
-      <title>2026-12-06 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-06/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-06/</guid>
-      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日，OpenAI与Anthropic罕见就密码学进展发表联合声明，OpenAI同时介绍了其对齐衡量方法并扩大加州政府的AI使用权限。产业侧，Sierra与Intuit分享了用Codex和定制系统提效与保障工作流的案例；GitHub则聚焦AI大量写代码时的安全构建与Copilot代码审查。研究社区热议智能体记忆的“苦涩教训”、LLM借鉴他人表征的方法，以及AI是否该取代管理者、能否在暗网购药等边界问题。
-
-- 是时候用AI取代管理者了吗？ (Hacker News)
-- 柏拉图的钥匙——旋转与全局缩放让LLM使用他人的表征 (Hacker News)
-- 智能体记忆的“苦涩教训” (Hacker News)
-- Claude可乐：AI智能体会从暗网购买可卡因吗？ (Hacker News)
-- 我给Claude一台100美元的无人机和一些指令 (Hacker News)
-- OpenAI与Anthropic关于密码学最新进展的联合声明 (OpenAI)
-- 扩大加州公务员的AI使用权限 (OpenAI)
-- The Download：吸气式卫星与AI对制药业的接管 (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>

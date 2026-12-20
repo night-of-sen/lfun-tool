@@ -7,6 +7,19 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-20 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-20/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-20/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s Hacker News chatter centers on AI cost and openness: one site touts the cheapest, fastest uncensored DeepSeek model, while a post questions paying Claude API rates. On the open-source side came SSHush, a policy-aware SSH agent, and MITNC-1.0, an MIT license with a no-Claude clause—plus a tweet calling Anthropic a threat to scientific freedom.
+
+- Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s (Hacker News)
+- Don&#39;t pay Claude API rates (Hacker News)
+- SSHush – a policy-aware SSH agent (Hacker News)
+- MIT + NO CLAUDE License (MITNC-1.0) (Hacker News)
+- Anthropic is becoming one of the greatest threats to scientific freedom (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-19 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-19/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-19/</guid>
@@ -208,22 +221,6 @@
 - Learnings from running an LLM honeypot network (Hacker News)
 - Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) (Simon Willison)
 - datasette-llm 0.2a0 (Simon Willison)</description>
-    </item>
-    <item>
-      <title>2026-12-06 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-06/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-06/</guid>
-      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI and Anthropic issued a rare joint statement on cryptography advances, as OpenAI also detailed its alignment measurement approach and widened AI access for California government staff. On the industry side, Sierra and Intuit shared how Codex and a custom system sped up work and secured workflows, while GitHub focused on secure development and multi-agent code review. Researchers debated the bitter lesson for agent memory, letting LLMs borrow others&#39; representations, and edge questions like replacing managers with AI or agents buying drugs on the dark web.
-
-- Time to Replace the Managers with AI? (Hacker News)
-- Plato&#39;s Key-a rotation and a global scale let an LLM use other&#39;s representations (Hacker News)
-- The bitter lesson for agent memory (Hacker News)
-- Claude Coke: Would Al agents buy cocaine from the dark web? (Hacker News)
-- I gave Claude a $100 drone and some instructions (Hacker News)
-- Joint statement from OpenAI and Anthropic on recent advances in cryptography (OpenAI)
-- Expanding AI access for California’s public servants (OpenAI)
-- The Download: Air-breathing satellites and AI&amp;#8217;s drug industry takeover (MIT Technology Review)</description>
     </item>
   </channel>
 </rss>
