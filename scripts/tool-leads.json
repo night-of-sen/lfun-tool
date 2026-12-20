@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:26:56.005Z",
+  "generatedAt": "2026-12-20T08:43:32.449Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8548,6 +8548,18 @@
     "all-uncensored-ai": {
       "en": "Lets users run a free, offline, uncensored AI on computer or phone with one command that sets up a model in Ollama.",
       "zh": "给想在电脑或手机本地运行私密 AI 的用户：一条命令在 Ollama 中检查设备并安装模型。"
+    },
+    "100x-engineer-skill": {
+      "en": "A skill for developers who want prompts turned into formally verified, production-ready code.",
+      "zh": "面向希望把提示词转为经形式化验证、可直接用于生产的代码的开发者。"
+    },
+    "models-dev": {
+      "en": "An open-source database of AI models for developers who need a shared reference on available models.",
+      "zh": "面向需要查阅模型信息的开发者，提供开源的 AI 模型数据库。"
+    },
+    "wsm": {
+      "en": "For developers who need Mac apps on Windows, WSM runs them in their own windows with Xcode, iOS Simulator and desktop integration.",
+      "zh": "给需在 Windows 运行 Mac 应用的用户：独立窗口运行，集成 Xcode 和 iOS 模拟器。"
     }
   }
 }

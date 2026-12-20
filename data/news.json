@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:15:50.283Z",
+  "updatedAt": "2026-12-20T08:45:54.719Z",
   "days": [
     {
       "date": "2026-12-20",
@@ -13,8 +13,8 @@
             "deepseek"
           ],
           "zhTitle": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash——812 token/s",
-          "zh": "该页面主打最便宜最快的无审查 DeepSeek v4.1 Flash，标称 812 token/s。",
-          "en": "Page pitches the cheapest, fastest uncensored DeepSeek v4.1 Flash at a claimed 812 tokens/s."
+          "zh": "算力站点列出无审查 DeepSeek v4.1 Flash 模型，标称 812 token/s。",
+          "en": "A compute marketplace lists an uncensored DeepSeek v4.1 Flash at 812 tokens/s."
         },
         {
           "title": "Don't pay Claude API rates",
@@ -24,9 +24,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "别付 Claude API 的价格",
-          "zh": "博客文章主张不要按 Claude API 的官方费率付费。",
-          "en": "A blog post arguing you shouldn't pay Claude API rates."
+          "zhTitle": "别按 Claude API 的价格付费",
+          "zh": "一篇博客探讨如何避免按 Claude API 官方费率付费。",
+          "en": "A blog post on avoiding paying Claude API's official rates."
         },
         {
           "title": "SSHush – a policy-aware SSH agent",
@@ -34,9 +34,9 @@
           "source": "Hacker News",
           "date": "2026-12-19",
           "ecosystems": [],
-          "zhTitle": "SSHush——具备策略感知能力的 SSH agent",
-          "zh": "SSHush 是一个带策略感知能力的 SSH agent 工具。",
-          "en": "SSHush is a policy-aware SSH agent."
+          "zhTitle": "SSHush——具备策略感知的 SSH agent",
+          "zh": "SSHush 是一个带策略感知功能的 SSH agent 工具。",
+          "en": "SSHush is a policy-aware SSH agent tool."
         },
         {
           "title": "MIT + NO CLAUDE License (MITNC-1.0)",
@@ -47,7 +47,7 @@
             "claude-code"
           ],
           "zhTitle": "MIT + 禁止 Claude 许可证（MITNC-1.0）",
-          "zh": "MITNC-1.0 在 MIT 许可证基础上追加禁止使用 Claude 的条款。",
+          "zh": "MITNC-1.0 在 MIT 条款上附加了禁止使用 Claude 的条款。",
           "en": "MITNC-1.0 adds a no-Claude clause on top of the MIT license."
         },
         {
@@ -58,15 +58,77 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Anthropic 正成为对科学自由的最大威胁之一",
-          "zh": "推文称 Anthropic 正成为对科学自由的最大威胁之一。",
-          "en": "A tweet argues Anthropic is becoming one of the greatest threats to scientific freedom."
+          "zhTitle": "Anthropic 正成为科学自由的最大威胁之一",
+          "zh": "一条推文称 Anthropic 正成为科学自由的最大威胁之一。",
+          "en": "A tweet argues Anthropic is becoming a major threat to scientific freedom."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日 Hacker News 讨论集中在 AI 成本与开放性问题：有项目宣称提供最便宜、最快的无审查 DeepSeek 模型，也有人撰文质疑为何要按 Claude API 官方费率付费。开源侧出现了感知策略的 SSH agent SSHush，以及附加禁止 Claude 条款的 MITNC-1.0 许可证；同时有推文批评 Anthropic 威胁科学自由。",
-      "rollupEn": "Today's Hacker News chatter centers on AI cost and openness: one site touts the cheapest, fastest uncensored DeepSeek model, while a post questions paying Claude API rates. On the open-source side came SSHush, a policy-aware SSH agent, and MITNC-1.0, an MIT license with a no-Claude clause—plus a tweet calling Anthropic a threat to scientific freedom.",
+      "toolsNew": [
+        {
+          "id": "100x-engineer-skill",
+          "name": "100x Engineer Skill",
+          "repo": "DeadInternetStudios/100x-engineer-skill",
+          "stars": 8159
+        },
+        {
+          "id": "wsm",
+          "name": "WSM",
+          "repo": "mxhm11cr/WSM",
+          "stars": 8037
+        },
+        {
+          "id": "models-dev",
+          "name": "Models.dev",
+          "repo": "anomalyco/models.dev",
+          "stars": 8005
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "100x-engineer-skill",
+          "name": "100x Engineer Skill",
+          "repo": "DeadInternetStudios/100x-engineer-skill",
+          "stars": 8159,
+          "gain": 8159
+        },
+        {
+          "id": "wsm",
+          "name": "WSM",
+          "repo": "mxhm11cr/WSM",
+          "stars": 8037,
+          "gain": 8037
+        },
+        {
+          "id": "models-dev",
+          "name": "Models.dev",
+          "repo": "anomalyco/models.dev",
+          "stars": 8005,
+          "gain": 8005
+        },
+        {
+          "id": "freefall",
+          "name": "Freefall",
+          "repo": "walidboulanouar/freefall",
+          "stars": 34655,
+          "gain": 2969
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 197471,
+          "gain": 2277
+        },
+        {
+          "id": "dsh-go",
+          "name": "Dsh Go",
+          "repo": "ccch1mneyyy/dsh-Go",
+          "stars": 66218,
+          "gain": 1940
+        }
+      ],
+      "rollupZh": "今日热议围绕模型成本与使用限制：有人介绍如何绕开 Claude API 官方费率，另有人推出在 MIT 许可证上附加“禁止使用 Claude”条款的 MITNC-1.0。工具侧出现带策略感知的 SSH agent「SSHush」，同时有站点标称提供 812 token/s 的无审查 DeepSeek 模型；一条推文则批评 Anthropic 威胁科学自由。",
+      "rollupEn": "Today's chatter centered on model costs and usage limits: a post on avoiding Claude API rates and a new MITNC-1.0 license that bans Claude usage on top of MIT terms. On the tooling side came SSHush, a policy-aware SSH agent, plus a site advertising an uncensored DeepSeek model at 812 tokens/s, while a tweet called Anthropic a threat to scientific freedom.",
       "failures": []
     },
     {

@@ -14956,5 +14956,26 @@
     "source": "README.md",
     "rawLength": 21893,
     "fetchedAt": "2026-12-19T08:24:46.494Z"
+  },
+  "100x-engineer-skill": {
+    "summary": "100x turns your requirements into invariants, rules that should stay true after every change. It uses formal verification to check them.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 25573,
+    "fetchedAt": "2026-12-20T08:41:23.746Z"
+  },
+  "wsm": {
+    "summary": "WSM brings Mac applications directly to your Windows desktop. Inspired by the app-focused workflow of WSL, it handles macOS setup, startup and background services for you. Open supported Mac apps from WSM, the Start menu or their shortcuts, and use them in individual windows alongside your Windows a…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21895,
+    "fetchedAt": "2026-12-20T08:42:26.041Z"
+  },
+  "models-dev": {
+    "summary": "Models.dev is a comprehensive open-source database of AI model specifications, pricing, and capabilities.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14297,
+    "fetchedAt": "2026-12-20T08:42:26.041Z"
   }
 }

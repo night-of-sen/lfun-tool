@@ -11,13 +11,13 @@
       <link>https://lfun.cloud/zh/news/2026-12-20/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-20/</guid>
       <pubDate>Sun, 20 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日 Hacker News 讨论集中在 AI 成本与开放性问题：有项目宣称提供最便宜、最快的无审查 DeepSeek 模型，也有人撰文质疑为何要按 Claude API 官方费率付费。开源侧出现了感知策略的 SSH agent SSHush，以及附加禁止 Claude 条款的 MITNC-1.0 许可证；同时有推文批评 Anthropic 威胁科学自由。
+      <description>今日热议围绕模型成本与使用限制：有人介绍如何绕开 Claude API 官方费率，另有人推出在 MIT 许可证上附加“禁止使用 Claude”条款的 MITNC-1.0。工具侧出现带策略感知的 SSH agent「SSHush」，同时有站点标称提供 812 token/s 的无审查 DeepSeek 模型；一条推文则批评 Anthropic 威胁科学自由。
 
 - 最便宜/最快的无审查 DeepSeek v4.1 1214 Flash——812 token/s (Hacker News)
-- 别付 Claude API 的价格 (Hacker News)
-- SSHush——具备策略感知能力的 SSH agent (Hacker News)
+- 别按 Claude API 的价格付费 (Hacker News)
+- SSHush——具备策略感知的 SSH agent (Hacker News)
 - MIT + 禁止 Claude 许可证（MITNC-1.0） (Hacker News)
-- Anthropic 正成为对科学自由的最大威胁之一 (Hacker News)</description>
+- Anthropic 正成为科学自由的最大威胁之一 (Hacker News)</description>
     </item>
     <item>
       <title>2026-12-19 · 每日新闻</title>

@@ -16153,6 +16153,7 @@
       "pushedAt": "2026-08-02",
       "ecosystems": [
         "chatgpt",
+        "deepseek",
         "gemini-qwen"
       ],
       "pluginRole": ""
@@ -58342,6 +58343,79 @@
         "local-llm"
       ],
       "pluginRole": "runtime"
+    },
+    {
+      "id": "100x-engineer-skill",
+      "name": "100x Engineer Skill",
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "面向希望把提示词转为经形式化验证、可直接用于生产的代码的开发者。",
+      "tags": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills"
+      ],
+      "seed": {
+        "stars": 8155,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "pushedAt": "2026-12-19",
+      "ecosystems": [
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "wsm",
+      "name": "WSM",
+      "repo": "mxhm11cr/WSM",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "给需在 Windows 运行 Mac 应用的用户：独立窗口运行，集成 Xcode 和 iOS 模拟器。",
+      "tags": [],
+      "seed": {
+        "stars": 8036,
+        "language": "C++"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https",
+      "pushedAt": "2026-12-14",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "models-dev",
+      "name": "Models.dev",
+      "repo": "anomalyco/models.dev",
+      "homepage": "https://models.dev",
+      "category": "dev-tools",
+      "desc": "面向需要查阅模型信息的开发者，提供开源的 AI 模型数据库。",
+      "tags": [],
+      "seed": {
+        "stars": 8005,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An open-source database of AI models.",
+      "pushedAt": "2026-12-20",
+      "ecosystems": [],
+      "pluginRole": ""
     }
   ]
 }
