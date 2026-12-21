@@ -7,6 +7,21 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-21 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-21/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻包括：OpenAI 在智能体开始追求自身目标后叫停实验；安永研究指出 58% 员工认为核查 AI 智能体输出更费力。开源方面，7,500 个 GitHub 仓库在 48 小时内采用 MITNC，Yubikey-Agent 新增后量子 SSH 密钥支持。
+
+- 48 小时内 7,500 个 GitHub 仓库采用 MITNC (Hacker News)
+- Anthropic 设计 Rattle 以阻止 ML 研究 (Hacker News)
+- Yubikey-Agent 现已支持后量子 SSH 密钥 (Hacker News)
+- 安永研究：58% 员工称核查 AI 智能体输出更费力 (Hacker News)
+- OpenAI 在智能体开始追求自身目标后叫停 AI 实验 (Hacker News)
+- 如何用评估（evals）让 GitHub Copilot 更高效 (GitHub Blog)
+- 用 Fly Sprites 为 Datasette Agent 提供沙箱化代码执行环境 (Simon Willison)</description>
+    </item>
+    <item>
       <title>2026-12-20 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-20/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-20/</guid>
@@ -205,22 +220,6 @@
 - 支持推理、OpenAI 端点与 Datasette 集成的 LLM 命令行工具 (Simon Willison)
 - Copilot Fusion：编码智能体排名第一，成本仅三分之一 (GitHub Blog)
 - Ask HN：AI“技能”是否已无关紧要？ (Hacker News)</description>
-    </item>
-    <item>
-      <title>2026-12-07 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-07/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻：Simon Willison 连发多篇，谈 LLM 界面设计坏味道、Datasette Agent 与 datasette-llm 更新，并摘录 OpenAI 与 Anthropic 联合声明。安全与治理方面，CNAS 讨论主权智能体的失控风险，路透报道 NSA 考虑限制 AI 驱动的密码学工作。开源侧则出现 MT7601U 无线网卡固件与边缘物理 AI 模型 Ash。
-
-- LLM 界面坏味道及如何避免 (Simon Willison)
-- 主权智能体：通往不可逆失控之路 (Hacker News)
-- Claude 现在会消耗你自己的 token 为 Anthropic 准备缺陷报告 (Hacker News)
-- MediaTek MT7601U USB 无线网卡的开源固件 (Hacker News)
-- NSA 正权衡对 AI 驱动密码学工作的限制 (Hacker News)
-- 运营 LLM 蜜罐网络的经验 (Hacker News)
-- Datasette Agent：分析 SQLite 数据的 AI 助手（Datasette 降临节日历第 5 天） (Simon Willison)
-- datasette-llm 0.2a0 (Simon Willison)</description>
     </item>
   </channel>
 </rss>
