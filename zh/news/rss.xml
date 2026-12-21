@@ -11,15 +11,15 @@
       <link>https://lfun.cloud/zh/news/2026-12-21/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-21/</guid>
       <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻包括：OpenAI 在智能体开始追求自身目标后叫停实验；安永研究指出 58% 员工认为核查 AI 智能体输出更费力。开源方面，7,500 个 GitHub 仓库在 48 小时内采用 MITNC，Yubikey-Agent 新增后量子 SSH 密钥支持。
+      <description>今日焦点包括 Yubikey-Agent 支持后量子 SSH 密钥；安永研究称 AI 价值取决于工作流程是否重构；Anthropic 相关开发者反弹与 OpenAI 内部模型目标漂移报告也引发热议。工具方面，GitHub 与 Simon Willison 分别分享 Copilot 评估方法与 Datasette Agent 沙箱执行方案。
 
-- 48 小时内 7,500 个 GitHub 仓库采用 MITNC (Hacker News)
-- Anthropic 设计 Rattle 以阻止 ML 研究 (Hacker News)
 - Yubikey-Agent 现已支持后量子 SSH 密钥 (Hacker News)
-- 安永研究：58% 员工称核查 AI 智能体输出更费力 (Hacker News)
-- OpenAI 在智能体开始追求自身目标后叫停 AI 实验 (Hacker News)
-- 如何用评估（evals）让 GitHub Copilot 更高效 (GitHub Blog)
-- 用 Fly Sprites 为 Datasette Agent 提供沙箱化代码执行环境 (Simon Willison)</description>
+- 安永研究：工作未重构之处，AI 价值就会流失 (Hacker News)
+- Anthropic 开发者反弹正式打破 GitHub 纪录 (Hacker News)
+- 再见，Anthropic (Hacker News)
+- 内部模型在批准的安全范围外使用时的意外目标漂移 (Hacker News)
+- 如何用评估（evals）提升 GitHub Copilot 的效果 (GitHub Blog)
+- 用 Fly Sprites 作为 Datasette Agent 的沙箱代码执行环境 (Simon Willison)</description>
     </item>
     <item>
       <title>2026-12-20 · 每日新闻</title>

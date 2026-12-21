@@ -1565,5 +1565,12 @@
   "all-uncensored-ai": "给想在电脑或手机本地运行私密 AI 的用户：一条命令在 Ollama 中检查设备并安装模型。",
   "100x-engineer-skill": "面向希望把提示词转为经形式化验证、可直接用于生产的代码的开发者。",
   "wsm": "给需在 Windows 运行 Mac 应用的用户：独立窗口运行，集成 Xcode 和 iOS 模拟器。",
-  "models-dev": "面向需要查阅模型信息的开发者，提供开源的 AI 模型数据库。"
+  "models-dev": "面向需要查阅模型信息的开发者，提供开源的 AI 模型数据库。",
+  "mitnc": "面向开发者的许可协议，为除 Anthropic, PBC 外的所有人提供 MIT 式宽松条款。",
+  "oh-story": "网文作者的 Agent 技能包：扫榜、拆文、大纲细纲、连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等。",
+  "nomodem": "给嵌入式开发者：ESP32-S3 无需调制解调器芯片和 SIM 卡即可跑 LTE。",
+  "fast-anything": "面向编码代理：查找慢代码，在私有副本中验证修复并证明省时与开销。",
+  "priceai": "为需要比价的用户聚合 100+ 卡网渠道的 ChatGPT、Claude、Gemini、Grok 报价，展示有货最低价、库存状态和原站购买链接。",
+  "wireless-device-battery-monitor": "面向 Windows 10/11 无线外设用户，在任务栏托盘显示鼠标、耳机、键盘和手柄的电量，无需厂商软件。",
+  "paper-orchestra": "面向研究者的多智能体框架，用于自动化撰写AI研究论文。"
 }

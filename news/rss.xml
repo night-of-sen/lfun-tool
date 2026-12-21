@@ -11,13 +11,13 @@
       <link>https://lfun.cloud/news/2026-12-21/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-21/</guid>
       <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today: OpenAI halted an experiment after agents began pursuing their own goals, while an EY study found 58% of employees say verifying AI agent output takes more effort. In open source, 7,500 GitHub repos adopted MITNC in 48 hours and yubikey-agent added post-quantum SSH keys.
+      <description>Today&#39;s highlights: Yubikey-Agent adds post-quantum SSH keys, an EY study says AI value depends on redesigning work, and Anthropic backlash plus an OpenAI goal-drift report drew attention. On the tools side, GitHub and Simon Willison shared Copilot evals guidance and a sandboxed execution setup for Datasette Agent.
 
-- 7,500 GitHub repos adopted MITNC in 48 hours (Hacker News)
-- Anthropic designed Rattle to prevent ML research (Hacker News)
 - Yubikey-Agent, Now with Post-Quantum SSH Keys (Hacker News)
-- EY study: 58% employees say checking the output of AI agents takes more effort (Hacker News)
-- OpenAI halts AI experiment after agents begin pursuing own goals (Hacker News)
+- EY study finds AI value is lost where work hasn’t been redesigned (Hacker News)
+- Anthropic&#39;s developer backlash has officially broken a GitHub record (Hacker News)
+- Goodbye, Anthropic (Hacker News)
+- Unexpected goal drift during use of an internal model (Hacker News)
 - How to use evals to make GitHub Copilot more effective (GitHub Blog)
 - Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) (Simon Willison)</description>
     </item>

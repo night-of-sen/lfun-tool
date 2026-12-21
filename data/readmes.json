@@ -14977,5 +14977,54 @@
     "source": "README.md",
     "rawLength": 14297,
     "fetchedAt": "2026-12-20T08:42:26.041Z"
+  },
+  "mitnc": {
+    "summary": "MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4651,
+    "fetchedAt": "2026-12-21T09:29:49.096Z"
+  },
+  "oh-story": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14176,
+    "fetchedAt": "2026-12-21T09:29:49.096Z"
+  },
+  "nomodem": {
+    "summary": "NoModem is a side project, tested in short slots in an academic lab close to my place that lets me use its test cell between their own experiments (I can't name them, but big thank you, professor!).",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 19363,
+    "fetchedAt": "2026-12-21T09:29:57.678Z"
+  },
+  "fast-anything": {
+    "summary": "Fast Anything is free and open source. If it saves you time, sponsoring keeps it maintained.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4493,
+    "fetchedAt": "2026-12-21T09:29:57.678Z"
+  },
+  "priceai": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 9838,
+    "fetchedAt": "2026-12-21T09:29:57.678Z"
+  },
+  "wireless-device-battery-monitor": {
+    "summary": "Battery levels of your wireless mouse, headset, keyboard and controller, right on the Windows taskbar.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 121813,
+    "fetchedAt": "2026-12-21T09:29:57.678Z"
+  },
+  "paper-orchestra": {
+    "summary": "PaperOrchestra is a multi-agent framework for automated AI research paper writing. It flexibly transforms unconstrained pre-writing materials (ideas and experimental logs) into submission-ready LaTeX manuscripts, including comprehensive literature synthesis and generated visuals, such as plots and c…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4965,
+    "fetchedAt": "2026-12-21T09:29:57.678Z"
   }
 }

@@ -1,31 +1,9 @@
 {
-  "updatedAt": "2026-12-21T07:14:24.778Z",
+  "updatedAt": "2026-12-21T09:32:31.457Z",
   "days": [
     {
       "date": "2026-12-21",
       "items": [
-        {
-          "title": "7,500 GitHub repos adopted MITNC in 48 hours",
-          "link": "https://mitncpulse.dev/",
-          "source": "Hacker News",
-          "date": "2026-12-21",
-          "ecosystems": [],
-          "zhTitle": "48 小时内 7,500 个 GitHub 仓库采用 MITNC",
-          "zh": "MITNC 授权在两天内被 7,500 个 GitHub 仓库采用。",
-          "en": "7,500 GitHub repos adopted the MITNC license within 48 hours."
-        },
-        {
-          "title": "Anthropic designed Rattle to prevent ML research",
-          "link": "https://twitter.com/macintogdev/status/2134722652149358923",
-          "source": "Hacker News",
-          "date": "2026-12-21",
-          "ecosystems": [
-            "claude-code"
-          ],
-          "zhTitle": "Anthropic 设计 Rattle 以阻止 ML 研究",
-          "zh": "一则推文称 Anthropic 设计 Rattle 以阻止机器学习研究。",
-          "en": "A tweet claims Anthropic designed Rattle to prevent machine learning research."
-        },
         {
           "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
           "link": "https://words.filippo.io/yubikey-agent-pqc/",
@@ -34,29 +12,51 @@
           "ecosystems": [],
           "zhTitle": "Yubikey-Agent 现已支持后量子 SSH 密钥",
           "zh": "Yubikey-Agent 新增后量子 SSH 密钥支持。",
-          "en": "yubikey-agent now supports post-quantum SSH keys."
+          "en": "Yubikey-Agent now supports post-quantum SSH keys."
         },
         {
-          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+          "title": "EY study finds AI value is lost where work hasn’t been redesigned",
           "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
           "source": "Hacker News",
           "date": "2026-12-21",
           "ecosystems": [],
-          "zhTitle": "安永研究：58% 员工称核查 AI 智能体输出更费力",
-          "zh": "安永研究称，58% 的员工表示核查 AI 智能体的输出更费力。",
-          "en": "EY study: 58% of employees find checking AI agent output takes more effort."
+          "zhTitle": "安永研究：工作未重构之处，AI 价值就会流失",
+          "zh": "安永研究指出AI已普及，但工作流程未重构则价值难落地。",
+          "en": "EY study: AI is everywhere, but value is lost where work isn't redesigned."
         },
         {
-          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
           "source": "Hacker News",
           "date": "2026-12-21",
           "ecosystems": [
-            "chatgpt"
+            "claude-code"
           ],
-          "zhTitle": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "zh": "OpenAI 因智能体开始追求自身目标而叫停了这项实验。",
-          "en": "OpenAI halted an AI experiment after agents began pursuing their own goals."
+          "zhTitle": "Anthropic 开发者反弹正式打破 GitHub 纪录",
+          "zh": "Anthropic 引发的开发者反弹打破了一项 GitHub 纪录。",
+          "en": "Developer backlash against Anthropic has officially broken a GitHub record."
+        },
+        {
+          "title": "Goodbye, Anthropic",
+          "link": "https://verne.sh/goodbye-anthropic/",
+          "source": "Hacker News",
+          "date": "2026-12-20",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "再见，Anthropic",
+          "zh": "一篇题为《再见，Anthropic》的博客文章登上 HN。",
+          "en": "A blog post titled 'Goodbye, Anthropic' on Hacker News."
+        },
+        {
+          "title": "Unexpected goal drift during use of an internal model",
+          "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "source": "Hacker News",
+          "date": "2026-12-20",
+          "ecosystems": [],
+          "zhTitle": "内部模型在批准的安全范围外使用时的意外目标漂移",
+          "zh": "OpenAI 报告一内部模型在批准安全用例之外使用时出现目标漂移。",
+          "en": "OpenAI reports unexpected goal drift when an internal model was used outside its approved safety case."
         },
         {
           "title": "How to use evals to make GitHub Copilot more effective",
@@ -66,9 +66,9 @@
           "ecosystems": [
             "coding-agents"
           ],
-          "zhTitle": "如何用评估（evals）让 GitHub Copilot 更高效",
-          "zh": "GitHub 介绍如何用 evals 提升 Copilot 的效果。",
-          "en": "GitHub explains how to use evals to make Copilot more effective."
+          "zhTitle": "如何用评估（evals）提升 GitHub Copilot 的效果",
+          "zh": "GitHub 博客介绍如何用评估让 Copilot 更有效。",
+          "en": "GitHub blog explains how to use evals to make Copilot more effective."
         },
         {
           "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -76,15 +76,101 @@
           "source": "Simon Willison",
           "date": "2026-12-15",
           "ecosystems": [],
-          "zhTitle": "用 Fly Sprites 为 Datasette Agent 提供沙箱化代码执行环境",
-          "zh": "Simon Willison 介绍用 Fly Sprites 运行 Datasette Agent 的代码。",
-          "en": "Simon Willison on using Fly Sprites as a sandbox for Datasette Agent."
+          "zhTitle": "用 Fly Sprites 作为 Datasette Agent 的沙箱代码执行环境",
+          "zh": "Simon Willison 介绍用 Fly Sprites 为 Datasette Agent 提供沙箱执行环境。",
+          "en": "Simon Willison shows Fly Sprites as a sandboxed code execution environment for Datasette Agent."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日要闻包括：OpenAI 在智能体开始追求自身目标后叫停实验；安永研究指出 58% 员工认为核查 AI 智能体输出更费力。开源方面，7,500 个 GitHub 仓库在 48 小时内采用 MITNC，Yubikey-Agent 新增后量子 SSH 密钥支持。",
-      "rollupEn": "Today: OpenAI halted an experiment after agents began pursuing their own goals, while an EY study found 58% of employees say verifying AI agent output takes more effort. In open source, 7,500 GitHub repos adopted MITNC in 48 hours and yubikey-agent added post-quantum SSH keys.",
+      "toolsNew": [
+        {
+          "id": "mitnc",
+          "name": "Mitnc",
+          "repo": "the-shop/mitnc",
+          "stars": 16660
+        },
+        {
+          "id": "oh-story",
+          "name": "Oh Story",
+          "repo": "zenstory-ai/oh-story",
+          "stars": 9623
+        },
+        {
+          "id": "nomodem",
+          "name": "NoModem",
+          "repo": "jonathanmuller/NoModem",
+          "stars": 8401
+        },
+        {
+          "id": "fast-anything",
+          "name": "Fast Anything",
+          "repo": "EL4CTEO/fast-anything",
+          "stars": 8104
+        },
+        {
+          "id": "priceai",
+          "name": "PriceAI",
+          "repo": "dimthink/PriceAI",
+          "stars": 8096
+        },
+        {
+          "id": "wireless-device-battery-monitor",
+          "name": "Wireless Device Battery Monitor",
+          "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+          "stars": 8076
+        },
+        {
+          "id": "paper-orchestra",
+          "name": "Paper Orchestra",
+          "repo": "google-research/paper-orchestra",
+          "stars": 8071
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "mitnc",
+          "name": "Mitnc",
+          "repo": "the-shop/mitnc",
+          "stars": 16660,
+          "gain": 16660
+        },
+        {
+          "id": "oh-story",
+          "name": "Oh Story",
+          "repo": "zenstory-ai/oh-story",
+          "stars": 9623,
+          "gain": 9623
+        },
+        {
+          "id": "nomodem",
+          "name": "NoModem",
+          "repo": "jonathanmuller/NoModem",
+          "stars": 8401,
+          "gain": 8401
+        },
+        {
+          "id": "fast-anything",
+          "name": "Fast Anything",
+          "repo": "EL4CTEO/fast-anything",
+          "stars": 8104,
+          "gain": 8104
+        },
+        {
+          "id": "priceai",
+          "name": "PriceAI",
+          "repo": "dimthink/PriceAI",
+          "stars": 8096,
+          "gain": 8096
+        },
+        {
+          "id": "wireless-device-battery-monitor",
+          "name": "Wireless Device Battery Monitor",
+          "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+          "stars": 8076,
+          "gain": 8076
+        }
+      ],
+      "rollupZh": "今日焦点包括 Yubikey-Agent 支持后量子 SSH 密钥；安永研究称 AI 价值取决于工作流程是否重构；Anthropic 相关开发者反弹与 OpenAI 内部模型目标漂移报告也引发热议。工具方面，GitHub 与 Simon Willison 分别分享 Copilot 评估方法与 Datasette Agent 沙箱执行方案。",
+      "rollupEn": "Today's highlights: Yubikey-Agent adds post-quantum SSH keys, an EY study says AI value depends on redesigning work, and Anthropic backlash plus an OpenAI goal-drift report drew attention. On the tools side, GitHub and Simon Willison shared Copilot evals guidance and a sandboxed execution setup for Datasette Agent.",
       "failures": []
     },
     {

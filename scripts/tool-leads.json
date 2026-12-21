@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:43:32.449Z",
+  "generatedAt": "2026-12-21T09:32:07.744Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8560,6 +8560,34 @@
     "wsm": {
       "en": "For developers who need Mac apps on Windows, WSM runs them in their own windows with Xcode, iOS Simulator and desktop integration.",
       "zh": "给需在 Windows 运行 Mac 应用的用户：独立窗口运行，集成 Xcode 和 iOS 模拟器。"
+    },
+    "mitnc": {
+      "en": "A permissive MIT-style license for developers, granting MIT terms to all users except Anthropic, PBC.",
+      "zh": "面向开发者的许可协议，为除 Anthropic, PBC 外的所有人提供 MIT 式宽松条款。"
+    },
+    "oh-story": {
+      "en": "Agent skill pack for web novel writers: market scanning, analysis, outlines, serialization, foreshadowing tracking, AI-tone removal, cover generation; works with Claude Code / Codex.",
+      "zh": "网文作者的 Agent 技能包：扫榜、拆文、大纲细纲、连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等。"
+    },
+    "nomodem": {
+      "en": "Lets embedded developers run LTE on a $5 ESP32-S3 with no modem chip or SIM, using the Wi-Fi radio and a SoftSIM.",
+      "zh": "给嵌入式开发者：ESP32-S3 无需调制解调器芯片和 SIM 卡即可跑 LTE。"
+    },
+    "priceai": {
+      "en": "For buyers comparing AI subscription prices, PriceAI aggregates 100+ card-shop channels for ChatGPT, Claude, Gemini and Grok, showing lowest in-stock prices and stock status.",
+      "zh": "为需要比价的用户聚合 100+ 卡网渠道的 ChatGPT、Claude、Gemini、Grok 报价，展示有货最低价、库存状态和原站购买链接。"
+    },
+    "fast-anything": {
+      "en": "For coding agents and developers: find slow code, test a fix in a private copy, and prove time saved with diff and memory cost.",
+      "zh": "面向编码代理：查找慢代码，在私有副本中验证修复并证明省时与开销。"
+    },
+    "paper-orchestra": {
+      "en": "PaperOrchestra is a multi-agent framework that helps researchers automate AI research paper writing.",
+      "zh": "面向研究者的多智能体框架，用于自动化撰写AI研究论文。"
+    },
+    "wireless-device-battery-monitor": {
+      "en": "For Windows 10/11 users with wireless peripherals, it shows mouse, headset, keyboard and controller battery levels in the taskbar tray.",
+      "zh": "面向 Windows 10/11 无线外设用户，在任务栏托盘显示鼠标、耳机、键盘和手柄的电量，无需厂商软件。"
     }
   }
 }
