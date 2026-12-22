@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-12-21T09:32:31.457Z",
+  "updatedAt": "2026-12-22T07:30:52.797Z",
   "days": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Claude 未获“Defense Access”便拒绝完成我自家网站的 XSS 审计",
+          "zh": "用户称 Claude 因缺少“Defense Access”中止对自家网站的 XSS 审计。",
+          "en": "User reports Claude halts an XSS audit of their own site without \"Defense Access.\""
+        },
+        {
+          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "link": "https://github.com/day50-dev/unrefuse",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "ecosystems": [
+            "claude-code",
+            "coding-agents"
+          ],
+          "zhTitle": "Show HN：遭遇拒答时自动切换的 Pi、Claude Code 与 OpenCode 插件",
+          "zh": "插件在编码代理拒答时自动切换到其他模型。",
+          "en": "A plugin that switches models when Claude Code, Pi or OpenCode refuses."
+        },
+        {
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "link": "https://news.ycombinator.com/item?id=51000903",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Anthropic 与 Opus 5.6 的安全防护阻止用户研究自家家谱",
+          "zh": "HN 讨论：Opus 5.6 防护机制拦下自家家谱调研。",
+          "en": "HN discussion: Opus 5.6 safeguards block researching one's own family tree."
+        },
+        {
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "ecosystems": [
+            "claude-code",
+            "deepseek"
+          ],
+          "zhTitle": "DeepSeek 的低价或促使 Anthropic 影响政府监管",
+          "zh": "博客认为 DeepSeek 低价可能推动 Anthropic 影响监管。",
+          "en": "Blog argues DeepSeek pricing may push Anthropic to influence regulation."
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Simon Willison",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Claude 5.6 Sonnet 与 Opus——前提是 Anthropic 让你用得成",
+          "zh": "Simon Willison 评述 Claude 5.6 Sonnet/Opus 的使用限制。",
+          "en": "Simon Willison reviews Claude 5.6 Sonnet and Opus, noting access restrictions."
+        },
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "借助 DFlash2 草案模型，LFM3 在笔记本与手机上最高提速 4.5 倍",
+          "zh": "Liquid AI 用 DFlash2 让 LFM3 端侧提速最多 4.5 倍。",
+          "en": "Liquid AI's DFlash2 drafters speed up LFM3 on laptops and phones up to 4.5x."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "Hugging Face",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上代理式控制 Microduck",
+          "zh": "NVIDIA 展示在 Isaac Sim 与 Jetson Orin Nano 上代理控制机器鸭。",
+          "en": "NVIDIA demos agentic control of Microduck in Isaac Sim and on Jetson Orin Nano."
+        },
+        {
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "source": "GitHub Blog",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "claude-code",
+            "coding-agents"
+          ],
+          "zhTitle": "GitHub 员工每天都在用的 Copilot 技能",
+          "zh": "GitHub 公布内部员工日常使用的 Copilot 技能清单。",
+          "en": "GitHub shares the Copilot skills its employees use daily."
+        },
+        {
+          "title": "Introducing OpenAI Voyager",
+          "link": "https://openai.com/index/voyager",
+          "source": "OpenAI",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "OpenAI 推出 Voyager",
+          "zh": "OpenAI 发布新产品 Voyager。",
+          "en": "OpenAI introduces Voyager."
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "link": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "GPT-Ada 助力物理学家推进困扰数十年的难题",
+          "zh": "OpenAI 称 GPT-Ada 帮助物理学家攻克多年难题。",
+          "en": "OpenAI says GPT-Ada helps physicists tackle decades-old problems."
+        },
+        {
+          "title": "The next generation of game development",
+          "link": "https://openai.com/index/next-generation-game-development",
+          "source": "OpenAI",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "下一代游戏开发",
+          "zh": "OpenAI 发布下一代游戏开发相关内容。",
+          "en": "OpenAI posts about the next generation of game development."
+        },
+        {
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "source": "OpenAI",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "Hebbia 借助 GPT-6.3 将得出正确答案的步骤减少 40%",
+          "zh": "Hebbia 用 GPT-6.3 把得到正确答案的步骤减少 40%。",
+          "en": "Hebbia cuts steps to the right answer by 40% with GPT-6.3."
+        },
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "source": "OpenAI",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "推出 GPT-6.2 Cyber 及 Daybreak 中的网络安全关键模型",
+          "zh": "OpenAI 发布 GPT-6.2 Cyber 与 Daybreak 的网络安全模型。",
+          "en": "OpenAI launches GPT-6.2 Cyber and cyber-critical models in Daybreak."
+        }
+      ],
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日 HN 热议 Claude 5.6 系列的安全防护与访问限制，多位用户反映其在合法自查场景下仍被拦下，并出现绕过拒答的自动切换插件。OpenAI 方面密集发布：GPT-6.2 Cyber 网络安全模型、Voyager 新品与游戏开发主题内容，并展示 GPT-Ada 在物理研究上的应用。开源端 Liquid AI 的 DFlash2 让 LFM3 在端侧最高提速 4.5 倍。",
+      "rollupEn": "Hacker News buzzes over Claude 5.6's safeguards and access limits, with users reporting blocked legitimate audits and a plugin that switches models on refusals. OpenAI shipped a batch of announcements, including GPT-6.2 Cyber, Voyager, game development content, and GPT-Ada physics results. On the open-source side, Liquid AI's DFlash2 speeds up LFM3 on-device by up to 4.5x.",
+      "failures": []
+    },
     {
       "date": "2026-12-21",
       "items": [
@@ -7945,350 +8114,6 @@
       ],
       "rollupZh": "今日热点集中在 Hacker News：一条帖子征集可自学的实用 AI 技能，另有报道称英伟达通过资助 AI 初创公司购买其 GPU 制造稀缺。产品与企业动态方面，OpenAI 推出 ChatGPT 钱包，GitHub 发布跨智能体技能指南，多家公司披露用 Codex 提效。",
       "rollupEn": "Today's highlights center on Hacker News: a thread asks which concrete AI skills to learn independently, while a report alleges Nvidia funded AI startups to buy its GPUs and engineer scarcity. On the product side, OpenAI launched ChatGPT Wallet, GitHub published a guide to portable agent skills, and several firms shared how Codex speeds their work.",
-      "failures": []
-    },
-    {
-      "date": "2026-11-13",
-      "items": [
-        {
-          "title": "Claude Is Down",
-          "link": "https://status.claude.com/history",
-          "source": "Hacker News",
-          "date": "2026-11-13",
-          "zhTitle": "Claude 服务中断",
-          "zh": "Claude 服务出现宕机。",
-          "en": "Claude is down."
-        },
-        {
-          "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-          "link": "https://status.claude.com/incidents/nn11wk485zfn",
-          "source": "Hacker News",
-          "date": "2026-11-13",
-          "zhTitle": "claude.ai、Claude Code 与 platform.claude.com 错误率升高",
-          "zh": "多个 Claude 服务错误率升高。",
-          "en": "Elevated errors affect claude.ai, Claude Code, and platform.claude.com."
-        },
-        {
-          "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-          "link": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
-          "source": "Hacker News",
-          "date": "2026-11-12",
-          "zhTitle": "Edge0-145B：在你自己的电脑上实现前沿 AI 能力",
-          "zh": "Edge0-145B 主打在个人电脑上提供前沿 AI 能力。",
-          "en": "Edge0-145B brings frontier AI capabilities to your own computer."
-        },
-        {
-          "title": "Build once, run on any agent: A practical guide to agent skills",
-          "link": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-          "source": "GitHub Blog",
-          "date": "2026-11-12",
-          "zhTitle": "一次构建，随处运行：智能体技能实用指南",
-          "zh": "GitHub 发布智能体技能跨平台构建指南。",
-          "en": "A practical guide to building agent skills that run on any agent."
-        },
-        {
-          "title": "Foundation Models framework",
-          "link": "https://developer.apple.com/foundation-models-framework/",
-          "source": "Hacker News",
-          "date": "2026-11-12",
-          "zhTitle": "Foundation Models 框架",
-          "zh": "苹果开发者网站发布基础模型框架页面。",
-          "en": "Foundation Models framework on Apple's developer site."
-        },
-        {
-          "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-          "link": "https://openai.com/business/customer-stories/amplitude",
-          "source": "OpenAI",
-          "date": "2026-11-12",
-          "zhTitle": "Amplitude 如何借助 OpenAI 在 1–2 天内交付产品改进",
-          "zh": "Amplitude 借助 OpenAI 加快产品改进交付。",
-          "en": "How Amplitude ships product improvements in 1–2 days with OpenAI."
-        },
-        {
-          "title": "Gemini 4 Hydrogen and Orchestrator",
-          "link": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
-          "source": "Hacker News",
-          "date": "2026-11-12",
-          "zhTitle": "Gemini 4 Hydrogen 与 Orchestrator",
-          "zh": "博客介绍 Gemini 4 Hydrogen 与 Orchestrator。",
-          "en": "Gemini 4 Hydrogen and Orchestrator on the Antigravity blog."
-        },
-        {
-          "title": "Gondola doubles revenue as its team builds more with Codex",
-          "link": "https://openai.com/business/customer-stories/gondola",
-          "source": "OpenAI",
-          "date": "2026-11-12",
-          "zhTitle": "Gondola 收入翻倍，团队用 Codex 构建更多",
-          "zh": "Gondola 借助 Codex 让团队构建更多并实现收入翻倍。",
-          "en": "Gondola doubles revenue as its team builds more with Codex."
-        },
-        {
-          "title": "Holiday Extras is rethinking what it can build with Codex",
-          "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-          "source": "OpenAI",
-          "date": "2026-11-12",
-          "zhTitle": "Holiday Extras 重新思考用 Codex 能构建什么",
-          "zh": "Holiday Extras 借 Codex 重新思考可构建的产品。",
-          "en": "Holiday Extras rethinks what it can build with Codex."
-        },
-        {
-          "title": "Supporting research on AI and children’s safety",
-          "link": "https://openai.com/index/children-first-declaration",
-          "source": "OpenAI",
-          "date": "2026-11-12",
-          "zhTitle": "支持 AI 与儿童安全研究",
-          "zh": "OpenAI 支持 AI 与儿童安全相关研究。",
-          "en": "Supporting research on AI and children’s safety."
-        },
-        {
-          "title": "Gilbert + Tobin rethinks the business of law with AI",
-          "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-          "source": "OpenAI",
-          "date": "2026-11-12",
-          "zhTitle": "Gilbert + Tobin 用 AI 重新思考法律业务",
-          "zh": "Gilbert + Tobin 用 AI 重新思考法律业务。",
-          "en": "Gilbert + Tobin rethinks the business of law with AI."
-        },
-        {
-          "title": "The Download: preserving minds and weighing open AI risks",
-          "link": "https://www.technologyreview.com/2026/11/11/1148424/the-download-preserving-minds-open-ai-risks/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-11",
-          "zhTitle": "The Download：保存心智与权衡开放 AI 风险",
-          "zh": "今日下载：保存心智并权衡开放 AI 风险。",
-          "en": "The Download: preserving minds and weighing open AI risks."
-        },
-        {
-          "title": "The Download: Pelosi’s successor targets AI and data centers face power woes",
-          "link": "https://www.technologyreview.com/2026/11/10/1148150/the-download-pelosi-successor-ai-regulation-data-center-backlash/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-10",
-          "zhTitle": "The Download：佩洛西继任者瞄准 AI，数据中心面临电力困境",
-          "zh": "佩洛西继任者关注 AI，数据中心遇电力难题。",
-          "en": "The Download: Pelosi’s successor targets AI; data centers face power woes."
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "t3code",
-          "name": "T3code",
-          "repo": "pingdotgg/t3code",
-          "stars": 58934
-        },
-        {
-          "id": "omniget",
-          "name": "Omniget",
-          "repo": "tonhowtf/omniget",
-          "stars": 14392
-        },
-        {
-          "id": "edge0",
-          "name": "Edge0",
-          "repo": "Edge0-AI/Edge0",
-          "stars": 10747
-        },
-        {
-          "id": "deepep",
-          "name": "DeepEP",
-          "repo": "deepseek-ai/DeepEP",
-          "stars": 10439
-        },
-        {
-          "id": "read-frog",
-          "name": "Read Frog",
-          "repo": "mengxi-ream/read-frog",
-          "stars": 10417
-        },
-        {
-          "id": "awesome-claude-skills-3",
-          "name": "Awesome Claude Skills",
-          "repo": "BehiSecc/awesome-claude-skills",
-          "stars": 10414
-        },
-        {
-          "id": "awesome-nanobanana-pro",
-          "name": "Awesome Nanobanana Pro",
-          "repo": "ZeroLu/awesome-nanobanana-pro",
-          "stars": 10393
-        },
-        {
-          "id": "autoclip",
-          "name": "Autoclip",
-          "repo": "zhouxiaoka/autoclip",
-          "stars": 10392
-        },
-        {
-          "id": "dsh-web",
-          "name": "Dsh Web",
-          "repo": "zhu1090093659/dsh-web",
-          "stars": 10390
-        },
-        {
-          "id": "browserskill",
-          "name": "BrowserSkill",
-          "repo": "Tencent/BrowserSkill",
-          "stars": 10369
-        },
-        {
-          "id": "pakeplus-ios",
-          "name": "PakePlus IOS",
-          "repo": "Sjj1024/PakePlus-iOS",
-          "stars": 10355
-        },
-        {
-          "id": "runanywhere-sdks",
-          "name": "Runanywhere Sdks",
-          "repo": "RunanywhereAI/runanywhere-sdks",
-          "stars": 10344
-        },
-        {
-          "id": "claurst",
-          "name": "Claurst",
-          "repo": "Kuberwastaken/claurst",
-          "stars": 10344
-        },
-        {
-          "id": "morphe-manager",
-          "name": "Morphe Manager",
-          "repo": "MorpheApp/morphe-manager",
-          "stars": 10343
-        },
-        {
-          "id": "claude-code-tips",
-          "name": "Claude Code Tips",
-          "repo": "ykdojo/claude-code-tips",
-          "stars": 10334
-        },
-        {
-          "id": "m3e-canvas",
-          "name": "M3e Canvas",
-          "repo": "lnkiai/m3e-canvas",
-          "stars": 10332
-        },
-        {
-          "id": "dashbeam",
-          "name": "Dashbeam",
-          "repo": "tonyantony300/dashbeam",
-          "stars": 10322
-        },
-        {
-          "id": "astrid",
-          "name": "Astrid",
-          "repo": "astrid-runtime/astrid",
-          "stars": 10292
-        },
-        {
-          "id": "infinite-canvas",
-          "name": "Infinite Canvas",
-          "repo": "basketikun/infinite-canvas",
-          "stars": 10289
-        },
-        {
-          "id": "pocket-tts",
-          "name": "Pocket Tts",
-          "repo": "kyutai-labs/pocket-tts",
-          "stars": 10287
-        },
-        {
-          "id": "spotifast",
-          "name": "Spotifast",
-          "repo": "crmne/spotifast",
-          "stars": 10287
-        },
-        {
-          "id": "awesome-gpt-image-2-2",
-          "name": "Awesome Gpt Image 2",
-          "repo": "YouMind-OpenLab/awesome-gpt-image-2",
-          "stars": 10282
-        },
-        {
-          "id": "niubigeo",
-          "name": "Niubigeo",
-          "repo": "Albert-Weasker/niubigeo",
-          "stars": 10247
-        },
-        {
-          "id": "plannotator",
-          "name": "Plannotator",
-          "repo": "backnotprop/plannotator",
-          "stars": 10234
-        },
-        {
-          "id": "ltx-2",
-          "name": "LTX 2",
-          "repo": "Lightricks/LTX-2",
-          "stars": 10218
-        },
-        {
-          "id": "oh-my-opencode-slim",
-          "name": "Oh My Opencode Slim",
-          "repo": "alvinunreal/oh-my-opencode-slim",
-          "stars": 10210
-        },
-        {
-          "id": "memorybear",
-          "name": "MemoryBear",
-          "repo": "SuanmoSuanyangTechnology/MemoryBear",
-          "stars": 10205
-        },
-        {
-          "id": "pixel-agents",
-          "name": "Pixel Agents",
-          "repo": "pixel-agents-hq/pixel-agents",
-          "stars": 10200
-        },
-        {
-          "id": "flowsint",
-          "name": "Flowsint",
-          "repo": "reconurge/flowsint",
-          "stars": 10168
-        },
-        {
-          "id": "gumroad",
-          "name": "Gumroad",
-          "repo": "antiwork/gumroad",
-          "stars": 10150
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "t3code",
-          "name": "T3code",
-          "repo": "pingdotgg/t3code",
-          "stars": 58934,
-          "gain": 58934
-        },
-        {
-          "id": "omniget",
-          "name": "Omniget",
-          "repo": "tonhowtf/omniget",
-          "stars": 14392,
-          "gain": 14392
-        },
-        {
-          "id": "edge0",
-          "name": "Edge0",
-          "repo": "Edge0-AI/Edge0",
-          "stars": 10747,
-          "gain": 10747
-        },
-        {
-          "id": "deepep",
-          "name": "DeepEP",
-          "repo": "deepseek-ai/DeepEP",
-          "stars": 10439,
-          "gain": 10439
-        },
-        {
-          "id": "read-frog",
-          "name": "Read Frog",
-          "repo": "mengxi-ream/read-frog",
-          "stars": 10417,
-          "gain": 10417
-        }
-      ],
-      "rollupZh": "今日要闻包括 Claude 服务宕机与错误率升高；Edge0-145B、Gemini 4 Hydrogen 与 Foundation Models 框架等 AI 产品动态；以及 OpenAI 客户案例和 AI 儿童安全研究、MIT 科技评论的 AI 议题。",
-      "rollupEn": "Today’s highlights include a Claude outage and elevated errors across Claude services; new AI offerings such as Edge0-145B, Gemini 4 Hydrogen, and the Foundation Models framework; plus OpenAI customer stories, AI children’s safety research, and MIT Technology Review’s AI coverage.",
       "failures": []
     }
   ]

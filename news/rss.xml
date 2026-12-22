@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-22 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-22/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Hacker News buzzes over Claude 5.6&#39;s safeguards and access limits, with users reporting blocked legitimate audits and a plugin that switches models on refusals. OpenAI shipped a batch of announcements, including GPT-6.2 Cyber, Voyager, game development content, and GPT-Ada physics results. On the open-source side, Liquid AI&#39;s DFlash2 speeds up LFM3 on-device by up to 4.5x.
+
+- Claude won&#39;t finish an XSS audit on my own website without &quot;Defense Access&quot; (Hacker News)
+- Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals (Hacker News)
+- Anthropic and Opus 5.6 safeguards block researching your own family tree (Hacker News)
+- DeepSeek prices may be causing Anthropic to influence government regulations (Hacker News)
+- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you (Simon Willison)
+- Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face)
+- From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face)
+- These are the Copilot skills GitHub employees use every day (GitHub Blog)</description>
+    </item>
+    <item>
       <title>2026-12-21 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-21/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-21/</guid>
@@ -204,22 +220,6 @@
 - Quoting Anthropic (Simon Willison)
 - I am curious about the anti-AI motivations (Hacker News)
 - Scaling a coordinated response to critical vulnerabilities (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-08 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-08/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today: debate continues over whether local LLM development has arrived, while GitHub claims Copilot Fusion ranks first among coding agents at one-third the cost. Hugging Face advances post-quantum SSH and universal harness adapters, and Simon Willison ships LLM CLI integrations plus datasette-llm 0.3a0.
-
-- Local LLM Development is here? (Hacker News)
-- Jeveration: A frozen vision-language model –&gt; 512 px image as one decision (Hacker News)
-- Asked coding agents to record the problems while working, they recorded nothing (Hacker News)
-- Millennium expands access to OpenAI models and expertise (OpenAI)
-- Post-quantum SSH on the Hub (Hugging Face)
-- The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) (Simon Willison)
-- Copilot Fusion: #1 among coding agents, at one-third the cost (GitHub Blog)
-- Ask HN: Is AI &quot;Skill&quot; Irrelevant? (Hacker News)</description>
     </item>
   </channel>
 </rss>

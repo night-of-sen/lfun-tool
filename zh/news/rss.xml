@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-22 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-22/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日 HN 热议 Claude 5.6 系列的安全防护与访问限制，多位用户反映其在合法自查场景下仍被拦下，并出现绕过拒答的自动切换插件。OpenAI 方面密集发布：GPT-6.2 Cyber 网络安全模型、Voyager 新品与游戏开发主题内容，并展示 GPT-Ada 在物理研究上的应用。开源端 Liquid AI 的 DFlash2 让 LFM3 在端侧最高提速 4.5 倍。
+
+- Claude 未获“Defense Access”便拒绝完成我自家网站的 XSS 审计 (Hacker News)
+- Show HN：遭遇拒答时自动切换的 Pi、Claude Code 与 OpenCode 插件 (Hacker News)
+- Anthropic 与 Opus 5.6 的安全防护阻止用户研究自家家谱 (Hacker News)
+- DeepSeek 的低价或促使 Anthropic 影响政府监管 (Hacker News)
+- Claude 5.6 Sonnet 与 Opus——前提是 Anthropic 让你用得成 (Simon Willison)
+- 借助 DFlash2 草案模型，LFM3 在笔记本与手机上最高提速 4.5 倍 (Hugging Face)
+- 从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上代理式控制 Microduck (Hugging Face)
+- GitHub 员工每天都在用的 Copilot 技能 (GitHub Blog)</description>
+    </item>
+    <item>
       <title>2026-12-21 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-21/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-21/</guid>
@@ -204,22 +220,6 @@
 - 引用Anthropic (Simon Willison)
 - 卡马克：我对反AI的动机感到好奇 (Hacker News)
 - 扩大对关键漏洞的协同响应 (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-08 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-08/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日看点：本地 LLM 开发是否成熟引发讨论，GitHub 称 Copilot Fusion 在编码智能体中以三分之一的成本排名第一。Hugging Face 推进 Hub 的后量子 SSH 与通用 harness 适配器，Simon Willison 则发布 LLM CLI 集成与 datasette-llm 0.3a0。
-
-- 本地 LLM 开发时代已到来？ (Hacker News)
-- Jeveration：冻结的视觉语言模型——把 512 像素图像作为一次决策 (Hacker News)
-- 让编码智能体记录工作问题，它们什么也没记录 (Hacker News)
-- Millennium 扩大对 OpenAI 模型与专业能力的获取 (OpenAI)
-- Hub 上的后量子 SSH (Hugging Face)
-- 支持推理、OpenAI 端点与 Datasette 集成的 LLM 命令行工具 (Simon Willison)
-- Copilot Fusion：编码智能体排名第一，成本仅三分之一 (GitHub Blog)
-- Ask HN：AI“技能”是否已无关紧要？ (Hacker News)</description>
     </item>
   </channel>
 </rss>
