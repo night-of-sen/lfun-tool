@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-22/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-22/</guid>
       <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日 HN 热议 Claude 5.6 系列的安全防护与访问限制，多位用户反映其在合法自查场景下仍被拦下，并出现绕过拒答的自动切换插件。OpenAI 方面密集发布：GPT-6.2 Cyber 网络安全模型、Voyager 新品与游戏开发主题内容，并展示 GPT-Ada 在物理研究上的应用。开源端 Liquid AI 的 DFlash2 让 LFM3 在端侧最高提速 4.5 倍。
+      <description>今日 HN 上多位用户抱怨 Anthropic 的 Claude 与 Opus 5.6 因安全防护频繁拒答，从自有网站 XSS 审计到家谱研究均受阻，甚至有人宣布退订 Max 并讨论迁移方案，还出现了遇拒答自动切换模型的插件。模型侧，OpenAI 发布 GPT-6.2 Cyber 与 Voyager，Liquid AI 用 DFlash2 让 LFM3 在端侧最高提速 4.5 倍。
 
-- Claude 未获“Defense Access”便拒绝完成我自家网站的 XSS 审计 (Hacker News)
-- Show HN：遭遇拒答时自动切换的 Pi、Claude Code 与 OpenCode 插件 (Hacker News)
-- Anthropic 与 Opus 5.6 的安全防护阻止用户研究自家家谱 (Hacker News)
-- DeepSeek 的低价或促使 Anthropic 影响政府监管 (Hacker News)
-- Claude 5.6 Sonnet 与 Opus——前提是 Anthropic 让你用得成 (Simon Willison)
-- 借助 DFlash2 草案模型，LFM3 在笔记本与手机上最高提速 4.5 倍 (Hugging Face)
-- 从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上代理式控制 Microduck (Hugging Face)
-- GitHub 员工每天都在用的 Copilot 技能 (GitHub Blog)</description>
+- 我要取消我的 Anthropic Max 订阅 (Hacker News)
+- Ask HN：你从 Claude Code 迁移到了什么？ (Hacker News)
+- Claude 不开“Defense Access”就不肯完成我自己网站的 XSS 审计 (Hacker News)
+- Show HN：Pi、Claude Code 与 OpenCode 插件，遭遇拒答时自动切换 (Hacker News)
+- Anthropic 与 Opus 5.6 的安全措施阻碍家谱研究 (Hacker News)
+- Claude 5.6 Sonnet 与 Opus：前提是 Anthropic 让你用得成 (Simon Willison)
+- DFlash2 草稿模型让 LFM3 在笔记本和手机上最高提速 4.5 倍 (Hugging Face)
+- From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-21 · 每日新闻</title>

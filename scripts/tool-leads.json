@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:32:07.744Z",
+  "generatedAt": "2026-12-22T09:32:02.733Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8588,6 +8588,14 @@
     "wireless-device-battery-monitor": {
       "en": "For Windows 10/11 users with wireless peripherals, it shows mouse, headset, keyboard and controller battery levels in the taskbar tray.",
       "zh": "面向 Windows 10/11 无线外设用户，在任务栏托盘显示鼠标、耳机、键盘和手柄的电量，无需厂商软件。"
+    },
+    "cinetic": {
+      "en": "For teams and creators who need cinematic launch films and motion design, generated from code and directed by a coding agent.",
+      "zh": "面向需要电影感发布影片与动态设计的创作者和团队，由编码智能体从代码直接生成。"
+    },
+    "popost": {
+      "en": "Popost helps creators turn links from TikTok, Instagram, and YouTube into editable video and image projects using AI agents.",
+      "zh": "Popost 帮创作者用 AI 智能体把 TikTok 等平台链接转成可编辑视频和图片项目。"
     }
   }
 }

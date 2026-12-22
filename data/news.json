@@ -1,20 +1,44 @@
 {
-  "updatedAt": "2026-12-22T07:30:52.797Z",
+  "updatedAt": "2026-12-22T09:32:33.468Z",
   "days": [
     {
       "date": "2026-12-22",
       "items": [
         {
-          "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "title": "I'm canceling my Anthropic Max subscription",
+          "link": "https://news.ycombinator.com/item?id=51002983",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "我要取消我的 Anthropic Max 订阅",
+          "zh": "用户发帖宣布退订 Anthropic Max 订阅。",
+          "en": "User announces canceling their Anthropic Max subscription."
+        },
+        {
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "link": "https://news.ycombinator.com/item?id=51002896",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Ask HN：你从 Claude Code 迁移到了什么？",
+          "zh": "HN 讨论从 Claude Code 转向的替代工具。",
+          "en": "HN users discuss alternatives they moved to from Claude Code."
+        },
+        {
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
           "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
           "source": "Hacker News",
           "date": "2026-12-22",
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Claude 未获“Defense Access”便拒绝完成我自家网站的 XSS 审计",
-          "zh": "用户称 Claude 因缺少“Defense Access”中止对自家网站的 XSS 审计。",
-          "en": "User reports Claude halts an XSS audit of their own site without \"Defense Access.\""
+          "zhTitle": "Claude 不开“Defense Access”就不肯完成我自己网站的 XSS 审计",
+          "zh": "作者称 Claude 需 Defense Access 才做自有站点 XSS 审计。",
+          "en": "Author says Claude won't finish an XSS audit of their own site without Defense Access."
         },
         {
           "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
@@ -25,9 +49,9 @@
             "claude-code",
             "coding-agents"
           ],
-          "zhTitle": "Show HN：遭遇拒答时自动切换的 Pi、Claude Code 与 OpenCode 插件",
-          "zh": "插件在编码代理拒答时自动切换到其他模型。",
-          "en": "A plugin that switches models when Claude Code, Pi or OpenCode refuses."
+          "zhTitle": "Show HN：Pi、Claude Code 与 OpenCode 插件，遭遇拒答时自动切换",
+          "zh": "一个在模型拒答时自动切换的插件。",
+          "en": "A plugin that switches models when refusals occur."
         },
         {
           "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
@@ -37,22 +61,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Anthropic 与 Opus 5.6 的安全防护阻止用户研究自家家谱",
-          "zh": "HN 讨论：Opus 5.6 防护机制拦下自家家谱调研。",
-          "en": "HN discussion: Opus 5.6 safeguards block researching one's own family tree."
-        },
-        {
-          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-          "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-          "source": "Hacker News",
-          "date": "2026-12-22",
-          "ecosystems": [
-            "claude-code",
-            "deepseek"
-          ],
-          "zhTitle": "DeepSeek 的低价或促使 Anthropic 影响政府监管",
-          "zh": "博客认为 DeepSeek 低价可能推动 Anthropic 影响监管。",
-          "en": "Blog argues DeepSeek pricing may push Anthropic to influence regulation."
+          "zhTitle": "Anthropic 与 Opus 5.6 的安全措施阻碍家谱研究",
+          "zh": "用户反映 Opus 5.6 防护阻止家谱研究。",
+          "en": "Anthropic and Opus 5.6 safeguards block researching one's own family tree."
         },
         {
           "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -62,9 +73,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Claude 5.6 Sonnet 与 Opus——前提是 Anthropic 让你用得成",
-          "zh": "Simon Willison 评述 Claude 5.6 Sonnet/Opus 的使用限制。",
-          "en": "Simon Willison reviews Claude 5.6 Sonnet and Opus, noting access restrictions."
+          "zhTitle": "Claude 5.6 Sonnet 与 Opus：前提是 Anthropic 让你用得成",
+          "zh": "Simon Willison 评述 Claude 5.6 Sonnet 与 Opus。",
+          "en": "Simon Willison reviews Claude 5.6 Sonnet and Opus, provided Anthropic lets them work for you."
         },
         {
           "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -74,9 +85,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "借助 DFlash2 草案模型，LFM3 在笔记本与手机上最高提速 4.5 倍",
-          "zh": "Liquid AI 用 DFlash2 让 LFM3 端侧提速最多 4.5 倍。",
-          "en": "Liquid AI's DFlash2 drafters speed up LFM3 on laptops and phones up to 4.5x."
+          "zhTitle": "DFlash2 草稿模型让 LFM3 在笔记本和手机上最高提速 4.5 倍",
+          "zh": "Liquid AI 用 DFlash2 草稿模型加速 LFM3 推理。",
+          "en": "Liquid AI speeds up LFM3 on laptops and phones up to 4.5x with DFlash2 drafters."
         },
         {
           "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -86,9 +97,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上代理式控制 Microduck",
-          "zh": "NVIDIA 展示在 Isaac Sim 与 Jetson Orin Nano 上代理控制机器鸭。",
-          "en": "NVIDIA demos agentic control of Microduck in Isaac Sim and on Jetson Orin Nano."
+          "zhTitle": null,
+          "zh": null,
+          "en": null
         },
         {
           "title": "These are the Copilot skills GitHub employees use every day",
@@ -100,8 +111,8 @@
             "coding-agents"
           ],
           "zhTitle": "GitHub 员工每天都在用的 Copilot 技能",
-          "zh": "GitHub 公布内部员工日常使用的 Copilot 技能清单。",
-          "en": "GitHub shares the Copilot skills its employees use daily."
+          "zh": "GitHub 分享员工日常使用的 Copilot 技能。",
+          "en": "GitHub shares the Copilot skills its employees use every day."
         },
         {
           "title": "Introducing OpenAI Voyager",
@@ -112,7 +123,7 @@
             "chatgpt"
           ],
           "zhTitle": "OpenAI 推出 Voyager",
-          "zh": "OpenAI 发布新产品 Voyager。",
+          "zh": "OpenAI 发布 Voyager。",
           "en": "OpenAI introduces Voyager."
         },
         {
@@ -123,9 +134,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "GPT-Ada 助力物理学家推进困扰数十年的难题",
-          "zh": "OpenAI 称 GPT-Ada 帮助物理学家攻克多年难题。",
-          "en": "OpenAI says GPT-Ada helps physicists tackle decades-old problems."
+          "zhTitle": "GPT-Ada 助力物理学家攻克数十年难题",
+          "zh": "OpenAI 称 GPT-Ada 协助物理研究。",
+          "en": "GPT-Ada helps physicists make progress on decades-old problems."
         },
         {
           "title": "The next generation of game development",
@@ -136,8 +147,8 @@
             "chatgpt"
           ],
           "zhTitle": "下一代游戏开发",
-          "zh": "OpenAI 发布下一代游戏开发相关内容。",
-          "en": "OpenAI posts about the next generation of game development."
+          "zh": "OpenAI 发布关于下一代游戏开发的内容。",
+          "en": "OpenAI posts on the next generation of game development."
         },
         {
           "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -147,9 +158,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "Hebbia 借助 GPT-6.3 将得出正确答案的步骤减少 40%",
-          "zh": "Hebbia 用 GPT-6.3 把得到正确答案的步骤减少 40%。",
-          "en": "Hebbia cuts steps to the right answer by 40% with GPT-6.3."
+          "zhTitle": "Hebbia 借助 GPT-6.3 将步骤减少 40% 得出正确答案",
+          "zh": "Hebbia 称用 GPT-6.3 减少 40% 步骤。",
+          "en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3."
         },
         {
           "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -159,15 +170,71 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "推出 GPT-6.2 Cyber 及 Daybreak 中的网络安全关键模型",
-          "zh": "OpenAI 发布 GPT-6.2 Cyber 与 Daybreak 的网络安全模型。",
-          "en": "OpenAI launches GPT-6.2 Cyber and cyber-critical models in Daybreak."
+          "zhTitle": "推出 GPT-6.2 Cyber 与 Daybreak 中的网络安全关键模型",
+          "zh": "OpenAI 发布 GPT-6.2 Cyber 及安全关键模型。",
+          "en": "OpenAI introduces GPT-6.2 Cyber and cyber-critical models in Daybreak."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日 HN 热议 Claude 5.6 系列的安全防护与访问限制，多位用户反映其在合法自查场景下仍被拦下，并出现绕过拒答的自动切换插件。OpenAI 方面密集发布：GPT-6.2 Cyber 网络安全模型、Voyager 新品与游戏开发主题内容，并展示 GPT-Ada 在物理研究上的应用。开源端 Liquid AI 的 DFlash2 让 LFM3 在端侧最高提速 4.5 倍。",
-      "rollupEn": "Hacker News buzzes over Claude 5.6's safeguards and access limits, with users reporting blocked legitimate audits and a plugin that switches models on refusals. OpenAI shipped a batch of announcements, including GPT-6.2 Cyber, Voyager, game development content, and GPT-Ada physics results. On the open-source side, Liquid AI's DFlash2 speeds up LFM3 on-device by up to 4.5x.",
+      "toolsNew": [
+        {
+          "id": "cinetic",
+          "name": "Cinetic",
+          "repo": "Leonxlnx/cinetic",
+          "stars": 9669
+        },
+        {
+          "id": "popost",
+          "name": "Popost",
+          "repo": "PopostAI/popost",
+          "stars": 8361
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "cinetic",
+          "name": "Cinetic",
+          "repo": "Leonxlnx/cinetic",
+          "stars": 9669,
+          "gain": 9669
+        },
+        {
+          "id": "popost",
+          "name": "Popost",
+          "repo": "PopostAI/popost",
+          "stars": 8361,
+          "gain": 8361
+        },
+        {
+          "id": "mitnc",
+          "name": "Mitnc",
+          "repo": "the-shop/mitnc",
+          "stars": 20745,
+          "gain": 4085
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 203522,
+          "gain": 2907
+        },
+        {
+          "id": "freefall",
+          "name": "Freefall",
+          "repo": "walidboulanouar/freefall",
+          "stars": 39221,
+          "gain": 2002
+        },
+        {
+          "id": "argus",
+          "name": "Argus",
+          "repo": "Ray-lea/Argus",
+          "stars": 31970,
+          "gain": 1858
+        }
+      ],
+      "rollupZh": "今日 HN 上多位用户抱怨 Anthropic 的 Claude 与 Opus 5.6 因安全防护频繁拒答，从自有网站 XSS 审计到家谱研究均受阻，甚至有人宣布退订 Max 并讨论迁移方案，还出现了遇拒答自动切换模型的插件。模型侧，OpenAI 发布 GPT-6.2 Cyber 与 Voyager，Liquid AI 用 DFlash2 让 LFM3 在端侧最高提速 4.5 倍。",
+      "rollupEn": "On HN, users complained that Anthropic's Claude and Opus 5.6 safeguards block tasks like auditing their own site or researching family trees, prompting Max cancellations, migration threads, and a plugin that switches models on refusals. Meanwhile OpenAI shipped GPT-6.2 Cyber and Voyager, and Liquid AI's DFlash2 speeds up LFM3 up to 4.5x on-device.",
       "failures": []
     },
     {

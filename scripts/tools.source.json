@@ -8580,8 +8580,10 @@
       "platforms": [],
       "caution": "",
       "pushedAt": "2025-09-19",
-      "ecosystems": [],
-      "pluginRole": "cli"
+      "ecosystems": [
+        "browser-gui"
+      ],
+      "pluginRole": "browser"
     },
     {
       "id": "mcp-servers",
@@ -33913,7 +33915,7 @@
       "name": "EverOS",
       "repo": "EverMind-AI/EverOS",
       "homepage": "https://evermind.ai/everos",
-      "category": "ai-agents",
+      "category": "ai-models",
       "desc": "给 AI 智能体的可移植记忆层：本地优先、Markdown 原生、用户自有，可跨应用持续演进。",
       "tags": [
         "agent-memory",
@@ -33935,10 +33937,10 @@
       "ecosystems": [
         "claude-code",
         "chatgpt",
-        "coding-agents",
+        "deepseek",
         "openclaw"
       ],
-      "pluginRole": "cli"
+      "pluginRole": "skill"
     },
     {
       "id": "leann",
@@ -39083,7 +39085,7 @@
       "name": "Niubigeo",
       "repo": "Albert-Weasker/niubigeo",
       "homepage": "https://niubigeo.ai/",
-      "category": "dev-tools",
+      "category": "dev-frameworks",
       "desc": "面向需要跟踪AI平台品牌呈现的团队，提供开源AI品牌可见度与竞品报告。",
       "tags": [],
       "seed": {
@@ -58426,7 +58428,7 @@
       "name": "Mitnc",
       "repo": "the-shop/mitnc",
       "homepage": "",
-      "category": "dev-tools",
+      "category": "learning-lists",
       "desc": "面向开发者的许可协议，为除 Anthropic, PBC 外的所有人提供 MIT 式宽松条款。",
       "tags": [],
       "seed": {
@@ -58610,6 +58612,69 @@
         "workflows"
       ],
       "pluginRole": "workflow"
+    },
+    {
+      "id": "cinetic",
+      "name": "Cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "面向需要电影感发布影片与动态设计的创作者和团队，由编码智能体从代码直接生成。",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video"
+      ],
+      "seed": {
+        "stars": 9647,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "pushedAt": "2026-12-19",
+      "ecosystems": [
+        "claude-code",
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "popost",
+      "name": "Popost",
+      "repo": "PopostAI/popost",
+      "homepage": "https://popost.ai",
+      "category": "ai-agents",
+      "desc": "Popost 帮创作者用 AI 智能体把 TikTok 等平台链接转成可编辑视频和图片项目。",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator"
+      ],
+      "seed": {
+        "stars": 8351,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "cli",
+        "online",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for ",
+      "pushedAt": "2026-12-20",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": "skill"
     }
   ]
 }

@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/news/2026-12-22/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-22/</guid>
       <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Hacker News buzzes over Claude 5.6&#39;s safeguards and access limits, with users reporting blocked legitimate audits and a plugin that switches models on refusals. OpenAI shipped a batch of announcements, including GPT-6.2 Cyber, Voyager, game development content, and GPT-Ada physics results. On the open-source side, Liquid AI&#39;s DFlash2 speeds up LFM3 on-device by up to 4.5x.
+      <description>On HN, users complained that Anthropic&#39;s Claude and Opus 5.6 safeguards block tasks like auditing their own site or researching family trees, prompting Max cancellations, migration threads, and a plugin that switches models on refusals. Meanwhile OpenAI shipped GPT-6.2 Cyber and Voyager, and Liquid AI&#39;s DFlash2 speeds up LFM3 up to 4.5x on-device.
 
-- Claude won&#39;t finish an XSS audit on my own website without &quot;Defense Access&quot; (Hacker News)
+- I&#39;m canceling my Anthropic Max subscription (Hacker News)
+- Ask HN: Where did you move to from Claude Code (Hacker News)
+- Claude won&#39;t finish an XSS audit on my own website without “Defense Access” (Hacker News)
 - Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals (Hacker News)
 - Anthropic and Opus 5.6 safeguards block researching your own family tree (Hacker News)
-- DeepSeek prices may be causing Anthropic to influence government regulations (Hacker News)
 - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you (Simon Willison)
 - Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face)
-- From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face)
-- These are the Copilot skills GitHub employees use every day (GitHub Blog)</description>
+- From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-21 · Daily News</title>
