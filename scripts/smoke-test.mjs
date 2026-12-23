@@ -190,7 +190,8 @@ check("/explore/ 分页条显示总页数", getEl("pager").innerHTML.includes("�
 
 getEl("source-filter").value = "community";
 getEl("source-filter").dispatch("change");
-check("筛选社区开发者投稿数", renderedCards(), items.filter((t) => t.approved).length);
+const communityCount = items.filter((t) => t.approved).length;
+check("筛选社区开发者投稿数", renderedCards(), Math.min(24, communityCount));
 getEl("source-filter").value = "all";
 getEl("source-filter").dispatch("change");
 
