@@ -101,10 +101,11 @@ async function fetchApproved() {
   let lastErr = null;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
-      const sep = APPROVED_URL.includes("?") ? "&" : "?";
-      const url = APPROVED_URL + sep + "_=" + Date.now();
-      const res = await fetch(url, {
-        headers: { "User-Agent": "lfun-tool-sync", "Cache-Control": "no-cache" },
+      const res = await fetch(APPROVED_URL, {
+        headers: {
+          "User-Agent": "Mozilla/5.0 (compatible; lfun-tool-sync/1.0; +https://lfun.cloud)",
+          "Accept": "application/json",
+        },
         signal: AbortSignal.timeout(20000),
       });
       if (!res.ok) throw new Error("HTTP " + res.status);

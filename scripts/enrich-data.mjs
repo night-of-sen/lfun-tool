@@ -239,7 +239,7 @@ function cleanBilingualDesc(t) {
     } else if (lead && lead.zh && CJK_RE.test(lead.zh)) {
       t.desc = lead.zh;
       descZh[t.id] = lead.zh;
-    } else if (t.descEn && CJK_RE.test(t.descEn)) {
+    } else if (t.descEn && CJK_RE.test(t.descEn.slice(0, 160))) {
       t.desc = t.descEn.slice(0, 160);
       descZh[t.id] = t.desc;
     } else {
@@ -250,6 +250,10 @@ function cleanBilingualDesc(t) {
       descZh[t.id] = t.desc;
     }
   }
+  const enFallbackName = String(t.repo || t.name || t.id)
+    .replace(/[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim() || t.id;
   if (!t.descEn || CJK_RE.test(t.descEn)) {
     if (lead && lead.en && !CJK_RE.test(lead.en)) {
       t.descEn = lead.en;
@@ -264,11 +268,11 @@ function cleanBilingualDesc(t) {
         t.descEn = stripped;
       } else {
         const catEn = CAT_EN_FALLBACK[t.category] || "open-source";
-        t.descEn = `Open-source ${catEn} project (${t.repo || t.name}).`;
+        t.descEn = `Open-source ${catEn} project (${enFallbackName}).`;
       }
     } else {
       const catEn = CAT_EN_FALLBACK[t.category] || "open-source";
-      t.descEn = `Open-source ${catEn} project (${t.repo || t.name}).`;
+      t.descEn = `Open-source ${catEn} project (${enFallbackName}).`;
     }
   }
   if (t.descEn) {

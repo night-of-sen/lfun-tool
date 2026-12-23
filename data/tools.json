@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T09:29:26.102Z",
-  "count": 2148,
+  "generatedAt": "2026-12-23T06:07:06.621Z",
+  "count": 2189,
   "items": [
     {
       "id": "build-your-own-x",
@@ -32170,7 +32170,7 @@
       "id": "hello-algorithm",
       "name": "Hello Algorithm",
       "repo": "geekxh/hello-algorithm",
-      "category": "dev-tools",
+      "category": "learning-lists",
       "desc": "面向算法初学者的训练资源，包含大厂面经、力扣图解、开源电子书和技术思维导图四部分。",
       "tags": [
         "algorithms",
@@ -60922,6 +60922,11 @@
       "cloud": "",
       "affiliate_url": "",
       "affiliate_enabled": false,
+      "ecosystems": [
+        "claude-code",
+        "coding-agents"
+      ],
+      "pluginRole": "skill",
       "addedAt": "2026-12-22",
       "homepage": "",
       "stars": 9669,
@@ -60931,12 +60936,7 @@
       "pushedAt": "2026-12-19",
       "descEn": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
-      "ecosystems": [
-        "claude-code",
-        "coding-agents"
-      ],
-      "pluginRole": "skill"
+      "syncedAt": "2026-12-22T09:29:26.102Z"
     },
     {
       "id": "oh-story-claudecode",
@@ -66096,6 +66096,11 @@
       "cloud": "",
       "affiliate_url": "",
       "affiliate_enabled": false,
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": "skill",
       "addedAt": "2026-12-22",
       "homepage": "https://popost.ai",
       "stars": 8361,
@@ -66104,12 +66109,7 @@
       "pushedAt": "2026-12-20",
       "descEn": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
-      "ecosystems": [
-        "claude-code",
-        "chatgpt"
-      ],
-      "pluginRole": "skill"
+      "syncedAt": "2026-12-22T09:29:26.102Z"
     },
     {
       "id": "app-store-screenshots",
@@ -70753,6 +70753,87 @@
       "pluginRole": ""
     },
     {
+      "id": "tokentracker",
+      "name": "Tokentracker",
+      "repo": "xiufengsun/tokentracker",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Local-first AI token usage & cost tracker for 31 coding tools incl. Claude Code, Codex, Cursor, Gemini & DeepSeek Harnes",
+      "tags": [
+        "ai-coding-tools",
+        "ai-tools",
+        "antigravity",
+        "claude-code"
+      ],
+      "usage": [
+        "cli",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://www.tokentracker.cc",
+      "stars": 2402,
+      "language": "JavaScript",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-22",
+      "descEn": "Local-first AI token usage & cost tracker for 31 coding tools incl. Claude Code, Codex, Cursor, Gemini & DeepSeek Harness—with native apps. Never reads prompts.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "deepseek",
+        "gemini-qwen",
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "concord-mcp",
+      "name": "Concord Mcp",
+      "repo": "get-concord-ai/concord-mcp",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Live messaging for coding agents",
+      "tags": [
+        "agentic-coding",
+        "ai-agents",
+        "claude-code",
+        "code-review"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://getconcord.ai",
+      "stars": 2365,
+      "language": "TypeScript",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-18",
+      "descEn": "Live messaging for coding agents",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "claude-code",
+        "mcp",
+        "coding-agents"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
       "id": "revolt",
       "name": "Revolt",
       "repo": "revoltchat/revolt",
@@ -71237,14 +71318,14 @@
       "pluginRole": "mcp",
       "addedAt": "2026-10-21",
       "homepage": "https://hol.org/guard",
-      "stars": 1169,
+      "stars": 1171,
       "language": "Rust",
       "license": "Apache-2.0",
       "archived": false,
-      "pushedAt": "2026-12-22",
+      "pushedAt": "2026-12-23",
       "descEn": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z"
+      "syncedAt": "2026-12-23T06:07:06.621Z"
     },
     {
       "id": "watermark-removal-pytorch",
@@ -71308,6 +71389,42 @@
       "descEn": "Open-source JavaScript cookie consent manager for GDPR / RGPD. Customizable banner, service-level controls and Google Consent Mode v2 support.",
       "syncOk": true,
       "syncedAt": "2026-12-22T09:29:26.102Z",
+      "pluginRole": ""
+    },
+    {
+      "id": "who-are-you",
+      "name": "Who Are You",
+      "repo": "yt1988/who-are-you",
+      "category": "video-media",
+      "desc": "开源音视频处理项目：Who do websites think you are? A privacy self-check: every sniffer any site can run, the portrait they paint, and the co",
+      "tags": [
+        "browser-fingerprinting",
+        "cloudflare-workers",
+        "dns-leak",
+        "network-tools"
+      ],
+      "usage": [
+        "desktop",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://who.1ms.dog",
+      "stars": 860,
+      "language": "HTML",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-19",
+      "descEn": "Who do websites think you are? A privacy self-check: every sniffer any site can run, the portrait they paint, and the contradictions that give away a VPN or proxy",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
       "pluginRole": ""
     },
     {
@@ -71720,6 +71837,45 @@
       "syncedAt": "2026-12-22T09:29:26.102Z"
     },
     {
+      "id": "easi-run",
+      "name": "Easi.run",
+      "repo": "julianosig/easi.run",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Self-hosted Chrome sessions for you and your AI agents. MCP, live human takeover, saved profiles, drag-and-drop files, d",
+      "tags": [
+        "ai-agents",
+        "browser",
+        "browser-automation",
+        "chrome"
+      ],
+      "usage": [
+        "selfhost",
+        "desktop",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://easi.run/",
+      "stars": 212,
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushedAt": "2026-12-21",
+      "descEn": "Self-hosted Chrome sessions for you and your AI agents. MCP, live human takeover, saved profiles, drag-and-drop files, downloads and audio.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
       "id": "awesome-submitlist",
       "name": "Awesome Submitlist",
       "repo": "alvinunreal/awesome-submitlist",
@@ -71752,6 +71908,46 @@
       "pluginRole": ""
     },
     {
+      "id": "adar",
+      "name": "Adar",
+      "repo": "mikelgarciaurbina/adar",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Free, open-source Git GUI for macOS, Windows and Linux. Visual commit graph, pull request reviews, Git worktrees and bui",
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
+      "usage": [
+        "cli",
+        "desktop",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://adargit.com",
+      "stars": 91,
+      "language": "TypeScript",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-22",
+      "descEn": "Free, open-source Git GUI for macOS, Windows and Linux. Visual commit graph, pull request reviews, Git worktrees and built-in terminals for Claude Code and Codex.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": "cli"
+    },
+    {
       "id": "awesome-saas-directories",
       "name": "Awesome SaaS Directories",
       "repo": "theshubh77/awesome-saas-directories",
@@ -71781,6 +71977,43 @@
       "descEn": "A curated, community-driven list of the best places to launch your SaaS, get early users, and build SEO backlinks.",
       "syncOk": true,
       "syncedAt": "2026-12-22T09:29:26.102Z",
+      "pluginRole": ""
+    },
+    {
+      "id": "batteryhub",
+      "name": "Batteryhub",
+      "repo": "bigtiger12688/batteryhub",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Windows battery monitor for Bluetooth and 2.4 GHz devices. Track keyboards, mice, headsets, gamepads and wireless mics f",
+      "tags": [
+        "airpods",
+        "battery-history",
+        "battery-level",
+        "battery-monitor"
+      ],
+      "usage": [
+        "desktop",
+        "online",
+        "lib"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://bigtiger12688.github.io/BatteryHub/",
+      "stars": 27,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushedAt": "2026-12-23",
+      "descEn": "Windows battery monitor for Bluetooth and 2.4 GHz devices. Track keyboards, mice, headsets, gamepads and wireless mics from one tray icon. 500+ models and variants, custom USB HID profiles and low battery alerts. | Windows 2.4G",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
       "pluginRole": ""
     },
     {
@@ -71845,7 +72078,118 @@
       "pushedAt": "2026-12-22",
       "descEn": "An image editor where humans and AI agents work together on the same project. Trailer: https://peerbrush.com/#demo",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "pluginRole": ""
+    },
+    {
+      "id": "scavio-mcp",
+      "name": "Scavio Mcp",
+      "repo": "scavio-ai/scavio-mcp",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Production ready MCP server with real-time search & extract in Google, Amazon, YouTube, Walmart, Reddit, TikTok and Inst",
+      "tags": [
+        "ai",
+        "amazon",
+        "claude",
+        "cursor"
+      ],
+      "usage": [
+        "cli",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://scavio.dev",
+      "stars": 11,
+      "language": "TypeScript",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-22",
+      "descEn": "Production ready MCP server with real-time search & extract in Google, Amazon, YouTube, Walmart, Reddit, TikTok and Instagram",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "mcp",
+        "coding-agents"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "treseko-platform",
+      "name": "Treseko Platform",
+      "repo": "treseko/treseko-platform",
+      "category": "infra-security",
+      "desc": "开源运维安全与自托管项目：Plataforma open-source de QA para gestión de pruebas, ejecución manual, evidencias, bugs, reportes, automatización e IA.",
+      "tags": [
+        "api-testing",
+        "bug-tracking",
+        "open-source",
+        "playwright"
+      ],
+      "usage": [
+        "online",
+        "lib"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "",
+      "stars": 9,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushedAt": "2026-11-23",
+      "descEn": "Plataforma open-source de QA para gestión de pruebas, ejecución manual, evidencias, bugs, reportes, automatización e IA.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "theorem-os",
+      "name": "Theorem Os",
+      "repo": "huggingmath/theorem-os",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Open-source human-in-the-loop Lean 4 research workbench & modular agent runtime (M1–M5) with zero-trust kernel verificat",
+      "tags": [
+        "ai-agents",
+        "ai-for-math",
+        "formal-verification",
+        "human-ai-collaboration"
+      ],
+      "usage": [
+        "online",
+        "lib"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://theoremos.top/en/",
+      "stars": 7,
+      "language": "Lean",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushedAt": "2026-12-23",
+      "descEn": "Open-source human-in-the-loop Lean 4 research workbench & modular agent runtime (M1–M5) with zero-trust kernel verification — from WestlakeNLP.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
       "pluginRole": ""
     },
     {
@@ -71879,6 +72223,47 @@
       "syncOk": true,
       "syncedAt": "2026-12-22T09:29:26.102Z",
       "pluginRole": ""
+    },
+    {
+      "id": "vectrail",
+      "name": "Vectrail",
+      "repo": "makur6371/vectrail",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Open-source AI video editor for Windows (Editroom-inspired alternative). Local multitrack timeline, MCP for Codex and Cl",
+      "tags": [
+        "ai-agent",
+        "ai-video-editor",
+        "automatic-video-editing",
+        "capcut-alternative"
+      ],
+      "usage": [
+        "cli",
+        "desktop",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://makur.top/vectrail/",
+      "stars": 6,
+      "language": "TypeScript",
+      "license": "",
+      "archived": false,
+      "pushedAt": "2026-12-22",
+      "descEn": "Open-source AI video editor for Windows (Editroom-inspired alternative). Local multitrack timeline, MCP for Codex and Claude Code, auto captions, motion graphics and FFmpeg export.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "mcp"
+      ],
+      "pluginRole": "mcp"
     },
     {
       "id": "layoza",
@@ -71920,7 +72305,261 @@
       "pushedAt": "2026-10-23",
       "descEn": "MCP server + agent skills that make Claude Code, Cursor, Codex & OpenCode design like a senior UI/UX team: site design DNA, motion that fits the brief, live Chromium QA (WCAG 2.2, Core Web Vitals).",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z"
+      "syncedAt": "2026-12-23T06:07:06.621Z"
+    },
+    {
+      "id": "mcp-2",
+      "name": "Mcp",
+      "repo": "logbrewco/mcp",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Hosted MCP server that lets AI agents read LogBrew issues, logs, and traces from the projects you approve.",
+      "tags": [
+        "ai-agents",
+        "error-tracking",
+        "logging",
+        "mcp"
+      ],
+      "usage": [
+        "cli",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://docs.logbrew.co/guides/mcp",
+      "stars": 5,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushedAt": "2026-12-22",
+      "descEn": "Hosted MCP server that lets AI agents read LogBrew issues, logs, and traces from the projects you approve.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "aigov-core",
+      "name": "Aigov Core",
+      "repo": "aigovdev/aigov-core",
+      "category": "ai-agents",
+      "desc": "开源AI 智能体与插件项目：Open-source governance infrastructure for AI agents and ML pipelines: policy enforcement, hash-chained evidence ledgers,",
+      "tags": [
+        "agent-safety",
+        "ai-agents",
+        "ai-audit",
+        "ai-compliance"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://govbase.dev",
+      "stars": 3,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushedAt": "2026-12-23",
+      "descEn": "Open-source governance infrastructure for AI agents and ML pipelines: policy enforcement, hash-chained evidence ledgers, and verifiable audit exports.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "opengen",
+      "name": "Opengen",
+      "repo": "atomstobits/opengen",
+      "category": "ai-models",
+      "desc": "开源AI 模型与推理项目：Open-source AI image, video and audio generation API gateway and MCP server. A self-hosted alternative to calling fal.ai",
+      "tags": [
+        "ai-gateway",
+        "api-pricing",
+        "audio-generation",
+        "byok"
+      ],
+      "usage": [
+        "selfhost",
+        "cli",
+        "online",
+        "lib"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://opengen.dev",
+      "stars": 1,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushedAt": "2026-12-23",
+      "descEn": "Open-source AI image, video and audio generation API gateway and MCP server. A self-hosted alternative to calling fal.ai or Replicate directly: one API for Seedance, Kling, Nano Banana, GPT Image, Wan and FLUX, with your own provider keys and published prices compared by provider. Apache-2.0.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "chatgpt",
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "waarp",
+      "name": "Waarp",
+      "repo": "innvoices/waarp",
+      "category": "dev-tools",
+      "desc": "Waarp 开源开发工具项目（innvoices/waarp）",
+      "tags": [],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "",
+      "stars": 0,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushedAt": "2026-12-18",
+      "descEn": "Open-source developer project (innvoices/waarp).",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "depyore",
+      "name": "Depyore",
+      "repo": "uniqueopensource/depyore",
+      "category": "dev-tools",
+      "desc": "开源开发工具项目：Restore and verify old Python and Node.js dependency environments as of a date. Free, open-source CLI with JSON reports.",
+      "tags": [
+        "cli",
+        "dependency-management",
+        "dependency-recovery",
+        "github-actions"
+      ],
+      "usage": [
+        "cli",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://uniqueoss.com/docs/depyore",
+      "stars": 0,
+      "language": "Python",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-11",
+      "descEn": "Restore and verify old Python and Node.js dependency environments as of a date. Free, open-source CLI with JSON reports.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "mergecrew",
+      "name": "Mergecrew",
+      "repo": "uniqueopensource/mergecrew",
+      "category": "dev-tools",
+      "desc": "开源开发工具项目：VS Code and browser dashboard for coordinating coding agents. Early simulation preview.",
+      "tags": [
+        "developer-tools",
+        "git",
+        "vscode-extension"
+      ],
+      "usage": [
+        "selfhost",
+        "cli",
+        "desktop",
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://uniqueoss.com/docs/mergecrew",
+      "stars": 0,
+      "language": "JavaScript",
+      "license": "",
+      "archived": false,
+      "pushedAt": "2026-12-15",
+      "descEn": "VS Code and browser dashboard for coordinating coding agents. Early simulation preview.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "coding-agents"
+      ],
+      "pluginRole": "cli"
+    },
+    {
+      "id": "envbridge",
+      "name": "Envbridge",
+      "repo": "uniqueopensource/envbridge",
+      "category": "dev-tools",
+      "desc": "开源开发工具项目：Convert Python notebooks for Colab, Kaggle, Jupyter and VS Code.",
+      "tags": [
+        "google-colab",
+        "jupyter-notebook",
+        "kaggle",
+        "python"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "addedAt": "2026-12-23",
+      "homepage": "https://uniqueoss.com/docs/envbridge",
+      "stars": 0,
+      "language": "Python",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-11",
+      "descEn": "Convert Python notebooks for Colab, Kaggle, Jupyter and VS Code.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
     },
     {
       "id": "mangatranslate",
@@ -71957,7 +72596,7 @@
       "pushedAt": "",
       "descEn": "MangaTranslate는 한국어로 만화를 읽고 검토하는 독자와 제작자를 위해 이미지와 PDF를 100개 이상의 언어로 옮기고 온라인 편집을 제공하는 AI 만화 번역 도구입니다.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
       "pluginRole": ""
     },
     {
@@ -71995,7 +72634,7 @@
       "pushedAt": "",
       "descEn": "Instantly see your current time zone, local time and UTC offset",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
       "pluginRole": ""
     },
     {
@@ -72033,7 +72672,7 @@
       "pushedAt": "",
       "descEn": "FoxPhone Cloud Phone is a cloud-based phone for AI agents, app testing, and multi-account operations.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
       "pluginRole": ""
     },
     {
@@ -72071,8 +72710,200 @@
       "pushedAt": "",
       "descEn": "Turn a YouTube video into scored vertical clips and schedule them for TikTok, Reels and Shorts.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
       "pluginRole": ""
+    },
+    {
+      "id": "calendartask",
+      "name": "日历清单 CalendarTask",
+      "repo": "",
+      "category": "productivity",
+      "desc": "DesktopCal同团队下一代，透明贴在桌面的日历与待办清单工具。",
+      "tags": [
+        "日历",
+        "待办",
+        "桌面"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://www.xdiarys.com/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "screenshot_url": "https://www.xdiarys.com/images/indexV2/main-pic-chs@1x.png",
+      "price_model": "free",
+      "form": "desktop",
+      "addedAt": "2026-12-23",
+      "homepage": "https://www.xdiarys.com/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Open-source productivity project ( CalendarTask)",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "loadvis",
+      "name": "LoadVis",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Browser-based container loading calculator that turns cargo data into executable 3D loading plans for export teams.",
+      "tags": [
+        "container",
+        "loading",
+        "planning"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://loadvis.com/en",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "screenshot_url": "https://loadvis.com/logo-l.jpg",
+      "price_model": "freemium",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://loadvis.com/en",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Browser-based container loading calculator that turns cargo data into executable 3D loading plans for export teams.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "sidesly",
+      "name": "Sidesly",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：A reliable rehearsal partner when you don't have someone to read with.",
+      "tags": [
+        "line reader",
+        "rehearsal",
+        "acting"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://sidesly.app/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "screenshot_url": "https://sidesly.app/preview.png",
+      "price_model": "freemium",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://sidesly.app/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "A reliable rehearsal partner when you don't have someone to read with.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "videotranslator-ai",
+      "name": "VideoTranslator AI",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：AI video translation and natural voice dubbing in 18 languages with editable timeline",
+      "tags": [
+        "video translation",
+        "ai dubbing",
+        "subtitles"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://videotranslatorai.com/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "screenshot_url": "https://videotranslatorai.com/og-image.png",
+      "price_model": "freemium",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://videotranslatorai.com/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "AI video translation and natural voice dubbing in 18 languages with editable timeline",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "ecommerce-data-api",
+      "name": "Ecommerce Data API",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Structured ecommerce, ad-library & social data API with REST and Remote MCP access.",
+      "tags": [
+        "ecommerce api",
+        "amazon api",
+        "mcp"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://ecommercedataapi.com",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "screenshot_url": "https://ecommercedataapi.com/opengraph-image",
+      "price_model": "paid",
+      "form": "api",
+      "addedAt": "2026-12-23",
+      "homepage": "https://ecommercedataapi.com",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Structured ecommerce, ad-library & social data API with REST and Remote MCP access.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
     },
     {
       "id": "ti-84-calculator-online",
@@ -72108,7 +72939,45 @@
       "pushedAt": "",
       "descEn": "Free browser graphing calculator modeled on the TI-84 Plus CE for students and teachers.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "pluginRole": ""
+    },
+    {
+      "id": "lensup-scanner",
+      "name": "LensUp Scanner",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Snap a phone photo of a document and get a clean, printable A4 PDF right in your browser.",
+      "tags": [
+        "document scanner",
+        "PDF",
+        "ID card copy"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://lensup.ai",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "screenshot_url": "https://lensup.ai/og.png",
+      "price_model": "free",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://lensup.ai",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Snap a phone photo of a document and get a clean, printable A4 PDF right in your browser.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
       "pluginRole": ""
     },
     {
@@ -72143,7 +73012,7 @@
       "pushedAt": "",
       "descEn": "Discover, download, and research Chrome extensions, with available CRX or ZIP packages and comparisons of permissions, versions, reviews, and user growth.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
       "pluginRole": ""
     },
     {
@@ -72178,7 +73047,7 @@
       "pushedAt": "",
       "descEn": "For front-end developers, it previews interactive web animations in the browser and lets you copy ready-to-run HTML examples.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
       "pluginRole": ""
     },
     {
@@ -72213,8 +73082,673 @@
       "pushedAt": "",
       "descEn": "For people exploring new looks, it lets you try hairstyles and compare hair colors on your own photo, plus make avatars and edit portraits.",
       "syncOk": true,
-      "syncedAt": "2026-12-22T09:29:26.102Z",
+      "syncedAt": "2026-12-23T06:07:06.621Z",
       "pluginRole": ""
+    },
+    {
+      "id": "macswarm",
+      "name": "Macswarm",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：macOS VMs with Xcode and Simulators for Claude Code and Codex.",
+      "tags": [
+        "dev-tools"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://macswarm.com/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "opensource",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://macswarm.com/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "macOS VMs with Xcode and Simulators for Claude Code and Codex.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "appsout-mcp-connector",
+      "name": "AppsOut MCP Connector",
+      "repo": "",
+      "category": "productivity",
+      "desc": "让支持 MCP 的 AI 助手查询移动应用的下载与收入估算、可查看的广告和录制的引导流程。",
+      "tags": [
+        "marketing-growth"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://www.appsout.app/mcp",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "opensource",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://www.appsout.app/mcp",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Open-source productivity project (AppsOut MCP Connector).",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "hackrouter",
+      "name": "Hackrouter",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：OpenAI- and Anthropic-compatible LLM API: call many models with one key, pay as you go",
+      "tags": [
+        "LLM API",
+        "OpenAI compatible",
+        "developers"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://hackrouter.ai/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "paid",
+      "form": "api",
+      "addedAt": "2026-12-23",
+      "homepage": "https://hackrouter.ai/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "OpenAI- and Anthropic-compatible LLM API: call many models with one key, pay as you go",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "relayme",
+      "name": "RelayMe",
+      "repo": "",
+      "category": "productivity",
+      "desc": "用可复用的节点工作流制作商品图和短视频，连接文字、参考图和视频生成步骤。",
+      "tags": [
+        "video-media"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://www.relayme.ai/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "opensource",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://www.relayme.ai/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Open-source productivity project (RelayMe).",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "look-scanned",
+      "name": "Look Scanned",
+      "repo": "",
+      "category": "productivity",
+      "desc": "在浏览器里把 PDF 和图片变成扫描件风格的文档，原有文字可保留检索。",
+      "tags": [
+        "PDF",
+        "扫描效果",
+        "文档处理"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://lookscanned.io/zh-CN/scan",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "freemium",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://lookscanned.io/zh-CN/scan",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Open-source productivity project (Look Scanned).",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "notfair",
+      "name": "NotFair",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Connect AI assistants to ad platforms, analytics and WordPress with MCP",
+      "tags": [
+        "MCP",
+        "marketing",
+        "analytics"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://notfair.co/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "freemium",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://notfair.co/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Connect AI assistants to ad platforms, analytics and WordPress with MCP",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "design-tattoo-stencil",
+      "name": "Design Tattoo Stencil",
+      "repo": "",
+      "category": "productivity",
+      "desc": "帮助纹身工作室在浏览器内把参考图转成可打印的转印稿，支持按原尺寸分张打印。基础描线免费，AI 模式使用积分。",
+      "tags": [
+        "design-creativity"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://designtattoostencil.com/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "opensource",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://designtattoostencil.com/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Open-source productivity project (Design Tattoo Stencil).",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "just-read-to-me",
+      "name": "Just Read to Me",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Read aloud online for free, no sign-up",
+      "tags": [
+        "productivity"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://justreadtome.com/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "opensource",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://justreadtome.com/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Read aloud online for free, no sign-up",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "twinfork",
+      "name": "TwinFork",
+      "repo": "",
+      "category": "productivity",
+      "desc": "在本地联动恢复 PostgreSQL 检查点和 Kafka 消费位置，验证回滚后哪条消息会被重放。",
+      "tags": [
+        "dev-tools"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://uniqueoss.com/docs/twinfork",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "opensource",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://uniqueoss.com/docs/twinfork",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Open-source productivity project (TwinFork).",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "knit",
+      "name": "Knit",
+      "repo": "",
+      "category": "productivity",
+      "desc": "在 Altium Designer 和 Cadence Allegro 里按说明完成布局布线的 PCB 设计智能体",
+      "tags": [
+        "PCB 设计",
+        "EDA",
+        "硬件"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://knitpcb.com/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "video_url": "https://youtu.be/-KCxW433rJo",
+      "price_model": "paid",
+      "form": "desktop",
+      "addedAt": "2026-12-23",
+      "homepage": "https://knitpcb.com/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Altium Designer Cadence Allegro PCB",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "cilo",
+      "name": "Cilo",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Free MIT-licensed shadcn registry of 1,100+ editable React UI components and blocks built with Tailwind CSS and Base UI.",
+      "tags": [
+        "dev-frameworks"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://cilo.sh/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "opensource",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://cilo.sh/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Free MIT-licensed shadcn registry of 1,100+ editable React UI components and blocks built with Tailwind CSS and Base UI.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "shuffle",
+      "name": "Shuffle",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Create, schedule and automatically publish social posts.",
+      "tags": [
+        "social media",
+        "scheduling",
+        "automation"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://www.textshuffle.com",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "freemium",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://www.textshuffle.com",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Create, schedule and automatically publish social posts.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "buildroost",
+      "name": "BuildRoost",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Job management for roofing contractors: estimates, schedules, crews, photos, and invoices.",
+      "tags": [
+        "business-support"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://buildroost.com",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "freemium",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://buildroost.com",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Job management for roofing contractors: estimates, schedules, crews, photos, and invoices.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "livegen",
+      "name": "LiveGen",
+      "repo": "",
+      "category": "productivity",
+      "desc": "让观众用聊天指令切换主播的实时摄像头造型，支持 OBS 采集。提供付费通行证与订阅。",
+      "tags": [
+        "video-media"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://livegen.ai/",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "opensource",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://livegen.ai/",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Open-source productivity project (LiveGen).",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "nexus-by-interoperia",
+      "name": "Nexus by Interoperia",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Run a self-hosted online store on Joomla with product variants, orders, customer records, shipments and built-in technic",
+      "tags": [
+        "Joomla",
+        "ecommerce",
+        "self-hosted"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://interoperia.com/products/nexus/?utm_source=lfun&utm_medium=referral&utm_campaign=directory#nexus-gallery",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "screenshot_url": "https://interoperia.com/assets/storefront-v2/gallery/nexus/nexus-1.0.337-admin-dashboard-06f42e8b5a3902a8.png",
+      "price_model": "paid",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://interoperia.com/products/nexus/?utm_source=lfun&utm_medium=referral&utm_campaign=directory#nexus-gallery",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Run a self-hosted online store on Joomla with product variants, orders, customer records, shipments and built-in technical SEO.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "pack-check-for-woocommerce-by-interoperia",
+      "name": "Pack Check for WooCommerce by Interoperia",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Compare scanned items with a WooCommerce order before dispatch, and record packed quantities, serial numbers and optiona",
+      "tags": [
+        "WooCommerce",
+        "packing",
+        "barcode"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://interoperia.com/products/pack-check-for-woocommerce/?utm_source=lfun&utm_medium=referral&utm_campaign=directory#gallery",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "screenshot_url": "https://interoperia.com/assets/storefront-v2/gallery/pack-check-for-woocommerce/cp048/partial-1440.png",
+      "price_model": "paid",
+      "form": "plugin",
+      "addedAt": "2026-12-23",
+      "homepage": "https://interoperia.com/products/pack-check-for-woocommerce/?utm_source=lfun&utm_medium=referral&utm_campaign=directory#gallery",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Compare scanned items with a WooCommerce order before dispatch, and record packed quantities, serial numbers and optional photos.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "instaseer-mcp",
+      "name": "Instaseer MCP",
+      "repo": "",
+      "category": "productivity",
+      "desc": "开源效率工具项目：Compare public Instagram posts in an AI assistant using authorized reports with source links.",
+      "tags": [
+        "MCP",
+        "Instagram",
+        "social analytics"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://www.instaseer.com/mcp",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "freemium",
+      "form": "api",
+      "addedAt": "2026-12-23",
+      "homepage": "https://www.instaseer.com/mcp",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Compare public Instagram posts in an AI assistant using authorized reports with source links.",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "idcd",
+      "name": "IDCD",
+      "repo": "",
+      "category": "productivity",
+      "desc": "从多地对比 Ping、DNS、HTTP 和 SSL 检测结果，排查网站访问异常并持续监控。",
+      "tags": [
+        "网站监控",
+        "DNS",
+        "MCP"
+      ],
+      "usage": [
+        "online"
+      ],
+      "platforms": [],
+      "caution": "",
+      "scene": "",
+      "cloud": "https://www.idcd.com/zh",
+      "affiliate_url": "",
+      "affiliate_enabled": false,
+      "approved": true,
+      "submitted": true,
+      "price_model": "freemium",
+      "form": "web",
+      "addedAt": "2026-12-23",
+      "homepage": "https://www.idcd.com/zh",
+      "stars": 0,
+      "language": "",
+      "license": "",
+      "archived": false,
+      "pushedAt": "",
+      "descEn": "Open-source productivity project (IDCD).",
+      "syncOk": true,
+      "syncedAt": "2026-12-23T06:07:06.621Z",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
     }
   ]
 }
