@@ -6,6 +6,8 @@ declare(strict_types=1);
 require_once __DIR__ . '/lib/db.php';
 
 header('Content-Type: application/json; charset=utf-8');
+header('Cache-Control: no-store, no-cache, must-revalidate');
+header('Pragma: no-cache');
 try {
   $st = db()->prepare("SELECT repo_url, tier, tool_name, work_url, oneliner, tags, screenshot_url, video_url, price_model, form FROM submissions WHERE status = 'approved' ORDER BY id ASC");
   $st->execute();

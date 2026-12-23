@@ -19,6 +19,7 @@ const OUT = resolve(ROOT, "data/tools.json");
 
 const args = process.argv.slice(2);
 const FORCE = args.includes("--force");
+const APPROVED_ONLY = args.includes("--approved-only");
 const freshArg = args.find((a) => a.startsWith("--fresh="));
 const FRESH_HOURS = freshArg ? Number(freshArg.split("=")[1]) : 12;
 const onlyArg = args.find((a) => a.startsWith("--only="));
@@ -86,35 +87,59 @@ function categoryFor(topics) {
 }
 
 async function fetchApproved() {
-  try {
-    let raw;
-    const local = APPROVED_URL.replace(/^file:\/\//, "");
-    if (local.startsWith("/")) {
-      raw = await readFile(local, "utf8");
-    } else {
-      const res = await fetch(APPROVED_URL, { headers: { "User-Agent": "lfun-tool-sync" }, signal: AbortSignal.timeout(10000) });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      raw = await res.text();
+  const local = APPROVED_URL.replace(/^file:\/\//, "");
+  if (local.startsWith("/")) {
+    try {
+      const data = JSON.parse(await readFile(local, "utf8"));
+      return parseApprovedItems(data);
+    } catch (e) {
+      console.log("  已通过清单读取失败: " + e.message);
+      if (APPROVED_ONLY) process.exit(1);
+      return [];
     }
-    const data = JSON.parse(raw);
-    if (!data || !Array.isArray(data.items)) return [];
-    // GitHub 仓库与网页提交都在同一接口里：仓库走 GitHub 拉取分支，无仓库的网页提交走 work_url 直上分支
-    return data.items.map((x) => ({
-      repo: normalizeRepo(x.repo),
-      tier: x.tier || "free",
-      name: String(x.name || "").trim(),
-      work_url: String(x.work_url || "").trim(),
-      oneliner: String(x.oneliner || "").trim(),
-      tags: Array.isArray(x.tags) ? x.tags.map((t) => String(t).trim()).filter(Boolean).slice(0, 3) : [],
-      screenshot_url: String(x.screenshot_url || "").trim(),
-      video_url: String(x.video_url || "").trim(),
-      price_model: String(x.price_model || "").trim(),
-      form: String(x.form || "").trim(),
-    }));
-  } catch (e) {
-    console.log("  已通过清单拉取失败，本轮只用上次缓存: " + e.message);
-    return [];
   }
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const sep = APPROVED_URL.includes("?") ? "&" : "?";
+      const url = APPROVED_URL + sep + "_=" + Date.now();
+      const res = await fetch(url, {
+        headers: { "User-Agent": "lfun-tool-sync", "Cache-Control": "no-cache" },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = JSON.parse(await res.text());
+      return parseApprovedItems(data);
+    } catch (e) {
+      lastErr = e;
+      const reason = (e && e.cause && e.cause.message) ? `${e.message} (${e.cause.message})` : String(e && e.message || e);
+      console.log(`  已通过清单拉取第 ${attempt}/3 次失败: ${reason}`);
+      if (attempt < 3) await new Promise((r) => setTimeout(r, attempt * 2500));
+    }
+  }
+  if (APPROVED_ONLY) {
+    console.error("  --approved-only 模式下已通过清单 3 次拉取均失败，中止发布。");
+    process.exit(1);
+  }
+  console.log("  已通过清单拉取失败，本轮只用上次缓存: " + (lastErr ? lastErr.message : "unknown"));
+  return [];
+}
+
+function parseApprovedItems(data) {
+  if (!data || !Array.isArray(data.items)) return [];
+  // GitHub 仓库与网页提交都在同一接口里：仓库走 GitHub 拉取分支，无仓库的网页提交走 work_url 直上分支
+  return data.items.map((x) => ({
+    repo: normalizeRepo(x.repo),
+    tier: x.tier || "free",
+    name: String(x.name || "").trim(),
+    work_url: String(x.work_url || "").trim(),
+    oneliner: String(x.oneliner || "").trim(),
+    tags: Array.isArray(x.tags) ? x.tags.map((t) => String(t).trim()).filter(Boolean).slice(0, 3) : [],
+    screenshot_url: String(x.screenshot_url || "").trim(),
+    video_url: String(x.video_url || "").trim(),
+    price_model: String(x.price_model || "").trim(),
+    form: String(x.form || "").trim(),
+  }));
 }
 
 const approvedList = await fetchApproved();
@@ -215,6 +240,7 @@ const skipped = [];
 const fetchList = [];
 for (const it of items) {
   if (it._web) { skipped.push(it.id); continue; } // 网页提交不走 GitHub 拉取
+  if (APPROVED_ONLY && !it._approved) { skipped.push(it.id); continue; }
   if (ONLY && !ONLY.has(it.id)) { skipped.push(it.id); continue; }
   const p = prevMap[it.id];
   if (!FORCE && !ONLY && isFresh(p)) skipped.push(it.id);
