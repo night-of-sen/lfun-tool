@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-23 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-23/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s focus is AI governance and safety: METR published an independent assessment of Anthropic&#39;s agent control systems, and OpenAI updated its safety-case approach. On the product side, Google says post-training brought Gemini back to the frontier and OpenAI&#39;s financial-services ChatGPT gains GPT-6.3 Astra, while Cloudflare&#39;s Responsible AI page quietly dropped its no-LLM-training promise.
+
+- METR Independent Assessment of Anthropic&#39;s Agent Control and Monitoring Systems (Hacker News)
+- JP Morgan AI Tracker report [pdf] (Hacker News)
+- Cloudflare&#39;s Responsible AI page stops saying they don&#39;t train LLMs on your data (Hacker News)
+- llm-anthropic 0.32 (Simon Willison)
+- Mistral launching new Max-Tier: $1.8k in Vibe usage (Hacker News)
+- Google got Gemini back to the frontier (Hacker News)
+- The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra (OpenAI)
+- What if your data analytics agent can learn in between requests? (GitHub Blog)</description>
+    </item>
+    <item>
       <title>2026-12-22 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-22/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-22/</guid>
@@ -204,22 +220,6 @@
 - GitHub Sponsors took a $1k fee on a $1k donation (Hacker News)
 - QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU (Hugging Face)
 - Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall (Hacker News)</description>
-    </item>
-    <item>
-      <title>2026-12-09 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-09/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today: a Reuters/Ipsos poll finds Americans souring on Nvidia&#39;s CEO and skeptical of AI, while Hugging Face launches recall-eval for agent memory and Allen AI releases SPECTER3 scientific embeddings. In tooling, Cloudflare CLI cf 1.0 is generally available and OpenRouter publishes its State of AI 2026.
-
-- Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds (Hacker News)
-- Can Your Agent&#39;s Memory Find the Answer? Introducing recall-eval (Hugging Face)
-- Cloudflare CLI (cf) 1.0 is now generally available (Hacker News)
-- SPECTER3: Embeddings for scientific search and patent retrieval (Hugging Face)
-- Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad (Hacker News)
-- Quoting Anthropic (Simon Willison)
-- I am curious about the anti-AI motivations (Hacker News)
-- Scaling a coordinated response to critical vulnerabilities (OpenAI)</description>
     </item>
   </channel>
 </rss>

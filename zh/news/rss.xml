@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-23 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-23/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日焦点是 AI 治理与安全：METR 公布对 Anthropic Agent 控制与监控系统的独立评估，OpenAI 也更新了安全案例方法。产品侧，Google 称 Gemini 借后训练重回前沿，OpenAI 为金融服务版 ChatGPT 接入 GPT-6.3 Astra；另有 Cloudflare 责任 AI 页面删去不训练 LLM 的承诺引发讨论。
+
+- METR 对 Anthropic Agent 控制与监控系统的独立评估 (Hacker News)
+- 摩根大通 AI 追踪报告（PDF） (Hacker News)
+- Cloudflare 责任 AI 页面不再声明不用你的数据训练大模型 (Hacker News)
+- llm-anthropic 0.32 版本发布 (Simon Willison)
+- Mistral 推出新 Max 档：含 1.8 千美元的 Vibe 用量 (Hacker News)
+- Google 让 Gemini 重回前沿水平 (Hacker News)
+- 面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 更智能 (OpenAI)
+- 如果数据分析 Agent 能在请求之间学习呢？ (GitHub Blog)</description>
+    </item>
+    <item>
       <title>2026-12-22 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-22/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-22/</guid>
@@ -204,22 +220,6 @@
 - GitHub Sponsors 在 1000 美元捐款上收取 1000 美元费用 (Hacker News)
 - QVAC TranscribePsy2：从手机到 GPU 的更准确多语言语音识别 (Hugging Face)
 - 花 7 美元救活六个 Google WiFi 设备：靠向 Claude 小黄鸭式讲解过关 (Hacker News)</description>
-    </item>
-    <item>
-      <title>2026-12-09 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-09/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻：路透/益普索民调显示美国人对英伟达CEO黄仁勋好感下降、对AI存疑；Hugging Face推出recall-eval评估Agent记忆检索，Allen AI发布SPECTER3科学嵌入模型。工具侧，Cloudflare CLI cf 1.0正式可用，OpenRouter发布2026年AI现状报告。
-
-- 路透/益普索民调：美国人对英伟达CEO黄仁勋好感下降，对AI持怀疑态度 (Hacker News)
-- 你的Agent记忆能找到答案吗？recall-eval发布 (Hugging Face)
-- Cloudflare CLI（cf）1.0正式可用 (Hacker News)
-- SPECTER3：用于科学搜索与专利检索的嵌入模型 (Hugging Face)
-- 加密的呐喊：限制密码学研究使用LLM并不可取 (Hacker News)
-- 引用Anthropic (Simon Willison)
-- 卡马克：我对反AI的动机感到好奇 (Hacker News)
-- 扩大对关键漏洞的协同响应 (OpenAI)</description>
     </item>
   </channel>
 </rss>
