@@ -299,5 +299,522 @@
     ],
     "html": "<input id=\"cr-in\" class=\"app-input mono\" value=\"0 9 * * 1-5\" placeholder=\"分 时 日 月 周\">\n<div class=\"app-row\">\n  <button class=\"app-btn tiny\" data-preset=\"* * * * *\">每分钟</button>\n  <button class=\"app-btn tiny\" data-preset=\"0 * * * *\">每小时</button>\n  <button class=\"app-btn tiny\" data-preset=\"0 9 * * 1-5\">工作日 9:00</button>\n  <button class=\"app-btn tiny\" data-preset=\"0 0 1 * *\">每月 1 号</button>\n  <button class=\"app-btn tiny\" data-preset=\"*/5 * * * *\">每 5 分钟</button>\n</div>\n<div id=\"cr-msg\" class=\"app-msg\"></div>\n<div id=\"cr-out\" class=\"app-list\"></div>",
     "body": "支持标准 5 段表达式，以及 * / , - 和 */n 这类写法。除了翻译成人话，还会算出接下来 5 次执行时间——这比读描述更能确认表达式是不是你想要的。"
+  },
+  {
+    "id": "qr-code-generator",
+    "zhName": "二维码生成器",
+    "enName": "QR Code Generator",
+    "zhDesc": "把文本或网址生成二维码图片，可下载 PNG，本地生成不上传。",
+    "enDesc": "Turn text or a URL into a QR code image and download it as PNG. Generated locally.",
+    "icon": "🔳",
+    "keywords": [
+      "二维码生成",
+      "qr code 生成器",
+      "网址二维码",
+      "qr generator"
+    ],
+    "html": "<div class=\"app-row\">\n  <label for=\"qr-size\">尺寸</label>\n  <select id=\"qr-size\"><option value=\"256\">256px</option><option value=\"320\" selected>320px</option><option value=\"512\">512px</option><option value=\"1024\">1024px</option></select>\n  <button class=\"app-btn\" data-act=\"generate\">生成二维码</button>\n  <button class=\"app-btn\" data-act=\"download\">下载 PNG</button>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>\n<textarea id=\"qr-in\" class=\"app-area\" rows=\"3\" placeholder=\"输入网址或文本，例如 https://lfun.cloud\">https://lfun.cloud</textarea>\n<div id=\"qr-msg\" class=\"app-msg\"></div>\n<div class=\"app-row\" style=\"justify-content:center;padding:12px 0\"><canvas id=\"qr-canvas\" width=\"320\" height=\"320\" style=\"max-width:100%;height:auto;background:#fff\"></canvas></div>",
+    "body": "输入网址或任意文本，二维码立即在浏览器里生成，可以直接下载 PNG 用在海报、名片或菜单上。内容不会上传到服务器，生成的是标准 QR 码，微信和手机相机都能扫。",
+    "bodyEn": "Type a URL or any text and the QR code is generated instantly in your browser. Download it as a PNG for posters, cards or menus. Nothing is uploaded, and the code is a standard QR that any phone camera can scan."
+  },
+  {
+    "id": "uuid-generator",
+    "zhName": "UUID 生成器",
+    "enName": "UUID Generator",
+    "zhDesc": "批量生成 UUID v4，支持数量、大小写与连字符选项。",
+    "enDesc": "Generate UUID v4 identifiers in bulk, with case and hyphen options.",
+    "icon": "🆔",
+    "keywords": [
+      "uuid 生成",
+      "uuid v4",
+      "guid 生成器",
+      "uuid generator"
+    ],
+    "html": "<div class=\"app-row\">\n  <label for=\"uu-count\">数量</label>\n  <input id=\"uu-count\" type=\"number\" min=\"1\" max=\"500\" value=\"10\" style=\"width:80px\">\n  <label><input id=\"uu-upper\" type=\"checkbox\"> 大写</label>\n  <label><input id=\"uu-hyphen\" type=\"checkbox\" checked> 连字符</label>\n  <button class=\"app-btn\" data-act=\"generate\">生成</button>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>\n<div id=\"uu-msg\" class=\"app-msg\"></div>\n<textarea id=\"uu-out\" class=\"app-area\" rows=\"10\" readonly placeholder=\"UUID 会出现在这里\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"uu-out\">复制全部</button></div>",
+    "body": "用浏览器加密级随机数生成标准 UUID v4，一次最多 500 个。做数据库主键、测试数据、请求 ID 时直接复制整列就能用。",
+    "bodyEn": "Cryptographically random UUID v4 values, up to 500 at a time. Handy for database keys, test data and request IDs — copy the whole list in one click."
+  },
+  {
+    "id": "yaml-json-converter",
+    "zhName": "YAML ↔ JSON 转换",
+    "enName": "YAML to JSON Converter",
+    "zhDesc": "YAML 与 JSON 双向转换，支持嵌套结构，错误提示行号。",
+    "enDesc": "Convert between YAML and JSON both ways, with nested structures and line-numbered errors.",
+    "icon": "🔀",
+    "keywords": [
+      "yaml 转 json",
+      "json 转 yaml",
+      "yaml json 转换",
+      "yaml converter"
+    ],
+    "html": "<div class=\"app-row\">\n  <button class=\"app-btn\" data-act=\"toJson\">YAML → JSON</button>\n  <button class=\"app-btn\" data-act=\"toYaml\">JSON → YAML</button>\n  <button class=\"app-btn ghost\" data-act=\"swap\">⇅ 互换</button>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>\n<textarea id=\"yj-in\" class=\"app-area\" rows=\"10\" placeholder=\"粘贴 YAML 或 JSON，例如：&#10;name: demo&#10;ports:&#10;  - 80&#10;  - 443\"></textarea>\n<div id=\"yj-msg\" class=\"app-msg\"></div>\n<textarea id=\"yj-out\" class=\"app-area\" rows=\"10\" readonly placeholder=\"转换结果\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"yj-out\">复制结果</button></div>",
+    "body": "改 Docker Compose、GitHub Actions 或 k8s 配置时经常要在两种格式间来回转。这里支持嵌套映射、列表和引号字符串，解析出错会指出第几行，配置内容不上传。",
+    "bodyEn": "Switching between YAML and JSON comes up constantly with Docker Compose, GitHub Actions and Kubernetes configs. Nested maps, lists and quoted strings are supported, errors point to the exact line, and nothing leaves your browser."
+  },
+  {
+    "id": "xml-formatter",
+    "zhName": "XML 格式化",
+    "enName": "XML Formatter",
+    "zhDesc": "格式化、压缩、校验 XML，缩进可选。",
+    "enDesc": "Format, minify and validate XML with adjustable indentation.",
+    "icon": "🗂️",
+    "keywords": [
+      "xml 格式化",
+      "xml 校验",
+      "xml 压缩",
+      "xml formatter"
+    ],
+    "html": "<div class=\"app-row\">\n  <label for=\"xf-indent\">缩进</label>\n  <select id=\"xf-indent\"><option value=\"2\" selected>2 空格</option><option value=\"4\">4 空格</option></select>\n  <button class=\"app-btn\" data-act=\"format\">格式化</button>\n  <button class=\"app-btn\" data-act=\"minify\">压缩</button>\n  <button class=\"app-btn\" data-act=\"validate\">校验</button>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>\n<textarea id=\"xf-in\" class=\"app-area\" rows=\"10\" placeholder=\"粘贴 XML，例如 &lt;root&gt;&lt;item id=&quot;1&quot;&gt;hello&lt;/item&gt;&lt;/root&gt;\"></textarea>\n<div id=\"xf-msg\" class=\"app-msg\"></div>\n<textarea id=\"xf-out\" class=\"app-area\" rows=\"10\" readonly placeholder=\"结果会出现在这里\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"xf-out\">复制结果</button></div>",
+    "body": "把挤成一行的 XML 展开成可读的层级结构，或者反过来压缩。校验模式会告诉你文档是否合法，属性、注释和 CDATA 都会保留。",
+    "bodyEn": "Expand one-line XML into a readable tree, or minify it back. Validate mode checks well-formedness, and attributes, comments and CDATA sections are preserved."
+  },
+  {
+    "id": "sql-formatter",
+    "zhName": "SQL 格式化",
+    "enName": "SQL Formatter",
+    "zhDesc": "SQL 关键字大写、子句换行缩进，SELECT 列逐行排列。",
+    "enDesc": "Format SQL with uppercase keywords, clause breaks and one column per line.",
+    "icon": "🛢️",
+    "keywords": [
+      "sql 格式化",
+      "sql 美化",
+      "sql formatter",
+      "sql format"
+    ],
+    "html": "<div class=\"app-row\">\n  <button class=\"app-btn\" data-act=\"format\">格式化</button>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>\n<textarea id=\"sf-in\" class=\"app-area\" rows=\"8\" placeholder=\"粘贴 SQL，例如 select id,name from users where age&gt;18 order by id\"></textarea>\n<div id=\"sf-msg\" class=\"app-msg\"></div>\n<textarea id=\"sf-out\" class=\"app-area\" rows=\"10\" readonly placeholder=\"格式化结果\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"sf-out\">复制结果</button></div>",
+    "body": "把日志里捞出来的一行 SQL 整理成能读的样子：关键字统一大写，FROM、WHERE、JOIN 等子句分行，SELECT 的列逐行排列。字符串和注释内容不会被改动。",
+    "bodyEn": "Turn one-line SQL from a log file into something readable: keywords uppercased, FROM/WHERE/JOIN clauses on their own lines, SELECT columns listed one per line. String literals and comments are left untouched."
+  },
+  {
+    "id": "subnet-calculator",
+    "zhName": "子网计算器",
+    "enName": "Subnet Calculator",
+    "zhDesc": "输入 IP/CIDR，算网络地址、广播地址、掩码和可用主机数。",
+    "enDesc": "Enter an IP/CIDR to get network and broadcast addresses, mask and usable host count.",
+    "icon": "🌐",
+    "keywords": [
+      "子网计算器",
+      "cidr 计算",
+      "ip 子网划分",
+      "subnet calculator"
+    ],
+    "html": "<div class=\"app-row\">\n  <input id=\"sn-in\" type=\"text\" placeholder=\"192.168.1.10/24\" value=\"192.168.1.10/24\" style=\"flex:1;min-width:200px\">\n  <button class=\"app-btn\" data-act=\"calc\">计算</button>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>\n<div id=\"sn-msg\" class=\"app-msg\"></div>\n<div id=\"sn-out\"></div>",
+    "body": "规划内网、写防火墙规则或排查网段冲突时，输入 IP 加 CIDR 前缀就能得到网络地址、广播地址、可用主机范围和数量，还会标明是私有还是公网地址。",
+    "bodyEn": "Planning a LAN, writing firewall rules or checking for subnet overlaps: enter an IP with its CIDR prefix to get the network and broadcast addresses, usable host range and count, plus whether the address is private or public."
+  },
+  {
+    "id": "meta-tag-generator",
+    "zhName": "Meta 标签生成器",
+    "enName": "Meta Tag Generator",
+    "zhDesc": "填标题、描述等字段，实时生成 SEO 与 Open Graph / Twitter 标签代码。",
+    "enDesc": "Fill in title and description to generate SEO, Open Graph and Twitter meta tags live.",
+    "icon": "🏷️",
+    "keywords": [
+      "meta 标签生成",
+      "og 标签",
+      "seo meta",
+      "meta tag generator"
+    ],
+    "html": "<div class=\"app-row\"><label for=\"mt-title\" style=\"width:90px\">标题</label><input id=\"mt-title\" type=\"text\" placeholder=\"页面标题，建议 60 字符内\" style=\"flex:1;min-width:200px\"></div>\n<div class=\"app-row\"><label for=\"mt-desc\" style=\"width:90px\">描述</label><input id=\"mt-desc\" type=\"text\" placeholder=\"页面描述，建议 50-160 字符\" style=\"flex:1;min-width:200px\"></div>\n<div class=\"app-row\"><label for=\"mt-keywords\" style=\"width:90px\">关键词</label><input id=\"mt-keywords\" type=\"text\" placeholder=\"逗号分隔，可选\" style=\"flex:1;min-width:200px\"></div>\n<div class=\"app-row\"><label for=\"mt-author\" style=\"width:90px\">作者</label><input id=\"mt-author\" type=\"text\" placeholder=\"可选\" style=\"flex:1;min-width:200px\"></div>\n<div class=\"app-row\"><label for=\"mt-url\" style=\"width:90px\">页面 URL</label><input id=\"mt-url\" type=\"text\" placeholder=\"https://example.com/page\" style=\"flex:1;min-width:200px\"></div>\n<div class=\"app-row\"><label for=\"mt-image\" style=\"width:90px\">分享图 URL</label><input id=\"mt-image\" type=\"text\" placeholder=\"https://example.com/cover.png\" style=\"flex:1;min-width:200px\"></div>\n<div class=\"app-row\"><label for=\"mt-site\" style=\"width:90px\">站点名</label><input id=\"mt-site\" type=\"text\" placeholder=\"可选\" style=\"flex:1;min-width:200px\">\n  <label for=\"mt-type\">类型</label>\n  <select id=\"mt-type\"><option value=\"website\" selected>website</option><option value=\"article\">article</option><option value=\"product\">product</option></select>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>\n<div id=\"mt-msg\" class=\"app-msg\"></div>\n<textarea id=\"mt-out\" class=\"app-area\" rows=\"12\" readonly placeholder=\"生成的标签代码\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"mt-out\">复制代码</button></div>",
+    "body": "新页面上线前把标题、描述、canonical 和社交分享标签一次生成齐，贴进 head 就行。标题和描述的字数会实时提示，太长会被搜索引擎截断时提前警告。",
+    "bodyEn": "Generate title, description, canonical and social sharing tags for a new page in one go, ready to paste into the head. Character counts update live, with a warning when title or description is long enough to be truncated in search results."
+  },
+  {
+    "id": "robots-txt-generator",
+    "zhName": "robots.txt 生成器",
+    "enName": "robots.txt Generator",
+    "zhDesc": "配置 User-agent、Allow/Disallow、Sitemap，生成并下载 robots.txt。",
+    "enDesc": "Configure user-agent, allow/disallow rules and sitemaps, then download robots.txt.",
+    "icon": "🤖",
+    "keywords": [
+      "robots.txt 生成",
+      "robots 生成器",
+      "爬虫规则",
+      "robots txt generator"
+    ],
+    "html": "<div class=\"app-row\"><label for=\"rb-agent\" style=\"width:110px\">User-agent</label><input id=\"rb-agent\" type=\"text\" value=\"*\" placeholder=\"* 表示所有爬虫\" style=\"flex:1;min-width:180px\"></div>\n<div class=\"app-row\"><label for=\"rb-disallow\" style=\"width:110px\">Disallow</label></div>\n<textarea id=\"rb-disallow\" class=\"app-area\" rows=\"4\" placeholder=\"每行一个路径，例如：&#10;/admin/&#10;/private/\">/admin/</textarea>\n<div class=\"app-row\"><label for=\"rb-allow\" style=\"width:110px\">Allow</label></div>\n<textarea id=\"rb-allow\" class=\"app-area\" rows=\"2\" placeholder=\"每行一个路径，可选，例如 /admin/public/\"></textarea>\n<div class=\"app-row\">\n  <label for=\"rb-delay\" style=\"width:110px\">Crawl-delay</label>\n  <input id=\"rb-delay\" type=\"number\" min=\"0\" placeholder=\"秒，可选\" style=\"width:100px\">\n</div>\n<div class=\"app-row\"><label for=\"rb-sitemap\" style=\"width:110px\">Sitemap</label><input id=\"rb-sitemap\" type=\"text\" placeholder=\"https://example.com/sitemap.xml\" style=\"flex:1;min-width:200px\"></div>\n<div id=\"rb-msg\" class=\"app-msg\"></div>\n<textarea id=\"rb-out\" class=\"app-area\" rows=\"8\" readonly placeholder=\"生成的 robots.txt\"></textarea>\n<div class=\"app-row\">\n  <button class=\"app-btn\" data-copy=\"rb-out\">复制内容</button>\n  <button class=\"app-btn\" data-act=\"download\">下载 robots.txt</button>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>",
+    "body": "告诉搜索引擎哪些路径可以抓、哪些不要碰，再附上 sitemap 地址。生成后把文件放到网站根目录即可，路径会自动补上开头的斜杠。",
+    "bodyEn": "Tell search engines which paths they may crawl and which to skip, and point them at your sitemap. Put the downloaded file in your site root; leading slashes are added to paths automatically."
+  },
+  {
+    "id": "css-gradient-generator",
+    "zhName": "CSS 渐变生成器",
+    "enName": "CSS Gradient Generator",
+    "zhDesc": "双色、角度、线性/径向可选，实时预览并输出 CSS 代码。",
+    "enDesc": "Pick two colors, angle and linear/radial type with live preview and ready CSS.",
+    "icon": "🌈",
+    "keywords": [
+      "css 渐变生成",
+      "渐变色代码",
+      "linear-gradient",
+      "css gradient generator"
+    ],
+    "html": "<div class=\"app-row\">\n  <label for=\"gr-c1\">颜色 1</label><input id=\"gr-c1\" type=\"color\" value=\"#4f46e5\">\n  <label for=\"gr-c2\">颜色 2</label><input id=\"gr-c2\" type=\"color\" value=\"#06b6d4\">\n  <label for=\"gr-type\">类型</label>\n  <select id=\"gr-type\"><option value=\"linear\" selected>线性 linear</option><option value=\"radial\">径向 radial</option></select>\n  <button class=\"app-btn ghost\" data-act=\"swap\">⇅ 交换颜色</button>\n  <button class=\"app-btn ghost\" data-act=\"random\">🎲 随机</button>\n</div>\n<div class=\"app-row\">\n  <label for=\"gr-angle\">角度</label>\n  <input id=\"gr-angle\" type=\"range\" min=\"0\" max=\"360\" value=\"90\" style=\"flex:1;min-width:160px\">\n  <span id=\"gr-angle-val\">90°</span>\n</div>\n<div id=\"gr-preview\" style=\"height:140px;border-radius:12px;margin:10px 0\"></div>\n<div id=\"gr-msg\" class=\"app-msg\"></div>\n<textarea id=\"gr-out\" class=\"app-area\" rows=\"2\" readonly placeholder=\"CSS 代码\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"gr-out\">复制 CSS</button></div>",
+    "body": "拖动角度、换两个颜色，渐变效果实时预览，满意了直接复制 CSS。随机按钮适合找灵感，交换颜色可以快速试反方向的效果。",
+    "bodyEn": "Drag the angle and swap colors with a live preview, then copy the CSS. The random button is great for inspiration, and swapping colors flips the gradient instantly."
+  },
+  {
+    "id": "box-shadow-generator",
+    "zhName": "盒子阴影生成器",
+    "enName": "Box Shadow Generator",
+    "zhDesc": "调节偏移、模糊、扩散、颜色与透明度，实时预览 box-shadow 代码。",
+    "enDesc": "Tune offset, blur, spread, color and opacity with live box-shadow preview.",
+    "icon": "🌑",
+    "keywords": [
+      "box-shadow 生成",
+      "阴影生成器",
+      "css 阴影",
+      "box shadow generator"
+    ],
+    "html": "<div class=\"app-row\"><label for=\"bs-x\" style=\"width:80px\">水平偏移</label><input id=\"bs-x\" type=\"range\" min=\"-50\" max=\"50\" value=\"0\" style=\"flex:1;min-width:140px\"><span id=\"bs-x-val\">0px</span></div>\n<div class=\"app-row\"><label for=\"bs-y\" style=\"width:80px\">垂直偏移</label><input id=\"bs-y\" type=\"range\" min=\"-50\" max=\"50\" value=\"8\" style=\"flex:1;min-width:140px\"><span id=\"bs-y-val\">8px</span></div>\n<div class=\"app-row\"><label for=\"bs-blur\" style=\"width:80px\">模糊半径</label><input id=\"bs-blur\" type=\"range\" min=\"0\" max=\"100\" value=\"24\" style=\"flex:1;min-width:140px\"><span id=\"bs-blur-val\">24px</span></div>\n<div class=\"app-row\"><label for=\"bs-spread\" style=\"width:80px\">扩散半径</label><input id=\"bs-spread\" type=\"range\" min=\"-50\" max=\"50\" value=\"0\" style=\"flex:1;min-width:140px\"><span id=\"bs-spread-val\">0px</span></div>\n<div class=\"app-row\"><label for=\"bs-alpha\" style=\"width:80px\">不透明度</label><input id=\"bs-alpha\" type=\"range\" min=\"0\" max=\"100\" value=\"20\" style=\"flex:1;min-width:140px\"><span id=\"bs-alpha-val\">20%</span></div>\n<div class=\"app-row\">\n  <label for=\"bs-color\">阴影颜色</label><input id=\"bs-color\" type=\"color\" value=\"#000000\">\n  <label><input id=\"bs-inset\" type=\"checkbox\"> 内阴影 inset</label>\n  <button class=\"app-btn ghost\" data-act=\"reset\">重置</button>\n</div>\n<div style=\"padding:36px 0;display:flex;justify-content:center\"><div id=\"bs-preview\" style=\"width:180px;height:110px;border-radius:12px;background:#fff;border:1px solid #e5e7eb\"></div></div>\n<div id=\"bs-msg\" class=\"app-msg\"></div>\n<textarea id=\"bs-out\" class=\"app-area\" rows=\"2\" readonly placeholder=\"CSS 代码\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"bs-out\">复制 CSS</button></div>",
+    "body": "卡片、弹窗、按钮的阴影不用再猜参数：拖动滑杆实时看效果，颜色自动转成带透明度的 rgba，复制一行 CSS 就能用。",
+    "bodyEn": "Stop guessing shadow parameters for cards, modals and buttons: drag the sliders, watch the preview, and copy one line of CSS with the color already converted to rgba."
+  },
+  {
+    "id": "image-resizer",
+    "zhName": "图片尺寸调整",
+    "enName": "Image Resizer",
+    "zhDesc": "在浏览器里按宽高或百分比缩放图片，输出 PNG / JPEG，文件不上传。",
+    "enDesc": "Resize images by pixels or percentage in your browser. Export PNG or JPEG; nothing is uploaded.",
+    "icon": "📐",
+    "keywords": [
+      "图片尺寸调整",
+      "图片缩放",
+      "改图片大小",
+      "image resizer"
+    ],
+    "html": "<input type=\"file\" id=\"ir-file\" accept=\"image/*\" class=\"app-file\">\n<div id=\"ir-info\" class=\"app-msg\"></div>\n<div class=\"app-row\">\n  <label>宽度 <input type=\"number\" id=\"ir-w\" min=\"1\" style=\"width:6em\"> px</label>\n  <label>高度 <input type=\"number\" id=\"ir-h\" min=\"1\" style=\"width:6em\"> px</label>\n  <label><input type=\"checkbox\" id=\"ir-keep\" checked> 保持比例</label>\n</div>\n<div class=\"app-row\">\n  <label>按百分比 <input type=\"number\" id=\"ir-pct\" min=\"1\" max=\"1000\" value=\"50\" style=\"width:5em\"> %</label>\n  <button class=\"app-btn ghost\" data-act=\"pct\">应用百分比</button>\n  <label>输出格式\n    <select id=\"ir-type\" style=\"width:auto\"><option value=\"image/png\">PNG</option><option value=\"image/jpeg\">JPEG</option></select>\n  </label>\n  <button class=\"app-btn\" data-act=\"apply\">生成并下载</button>\n</div>\n<div id=\"ir-msg\" class=\"app-msg\"></div>\n<div id=\"ir-out\" class=\"app-list\"></div>",
+    "body": "选好图片后改宽度或高度，勾着「保持比例」时另一边会自动跟着变；也可以直接填百分比一键缩放。生成在本地完成，图片不会上传，适合给头像、配图、附件快速改尺寸。",
+    "bodyEn": "Pick an image, set a width or height (the other side follows while \"keep ratio\" is on), or scale by percentage. Everything runs locally, so your image never leaves the device."
+  },
+  {
+    "id": "image-cropper",
+    "zhName": "图片裁剪",
+    "enName": "Image Cropper",
+    "zhDesc": "拖拽选框裁剪图片，支持 1:1 / 4:3 / 16:9 比例预设，本地处理不上传。",
+    "enDesc": "Crop images with a draggable selection and 1:1, 4:3, 16:9 presets. Runs locally, no uploads.",
+    "icon": "✂️",
+    "keywords": [
+      "图片裁剪",
+      "在线裁剪图片",
+      "头像裁剪",
+      "image cropper"
+    ],
+    "html": "<input type=\"file\" id=\"icr-file\" accept=\"image/*\" class=\"app-file\">\n<div class=\"app-row\">\n  <label>比例\n    <select id=\"icr-ratio\" style=\"width:auto\">\n      <option value=\"0\">自由</option><option value=\"1\">1:1 头像</option>\n      <option value=\"1.3333\">4:3</option><option value=\"1.7778\">16:9</option>\n    </select>\n  </label>\n  <button class=\"app-btn\" data-act=\"download\">下载裁剪结果</button>\n  <button class=\"app-btn ghost\" data-act=\"reset\">重选全图</button>\n</div>\n<div id=\"icr-msg\" class=\"app-msg\">先选择一张图片，然后在图上拖拽出要保留的区域。</div>\n<canvas id=\"icr-cv\" style=\"max-width:100%;border:1px solid var(--border,#ccc);touch-action:none;cursor:crosshair;display:none\"></canvas>",
+    "body": "在图片上拖出选框就是裁剪范围，手机上也能用手指拖。选 1:1 做头像、16:9 做封面，比例会自动锁住。裁剪按原图分辨率输出，画质不打折，图片不上传。",
+    "bodyEn": "Drag a box over the image to choose what to keep; touch works too. Lock 1:1 for avatars or 16:9 for covers. Output uses the original resolution and nothing is uploaded."
+  },
+  {
+    "id": "favicon-generator",
+    "zhName": "Favicon 生成器",
+    "enName": "Favicon Generator",
+    "zhDesc": "用图片或文字生成 16–512 多尺寸网站图标 PNG，附 HTML 引用代码。",
+    "enDesc": "Generate favicon PNGs in sizes from 16 to 512 from an image or text, with ready-to-paste HTML.",
+    "icon": "⭐",
+    "keywords": [
+      "favicon 生成",
+      "网站图标生成",
+      "ico 图标",
+      "favicon generator"
+    ],
+    "html": "<input type=\"file\" id=\"fv-file\" accept=\"image/*\" class=\"app-file\">\n<div class=\"app-row\">\n  <label>或输入文字 <input type=\"text\" id=\"fv-text\" maxlength=\"2\" placeholder=\"如 L\" style=\"width:5em\"></label>\n  <label>背景色 <input type=\"color\" id=\"fv-bg\" value=\"#2563eb\"></label>\n  <label>文字色 <input type=\"color\" id=\"fv-fg\" value=\"#ffffff\"></label>\n  <button class=\"app-btn\" data-act=\"gen\">生成图标</button>\n</div>\n<div id=\"fv-msg\" class=\"app-msg\">上传一张方形图片，或输入 1–2 个文字，点「生成图标」。</div>\n<div id=\"fv-out\" class=\"app-list\"></div>\n<textarea id=\"fv-code\" class=\"app-area\" rows=\"5\" readonly placeholder=\"生成后这里会出现 HTML 引用代码\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"fv-code\">复制引用代码</button></div>",
+    "body": "一次生成 16、32、48、180、192、512 六个尺寸，覆盖浏览器标签、苹果主屏幕和 PWA 清单。没有 Logo 图时用首字母加背景色也能先顶上。全部本地生成，不上传。",
+    "bodyEn": "One click makes 16, 32, 48, 180, 192 and 512 px icons for browser tabs, Apple home screens and PWA manifests. No logo yet? A letter on a colored background works fine."
+  },
+  {
+    "id": "exif-viewer",
+    "zhName": "EXIF 查看器",
+    "enName": "EXIF Viewer",
+    "zhDesc": "本地解析 JPEG 的拍摄时间、相机、光圈、快门、ISO 与 GPS，不上传照片。",
+    "enDesc": "Read JPEG EXIF locally: time, camera, aperture, shutter, ISO and GPS. Your photo is never uploaded.",
+    "icon": "📷",
+    "keywords": [
+      "exif 查看",
+      "照片信息查看",
+      "拍摄参数",
+      "gps 位置查看",
+      "exif viewer"
+    ],
+    "html": "<input type=\"file\" id=\"ex-file\" accept=\"image/jpeg,.jpg,.jpeg\" class=\"app-file\">\n<div id=\"ex-msg\" class=\"app-msg\">选择一张 JPEG 照片，这里会列出它的拍摄参数。照片只在本地解析。</div>\n<div id=\"ex-out\" class=\"app-list\"></div>",
+    "body": "发照片前先看一眼它带了什么：拍摄时间、相机型号、光圈快门 ISO，甚至 GPS 坐标都可能藏在 EXIF 里。解析完全在浏览器本地完成，照片不会上传，发图前查一遍更安心。",
+    "bodyEn": "Before sharing a photo, check what it carries: capture time, camera model, exposure settings and sometimes GPS coordinates. Parsing happens locally in your browser, so the photo itself goes nowhere."
+  },
+  {
+    "id": "audio-recorder",
+    "zhName": "在线录音",
+    "enName": "Online Voice Recorder",
+    "zhDesc": "用麦克风录音，实时计时与波形，录完直接播放或下载，音频不上传。",
+    "enDesc": "Record from your microphone with a live timer and waveform, then play back or download. No uploads.",
+    "icon": "🎙️",
+    "keywords": [
+      "在线录音",
+      "录音机",
+      "麦克风录音",
+      "voice recorder"
+    ],
+    "html": "<div class=\"app-row\">\n  <button class=\"app-btn\" data-act=\"start\">● 开始录音</button>\n  <button class=\"app-btn\" data-act=\"stop\" disabled id=\"ar-stop\">■ 停止</button>\n  <span id=\"ar-time\">00:00</span>\n</div>\n<canvas id=\"ar-wave\" width=\"640\" height=\"80\" style=\"max-width:100%;border:1px solid var(--border,#ccc);display:block\"></canvas>\n<div id=\"ar-msg\" class=\"app-msg\">点「开始录音」后浏览器会请求麦克风权限，录音只保存在本页内存里。</div>\n<div id=\"ar-out\" class=\"app-list\"></div>",
+    "body": "不用装软件，浏览器里就能录：开会纪要、语音备忘、给视频配旁白都够用。录完直接试听下载，音频从不离开你的设备。注意录音只存在当前页面，刷新前记得先下载。",
+    "bodyEn": "No install needed: record meeting notes, voice memos or narration right in the browser, then play back and download. Audio never leaves your device, but download before refreshing the page."
+  },
+  {
+    "id": "webcam-test",
+    "zhName": "摄像头测试",
+    "enName": "Webcam Test",
+    "zhDesc": "开启摄像头预览画面与分辨率，一键拍照下载，检测摄像头是否正常。",
+    "enDesc": "Preview your webcam, check its resolution and snap a photo to download. Video stays on your device.",
+    "icon": "📹",
+    "keywords": [
+      "摄像头测试",
+      "摄像头检测",
+      "在线拍照",
+      "webcam test"
+    ],
+    "html": "<div class=\"app-row\">\n  <button class=\"app-btn\" data-act=\"start\">开启摄像头</button>\n  <button class=\"app-btn\" data-act=\"snap\" disabled id=\"wct-snap\">拍照并下载</button>\n  <button class=\"app-btn ghost\" data-act=\"stop\" disabled id=\"wct-stop\">关闭</button>\n  <span id=\"wct-res\"></span>\n</div>\n<div id=\"wct-msg\" class=\"app-msg\">点「开启摄像头」后浏览器会请求权限，画面只在本页显示，不会上传。</div>\n<video id=\"wct-video\" autoplay playsinline muted style=\"max-width:100%;border:1px solid var(--border,#ccc);display:none\"></video>",
+    "body": "开会前先测一下摄像头：画面清不清楚、分辨率是多少、角度对不对，一眼看清。还能拍一张照片下载留存。视频流只在本地显示，关掉页面或点「关闭」就立即释放摄像头。",
+    "bodyEn": "Check your camera before a call: picture quality, resolution and framing at a glance, plus a snapshot download. The stream stays local and is released as soon as you stop it."
+  },
+  {
+    "id": "signature-pad",
+    "zhName": "电子签名",
+    "enName": "Signature Pad",
+    "zhDesc": "鼠标或手指手写签名，导出透明背景 PNG，可调笔色与粗细。",
+    "enDesc": "Draw a signature with mouse or finger and export a transparent PNG. Adjustable pen color and width.",
+    "icon": "✍️",
+    "keywords": [
+      "电子签名",
+      "在线签名",
+      "手写签名",
+      "signature pad"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>笔色 <input type=\"color\" id=\"sig-color\" value=\"#111111\"></label>\n  <label>粗细 <input type=\"range\" id=\"sig-width\" min=\"1\" max=\"10\" step=\"0.5\" value=\"2.5\"></label>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空重写</button>\n  <button class=\"app-btn\" data-act=\"download\">下载透明 PNG</button>\n</div>\n<div id=\"sig-msg\" class=\"app-msg\">在下面的框里用鼠标或手指签名，支持数位笔压感。</div>\n<canvas id=\"sig-cv\" width=\"800\" height=\"300\" style=\"max-width:100%;border:1px dashed var(--border,#999);touch-action:none;cursor:crosshair;background:transparent\"></canvas>",
+    "body": "签完导出的是透明背景 PNG，贴到合同、申请表、图片上都不会带白底。手机上用手指、电脑上用鼠标或数位笔都能写，压感会让笔画有粗细变化，更像真签名。",
+    "bodyEn": "Export a transparent PNG that drops cleanly onto contracts and forms without a white box. Works with finger, mouse or a pressure-sensitive pen for natural stroke width."
+  },
+  {
+    "id": "lorem-ipsum-generator",
+    "zhName": "Lorem Ipsum 生成器",
+    "enName": "Lorem Ipsum Generator",
+    "zhDesc": "生成中英文占位假文，可选段落、句子或单词数，排版占位专用。",
+    "enDesc": "Generate English or Chinese placeholder text by paragraphs, sentences or words for layout mockups.",
+    "icon": "📰",
+    "keywords": [
+      "lorem ipsum",
+      "假文生成",
+      "占位文本",
+      "乱数假文"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>语言\n    <select id=\"li-lang\" style=\"width:auto\"><option value=\"en\">英文 Lorem</option><option value=\"zh\">中文假文</option></select>\n  </label>\n  <label>单位\n    <select id=\"li-unit\" style=\"width:auto\"><option value=\"p\">段落</option><option value=\"s\">句子</option><option value=\"w\">单词/字</option></select>\n  </label>\n  <label>数量 <input type=\"number\" id=\"li-num\" min=\"1\" max=\"200\" value=\"3\" style=\"width:5em\"></label>\n  <button class=\"app-btn\" data-act=\"gen\">生成</button>\n</div>\n<div id=\"li-msg\" class=\"app-msg\"></div>\n<textarea id=\"li-out\" class=\"app-area\" rows=\"10\" readonly placeholder=\"生成的假文会出现在这里\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"li-out\">复制结果</button></div>",
+    "body": "做页面原型、排版测试时最缺的就是像样的占位文字。英文用经典 Lorem 词库，中文用通顺的假文句子，按段落、句子或字数生成，复制就能贴进设计稿。",
+    "bodyEn": "Layout mockups need realistic filler text. Generate classic Lorem ipsum or fluent Chinese placeholder copy by paragraph, sentence or word count, then copy it straight into your design."
+  },
+  {
+    "id": "slug-generator",
+    "zhName": "URL Slug 生成器",
+    "enName": "URL Slug Generator",
+    "zhDesc": "标题批量转 URL slug：空格转连字符、去特殊字符，中文可保留或移除。",
+    "enDesc": "Turn titles into URL slugs in bulk: spaces to hyphens, symbols stripped, CJK keep-or-remove option.",
+    "icon": "🔗",
+    "keywords": [
+      "slug 生成",
+      "url slug",
+      "标题转链接",
+      "permalink 生成"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>中文字符\n    <select id=\"slg-cjk\" style=\"width:auto\"><option value=\"remove\">移除（推荐）</option><option value=\"keep\">保留</option></select>\n  </label>\n  <label>分隔符\n    <select id=\"slg-sep\" style=\"width:auto\"><option value=\"-\">连字符 -</option><option value=\"_\">下划线 _</option></select>\n  </label>\n  <button class=\"app-btn\" data-act=\"gen\">生成 Slug</button>\n</div>\n<textarea id=\"slg-in\" class=\"app-area\" rows=\"6\" placeholder=\"每行一个标题，例如：&#10;Hello World! 我的第一篇文章&#10;10 Tips for Better SEO (2026)\"></textarea>\n<div id=\"slg-msg\" class=\"app-msg\">说明：英文与数字保留并转小写，空格转分隔符，标点符号去除。中文不做拼音转换，可选保留或移除；纯中文标题移除后会变空，建议手动补英文关键词。</div>\n<textarea id=\"slg-out\" class=\"app-area\" rows=\"6\" readonly placeholder=\"每行对应一个 slug\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"slg-out\">复制结果</button></div>",
+    "body": "写博客、做站群时批量把标题变成干净的 URL。注意它不做中文转拼音：纯中文标题请选「保留」中文，或自己补几个英文关键词再生成，SEO 效果更好。",
+    "bodyEn": "Batch-convert post titles into clean URLs. Note: Chinese characters are kept or removed, not transliterated to pinyin, so add a few English keywords for pure-Chinese titles."
+  },
+  {
+    "id": "sort-lines",
+    "zhName": "文本行排序",
+    "enName": "Sort Lines",
+    "zhDesc": "文本行升序、降序、按长度排序或随机打乱，可去重、去空行。",
+    "enDesc": "Sort lines ascending, descending, by length, or shuffle them, with dedupe and blank-line removal.",
+    "icon": "↕️",
+    "keywords": [
+      "文本排序",
+      "行排序",
+      "去重排序",
+      "sort lines"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>方式\n    <select id=\"srt-mode\" style=\"width:auto\">\n      <option value=\"asc\">升序 A→Z</option><option value=\"desc\">降序 Z→A</option>\n      <option value=\"len-asc\">按长度短→长</option><option value=\"len-desc\">按长度长→短</option>\n      <option value=\"shuffle\">随机打乱</option><option value=\"reverse\">倒序</option>\n    </select>\n  </label>\n  <label><input type=\"checkbox\" id=\"srt-dedupe\"> 去重</label>\n  <label><input type=\"checkbox\" id=\"srt-blank\" checked> 去空行</label>\n  <label><input type=\"checkbox\" id=\"srt-trim\" checked> 去首尾空格</label>\n  <button class=\"app-btn\" data-act=\"run\">处理</button>\n</div>\n<textarea id=\"srt-in\" class=\"app-area\" rows=\"8\" placeholder=\"每行一条，粘贴名单、关键词、日志都可以\"></textarea>\n<div id=\"srt-msg\" class=\"app-msg\"></div>\n<textarea id=\"srt-out\" class=\"app-area\" rows=\"8\" readonly placeholder=\"处理结果\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"srt-out\">复制结果</button></div>",
+    "body": "整理名单、关键词表、日志时最常用的一招：排序加去重一步到位。数字按自然顺序排（2 在 10 前面），随机打乱适合抽签排顺序。文本只在本地处理。",
+    "bodyEn": "Sort and dedupe lists, keyword tables or logs in one step. Numbers sort naturally (2 before 10), and shuffle is handy for random order. Text is processed locally only."
+  },
+  {
+    "id": "find-and-replace",
+    "zhName": "查找替换",
+    "enName": "Find and Replace",
+    "zhDesc": "批量查找替换文本，支持正则、大小写敏感与全词匹配，显示替换次数。",
+    "enDesc": "Batch find and replace in text with regex, case-sensitive and whole-word options.",
+    "icon": "🔎",
+    "keywords": [
+      "查找替换",
+      "文本替换",
+      "批量替换",
+      "find and replace",
+      "正则替换"
+    ],
+    "html": "<textarea id=\"fr-in\" class=\"app-area\" rows=\"8\" placeholder=\"粘贴要处理的文本\"></textarea>\n<div class=\"app-row\">\n  <label>查找 <input type=\"text\" id=\"fr-find\" placeholder=\"要找的内容\"></label>\n  <label>替换为 <input type=\"text\" id=\"fr-rep\" placeholder=\"替换成（可留空=删除）\"></label>\n</div>\n<div class=\"app-row\">\n  <label><input type=\"checkbox\" id=\"fr-regex\"> 正则模式</label>\n  <label><input type=\"checkbox\" id=\"fr-case\"> 大小写敏感</label>\n  <label><input type=\"checkbox\" id=\"fr-word\"> 全词匹配</label>\n  <button class=\"app-btn\" data-act=\"replace\">全部替换</button>\n  <button class=\"app-btn ghost\" data-act=\"clear\">清空</button>\n</div>\n<div id=\"fr-msg\" class=\"app-msg\"></div>\n<textarea id=\"fr-out\" class=\"app-area\" rows=\"8\" readonly placeholder=\"替换结果\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"fr-out\">复制结果</button></div>",
+    "body": "把文本粘进来，填好查找和替换内容，一次全部换掉并告诉你换了几处。正则模式下替换内容里可以用 $1、$2 引用捕获组；全词匹配适合只换独立单词、不误伤包含它的长词。",
+    "bodyEn": "Paste your text, enter what to find and what to replace it with, and replace everything at once with a match count. In regex mode, $1 and $2 in the replacement refer to capture groups; whole-word matching avoids touching longer words that merely contain the term."
+  },
+  {
+    "id": "morse-code-translator",
+    "zhName": "摩尔斯电码翻译",
+    "enName": "Morse Code Translator",
+    "zhDesc": "文本与摩尔斯电码双向转换，可播放蜂鸣声，支持字母、数字和常用标点。",
+    "enDesc": "Convert text to and from Morse code, with optional beep playback.",
+    "icon": "📡",
+    "keywords": [
+      "摩尔斯电码",
+      "morse code",
+      "电码翻译",
+      "滴答码"
+    ],
+    "html": "<div class=\"app-row\">\n  <button class=\"app-btn\" data-act=\"encode\">文本 → 电码</button>\n  <button class=\"app-btn\" data-act=\"decode\">电码 → 文本</button>\n  <button class=\"app-btn ghost\" data-act=\"play\">▶ 播放声音</button>\n  <button class=\"app-btn ghost\" data-act=\"stop\">■ 停止</button>\n</div>\n<textarea id=\"mc-in\" class=\"app-area\" rows=\"6\" placeholder=\"输入英文文本，或摩尔斯电码（字母间空格、单词间用 / 分隔，如 ... --- ...）\"></textarea>\n<div id=\"mc-msg\" class=\"app-msg\"></div>\n<textarea id=\"mc-out\" class=\"app-area\" rows=\"6\" readonly placeholder=\"转换结果\"></textarea>\n<div class=\"app-row\"><button class=\"app-btn\" data-copy=\"mc-out\">复制结果</button></div>",
+    "body": "字母、数字和常用标点都能转，单词之间用斜杠分隔。播放按钮会按真实电码节奏发声：短促的点、拉长的划，听一遍 SOS 就知道节奏了。",
+    "bodyEn": "Letters, digits and common punctuation are supported, with slashes between words. The play button beeps the code at a realistic rhythm — short dots and long dashes — so you can hear what SOS actually sounds like."
+  },
+  {
+    "id": "unit-converter",
+    "zhName": "单位换算",
+    "enName": "Unit Converter",
+    "zhDesc": "长度、重量、温度、面积、体积、速度、数据大小七大类实时双向换算。",
+    "enDesc": "Live two-way conversion for length, weight, temperature, area, volume, speed and data size.",
+    "icon": "📏",
+    "keywords": [
+      "单位换算",
+      "长度换算",
+      "重量换算",
+      "温度换算",
+      "unit converter"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>类别 <select id=\"uc-cat\">\n    <option value=\"length\">长度</option><option value=\"weight\">重量</option>\n    <option value=\"temp\">温度</option><option value=\"area\">面积</option>\n    <option value=\"volume\">体积</option><option value=\"speed\">速度</option>\n    <option value=\"data\">数据大小</option>\n  </select></label>\n</div>\n<div class=\"app-row\">\n  <input type=\"number\" id=\"uc-a\" placeholder=\"输入数值\" style=\"width:9em\">\n  <select id=\"uc-from\"></select>\n  <span>=</span>\n  <input type=\"number\" id=\"uc-b\" placeholder=\"结果\" style=\"width:9em\">\n  <select id=\"uc-to\"></select>\n</div>\n<div id=\"uc-msg\" class=\"app-msg\"></div>\n<div id=\"uc-list\" class=\"app-list\"></div>",
+    "body": "两边都能输入，改哪边另一边立刻跟着变；下面还会列出这个数值换算成同类所有单位的结果，一眼看全。数据大小按 1024 进制（1 GB = 1024 MB）。",
+    "bodyEn": "Type on either side and the other updates instantly; below you also get the value converted into every unit of the category at a glance. Data sizes use binary steps (1 GB = 1024 MB)."
+  },
+  {
+    "id": "age-calculator",
+    "zhName": "年龄计算器",
+    "enName": "Age Calculator",
+    "zhDesc": "输入出生日期，算出精确年龄、活过的总天数、生日倒计时、生肖与星座。",
+    "enDesc": "Exact age, total days lived, next-birthday countdown, Chinese zodiac and star sign.",
+    "icon": "🎂",
+    "keywords": [
+      "年龄计算",
+      "周岁计算",
+      "生日倒计时",
+      "生肖",
+      "星座",
+      "age calculator"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>出生日期 <input type=\"date\" id=\"age-birth\"></label>\n  <button class=\"app-btn\" data-act=\"calc\">计算年龄</button>\n</div>\n<div id=\"age-msg\" class=\"app-msg\"></div>\n<div id=\"age-out\" class=\"app-list\"></div>",
+    "body": "不只告诉你几岁，还精确到几个月几天、总共活了多少天、距离下一个生日还有多久，顺带生肖和星座。生肖按出生年份算，年初出生、立春前后的以农历为准。",
+    "bodyEn": "More than just your age: exact years, months and days, total days lived, days until your next birthday, plus Chinese zodiac and star sign. The zodiac follows the birth year, so early-year births may differ by the lunar calendar."
+  },
+  {
+    "id": "bmi-calculator",
+    "zhName": "BMI 计算器",
+    "enName": "BMI Calculator",
+    "zhDesc": "身高体重算 BMI，判断健康区间并给出健康体重范围，支持公制/英制。",
+    "enDesc": "BMI from height and weight with health range and healthy weight span, metric or imperial.",
+    "icon": "⚖️",
+    "keywords": [
+      "bmi 计算",
+      "体重指数",
+      "健康体重",
+      "bmi calculator"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>单位 <select id=\"bmi-unit\"><option value=\"metric\">公制（cm / kg）</option><option value=\"imperial\">英制（in / lb）</option></select></label>\n</div>\n<div class=\"app-row\">\n  <label><span id=\"bmi-hlabel\">身高 (cm)</span> <input type=\"number\" id=\"bmi-h\" placeholder=\"如 170\" style=\"width:7em\"></label>\n  <label><span id=\"bmi-wlabel\">体重 (kg)</span> <input type=\"number\" id=\"bmi-w\" placeholder=\"如 65\" style=\"width:7em\"></label>\n  <button class=\"app-btn\" data-act=\"calc\">计算</button>\n</div>\n<div id=\"bmi-msg\" class=\"app-msg\"></div>\n<div id=\"bmi-out\" class=\"app-list\"></div>",
+    "body": "按中国成人标准划分：低于 18.5 偏瘦，18.5–23.9 正常，24–27.9 超重，28 以上肥胖。同时给出你身高对应的健康体重范围，比单看一个数字更直观。",
+    "bodyEn": "Uses the Chinese adult ranges: under 18.5 underweight, 18.5–23.9 healthy, 24–27.9 overweight, 28+ obese. It also shows the healthy weight span for your height, which is easier to act on than a single number."
+  },
+  {
+    "id": "percentage-calculator",
+    "zhName": "百分比计算器",
+    "enName": "Percentage Calculator",
+    "zhDesc": "三种常用百分比计算：求占比、求部分、求增减幅，输入即出结果。",
+    "enDesc": "Three everyday percentage calculations: part of a number, share, and percent change.",
+    "icon": "％",
+    "keywords": [
+      "百分比计算",
+      "百分之几",
+      "增长率计算",
+      "percentage calculator"
+    ],
+    "html": "<div class=\"app-row\">\n  <input type=\"number\" id=\"pct-a1\" placeholder=\"Y\" style=\"width:6em\"><span>的</span>\n  <input type=\"number\" id=\"pct-a2\" placeholder=\"X\" style=\"width:6em\"><span>% 是</span>\n  <strong id=\"pct-aout\">?</strong>\n</div>\n<div class=\"app-row\">\n  <input type=\"number\" id=\"pct-b1\" placeholder=\"X\" style=\"width:6em\"><span>是</span>\n  <input type=\"number\" id=\"pct-b2\" placeholder=\"Y\" style=\"width:6em\"><span>的</span>\n  <strong id=\"pct-bout\">? %</strong>\n</div>\n<div class=\"app-row\">\n  <span>从</span><input type=\"number\" id=\"pct-c1\" placeholder=\"旧值\" style=\"width:6em\">\n  <span>变成</span><input type=\"number\" id=\"pct-c2\" placeholder=\"新值\" style=\"width:6em\">\n  <span>变化</span><strong id=\"pct-cout\">? %</strong>\n</div>\n<div id=\"pct-msg\" class=\"app-msg\"></div>",
+    "body": "打折、涨幅、占比这三类最容易算混的百分比都在一页里，边输入边出结果，不用按等号。增减幅以旧值为基准，正数是涨、负数是跌。",
+    "bodyEn": "Discounts, growth and shares — the three percentage questions people mix up most — on one page, updating as you type. Percent change is measured against the old value: positive means up, negative means down."
+  },
+  {
+    "id": "loan-calculator",
+    "zhName": "贷款计算器",
+    "enName": "Loan Calculator",
+    "zhDesc": "等额本息与等额本金两种还款方式对比：月供、总利息、总还款一目了然。",
+    "enDesc": "Compare equal-installment vs equal-principal loans: monthly payment, total interest and total cost.",
+    "icon": "🏦",
+    "keywords": [
+      "贷款计算器",
+      "房贷计算",
+      "月供计算",
+      "等额本息",
+      "等额本金",
+      "loan calculator"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>贷款金额（元）<input type=\"number\" id=\"loan-amt\" placeholder=\"如 1000000\" style=\"width:9em\"></label>\n  <label>年利率 %<input type=\"number\" id=\"loan-rate\" placeholder=\"如 3.1\" step=\"0.01\" style=\"width:6em\"></label>\n  <label>期限（月）<input type=\"number\" id=\"loan-months\" placeholder=\"如 360\" style=\"width:6em\"></label>\n  <button class=\"app-btn\" data-act=\"calc\">计算</button>\n</div>\n<div id=\"loan-msg\" class=\"app-msg\"></div>\n<div id=\"loan-out\" class=\"app-list\"></div>",
+    "body": "两种还款方式同屏对比：等额本息每月还一样多、总利息更高；等额本金首月最贵、逐月递减、总利息更少。签合同前把两个数字都看一遍，再决定选哪种。",
+    "bodyEn": "Both repayment styles side by side: equal installments keep the payment flat but cost more interest overall; equal principal starts highest, falls every month, and costs less in total. See both numbers before you sign."
+  },
+  {
+    "id": "date-calculator",
+    "zhName": "日期计算器",
+    "enName": "Date Calculator",
+    "zhDesc": "计算两日期相差天数与工作日，或给日期加减天数/工作日。",
+    "enDesc": "Days and workdays between two dates, or add and subtract days and workdays.",
+    "icon": "📅",
+    "keywords": [
+      "日期计算",
+      "相差天数",
+      "工作日计算",
+      "date calculator"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>开始 <input type=\"date\" id=\"date-start\"></label>\n  <label>结束 <input type=\"date\" id=\"date-end\"></label>\n  <button class=\"app-btn\" data-act=\"diff\">算间隔</button>\n</div>\n<div class=\"app-row\">\n  <label>基准日期 <input type=\"date\" id=\"date-base\"></label>\n  <label>加减 <input type=\"number\" id=\"date-n\" placeholder=\"如 30 或 -7\" style=\"width:7em\"></label>\n  <select id=\"date-mode\"><option value=\"day\">天</option><option value=\"work\">工作日</option></select>\n  <button class=\"app-btn\" data-act=\"add\">推算日期</button>\n</div>\n<div id=\"date-msg\" class=\"app-msg\"></div>\n<div id=\"date-out\" class=\"app-list\"></div>",
+    "body": "间隔计算同时给出自然日、周数和工作日（排除周六周日，含起止两天）。推算时选「工作日」会自动跳过周末，算交付日期、到期日很方便；节假日需另行留意。",
+    "bodyEn": "The interval result includes calendar days, weeks and workdays (weekends excluded, both endpoints counted). Adding workdays skips Saturdays and Sundays automatically — handy for deadlines; public holidays are not included."
+  },
+  {
+    "id": "pomodoro-timer",
+    "zhName": "番茄钟",
+    "enName": "Pomodoro Timer",
+    "zhDesc": "25 分钟专注 + 5 分钟休息，可调时长，轮次计数，完成有提示音。",
+    "enDesc": "25-minute focus and 5-minute breaks, adjustable, with round counting and a finish chime.",
+    "icon": "🍅",
+    "keywords": [
+      "番茄钟",
+      "专注计时",
+      "pomodoro",
+      "番茄工作法"
+    ],
+    "html": "<div class=\"app-row\">\n  <label>专注（分钟）<input type=\"number\" id=\"pomo-focus\" value=\"25\" min=\"1\" max=\"180\" style=\"width:5em\"></label>\n  <label>休息（分钟）<input type=\"number\" id=\"pomo-break\" value=\"5\" min=\"1\" max=\"60\" style=\"width:5em\"></label>\n</div>\n<div id=\"pomo-phase\" class=\"app-msg\">准备开始</div>\n<div id=\"pomo-clock\" style=\"font-size:3em;font-weight:700;text-align:center;line-height:1.2\">25:00</div>\n<div class=\"app-row\">\n  <button class=\"app-btn\" data-act=\"toggle\" id=\"pomo-toggle\">开始</button>\n  <button class=\"app-btn ghost\" data-act=\"reset\">重置</button>\n  <span id=\"pomo-rounds\">已完成 0 轮</span>\n</div>\n<div id=\"pomo-msg\" class=\"app-msg\"></div>",
+    "body": "经典番茄工作法：专注 25 分钟、休息 5 分钟，时长可按自己的节奏改。倒计时会同步到浏览器标签标题，切到别的窗口也能瞄到剩余时间；每完成一轮专注自动计数并响铃。",
+    "bodyEn": "The classic Pomodoro rhythm — 25 minutes on, 5 off — with adjustable lengths. The countdown mirrors into the browser tab title so you can glance at it from another window, and each finished focus round is counted with a chime."
+  },
+  {
+    "id": "typing-speed-test",
+    "zhName": "打字速度测试",
+    "enName": "Typing Speed Test",
+    "zhDesc": "随机英文短文打字测速，实时显示 WPM 与准确率，测完给出成绩。",
+    "enDesc": "Type a random English passage and get live WPM and accuracy, with a final score.",
+    "icon": "⌨️",
+    "keywords": [
+      "打字速度测试",
+      "打字测速",
+      "wpm",
+      "typing test"
+    ],
+    "html": "<div class=\"app-row\">\n  <button class=\"app-btn\" data-act=\"new\">换一段</button>\n  <button class=\"app-btn ghost\" data-act=\"restart\">重打本段</button>\n  <span id=\"type-stats\">速度 — WPM · 准确率 —</span>\n</div>\n<div id=\"type-text\" class=\"app-area\" style=\"white-space:pre-wrap;line-height:1.7\"></div>\n<textarea id=\"type-in\" class=\"app-area\" rows=\"4\" placeholder=\"点这里开始打字，计时从第一个字符开始（不能粘贴）\"></textarea>\n<div id=\"type-msg\" class=\"app-msg\"></div>",
+    "body": "内置 6 段英文短文随机抽取，打错的字符会标红。速度按国际通用的 WPM 计算（每 5 个正确字符算一个词），准确率实时更新，打完整段立刻出成绩。",
+    "bodyEn": "Six built-in English passages, picked at random, with mistakes highlighted as you type. Speed uses the standard WPM measure (five correct characters per word) and accuracy updates live; your score appears the moment you finish."
   }
 ]
