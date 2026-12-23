@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:32:02.733Z",
+  "generatedAt": "2026-12-23T09:15:39.831Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8596,6 +8596,186 @@
     "popost": {
       "en": "Popost helps creators turn links from TikTok, Instagram, and YouTube into editable video and image projects using AI agents.",
       "zh": "Popost 帮创作者用 AI 智能体把 TikTok 等平台链接转成可编辑视频和图片项目。"
+    },
+    "gnm": {
+      "en": "An open ecosystem of parametric human models and perception stacks for developers, starting with GNM Head.",
+      "zh": "面向开发者的开放生态，提供参数化人体模型与感知栈，首个是 GNM Head。"
+    },
+    "tokentracker": {
+      "en": "For developers using multiple AI coding tools who want local token usage and cost tracking without exposing prompts.",
+      "zh": "面向使用多种AI编程工具的开发者，在本地统计token用量与成本，且不读取提示词。"
+    },
+    "concord-mcp": {
+      "en": "Live messaging for coding agents, aimed at developers who need real-time messaging between their coding agents.",
+      "zh": "面向使用编码智能体的开发者，为编码智能体提供实时消息传递。"
+    },
+    "winrust": {
+      "en": "For Windows users who want a Rust-based shell replacement, bundling taskbar, file manager, NTFS search, task manager and disk cleaner in one installer.",
+      "zh": "面向想替换 Windows 外壳的用户，一个安装包集成任务栏、文件管理、NTFS 搜索、任务管理与磁盘清理。"
+    },
+    "reverse-api-engineer": {
+      "en": "Helps developers reverse engineer any website into a typed API client, working with Claude Code, Codex, Cursor and OpenCode.",
+      "zh": "面向开发者：把网站逆向成带类型的 API 客户端，生成可供调用的客户端代码。"
+    },
+    "easi-run": {
+      "en": "Gives developers and AI agents self-hosted Chrome sessions with MCP, human takeover, saved profiles, file drag-and-drop, downloads and audio.",
+      "zh": "为开发者与 AI 智能体提供自托管 Chrome 会话，支持 MCP、人工接管、配置保存、拖拽文件、下载与音频。"
+    },
+    "who-are-you": {
+      "en": "A privacy self-check for anyone curious how websites fingerprint them, showing the portrait sniffers paint and contradictions that reveal VPNs or proxies.",
+      "zh": "帮关心隐私的用户看清网站各类嗅探勾勒出的画像，以及暴露 VPN 或代理的矛盾之处。"
+    },
+    "treseko-platform": {
+      "en": "An open-source QA platform for teams managing test cases, manual runs, evidence, bugs, reports, automation and AI.",
+      "zh": "面向测试团队的开源 QA 平台，覆盖测试管理、手动执行、证据、缺陷、报告、自动化与 AI。"
+    },
+    "batteryhub": {
+      "en": "Windows users can track battery levels for Bluetooth and 2.4 GHz keyboards, mice, headsets, gamepads and mics from one tray icon.",
+      "zh": "面向 Windows 用户，从一个托盘图标监控蓝牙与 2.4G 键盘、鼠标、耳机、手柄和麦克风电量。"
+    },
+    "adar": {
+      "en": "For developers on macOS, Windows and Linux, a free open-source Git GUI with commit graph, PR reviews, worktrees and built-in Claude Code and Codex terminals.",
+      "zh": "免费开源 Git 图形界面，含提交图、PR 审查与 Claude Code、Codex 终端。"
+    },
+    "scavio-mcp": {
+      "en": "For AI agent developers, a production-ready MCP server offering real-time search and extract across Google, Amazon, YouTube, Walmart, Reddit, TikTok and Instagram.",
+      "zh": "面向 AI 智能体开发者：可实时搜索并提取多平台数据的 MCP 服务器。"
+    },
+    "noca": {
+      "en": "For developers automating desktop, browser, and terminal tasks, NOCA is a computer-use agent and CLI for isolated target machines.",
+      "zh": "面向开发者，NOCA 是隔离机器上的计算机使用代理与命令行工具，用于桌面、浏览器和终端工作流。"
+    },
+    "aigov-core": {
+      "en": "For teams running AI agents and ML pipelines, it provides policy enforcement, hash-chained evidence ledgers, and verifiable audit exports.",
+      "zh": "面向运行AI智能体与ML流水线的团队，提供策略执行、哈希链证据账本与可验证审计导出。"
+    },
+    "theorem-os": {
+      "en": "For Lean 4 researchers and agent builders needing a human-in-the-loop workbench and modular runtime with zero-trust kernel verification.",
+      "zh": "面向 Lean 4 研究者与智能体开发者的人在回路研究工作台和模块化运行时，含零信任内核校验。"
+    },
+    "depyore": {
+      "en": "For developers who need to rebuild past Python or Node.js environments, this open-source CLI restores and verifies dependencies as of a given date and outputs JSON reports.",
+      "zh": "面向需要复现历史 Python 或 Node.js 环境的开发者，这款开源命令行工具可按指定日期还原并校验依赖环境，并输出 JSON 报告。"
+    },
+    "waarp": {
+      "en": "Waarp is an open source development tool project at innvoices/waarp, offered for developers as a dev-tools resource.",
+      "zh": "Waarp 是 innvoices/waarp 下的开源开发工具项目，面向开发者提供 dev-tools 方向的资源。"
+    },
+    "vectrail": {
+      "en": "For Windows editors who want an open-source AI video editor with local multitrack timeline, MCP for Codex and Claude Code, auto captions and FFmpeg export.",
+      "zh": "面向 Windows 视频创作者的开源 AI 剪辑工具，含本地多轨时间线、MCP、自动字幕与 FFmpeg 导出。"
+    },
+    "mcp-2": {
+      "en": "For teams letting AI agents read LogBrew issues, logs, and traces: a hosted MCP server limited to projects you approve.",
+      "zh": "面向 AI 智能体：托管 MCP 服务器，按你授权项目读取 LogBrew 问题、日志与追踪。"
+    },
+    "mergecrew": {
+      "en": "A VS Code and browser dashboard for developers coordinating coding agents, offered as an early simulation preview.",
+      "zh": "面向需要协调多个编码代理的开发者，提供 VS Code 与浏览器仪表盘，目前是早期模拟预览。"
+    },
+    "envbridge": {
+      "en": "For developers switching between Colab, Kaggle, Jupyter and VS Code, Envbridge converts Python notebooks for those environments.",
+      "zh": "面向在 Colab、Kaggle、Jupyter 与 VS Code 间切换的开发者，Envbridge 转换 Python notebook。"
+    },
+    "loadvis": {
+      "en": "A browser-based container loading calculator for export teams that turns cargo data into executable 3D loading plans.",
+      "zh": "面向出口团队的浏览器集装箱装载计算工具，把货物数据转换为可执行的3D装载方案。"
+    },
+    "sidesly": {
+      "en": "A tool for anyone who needs a rehearsal partner when no one is available to read lines with.",
+      "zh": "面向需要排练但没人陪读台词的用户，提供可靠的排练搭档。"
+    },
+    "ecommerce-data-api": {
+      "en": "Gives developers structured ecommerce, ad-library and social data through REST and Remote MCP access.",
+      "zh": "为需要通过 REST 或 Remote MCP 获取结构化电商、广告库与社交数据的开发者提供接口。"
+    },
+    "calendartask": {
+      "en": "For people who manage daily schedules: a next-generation desktop calendar and to-do list from the DesktopCal team, shown transparently on the desktop.",
+      "zh": "面向需要日程管理的用户，DesktopCal 同团队的下一代日历与待办工具，透明贴在桌面。"
+    },
+    "opengen": {
+      "en": "For developers who want self-hosted access to image, video and audio generation models through one API gateway and MCP server, using their own provider keys.",
+      "zh": "面向开发者：自托管图像、视频、音频生成 API 网关与 MCP 服务器，可用自己的密钥。"
+    },
+    "videotranslator-ai": {
+      "en": "For video creators who need multilingual versions, this tool translates videos and dubs them with natural voices in 18 languages, with an editable timeline.",
+      "zh": "面向视频创作者，提供18种语言的AI视频翻译与自然配音，时间轴可编辑。"
+    },
+    "lensup-scanner": {
+      "en": "For anyone who photographs documents: turns a phone photo into a clean, printable A4 PDF in the browser.",
+      "zh": "面向需要拍摄文档的人：在浏览器里把手机照片变成干净、可打印的 A4 PDF。"
+    },
+    "appsout-mcp-connector": {
+      "en": "For developers using MCP-enabled AI assistants to query mobile app download and revenue estimates, visible ads, and recorded onboarding flows.",
+      "zh": "面向使用支持 MCP 的 AI 助手的人，用于查询移动应用下载与收入估算、可查看的广告和录制的引导流程。"
+    },
+    "macswarm": {
+      "en": "Provides macOS VMs with Xcode and simulators for users running Claude Code and Codex.",
+      "zh": "为使用 Claude Code 和 Codex 的用户提供带 Xcode 与模拟器的 macOS 虚拟机。"
+    },
+    "look-scanned": {
+      "en": "For users who need scanned-looking documents, Look Scanned converts PDFs and images in the browser while keeping text searchable.",
+      "zh": "适合需要扫描件风格文档的用户，在浏览器中把 PDF 和图片转为扫描效果，原有文字仍可检索。"
+    },
+    "relayme": {
+      "en": "For sellers and creators who need product images and short videos from reusable node workflows linking text, reference images, and video steps.",
+      "zh": "面向需要制作商品图和短视频的卖家与创作者，用可复用的节点工作流连接文字、参考图和视频生成步骤。"
+    },
+    "notfair": {
+      "en": "For users who want to connect AI assistants to ad platforms, analytics and WordPress via MCP.",
+      "zh": "面向需要通过MCP将AI助手连接广告平台、数据分析和WordPress的用户。"
+    },
+    "just-read-to-me": {
+      "en": "Lets anyone hear text read aloud online for free, with no sign-up needed.",
+      "zh": "让任何人免费在线朗读文本，无需注册。"
+    },
+    "hackrouter": {
+      "en": "For developers building LLM apps: an OpenAI- and Anthropic-compatible API to call many models with one key, pay as you go.",
+      "zh": "面向开发者：兼容 OpenAI 与 Anthropic 的 API，用一个密钥调用多个模型，按量付费。"
+    },
+    "shuffle": {
+      "en": "For people who publish social posts, it lets you create, schedule and automatically publish them.",
+      "zh": "面向需要发布社交内容的用户，可创建、定时并自动发布帖子。"
+    },
+    "design-tattoo-stencil": {
+      "en": "For tattoo studios: turns reference images into printable stencil transfers in the browser, with tiled printing at original size.",
+      "zh": "面向纹身工作室：在浏览器内把参考图转为可打印转印稿，支持按原尺寸分张打印。"
+    },
+    "knit": {
+      "en": "A PCB design agent for hardware engineers that follows instructions to complete placement and routing in Altium Designer and Cadence Allegro.",
+      "zh": "面向硬件工程师的PCB设计智能体，可在Altium Designer和Cadence Allegro中按说明完成布局布线。"
+    },
+    "twinfork": {
+      "en": "For developers running PostgreSQL and Kafka pipelines, TwinFork locally restores both checkpoints and consumer offsets to verify which message is replayed after rollback.",
+      "zh": "给使用 PostgreSQL 与 Kafka 的开发者：本地联动恢复检查点和消费位置，验证回滚后重放哪条消息。"
+    },
+    "buildroost": {
+      "en": "Job management tool for roofing contractors, covering estimates, schedules, crews, photos, and invoices.",
+      "zh": "面向屋顶承包商的作业管理工具，涵盖估价、排期、施工队、照片与发票。"
+    },
+    "nexus-by-interoperia": {
+      "en": "For Joomla site owners, Nexus runs a self-hosted store with product variants, orders, customer records, shipments, and built-in technical SEO.",
+      "zh": "面向 Joomla 站点运营者，提供自托管商店，含商品变体、订单、客户记录、发货与内置技术 SEO。"
+    },
+    "livegen": {
+      "en": "For streamers who want viewers to switch their live camera look via chat commands; supports OBS capture and paid passes or subscriptions.",
+      "zh": "面向主播：观众用聊天指令切换实时摄像头造型，支持 OBS 采集，提供付费通行证与订阅。"
+    },
+    "pack-check-for-woocommerce-by-interoperia": {
+      "en": "For WooCommerce store staff, it compares scanned items with an order before dispatch and records packed quantities, serial numbers and optional photos.",
+      "zh": "面向 WooCommerce 店铺发货人员，发货前比对扫描商品与订单，并记录装箱数量、序列号和可选照片。"
+    },
+    "instaseer-mcp": {
+      "en": "For developers using AI assistants to compare public Instagram posts, Instaseer MCP supplies authorized reports with source links.",
+      "zh": "为 AI 助手中的公开 Instagram 帖子对比提供带来源链接的授权报告。"
+    },
+    "cilo": {
+      "en": "A free MIT-licensed shadcn registry offering 1,100+ editable React UI components and blocks built with Tailwind CSS and Base UI for developers.",
+      "zh": "面向开发者的免费 shadcn 注册表，含 1,100+ 个可编辑 React 组件与区块。"
+    },
+    "idcd": {
+      "en": "IDCD helps operations teams compare Ping, DNS, HTTP and SSL results across locations to troubleshoot access issues and monitor continuously.",
+      "zh": "IDCD助运维对比多地Ping、DNS、HTTP、SSL，排查访问异常并持续监控。"
     }
   }
 }

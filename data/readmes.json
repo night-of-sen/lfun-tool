@@ -15040,5 +15040,320 @@
     "source": "README.md",
     "rawLength": 39338,
     "fetchedAt": "2026-12-22T09:30:54.895Z"
+  },
+  "noca": {
+    "summary": "NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcome…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 18181,
+    "fetchedAt": "2026-12-23T09:08:29.709Z"
+  },
+  "winrust": {
+    "summary": "WinRust keeps no project data: each project ships its own winrust.toml, media and downloads, and WinRust keeps only an index of approved projects and file hashes. Approvals are pinned to a commit plus a SHA-256 hash (including images). Install happens per user, never as admin. See docs/store.md for…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 38366,
+    "fetchedAt": "2026-12-23T09:08:29.710Z"
+  },
+  "gnm": {
+    "summary": "GNM requires Python 3.12+ (tested with Python 3.12 and 3.13). Before installing, create and activate a clean virtual environment using your preferred tool (e.g. mamba/conda, venv, uv, etc.):",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8789,
+    "fetchedAt": "2026-12-23T09:08:35.260Z"
+  },
+  "reverse-api-engineer": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21500,
+    "fetchedAt": "2026-12-23T09:08:35.260Z"
+  },
+  "tokentracker": {
+    "summary": "TokenTracker processes your usage data locally. It never collects or uploads prompts, code, or model responses.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 57676,
+    "fetchedAt": "2026-12-23T09:08:35.260Z"
+  },
+  "concord-mcp": {
+    "summary": "Concord does not ship install scripts of its own, so that flag only skips the rebuild npm injected. It was checked against a published release in #374; if concord --version does not print, install with npm 10.8 or newer instead.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 26294,
+    "fetchedAt": "2026-12-23T09:08:35.260Z"
+  },
+  "who-are-you": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 18671,
+    "fetchedAt": "2026-12-23T09:08:35.937Z"
+  },
+  "easi-run": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 23577,
+    "fetchedAt": "2026-12-23T09:08:35.937Z"
+  },
+  "adar": {
+    "summary": "Adar drives the git already installed on your machine, so it works with exactly the same credentials you use in the terminal — SSH keys, the macOS Keychain, gh auth, credential helpers, Git LFS and hooks. No accounts, no proxy servers, no restrictions on which repositories you can open. When git nee…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12522,
+    "fetchedAt": "2026-12-23T09:08:35.937Z"
+  },
+  "batteryhub": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 45890,
+    "fetchedAt": "2026-12-23T09:08:35.937Z"
+  },
+  "scavio-mcp": {
+    "summary": "Scavio is a unified Web Search API and MCP server that gives AI agents web search, page extraction, and structured data from e-commerce, social, travel, jobs, real-estate, app-store, ad-library and company-filing sources. 2612 tools across 371 platforms plus Extract, Company Enrich, map, crawl and b…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 1087680,
+    "fetchedAt": "2026-12-23T09:08:35.937Z"
+  },
+  "treseko-platform": {
+    "summary": "Treseko Community es un gestor de pruebas de software de código abierto para equipos QA y desarrollo. Organizá casos de prueba, ejecuciones, evidencias y bugs en un solo lugar; instalalo en tu propio servidor con Docker y conservá la trazabilidad necesaria para decidir cada release con contexto.",
+    "docker": "docker compose -f docker-compose.prod.yml --env-file compose.production.env run --rm --entrypoint python backend /app/seed_demo_showcase.py",
+    "source": "README.md",
+    "rawLength": 18200,
+    "fetchedAt": "2026-12-23T09:08:35.937Z"
+  },
+  "theorem-os": {
+    "summary": "TheoremOS is an open-source human-in-the-loop Lean 4 research workbench and modular agent harness (AGPL-3.0-only). Start from natural language, TeX, or an incomplete Lean file, verify formal statement fidelity before spending search budget, steer lemma decomposition with a single agent or native res…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11243,
+    "fetchedAt": "2026-12-23T09:08:36.485Z"
+  },
+  "vectrail": {
+    "summary": "Vectrail is a free, MIT-licensed, locally running AI-native video editor for Windows 10/11 x64. It is an independent Editroom-inspired Windows alternative, not the official Editroom macOS application. It is also an option for creators looking for an open-source alternative to CapCut / Jianying or a…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 13098,
+    "fetchedAt": "2026-12-23T09:08:36.485Z"
+  },
+  "mcp-2": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 48029,
+    "fetchedAt": "2026-12-23T09:08:36.485Z"
+  },
+  "aigov-core": {
+    "summary": "AIGov Core accepts structured evidence, evaluates configured governance rules, derives a VALID, INVALID, or BLOCKED result from the recorded evidence, and exposes an audit export whose hash chain can be checked. It is for engineering teams that need a reviewable decision record alongside their agent…",
+    "docker": "docker compose --project-name aigov-quickstart down",
+    "source": "README.md",
+    "rawLength": 14146,
+    "fetchedAt": "2026-12-23T09:08:36.485Z"
+  },
+  "opengen": {
+    "summary": "OpenGen is an open-source alternative to calling fal.ai or Replicate directly. Compare published prices by provider, then self-host it with your own provider keys or use opengen.dev. OpenGen does not run models itself. It sends each job to a provider, and fal and Replicate are two of them.",
+    "docker": "git clone https://github.com/atomstobits/opengen.git\ncd opengen\nnpm run setup:local\ndocker compose --env-file .env -f deploy/compose.yaml up --build --detach --wait",
+    "source": "README.md",
+    "rawLength": 11986,
+    "fetchedAt": "2026-12-23T09:08:36.485Z"
+  },
+  "waarp": {
+    "summary": "Waarp is an open-source VPN and proxy routing client for Windows and Android. Route a browser through a personal connection, send a domain through another and keep other traffic direct.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6210,
+    "fetchedAt": "2026-12-23T09:08:36.485Z"
+  },
+  "depyore": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3640,
+    "fetchedAt": "2026-12-23T09:09:39.518Z"
+  },
+  "mergecrew": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 11836,
+    "fetchedAt": "2026-12-23T09:09:39.518Z"
+  },
+  "envbridge": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 3482,
+    "fetchedAt": "2026-12-23T09:09:39.518Z"
+  },
+  "calendartask": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:10:41.159Z",
+    "missing": true
+  },
+  "loadvis": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:10:41.159Z",
+    "missing": true
+  },
+  "sidesly": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:10:41.159Z",
+    "missing": true
+  },
+  "videotranslator-ai": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:10:41.159Z",
+    "missing": true
+  },
+  "ecommerce-data-api": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:10:41.159Z",
+    "missing": true
+  },
+  "lensup-scanner": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:11:42.914Z",
+    "missing": true
+  },
+  "macswarm": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:11:42.914Z",
+    "missing": true
+  },
+  "appsout-mcp-connector": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:12:45.275Z",
+    "missing": true
+  },
+  "hackrouter": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:12:45.275Z",
+    "missing": true
+  },
+  "relayme": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:12:45.275Z",
+    "missing": true
+  },
+  "look-scanned": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:12:45.275Z",
+    "missing": true
+  },
+  "notfair": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:12:45.275Z",
+    "missing": true
+  },
+  "design-tattoo-stencil": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:12:45.275Z",
+    "missing": true
+  },
+  "just-read-to-me": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:13:46.776Z",
+    "missing": true
+  },
+  "twinfork": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:13:46.776Z",
+    "missing": true
+  },
+  "knit": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:13:46.776Z",
+    "missing": true
+  },
+  "cilo": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:13:46.776Z",
+    "missing": true
+  },
+  "shuffle": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:13:46.776Z",
+    "missing": true
+  },
+  "buildroost": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:13:46.776Z",
+    "missing": true
+  },
+  "livegen": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:14:48.216Z",
+    "missing": true
+  },
+  "nexus-by-interoperia": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:14:48.216Z",
+    "missing": true
+  },
+  "pack-check-for-woocommerce-by-interoperia": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:14:48.216Z",
+    "missing": true
+  },
+  "instaseer-mcp": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:14:48.216Z",
+    "missing": true
+  },
+  "idcd": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-23T09:14:48.216Z",
+    "missing": true
   }
 }

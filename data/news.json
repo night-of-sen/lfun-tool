@@ -1,40 +1,62 @@
 {
-  "updatedAt": "2026-12-23T07:12:52.180Z",
+  "updatedAt": "2026-12-23T09:19:02.334Z",
   "days": [
     {
       "date": "2026-12-23",
       "items": [
         {
-          "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "link": "https://news.ycombinator.com/item?id=51020354",
+          "source": "Hacker News",
+          "date": "2026-12-23",
+          "ecosystems": [],
+          "zhTitle": "Ask HN：\"AI 安全与护栏\"最终会带我们走向反乌托邦吗？",
+          "zh": "HN 讨论 AI 安全护栏是否会走向反乌托邦。",
+          "en": "HN discussion on whether AI safety guardrails lead to dystopia."
+        },
+        {
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "link": "https://news.ycombinator.com/item?id=51019938",
+          "source": "Hacker News",
+          "date": "2026-12-23",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Tell HN：Claude 正在阻断我的一切",
+          "zh": "用户反映 Claude 正在阻断其各项操作。",
+          "en": "A user reports Claude is blocking everything they do."
+        },
+        {
+          "title": "Using GitHub from IPv6-only hosts",
+          "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+          "source": "Hacker News",
+          "date": "2026-12-23",
+          "ecosystems": [],
+          "zhTitle": "从纯 IPv6 主机使用 GitHub",
+          "zh": "介绍如何在纯 IPv6 主机上访问 GitHub。",
+          "en": "How to use GitHub from IPv6-only hosts."
+        },
+        {
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
           "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
           "source": "Hacker News",
           "date": "2026-12-23",
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "METR 对 Anthropic Agent 控制与监控系统的独立评估",
-          "zh": "METR 发布对 Anthropic 的 Agent 控制与监控体系的独立评估。",
-          "en": "METR publishes an independent assessment of Anthropic's agent control and monitoring systems."
+          "zhTitle": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "zh": "METR 发布对 Anthropic 智能体控制监控系统的独立评估。",
+          "en": "METR's independent assessment of Anthropic's agent control and monitoring systems."
         },
         {
-          "title": "JP Morgan AI Tracker report [pdf]",
-          "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+          "title": "Targeted model compression leads to compute multipliers",
+          "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
           "source": "Hacker News",
           "date": "2026-12-23",
           "ecosystems": [],
-          "zhTitle": "摩根大通 AI 追踪报告（PDF）",
-          "zh": "摩根大通发布 AI Tracker 报告 PDF，梳理 AI 领域最新进展。",
-          "en": "J.P. Morgan publishes its AI Tracker report as a PDF."
-        },
-        {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "link": "https://news.ycombinator.com/item?id=51016411",
-          "source": "Hacker News",
-          "date": "2026-12-23",
-          "ecosystems": [],
-          "zhTitle": "Cloudflare 责任 AI 页面不再声明不用你的数据训练大模型",
-          "zh": "Cloudflare 责任 AI 页面删去了不用用户数据训练 LLM 的表述。",
-          "en": "Cloudflare's Responsible AI page no longer says it doesn't train LLMs on your data."
+          "zhTitle": "定向模型压缩带来算力倍增效应",
+          "zh": "研究表明定向模型压缩可带来算力倍增。",
+          "en": "Targeted model compression yields compute multipliers, research finds."
         },
         {
           "title": "llm-anthropic 0.32",
@@ -45,30 +67,8 @@
             "claude-code"
           ],
           "zhTitle": "llm-anthropic 0.32 版本发布",
-          "zh": "Simon Willison 发布 llm-anthropic 插件 0.32 版本。",
-          "en": "Simon Willison releases version 0.32 of the llm-anthropic plugin."
-        },
-        {
-          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "link": "https://mistral.ai/pricing/",
-          "source": "Hacker News",
-          "date": "2026-12-22",
-          "ecosystems": [],
-          "zhTitle": "Mistral 推出新 Max 档：含 1.8 千美元的 Vibe 用量",
-          "zh": "Mistral 定价页上线新 Max 档，包含 1800 美元 Vibe 用量。",
-          "en": "Mistral launches a new Max tier with $1.8k of Vibe usage."
-        },
-        {
-          "title": "Google got Gemini back to the frontier",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-          "source": "Hacker News",
-          "date": "2026-12-22",
-          "ecosystems": [
-            "gemini-qwen"
-          ],
-          "zhTitle": "Google 让 Gemini 重回前沿水平",
-          "zh": "Google DeepMind 谈 Gemini 后训练，称其重回前沿水准。",
-          "en": "Google DeepMind explains how post-training brought Gemini back to the frontier."
+          "zh": "Simon Willison 发布 llm-anthropic 0.32。",
+          "en": "Simon Willison releases llm-anthropic 0.32."
         },
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -78,9 +78,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 更智能",
-          "zh": "OpenAI 更新金融服务版 ChatGPT，搭载 GPT-6.3 Astra。",
-          "en": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra."
+          "zhTitle": "全新的 ChatGPT 金融服务版借助 GPT-6.3 Astra 更智能",
+          "zh": "ChatGPT 金融服务版借 GPT-6.3 Astra 升级。",
+          "en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra."
         },
         {
           "title": "What if your data analytics agent can learn in between requests?",
@@ -88,9 +88,9 @@
           "source": "GitHub Blog",
           "date": "2026-12-22",
           "ecosystems": [],
-          "zhTitle": "如果数据分析 Agent 能在请求之间学习呢？",
-          "zh": "GitHub 介绍内部数据分析 Agent QuBot 如何在请求间隙学习。",
-          "en": "GitHub explains how its in-house analytics agent QuBot learns between requests."
+          "zhTitle": "如果你的数据分析智能体能请求间学习呢？",
+          "zh": "GitHub 介绍其内部数据分析智能体如何持续学习。",
+          "en": "What if your data analytics agent could learn between requests?"
         },
         {
           "title": "An update on OpenAI’s approach to safety cases",
@@ -100,9 +100,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "OpenAI 安全案例方法的更新",
-          "zh": "OpenAI 更新其安全案例（safety cases）方法的进展。",
-          "en": "OpenAI shares an update on its approach to safety cases."
+          "zhTitle": "OpenAI 安全案例方法最新进展",
+          "zh": "OpenAI 更新其安全案例方法的最新进展。",
+          "en": "An update on OpenAI's approach to safety cases."
         },
         {
           "title": "Opening an OpenAI Office in Canada",
@@ -114,56 +114,81 @@
           ],
           "zhTitle": "OpenAI 在加拿大开设办公室",
           "zh": "OpenAI 宣布在加拿大设立办公室。",
-          "en": "OpenAI announces the opening of an office in Canada."
+          "en": "OpenAI announces opening an office in Canada."
         }
       ],
-      "toolsNew": [],
+      "toolsNew": [
+        {
+          "id": "noca",
+          "name": "NOCA",
+          "repo": "NVIDIA/NOCA",
+          "stars": 9793
+        },
+        {
+          "id": "winrust",
+          "name": "WinRust",
+          "repo": "HuhDept/WinRust",
+          "stars": 9512
+        },
+        {
+          "id": "gnm",
+          "name": "GNM",
+          "repo": "google/GNM",
+          "stars": 8596
+        },
+        {
+          "id": "reverse-api-engineer",
+          "name": "Reverse Api Engineer",
+          "repo": "kalil0321/reverse-api-engineer",
+          "stars": 8205
+        }
+      ],
       "toolsTrending": [
         {
-          "id": "tokentracker",
-          "name": "Tokentracker",
-          "repo": "xiufengsun/tokentracker",
-          "stars": 2402,
-          "gain": 2402
+          "id": "noca",
+          "name": "NOCA",
+          "repo": "NVIDIA/NOCA",
+          "stars": 9793,
+          "gain": 9793
         },
         {
-          "id": "concord-mcp",
-          "name": "Concord Mcp",
-          "repo": "get-concord-ai/concord-mcp",
-          "stars": 2365,
-          "gain": 2365
+          "id": "winrust",
+          "name": "WinRust",
+          "repo": "HuhDept/WinRust",
+          "stars": 9512,
+          "gain": 9512
         },
         {
-          "id": "who-are-you",
-          "name": "Who Are You",
-          "repo": "yt1988/who-are-you",
-          "stars": 860,
-          "gain": 860
+          "id": "gnm",
+          "name": "GNM",
+          "repo": "google/GNM",
+          "stars": 8596,
+          "gain": 8596
         },
         {
-          "id": "easi-run",
-          "name": "Easi.run",
-          "repo": "julianosig/easi.run",
-          "stars": 212,
-          "gain": 212
+          "id": "reverse-api-engineer",
+          "name": "Reverse Api Engineer",
+          "repo": "kalil0321/reverse-api-engineer",
+          "stars": 8205,
+          "gain": 8205
         },
         {
-          "id": "adar",
-          "name": "Adar",
-          "repo": "mikelgarciaurbina/adar",
-          "stars": 91,
-          "gain": 91
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 206330,
+          "gain": 2808
         },
         {
-          "id": "batteryhub",
-          "name": "Batteryhub",
-          "repo": "bigtiger12688/batteryhub",
-          "stars": 27,
-          "gain": 27
+          "id": "mitnc",
+          "name": "Mitnc",
+          "repo": "the-shop/mitnc",
+          "stars": 22701,
+          "gain": 1956
         }
       ],
-      "rollupZh": "今日焦点是 AI 治理与安全：METR 公布对 Anthropic Agent 控制与监控系统的独立评估，OpenAI 也更新了安全案例方法。产品侧，Google 称 Gemini 借后训练重回前沿，OpenAI 为金融服务版 ChatGPT 接入 GPT-6.3 Astra；另有 Cloudflare 责任 AI 页面删去不训练 LLM 的承诺引发讨论。",
-      "rollupEn": "Today's focus is AI governance and safety: METR published an independent assessment of Anthropic's agent control systems, and OpenAI updated its safety-case approach. On the product side, Google says post-training brought Gemini back to the frontier and OpenAI's financial-services ChatGPT gains GPT-6.3 Astra, while Cloudflare's Responsible AI page quietly dropped its no-LLM-training promise.",
+      "rollupZh": "今日 HN 热议 AI 安全护栏与 Claude 使用限制，METR 发布 Anthropic 智能体控制系统的独立评估；OpenAI 更新安全案例方法、推出金融服务版 ChatGPT 并宣布在加拿大设办公室，GitHub 则分享其内部数据分析智能体的学习实践。",
+      "rollupEn": "Today's HN debates AI guardrails and Claude restrictions, while METR publishes an independent assessment of Anthropic's agent control systems; OpenAI updates its safety-case approach, launches financial-services ChatGPT, and opens a Canada office, and GitHub shares how its in-house analytics agent learns.",
       "failures": []
     },
     {

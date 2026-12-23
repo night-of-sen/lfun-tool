@@ -3833,8 +3833,10 @@
       "cloud": "https://www.nocobase.com/en/commercial",
       "descEn": "NocoBase is an open-source AI + no-code platform for building business systems fast. Instead of generating everything from scratch, AI works on top of production-proven infrastructure and a WYSIWYG no-code interface, so you get both speed and reliability.",
       "pushedAt": "2026-09-23",
-      "ecosystems": [],
-      "pluginRole": ""
+      "ecosystems": [
+        "coding-agents"
+      ],
+      "pluginRole": "cli"
     },
     {
       "id": "krayin",
@@ -36702,7 +36704,9 @@
       "descEn": "Git. Ship. Done - Core",
       "pushedAt": "2026-11-10",
       "ecosystems": [
-        "claude-code"
+        "claude-code",
+        "coding-agents",
+        "workflows"
       ],
       "pluginRole": "skill"
     },
@@ -58675,6 +58679,109 @@
         "chatgpt"
       ],
       "pluginRole": "skill"
+    },
+    {
+      "id": "noca",
+      "name": "NOCA",
+      "repo": "NVIDIA/NOCA",
+      "homepage": "https://docs.nvidia.com/noca/docs/overview",
+      "category": "dev-tools",
+      "desc": "面向开发者，NOCA 是隔离机器上的计算机使用代理与命令行工具，用于桌面、浏览器和终端工作流。",
+      "tags": [],
+      "seed": {
+        "stars": 9768,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "pushedAt": "2026-12-23",
+      "ecosystems": [
+        "workflows",
+        "browser-gui"
+      ],
+      "pluginRole": "browser"
+    },
+    {
+      "id": "winrust",
+      "name": "WinRust",
+      "repo": "HuhDept/WinRust",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向想替换 Windows 外壳的用户，一个安装包集成任务栏、文件管理、NTFS 搜索、任务管理与磁盘清理。",
+      "tags": [],
+      "seed": {
+        "stars": 9494,
+        "language": "Rust"
+      },
+      "usage": [
+        "cli",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "pushedAt": "2026-12-23",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "gnm",
+      "name": "GNM",
+      "repo": "google/GNM",
+      "homepage": "https://google.github.io/GNM/",
+      "category": "dev-tools",
+      "desc": "面向开发者的开放生态，提供参数化人体模型与感知栈，首个是 GNM Head。",
+      "tags": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "seed": {
+        "stars": 8588,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "pushedAt": "2026-12-21",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "reverse-api-engineer",
+      "name": "Reverse Api Engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "homepage": "https://reverseapi.dev",
+      "category": "dev-tools",
+      "desc": "面向开发者：把网站逆向成带类型的 API 客户端，生成可供调用的客户端代码。",
+      "tags": [],
+      "seed": {
+        "stars": 8203,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "pushedAt": "2026-12-23",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "coding-agents"
+      ],
+      "pluginRole": "cli"
     }
   ]
 }

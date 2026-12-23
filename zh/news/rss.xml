@@ -11,16 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-23/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-23/</guid>
       <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日焦点是 AI 治理与安全：METR 公布对 Anthropic Agent 控制与监控系统的独立评估，OpenAI 也更新了安全案例方法。产品侧，Google 称 Gemini 借后训练重回前沿，OpenAI 为金融服务版 ChatGPT 接入 GPT-6.3 Astra；另有 Cloudflare 责任 AI 页面删去不训练 LLM 的承诺引发讨论。
+      <description>今日 HN 热议 AI 安全护栏与 Claude 使用限制，METR 发布 Anthropic 智能体控制系统的独立评估；OpenAI 更新安全案例方法、推出金融服务版 ChatGPT 并宣布在加拿大设办公室，GitHub 则分享其内部数据分析智能体的学习实践。
 
-- METR 对 Anthropic Agent 控制与监控系统的独立评估 (Hacker News)
-- 摩根大通 AI 追踪报告（PDF） (Hacker News)
-- Cloudflare 责任 AI 页面不再声明不用你的数据训练大模型 (Hacker News)
+- Ask HN：&quot;AI 安全与护栏&quot;最终会带我们走向反乌托邦吗？ (Hacker News)
+- Tell HN：Claude 正在阻断我的一切 (Hacker News)
+- 从纯 IPv6 主机使用 GitHub (Hacker News)
+- 对 Anthropic 智能体控制与监控系统的独立评估 (Hacker News)
+- 定向模型压缩带来算力倍增效应 (Hacker News)
 - llm-anthropic 0.32 版本发布 (Simon Willison)
-- Mistral 推出新 Max 档：含 1.8 千美元的 Vibe 用量 (Hacker News)
-- Google 让 Gemini 重回前沿水平 (Hacker News)
-- 面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 更智能 (OpenAI)
-- 如果数据分析 Agent 能在请求之间学习呢？ (GitHub Blog)</description>
+- 全新的 ChatGPT 金融服务版借助 GPT-6.3 Astra 更智能 (OpenAI)
+- 如果你的数据分析智能体能请求间学习呢？ (GitHub Blog)</description>
     </item>
     <item>
       <title>2026-12-22 · 每日新闻</title>
