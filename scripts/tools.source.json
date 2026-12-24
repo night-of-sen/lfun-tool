@@ -19544,12 +19544,8 @@
       "cloud": "",
       "descEn": "Open-source Rust agent engine and terminal client for Codewhale, with provider choice, tools, approvals and receipts.",
       "pushedAt": "2026-10-19",
-      "ecosystems": [
-        "mcp",
-        "coding-agents",
-        "workflows"
-      ],
-      "pluginRole": "mcp"
+      "ecosystems": [],
+      "pluginRole": "cli"
     },
     {
       "id": "openmaic",
@@ -23067,6 +23063,7 @@
       "descEn": "The open-source alternative to Claude Cowork (powered by opencode)",
       "pushedAt": "2026-10-21",
       "ecosystems": [
+        "claude-code",
         "coding-agents"
       ],
       "pluginRole": "cli"
@@ -47011,9 +47008,12 @@
       "descEn": "Your AI workspace for models, agents, and productivity.",
       "pushedAt": "2026-11-23",
       "ecosystems": [
-        "local-llm"
+        "mcp",
+        "workflows",
+        "local-llm",
+        "browser-gui"
       ],
-      "pluginRole": "skill"
+      "pluginRole": "mcp"
     },
     {
       "id": "expo",
@@ -58782,6 +58782,61 @@
         "coding-agents"
       ],
       "pluginRole": "cli"
+    },
+    {
+      "id": "blood",
+      "name": "Blood",
+      "repo": "anomalyco/blood",
+      "homepage": "https://blood-lang.org",
+      "category": "dev-tools",
+      "desc": "Blood 是一门面向开发者的快速语言，可用于构建各类项目。",
+      "tags": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language"
+      ],
+      "seed": {
+        "stars": 8165,
+        "language": "C"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A stupidly fast language for building anything.",
+      "pushedAt": "2026-12-24",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "antigravity-chinese-localization",
+      "name": "Antigravity Chinese Localization",
+      "repo": "antigravity-cn-community/Antigravity-Chinese-Localization",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向需要中文界面的 Antigravity 用户，提供一键汉化。",
+      "tags": [
+        "antigravity",
+        "antigravity-cn",
+        "chinese",
+        "chinese-localization"
+      ],
+      "seed": {
+        "stars": 8114,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "One-click Chinese localization for Antigravity users who want a Chinese-language interface.",
+      "pushedAt": "2026-12-24",
+      "ecosystems": [],
+      "pluginRole": ""
     }
   ]
 }

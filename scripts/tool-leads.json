@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:15:39.831Z",
+  "generatedAt": "2026-12-24T09:21:21.709Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8776,6 +8776,14 @@
     "idcd": {
       "en": "IDCD helps operations teams compare Ping, DNS, HTTP and SSL results across locations to troubleshoot access issues and monitor continuously.",
       "zh": "IDCD助运维对比多地Ping、DNS、HTTP、SSL，排查访问异常并持续监控。"
+    },
+    "blood": {
+      "en": "Blood is a fast language for developers who want to build anything.",
+      "zh": "Blood 是一门面向开发者的快速语言，可用于构建各类项目。"
+    },
+    "antigravity-chinese-localization": {
+      "en": "One-click Chinese localization for Antigravity users who want a Chinese-language interface.",
+      "zh": "面向需要中文界面的 Antigravity 用户，提供一键汉化。"
     }
   }
 }

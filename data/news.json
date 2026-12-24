@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:24:18.363Z",
+  "updatedAt": "2026-12-24T09:21:40.007Z",
   "days": [
     {
       "date": "2026-12-24",
@@ -12,9 +12,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "OpenAI 是否刚刚禁止 Codex 用代码作曲？",
-          "zh": "Reddit 讨论：OpenAI 是否禁止 Codex 通过代码创作音乐。",
-          "en": "Reddit thread asks whether OpenAI just banned Codex from composing music through code."
+          "zhTitle": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
+          "zh": "Reddit 讨论 OpenAI 是否禁止 Codex 用代码创作音乐。",
+          "en": "Reddit thread asks whether OpenAI just banned Codex from composing music via code."
         },
         {
           "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
@@ -23,8 +23,8 @@
           "date": "2026-12-23",
           "ecosystems": [],
           "zhTitle": "Opus 5.6 超越 Opus 5.5，成为最“居高临下”的模型",
-          "zh": "博客称 Opus 5.6 取代 5.5 成为最“居高临下”的模型。",
-          "en": "Blog post argues Opus 5.6 overtakes Opus 5.5 as the most condescending model."
+          "zh": "博客称 Opus 5.6 超越 5.5，成为最“居高临下”的模型。",
+          "en": "Blog says Opus 5.6 overtakes Opus 5.5 as the most condescending model."
         },
         {
           "title": "Ono-Sendai Model 7",
@@ -34,7 +34,7 @@
           "ecosystems": [],
           "zhTitle": "Ono-Sendai Model 7",
           "zh": "Ono-Sendai Model 7 项目页面登上 Hacker News。",
-          "en": "Ono-Sendai Model 7 project page reaches Hacker News."
+          "en": "Ono-Sendai Model 7 project page appears on Hacker News."
         },
         {
           "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -42,8 +42,8 @@
           "source": "Hacker News",
           "date": "2026-12-23",
           "ecosystems": [],
-          "zhTitle": "Firecracker 与 GVisor：AI Agent 沙箱对比",
-          "zh": "E2B 对比 Firecracker 与 GVisor 用于 AI Agent 沙箱。",
+          "zhTitle": "Firecracker 与 GVisor：AI Agent 沙箱方案对比",
+          "zh": "E2B 对比 Firecracker 与 GVisor 两种 AI Agent 沙箱。",
           "en": "E2B compares Firecracker and GVisor for AI agent sandboxes."
         },
         {
@@ -52,9 +52,9 @@
           "source": "Hacker News",
           "date": "2026-12-23",
           "ecosystems": [],
-          "zhTitle": "Show HN：追踪 HN 对 AI 实验室及模型的情感倾向",
-          "zh": "Show HN：一个追踪 HN 对 AI 实验室及模型情感倾向的网站。",
-          "en": "Show HN: a site tracking HN sentiment on AI labs and their models."
+          "zhTitle": "Show HN：追踪 HN 对 AI 实验室及其模型的情感倾向",
+          "zh": "展示项目追踪 Hacker News 对 AI 实验室与模型的情感。",
+          "en": "Show HN project tracks Hacker News sentiment on AI labs and models."
         },
         {
           "title": "Animating worlds",
@@ -65,8 +65,8 @@
             "chatgpt"
           ],
           "zhTitle": "让世界动起来",
-          "zh": "OpenAI 发布题为《Animating worlds》的内容。",
-          "en": "OpenAI publishes an item titled 'Animating worlds'."
+          "zh": "OpenAI 发布《Animating worlds》内容。",
+          "en": "OpenAI publishes a piece titled 'Animating worlds'."
         },
         {
           "title": "A Sonnet for Another Machine",
@@ -77,14 +77,70 @@
             "chatgpt"
           ],
           "zhTitle": "献给另一台机器的十四行诗",
-          "zh": "OpenAI 发布该文，链接指向 EIM1 中 agent 的意外行为。",
-          "en": "OpenAI post titled 'A Sonnet for Another Machine' on surprising agent behavior in EIM1."
+          "zh": "OpenAI 发布关于 EIM1 中出人意料的 Agent 行为的内容。",
+          "en": "OpenAI publishes a piece on surprising agent behavior in EIM1."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日 Hacker News 热议 Codex 是否被禁止用代码作曲，以及 Opus 5.6 被评为最“居高临下”的模型。E2B 对比 Firecracker 与 GVisor 两种 AI Agent 沙箱方案，另有 Show HN 项目追踪 HN 对 AI 实验室与模型的情感倾向。OpenAI 则发布了《Animating worlds》和《A Sonnet for Another Machine》两篇内容。",
-      "rollupEn": "Hacker News is buzzing over whether OpenAI banned Codex from composing music via code, and Opus 5.6 being rated the most condescending model. E2B compares Firecracker vs. GVisor for AI agent sandboxes, plus a Show HN tracking HN sentiment on AI labs. OpenAI published 'Animating worlds' and 'A Sonnet for Another Machine.'",
+      "toolsNew": [
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 8178
+        },
+        {
+          "id": "antigravity-chinese-localization",
+          "name": "Antigravity Chinese Localization",
+          "repo": "antigravity-cn-community/Antigravity-Chinese-Localization",
+          "stars": 8116
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 8178,
+          "gain": 8178
+        },
+        {
+          "id": "antigravity-chinese-localization",
+          "name": "Antigravity Chinese Localization",
+          "repo": "antigravity-cn-community/Antigravity-Chinese-Localization",
+          "stars": 8116,
+          "gain": 8116
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 209268,
+          "gain": 2938
+        },
+        {
+          "id": "dsh-go",
+          "name": "Dsh Go",
+          "repo": "ccch1mneyyy/dsh-Go",
+          "stars": 73830,
+          "gain": 2800
+        },
+        {
+          "id": "winrust",
+          "name": "WinRust",
+          "repo": "HuhDept/WinRust",
+          "stars": 12175,
+          "gain": 2663
+        },
+        {
+          "id": "tailremote",
+          "name": "Tailremote",
+          "repo": "LewisOrton/tailremote",
+          "stars": 15613,
+          "gain": 1827
+        }
+      ],
+      "rollupZh": "今日 Hacker News 热议 OpenAI 是否禁止 Codex 用代码创作音乐，并关注 Opus 5.6 被评为最“居高临下”的模型。E2B 对比 Firecracker 与 GVisor 两种 AI Agent 沙箱方案，另有项目追踪 HN 对 AI 实验室的情感。OpenAI 则发布了《Animating worlds》及关于 EIM1 中 Agent 行为的文章。",
+      "rollupEn": "Hacker News is discussing whether OpenAI banned Codex from composing music via code, alongside a post calling Opus 5.6 the most condescending model. E2B compares Firecracker and GVisor for AI agent sandboxes, while a Show HN project tracks HN sentiment on AI labs. OpenAI published 'Animating worlds' and a piece on agent behavior in EIM1.",
       "failures": []
     },
     {
