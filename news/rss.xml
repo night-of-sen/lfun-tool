@@ -7,6 +7,21 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-24 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-24/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-24/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Hacker News is buzzing over whether OpenAI banned Codex from composing music via code, and Opus 5.6 being rated the most condescending model. E2B compares Firecracker vs. GVisor for AI agent sandboxes, plus a Show HN tracking HN sentiment on AI labs. OpenAI published &#39;Animating worlds&#39; and &#39;A Sonnet for Another Machine.&#39;
+
+- Did OpenAI just ban Codex from composing music through code? (Hacker News)
+- Opus 5.6 passes Opus 5.5 as most condescending model (Hacker News)
+- Ono-Sendai Model 7 (Hacker News)
+- Firecracker vs. GVisor for AI Agent Sandboxes (Hacker News)
+- Show HN: Tracking HN sentiment on AI labs and their models (Hacker News)
+- Animating worlds (OpenAI)
+- A Sonnet for Another Machine (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-23 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-23/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-23/</guid>
@@ -204,22 +219,6 @@
 - Phonon TTS now speaks 15 languages (Hugging Face)
 - Accelerating Color’s beta development with open models (Hugging Face)
 - How much water and electricity does AI use? (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-10 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-10/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today: AllenAI trains its next Olmo on Google Cloud TPUs, and Meta open-sources a universal brain model with one encoder for five brain devices. Developers discuss running local LLMs like Qwen inside Datasette and a GitHub Sponsors fee dispute. OpenAI covers San Francisco housing investment, human rights and violence-prevention work with Moonshot, plus a Mazda design collaboration.
-
-- Training the next Olmo with Google Cloud TPUs (Hugging Face)
-- Investing in San Francisco (OpenAI)
-- Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement (Hacker News)
-- Honoring human rights defenders (OpenAI)
-- Qwen-SVG (Hacker News)
-- GitHub Sponsors took a $1k fee on a $1k donation (Hacker News)
-- QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU (Hugging Face)
-- Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall (Hacker News)</description>
     </item>
   </channel>
 </rss>

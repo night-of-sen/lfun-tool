@@ -7,6 +7,21 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-24 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-24/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-24/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日 Hacker News 热议 Codex 是否被禁止用代码作曲，以及 Opus 5.6 被评为最“居高临下”的模型。E2B 对比 Firecracker 与 GVisor 两种 AI Agent 沙箱方案，另有 Show HN 项目追踪 HN 对 AI 实验室与模型的情感倾向。OpenAI 则发布了《Animating worlds》和《A Sonnet for Another Machine》两篇内容。
+
+- OpenAI 是否刚刚禁止 Codex 用代码作曲？ (Hacker News)
+- Opus 5.6 超越 Opus 5.5，成为最“居高临下”的模型 (Hacker News)
+- Ono-Sendai Model 7 (Hacker News)
+- Firecracker 与 GVisor：AI Agent 沙箱对比 (Hacker News)
+- Show HN：追踪 HN 对 AI 实验室及模型的情感倾向 (Hacker News)
+- 让世界动起来 (OpenAI)
+- 献给另一台机器的十四行诗 (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-23 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-23/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-23/</guid>
@@ -204,22 +219,6 @@
 - Phonon TTS现支持15种语言 (Hugging Face)
 - 用开放模型加速Color的测试版开发 (Hugging Face)
 - AI到底消耗多少水和电？ (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-10 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-10/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻：AllenAI 用 Google Cloud TPU 训练下一代 Olmo，Meta 开源可用单一编码器适配五种脑设备的通用大脑模型；开发者侧关注在 Datasette 中运行 Qwen 等本地模型，以及 GitHub Sponsors 收费争议。OpenAI 一方面投资旧金山住房、与人权捍卫者和 Moonshot 相关的公益与安全议题，一方面展示与马自达的汽车设计合作。
-
-- 用 Google Cloud TPU 训练下一代 Olmo (Hugging Face)
-- 投资旧金山 (OpenAI)
-- 谷歌翻译工程师因抗议 AI 递归自我改进而辞职 (Hacker News)
-- 致敬人权捍卫者 (OpenAI)
-- Qwen-SVG (Hacker News)
-- GitHub Sponsors 在 1000 美元捐款上收取 1000 美元费用 (Hacker News)
-- QVAC TranscribePsy2：从手机到 GPU 的更准确多语言语音识别 (Hugging Face)
-- 花 7 美元救活六个 Google WiFi 设备：靠向 Claude 小黄鸭式讲解过关 (Hacker News)</description>
     </item>
   </channel>
 </rss>
