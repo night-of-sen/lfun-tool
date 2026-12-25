@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-25 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-25/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-25/</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻：黄仁勋表示英伟达将成为前沿 AI 模型公司；开源 AI 支持者正组织起来应对华盛顿的政策博弈。OpenAI 更新了安全案例方法与金融服务版 ChatGPT，LiquidAI 则宣称 LFM3 借助 DFlash2 在端侧最高提速 4.5 倍。
+
+- 黄仁勋称英伟达现在将是一家前沿 AI 模型公司 (Hacker News)
+- 开源 AI 支持者正在为华盛顿的一场较量组织起来 (Hacker News)
+- 让世界动起来 (OpenAI)
+- 献给另一台机器的十四行诗 (OpenAI)
+- llm-anthropic 0.32 版本 (Simon Willison)
+- 新版面向金融服务业的 ChatGPT 借助 GPT-6.3 Astra 变得更聪明 (OpenAI)
+- 如果你的数据分析智能体能在这两次请求之间学习，会怎样？ (GitHub Blog)
+- OpenAI 安全案例方法的最新进展 (OpenAI)</description>
+    </item>
+    <item>
       <title>2026-12-24 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-24/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-24/</guid>
@@ -206,19 +222,6 @@
 - GPT-6.3 Astra (Hacker News)
 - Ask HN：学习 AI 的技术书籍有哪些？ (Hacker News)
 - Mozilla 如何借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞 (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-11 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-11/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Anthropic汇总49万人对AI的期待，OpenAI则回应AI的水电消耗问题。开源侧，Phonon TTS扩展到15种语言，Color用开放模型加速beta开发。HN还热议YC是否仍接纳非AI初创。
-
-- 49万人告诉Anthropic他们想从AI得到什么 (Hacker News)
-- YC现在还接受非AI初创公司吗？ (Hacker News)
-- Phonon TTS现支持15种语言 (Hugging Face)
-- 用开放模型加速Color的测试版开发 (Hugging Face)
-- AI到底消耗多少水和电？ (OpenAI)</description>
     </item>
   </channel>
 </rss>
