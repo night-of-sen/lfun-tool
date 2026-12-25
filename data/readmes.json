@@ -15369,5 +15369,26 @@
     "source": "README.md",
     "rawLength": 22434,
     "fetchedAt": "2026-12-24T09:16:09.282Z"
+  },
+  "universalthroat": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 22778,
+    "fetchedAt": "2026-12-25T09:28:32.845Z"
+  },
+  "sandbox-runtime": {
+    "summary": "Runtime requirement. Handing a decrypted connection to an HTTP server needs an http.Server that serves a connection passed to it with emit('connection'). Node's does, and Bun's does from 1.4. On an older Bun, SandboxManager.initialize with network.tlsTerminate set throws before it starts anything, w…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 173750,
+    "fetchedAt": "2026-12-25T09:29:42.944Z"
+  },
+  "opensky": {
+    "summary": "Opensky is a free AI desktop agent for macOS, Windows and Linux. Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Sign in with ChatGPT, use your own API key, or keep everything on your computer. Voice works as soon as you install it on M…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 39106,
+    "fetchedAt": "2026-12-25T09:29:42.944Z"
   }
 }

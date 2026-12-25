@@ -1,6 +1,6 @@
 # Open Source Toolkit (lfun.cloud)
 
-> Curated bilingual (English & Chinese) directory of 2195 high-star open-source GitHub tools, 11 AI Agent plugin ecosystems, 8 battle-tested workflow playbook stacks, and 20 zero-upload browser developer utilities. Synced daily on 2026-12-24.
+> Curated bilingual (English & Chinese) directory of 2198 high-star open-source GitHub tools, 11 AI Agent plugin ecosystems, 8 battle-tested workflow playbook stacks, and 20 zero-upload browser developer utilities. Synced daily on 2026-12-25.
 
 ## Core Hubs
 - [Home (EN)](https://lfun.cloud/): Full bilingual open-source directory & AI agent discovery hub
@@ -8,22 +8,22 @@
 - [AI Agent Hub](https://lfun.cloud/ai-agents/): 11 curated AI Agent plugin ecosystems
 - [Playbook Stacks](https://lfun.cloud/stacks/): 8 curated end-to-end open-source stacks
 - [Leaderboards](https://lfun.cloud/rankings/): Real-time rankings by GitHub stars, usage, and community votes
-- [Explore All Tools](https://lfun.cloud/explore/): Multi-filter directory across 2195 tools
+- [Explore All Tools](https://lfun.cloud/explore/): Multi-filter directory across 2198 tools
 - [Browser Instant Utilities](https://lfun.cloud/online/): 20 zero-upload local developer tools
 - [Daily AI & Open-Source Radar](https://lfun.cloud/news/): Daily curated AI engineering & open-source news
 
 ## 11 AI Agent Plugin Ecosystems
-- [Claude Code & Skills](https://lfun.cloud/ai-agents/claude-code/) (254 tools): SKILL.md packs, hooks, cross-session memory, multi-squad orchestration, and routers
-- [ChatGPT / OpenAI](https://lfun.cloud/ai-agents/chatgpt/) (216 tools): Codex helpers, prompt engineering playbooks, and OpenAI-compatible agent stacks
+- [Claude Code & Skills](https://lfun.cloud/ai-agents/claude-code/) (256 tools): SKILL.md packs, hooks, cross-session memory, multi-squad orchestration, and routers
+- [ChatGPT / OpenAI](https://lfun.cloud/ai-agents/chatgpt/) (217 tools): Codex helpers, prompt engineering playbooks, and OpenAI-compatible agent stacks
 - [DeepSeek Ecosystem](https://lfun.cloud/ai-agents/deepseek/) (53 tools): DeepSeek Harness, local R1 runtimes, fine-tuning kits, and low-cost model routers
-- [Gemini / Qwen Ecosystem](https://lfun.cloud/ai-agents/gemini-qwen/) (71 tools): Gemini CLI, local Qwen runners, multimodal image/audio tools, and open weights
+- [Gemini / Qwen Ecosystem](https://lfun.cloud/ai-agents/gemini-qwen/) (72 tools): Gemini CLI, local Qwen runners, multimodal image/audio tools, and open weights
 - [MCP Servers & Tools](https://lfun.cloud/ai-agents/mcp/) (102 tools): Model Context Protocol servers for GitHub, Chrome DevTools, Postgres, docs, and files
-- [Cursor / OpenCode Agents](https://lfun.cloud/ai-agents/coding-agents/) (163 tools): Terminal coding agents, IDE rule packs, and autonomous software engineering tools
+- [Cursor / OpenCode Agents](https://lfun.cloud/ai-agents/coding-agents/) (165 tools): Terminal coding agents, IDE rule packs, and autonomous software engineering tools
 - [OpenClaw Ecosystem](https://lfun.cloud/ai-agents/openclaw/) (24 tools): OpenClaw, NanoClaw, ZeroClaw autonomous agent runtimes and extension plugins
 - [RAG, Memory & Crawling](https://lfun.cloud/ai-agents/rag-memory/) (75 tools): Vector retrieval, persistent agent memory, PDF OCR, and AI-ready web scraping
 - [Multi-Agent Workflows](https://lfun.cloud/ai-agents/workflows/) (110 tools): n8n, Dify, LangGraph, CrewAI orchestration platforms and agentic pipelines
-- [Local LLM & Multimodal](https://lfun.cloud/ai-agents/local-llm/) (54 tools): Ollama, vLLM, llama.cpp, Open WebUI, and offline voice/image/video inference
-- [Browser & GUI Agents](https://lfun.cloud/ai-agents/browser-gui/) (18 tools): Browser Use, UI-TARS, Stagehand web and desktop computer-use agents
+- [Local LLM & Multimodal](https://lfun.cloud/ai-agents/local-llm/) (56 tools): Ollama, vLLM, llama.cpp, Open WebUI, and offline voice/image/video inference
+- [Browser & GUI Agents](https://lfun.cloud/ai-agents/browser-gui/) (19 tools): Browser Use, UI-TARS, Stagehand web and desktop computer-use agents
 
 ## Curated Playbook Stacks
 - [DeepSeek + Ollama Private Local AI Lab](https://lfun.cloud/stacks/deepseek-local-lab/): Run DeepSeek-R1 and open models locally with zero API fees, complete with a rich WebUI and enterprise RAG knowledge base.
@@ -36,36 +36,36 @@
 - [Self-Hosted Homelab Core Stack](https://lfun.cloud/stacks/selfhost-homelab-core/): Take full ownership of passwords, photo backups, smart home automation, and network-wide ad blocking.
 
 ## Top Open-Source Tools by Stars
-- [Build Your Own X](https://lfun.cloud/tool/build-your-own-x/) (570827 stars): Master programming by recreating your favorite technologies from scratch.
-- [Awesome](https://lfun.cloud/tool/awesome/) (557651 stars): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
-- [Rea](https://lfun.cloud/tool/rea/) (509335 stars): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [Public Apis](https://lfun.cloud/tool/public-apis/) (506133 stars): A collective list of free APIs
-- [freeCodeCamp](https://lfun.cloud/tool/freecodecamp/) (460522 stars): freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
-- [Free Programming Books](https://lfun.cloud/tool/free-programming-books/) (404271 stars): Freely available programming books
-- [Openclaw](https://lfun.cloud/tool/openclaw/) (396701 stars): The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
-- [System Design Primer](https://lfun.cloud/tool/system-design-primer/) (381325 stars): Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
-- [Developer Roadmaps](https://lfun.cloud/tool/developer-roadmap/) (374485 stars): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
-- [Coding Interview University](https://lfun.cloud/tool/coding-interview-university/) (366093 stars): A complete computer science study plan to become a software engineer.
-- [Skills](https://lfun.cloud/tool/skills/) (356518 stars): Skills for Real Engineers. Straight from my .agents directory.
-- [Awesome Selfhosted](https://lfun.cloud/tool/awesome-selfhosted/) (349291 stars): A list of Free Software network services and web applications which can be hosted on your own servers
-- [Superpowers](https://lfun.cloud/tool/superpowers/) (343068 stars): An agentic skills framework & software development methodology that works.
-- [Awesome Python](https://lfun.cloud/tool/awesome-python/) (342069 stars): The definitive list that answers "I want to do X in Python, which tool should I use?"
-- [ECC](https://lfun.cloud/tool/ecc/) (327628 stars): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [Deepseek Harness](https://lfun.cloud/tool/deepseek-harness/) (299582 stars): DeepSeek Harness: Everything is a Plugin.
-- [Project Based Learning](https://lfun.cloud/tool/project-based-learning/) (292183 stars): Curated list of project-based tutorials
-- [996.ICU](https://lfun.cloud/tool/996-icu/) (277187 stars): Repo for counting stars and contributing. Press F to pay respect to glorious developers.
-- [Hermes Agent](https://lfun.cloud/tool/hermes-agent/) (275846 stars): The agent that grows with you
-- [The Book Of Secret Knowledge](https://lfun.cloud/tool/the-book-of-secret-knowledge/) (268416 stars): A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
-- [Linux](https://lfun.cloud/tool/linux/) (257689 stars): Linux kernel source tree
-- [React](https://lfun.cloud/tool/react/) (251507 stars): The library for web and native user interfaces.
-- [Andrej Karpathy Skills](https://lfun.cloud/tool/andrej-karpathy-skills/) (242936 stars): A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
-- [OpenCode](https://lfun.cloud/tool/opencode/) (235785 stars): The open source coding agent.
-- [Python](https://lfun.cloud/tool/python/) (226953 stars): All Algorithms implemented in Python
-- [Firecrawl](https://lfun.cloud/tool/firecrawl/) (223568 stars): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [Ponytail](https://lfun.cloud/tool/ponytail/) (219041 stars): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [n8n](https://lfun.cloud/tool/n8n/) (215299 stars): Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-- [Open Source Society University](https://lfun.cloud/tool/ossu/) (213967 stars): 🎓 Path to a free self-taught education in Computer Science!
-- [FreeDomain](https://lfun.cloud/tool/freedomain/) (212224 stars): Free domain registration and practical DNS learning resources for everyone.
+- [Build Your Own X](https://lfun.cloud/tool/build-your-own-x/) (570978 stars): Master programming by recreating your favorite technologies from scratch.
+- [Awesome](https://lfun.cloud/tool/awesome/) (558198 stars): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
+- [Rea](https://lfun.cloud/tool/rea/) (510292 stars): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+- [Public Apis](https://lfun.cloud/tool/public-apis/) (506231 stars): A collective list of free APIs
+- [freeCodeCamp](https://lfun.cloud/tool/freecodecamp/) (460549 stars): freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
+- [Free Programming Books](https://lfun.cloud/tool/free-programming-books/) (404317 stars): Freely available programming books
+- [Openclaw](https://lfun.cloud/tool/openclaw/) (396772 stars): The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
+- [System Design Primer](https://lfun.cloud/tool/system-design-primer/) (381415 stars): Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
+- [Developer Roadmaps](https://lfun.cloud/tool/developer-roadmap/) (374541 stars): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
+- [Coding Interview University](https://lfun.cloud/tool/coding-interview-university/) (366120 stars): A complete computer science study plan to become a software engineer.
+- [Skills](https://lfun.cloud/tool/skills/) (357175 stars): Skills for Real Engineers. Straight from my .agents directory.
+- [Awesome Selfhosted](https://lfun.cloud/tool/awesome-selfhosted/) (349603 stars): A list of Free Software network services and web applications which can be hosted on your own servers
+- [Superpowers](https://lfun.cloud/tool/superpowers/) (343474 stars): An agentic skills framework & software development methodology that works.
+- [Awesome Python](https://lfun.cloud/tool/awesome-python/) (342280 stars): The definitive list that answers "I want to do X in Python, which tool should I use?"
+- [ECC](https://lfun.cloud/tool/ecc/) (328394 stars): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [Deepseek Harness](https://lfun.cloud/tool/deepseek-harness/) (300069 stars): DeepSeek Harness: Everything is a Plugin.
+- [Project Based Learning](https://lfun.cloud/tool/project-based-learning/) (292261 stars): Curated list of project-based tutorials
+- [996.ICU](https://lfun.cloud/tool/996-icu/) (277189 stars): Repo for counting stars and contributing. Press F to pay respect to glorious developers.
+- [Hermes Agent](https://lfun.cloud/tool/hermes-agent/) (276080 stars): The agent that grows with you
+- [The Book Of Secret Knowledge](https://lfun.cloud/tool/the-book-of-secret-knowledge/) (268681 stars): A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
+- [Linux](https://lfun.cloud/tool/linux/) (257797 stars): Linux kernel source tree
+- [React](https://lfun.cloud/tool/react/) (251577 stars): The library for web and native user interfaces.
+- [Andrej Karpathy Skills](https://lfun.cloud/tool/andrej-karpathy-skills/) (243084 stars): A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
+- [OpenCode](https://lfun.cloud/tool/opencode/) (236141 stars): The open source coding agent.
+- [Python](https://lfun.cloud/tool/python/) (226975 stars): All Algorithms implemented in Python
+- [Firecrawl](https://lfun.cloud/tool/firecrawl/) (223840 stars): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [Ponytail](https://lfun.cloud/tool/ponytail/) (219472 stars): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [n8n](https://lfun.cloud/tool/n8n/) (215479 stars): Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- [Open Source Society University](https://lfun.cloud/tool/ossu/) (213990 stars): 🎓 Path to a free self-taught education in Computer Science!
+- [FreeDomain](https://lfun.cloud/tool/freedomain/) (212361 stars): Free domain registration and practical DNS learning resources for everyone.
 
 ## Sister Products
 - [Global Fact Hub](https://globalfacthub.com): GEO, SEO, and AIO audit platform — measure how ChatGPT, Gemini, Perplexity, and Google AI Overview cite your brand and auto-generate fix patches.

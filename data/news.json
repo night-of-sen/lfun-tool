@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:38:53.131Z",
+  "updatedAt": "2026-12-25T09:35:03.532Z",
   "days": [
     {
       "date": "2026-12-25",
@@ -10,8 +10,8 @@
           "source": "Hacker News",
           "date": "2026-12-24",
           "ecosystems": [],
-          "zhTitle": "黄仁勋称英伟达现在将是一家前沿 AI 模型公司",
-          "zh": "黄仁勋表示英伟达将成为前沿 AI 模型公司。",
+          "zhTitle": "黄仁勋称英伟达如今将成为前沿 AI 模型公司",
+          "zh": "黄仁勋表示英伟达现在要成为前沿 AI 模型公司。",
           "en": "Jensen Huang says Nvidia will now be a frontier AI model company."
         },
         {
@@ -20,7 +20,7 @@
           "source": "Hacker News",
           "date": "2026-12-23",
           "ecosystems": [],
-          "zhTitle": "开源 AI 支持者正在为华盛顿的一场较量组织起来",
+          "zhTitle": "开源 AI 支持者正在华盛顿组织一场博弈",
           "zh": "开源 AI 支持者正组织起来，准备在华盛顿展开政策博弈。",
           "en": "Open-source AI advocates are organizing for a policy fight in Washington."
         },
@@ -33,7 +33,7 @@
             "chatgpt"
           ],
           "zhTitle": "让世界动起来",
-          "zh": "OpenAI 发布关于世界动画的内容。",
+          "zh": "OpenAI 发布「Animating worlds」相关内容。",
           "en": "OpenAI publishes 'Animating worlds'."
         },
         {
@@ -45,8 +45,8 @@
             "chatgpt"
           ],
           "zhTitle": "献给另一台机器的十四行诗",
-          "zh": "OpenAI 介绍 eim1 中出人意料的智能体行为。",
-          "en": "OpenAI writes on surprising agent behavior in eim1."
+          "zh": "OpenAI 介绍 EIM1 中出人意料的智能体行为。",
+          "en": "OpenAI on surprising agent behavior observed in EIM1."
         },
         {
           "title": "llm-anthropic 0.32",
@@ -56,7 +56,7 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "llm-anthropic 0.32 版本",
+          "zhTitle": "llm-anthropic 0.32 版本发布",
           "zh": "Simon Willison 发布 llm-anthropic 0.32。",
           "en": "Simon Willison releases llm-anthropic 0.32."
         },
@@ -68,8 +68,8 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "新版面向金融服务业的 ChatGPT 借助 GPT-6.3 Astra 变得更聪明",
-          "zh": "金融服务版 ChatGPT 获 GPT-6.3 Astra 升级。",
+          "zhTitle": "新版面向金融服务的 ChatGPT 借助 GPT-6.3 Astra 变得更聪明",
+          "zh": "金融服务版 ChatGPT 借 GPT-6.3 Astra 升级。",
           "en": "ChatGPT for Financial Services gets smarter with GPT-6.3 Astra."
         },
         {
@@ -78,9 +78,9 @@
           "source": "GitHub Blog",
           "date": "2026-12-22",
           "ecosystems": [],
-          "zhTitle": "如果你的数据分析智能体能在这两次请求之间学习，会怎样？",
-          "zh": "GitHub 介绍其内部数据分析智能体 QuBot 的学习机制。",
-          "en": "GitHub details how its in-house analytics agent QuBot learns."
+          "zhTitle": "如果你的数据分析智能体能请求之间自我学习呢？",
+          "zh": "GitHub 讲述其内部数据分析智能体的学习实践。",
+          "en": "How GitHub's in-house analytics agent learned to learn between requests."
         },
         {
           "title": "An update on OpenAI’s approach to safety cases",
@@ -90,8 +90,8 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "OpenAI 安全案例方法的最新进展",
-          "zh": "OpenAI 更新其安全案例方法的进展。",
+          "zhTitle": "OpenAI 关于其安全用例方法的更新",
+          "zh": "OpenAI 更新其安全用例（safety cases）方法。",
           "en": "OpenAI shares an update on its approach to safety cases."
         },
         {
@@ -102,9 +102,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
-          "zh": "LiquidAI 称 DFlash2 让 LFM3 在端侧最快提速 4.5 倍。",
-          "en": "LFM3 runs up to 4.5x faster on laptops and phones with DFlash2 drafters."
+          "zhTitle": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最快提速 4.5 倍",
+          "zh": "LFM3 配 DFlash2 草稿模型，端侧提速最高 4.5 倍。",
+          "en": "LFM3 with DFlash2 drafters runs up to 4.5x faster on laptops and phones."
         },
         {
           "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -119,10 +119,72 @@
           "en": null
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日要闻：黄仁勋表示英伟达将成为前沿 AI 模型公司；开源 AI 支持者正组织起来应对华盛顿的政策博弈。OpenAI 更新了安全案例方法与金融服务版 ChatGPT，LiquidAI 则宣称 LFM3 借助 DFlash2 在端侧最高提速 4.5 倍。",
-      "rollupEn": "Today: Jensen Huang says Nvidia will become a frontier AI model company, while open-source AI advocates organize a Washington policy fight. OpenAI updated its safety-case approach and financial-services ChatGPT, and LiquidAI claims up to 4.5x faster LFM3 on devices with DFlash2.",
+      "toolsNew": [
+        {
+          "id": "sandbox-runtime",
+          "name": "Sandbox Runtime",
+          "repo": "anthropics/sandbox-runtime",
+          "stars": 8537
+        },
+        {
+          "id": "opensky",
+          "name": "Opensky",
+          "repo": "saadkamal/opensky",
+          "stars": 8286
+        },
+        {
+          "id": "universalthroat",
+          "name": "UniversalThroat",
+          "repo": "babysor/UniversalThroat",
+          "stars": 36837
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "universalthroat",
+          "name": "UniversalThroat",
+          "repo": "babysor/UniversalThroat",
+          "stars": 36837,
+          "gain": 36837
+        },
+        {
+          "id": "sandbox-runtime",
+          "name": "Sandbox Runtime",
+          "repo": "anthropics/sandbox-runtime",
+          "stars": 8537,
+          "gain": 8537
+        },
+        {
+          "id": "opensky",
+          "name": "Opensky",
+          "repo": "saadkamal/opensky",
+          "stars": 8286,
+          "gain": 8286
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 212246,
+          "gain": 2978
+        },
+        {
+          "id": "dsh-go",
+          "name": "Dsh Go",
+          "repo": "ccch1mneyyy/dsh-Go",
+          "stars": 76158,
+          "gain": 2328
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 10284,
+          "gain": 2106
+        }
+      ],
+      "rollupZh": "今日焦点包括黄仁勋称英伟达将转型为前沿 AI 模型公司，以及开源 AI 支持者赴华盛顿展开政策游说。OpenAI 集中发布多项动态，涵盖智能体行为观察与安全用例方法更新；端侧方面 LiquidAI 的 LFM3 借助 DFlash2 提速最高 4.5 倍。",
+      "rollupEn": "Today's highlights include Jensen Huang saying Nvidia will become a frontier AI model company, and open-source AI advocates organizing a policy push in Washington. OpenAI published several updates on agent behavior and safety cases, while LiquidAI's LFM3 claims up to 4.5x faster on-device inference with DFlash2 drafters.",
       "failures": []
     },
     {

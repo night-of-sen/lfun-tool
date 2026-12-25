@@ -41292,8 +41292,10 @@
       "cloud": "",
       "descEn": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and ",
       "pushedAt": "2026-11-16",
-      "ecosystems": [],
-      "pluginRole": ""
+      "ecosystems": [
+        "coding-agents"
+      ],
+      "pluginRole": "cli"
     },
     {
       "id": "whatcable",
@@ -48850,7 +48852,7 @@
     {
       "id": "bitchord",
       "name": "BitChord",
-      "repo": "kushagrasinghx/BitChord",
+      "repo": "TeamBitChord/BitChord",
       "homepage": "https://bitchord.kushagrasingh.in/",
       "category": "dev-tools",
       "desc": "BitChord 是一款现代 YouTube 音乐客户端，为希望获得简洁界面的听众提供灵感来自 Apple Music 的美观设计。",
@@ -58837,6 +58839,92 @@
       "pushedAt": "2026-12-24",
       "ecosystems": [],
       "pluginRole": ""
+    },
+    {
+      "id": "sandbox-runtime",
+      "name": "Sandbox Runtime",
+      "repo": "anthropics/sandbox-runtime",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "面向运行任意进程的开发者，该轻量工具在系统层面限制文件系统与网络访问，无需容器。",
+      "tags": [],
+      "seed": {
+        "stars": 8535,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "pushedAt": "2026-12-23",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "pluginRole": ""
+    },
+    {
+      "id": "opensky",
+      "name": "Opensky",
+      "repo": "saadkamal/opensky",
+      "homepage": "https://saadkamal.github.io/opensky/",
+      "category": "ai-models",
+      "desc": "面向 macOS、Windows 和 Linux 用户的开源桌面控制工具，可用语音或文字操作电脑。",
+      "tags": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use"
+      ],
+      "seed": {
+        "stars": 8283,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "selfhost",
+        "cli",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
+      "pushedAt": "2026-12-24",
+      "ecosystems": [
+        "chatgpt",
+        "gemini-qwen",
+        "local-llm",
+        "browser-gui"
+      ],
+      "pluginRole": "browser"
+    },
+    {
+      "id": "universalthroat",
+      "name": "UniversalThroat",
+      "repo": "babysor/UniversalThroat",
+      "homepage": "https://noizai.github.io/universal-throat/",
+      "category": "ai-models",
+      "desc": "面向语音相关开发者，UniversalThroat 可模拟喉咙，实现实时发声。",
+      "tags": [
+        "physical-ai",
+        "speech",
+        "text-to-speech"
+      ],
+      "seed": {
+        "stars": 36837,
+        "language": "Rust"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "🚀 Mock a throat to speak, in real-time",
+      "pushedAt": "2026-12-25",
+      "ecosystems": [
+        "local-llm"
+      ],
+      "pluginRole": "runtime"
     }
   ]
 }

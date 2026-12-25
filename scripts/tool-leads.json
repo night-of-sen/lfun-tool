@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:21:21.709Z",
+  "generatedAt": "2026-12-25T09:34:53.631Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8784,6 +8784,18 @@
     "antigravity-chinese-localization": {
       "en": "One-click Chinese localization for Antigravity users who want a Chinese-language interface.",
       "zh": "面向需要中文界面的 Antigravity 用户，提供一键汉化。"
+    },
+    "sandbox-runtime": {
+      "en": "For developers running arbitrary processes, this lightweight tool enforces filesystem and network restrictions at the OS level without a container.",
+      "zh": "面向运行任意进程的开发者，该轻量工具在系统层面限制文件系统与网络访问，无需容器。"
+    },
+    "universalthroat": {
+      "en": "For developers working with speech, UniversalThroat mocks a throat so it can speak in real time.",
+      "zh": "面向语音相关开发者，UniversalThroat 可模拟喉咙，实现实时发声。"
+    },
+    "opensky": {
+      "en": "An open-source desktop control tool for macOS, Windows and Linux users who want to operate their computer by voice or text.",
+      "zh": "面向 macOS、Windows 和 Linux 用户的开源桌面控制工具，可用语音或文字操作电脑。"
     }
   }
 }
