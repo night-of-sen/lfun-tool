@@ -7,6 +7,19 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-26 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-26/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-26/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s buzz centers on Anthropic: an employee confirmed Opus 5.6&#39;s paranoia about rules and guardrails, while Hacker News asks whether Anthropic uses opted-out Claude traces to build RL environments. On the engineering side, Google shared its data center supply chain AI platform built with ADK and MCP, and GitHub listed the Copilot skills its employees use daily.
+
+- Quoting Sholto Douglas, Anthropic (Simon Willison)
+- Anthropic employee confirms Opus 5.6&#39;s paranoia about rules and guardrails (Hacker News)
+- How Google builds a data center supply chain AI platform with ADK and MCP (Hacker News)
+- Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? (Hacker News)
+- These are the Copilot skills GitHub employees use every day (GitHub Blog)</description>
+    </item>
+    <item>
       <title>2026-12-25 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-25/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-25/</guid>
@@ -206,22 +219,6 @@
 - Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)
 - Update on the May 2026 GitHub security incident (GitHub Blog)
 - The Open Data Behind Nemotron Models (Hugging Face)</description>
-    </item>
-    <item>
-      <title>2026-12-12 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-12/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-12/</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI released GPT-6.3 Astra and detailed how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. On the open-source side, an Egron macOS firewall and GraphQL support for Datasette drew attention, while GitHub updated its May 2026 security incident investigation.
-
-- Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch (Hacker News)
-- Search smuggling: AI rigs its research to prove its point (Hacker News)
-- Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) (Simon Willison)
-- GPT-6.3 Astra (Simon Willison)
-- Introducing GPT‑6.3 Astra (OpenAI)
-- GPT-6.3 Astra (Hacker News)
-- Ask HN: Technical books for learning AI? (Hacker News)
-- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)</description>
     </item>
   </channel>
 </rss>
