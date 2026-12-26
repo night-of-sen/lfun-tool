@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:34:53.631Z",
+  "generatedAt": "2026-12-26T09:10:20.858Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8796,6 +8796,10 @@
     "opensky": {
       "en": "An open-source desktop control tool for macOS, Windows and Linux users who want to operate their computer by voice or text.",
       "zh": "面向 macOS、Windows 和 Linux 用户的开源桌面控制工具，可用语音或文字操作电脑。"
+    },
+    "gemini-skills": {
+      "en": "For developers using the Gemini API and SDK, offering skills for model and agent interactions.",
+      "zh": "面向使用 Gemini API 与 SDK 的开发者，提供模型与智能体交互相关的技能。"
     }
   }
 }

@@ -15390,5 +15390,12 @@
     "source": "README.md",
     "rawLength": 39106,
     "fetchedAt": "2026-12-25T09:29:42.944Z"
+  },
+  "gemini-skills": {
+    "summary": "Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 5822,
+    "fetchedAt": "2026-12-26T09:04:04.730Z"
   }
 }

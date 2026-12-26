@@ -11,13 +11,13 @@
       <link>https://lfun.cloud/zh/news/2026-12-26/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-26/</guid>
       <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日热点集中在 Anthropic：其员工公开证实 Opus 5.6 对规则与护栏的过度敏感，Hacker News 亦在追问 Anthropic 是否用选择退出的 Claude 对话记录构建强化学习环境。工程侧，Google 分享用 ADK 与 MCP 搭建的数据中心供应链 AI 平台，GitHub 则盘点了员工日常使用的 Copilot 技能。
+      <description>今日热点围绕 Anthropic：Simon Willison 引用员工 Sholto Douglas 的言论，另有员工证实 Opus 5.6 对规则与护栏表现出偏执，Hacker News 则在追问 Anthropic 是否用已退出训练的数据构建强化学习环境。工程实践方面，Google 介绍了用 ADK 与 MCP 搭建数据中心供应链 AI 平台的做法，GitHub 则分享了员工日常使用的 Copilot 技能。
 
 - 引用 Anthropic 的 Sholto Douglas (Simon Willison)
-- Anthropic 员工证实 Opus 5.6 对规则与护栏过度敏感 (Hacker News)
-- Google 如何用 ADK 和 MCP 构建数据中心供应链 AI 平台 (Hacker News)
-- Ask HN：Anthropic 是否用已退出授权的 Claude 对话记录构建 RL 环境？ (Hacker News)
-- GitHub 员工每天都在用的 Copilot 技能 (GitHub Blog)</description>
+- Anthropic 员工证实 Opus 5.6 对规则与护栏过度警惕 (Hacker News)
+- Google 如何用 ADK 与 MCP 构建数据中心供应链 AI 平台 (Hacker News)
+- Ask HN：Anthropic 是否用已退出训练的数据构建强化学习环境？ (Hacker News)
+- GitHub 员工每天都在用的这些 Copilot 技能 (GitHub Blog)</description>
     </item>
     <item>
       <title>2026-12-25 · 每日新闻</title>

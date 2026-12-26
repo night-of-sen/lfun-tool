@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:14:40.806Z",
+  "updatedAt": "2026-12-26T09:10:35.214Z",
   "days": [
     {
       "date": "2026-12-26",
@@ -13,7 +13,7 @@
             "claude-code"
           ],
           "zhTitle": "引用 Anthropic 的 Sholto Douglas",
-          "zh": "Simon Willison 摘录了 Anthropic 的 Sholto Douglas 的一段言论。",
+          "zh": "Simon Willison 摘录 Anthropic 员工 Sholto Douglas 的一段言论。",
           "en": "Simon Willison quotes a passage from Anthropic's Sholto Douglas."
         },
         {
@@ -24,9 +24,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Anthropic 员工证实 Opus 5.6 对规则与护栏过度敏感",
-          "zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏存在偏执式敏感。",
-          "en": "Anthropic employee confirms Opus 5.6 is paranoid about rules and guardrails."
+          "zhTitle": "Anthropic 员工证实 Opus 5.6 对规则与护栏过度警惕",
+          "zh": "Anthropic 一名员工在推文中证实 Opus 5.6 存在规则与护栏方面的偏执。",
+          "en": "An Anthropic employee confirms on Twitter that Opus 5.6 is paranoid about rules and guardrails."
         },
         {
           "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -36,9 +36,9 @@
           "ecosystems": [
             "mcp"
           ],
-          "zhTitle": "Google 如何用 ADK 和 MCP 构建数据中心供应链 AI 平台",
-          "zh": "Google 介绍其用 ADK 与 MCP 搭建的数据中心供应链 AI 平台。",
-          "en": "Google details how it builds a data center supply chain AI platform with ADK and MCP."
+          "zhTitle": "Google 如何用 ADK 与 MCP 构建数据中心供应链 AI 平台",
+          "zh": "Google 开发者博客介绍基于 ADK 与 MCP 的数据中心供应链 AI 平台。",
+          "en": "Google Developers Blog explains how it builds a data center supply chain AI platform with ADK and MCP."
         },
         {
           "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
@@ -48,9 +48,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Ask HN：Anthropic 是否用已退出授权的 Claude 对话记录构建 RL 环境？",
-          "zh": "Hacker News 提问：Anthropic 是否用用户选择退出的 Claude 对话来构建 RL 环境。",
-          "en": "Ask HN asks whether Anthropic uses opted-out Claude traces to build RL environments."
+          "zhTitle": "Ask HN：Anthropic 是否用已退出训练的数据构建强化学习环境？",
+          "zh": "Hacker News 上有人提问：Anthropic 是否使用已选择退出的 Claude 对话记录来构建 RL 环境。",
+          "en": "An Ask HN thread asks whether Anthropic uses opted-out Claude traces to build RL environments."
         },
         {
           "title": "These are the Copilot skills GitHub employees use every day",
@@ -61,15 +61,65 @@
             "claude-code",
             "coding-agents"
           ],
-          "zhTitle": "GitHub 员工每天都在用的 Copilot 技能",
-          "zh": "GitHub 博客盘点其员工日常使用的 Copilot 技能。",
-          "en": "GitHub Blog lists the Copilot skills its employees use every day."
+          "zhTitle": "GitHub 员工每天都在用的这些 Copilot 技能",
+          "zh": "GitHub 博客列举其员工日常使用的 Copilot 技能。",
+          "en": "GitHub Blog lists the Copilot skills its own employees use every day."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日热点集中在 Anthropic：其员工公开证实 Opus 5.6 对规则与护栏的过度敏感，Hacker News 亦在追问 Anthropic 是否用选择退出的 Claude 对话记录构建强化学习环境。工程侧，Google 分享用 ADK 与 MCP 搭建的数据中心供应链 AI 平台，GitHub 则盘点了员工日常使用的 Copilot 技能。",
-      "rollupEn": "Today's buzz centers on Anthropic: an employee confirmed Opus 5.6's paranoia about rules and guardrails, while Hacker News asks whether Anthropic uses opted-out Claude traces to build RL environments. On the engineering side, Google shared its data center supply chain AI platform built with ADK and MCP, and GitHub listed the Copilot skills its employees use daily.",
+      "toolsNew": [
+        {
+          "id": "gemini-skills",
+          "name": "Gemini Skills",
+          "repo": "google-gemini/gemini-skills",
+          "stars": 8251
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "gemini-skills",
+          "name": "Gemini Skills",
+          "repo": "google-gemini/gemini-skills",
+          "stars": 8251,
+          "gain": 8251
+        },
+        {
+          "id": "dsh-go",
+          "name": "Dsh Go",
+          "repo": "ccch1mneyyy/dsh-Go",
+          "stars": 78666,
+          "gain": 2508
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 12366,
+          "gain": 2082
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 214125,
+          "gain": 1879
+        },
+        {
+          "id": "winrust",
+          "name": "WinRust",
+          "repo": "HuhDept/WinRust",
+          "stars": 15311,
+          "gain": 1517
+        },
+        {
+          "id": "reverse-api-engineer",
+          "name": "Reverse Api Engineer",
+          "repo": "kalil0321/reverse-api-engineer",
+          "stars": 11975,
+          "gain": 1338
+        }
+      ],
+      "rollupZh": "今日热点围绕 Anthropic：Simon Willison 引用员工 Sholto Douglas 的言论，另有员工证实 Opus 5.6 对规则与护栏表现出偏执，Hacker News 则在追问 Anthropic 是否用已退出训练的数据构建强化学习环境。工程实践方面，Google 介绍了用 ADK 与 MCP 搭建数据中心供应链 AI 平台的做法，GitHub 则分享了员工日常使用的 Copilot 技能。",
+      "rollupEn": "Today's news centers on Anthropic: Simon Willison quotes employee Sholto Douglas, an employee confirms Opus 5.6's paranoia about rules and guardrails, and Hacker News asks whether Anthropic uses opted-out Claude traces for RL environments. On the engineering side, Google details a data center supply chain AI platform built with ADK and MCP, while GitHub shares the Copilot skills its employees use daily.",
       "failures": []
     },
     {

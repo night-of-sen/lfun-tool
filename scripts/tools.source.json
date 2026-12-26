@@ -58925,6 +58925,34 @@
         "local-llm"
       ],
       "pluginRole": "runtime"
+    },
+    {
+      "id": "gemini-skills",
+      "name": "Gemini Skills",
+      "repo": "google-gemini/gemini-skills",
+      "homepage": "https://ai.google.dev/gemini-api/docs",
+      "category": "dev-frameworks",
+      "desc": "面向使用 Gemini API 与 SDK 的开发者，提供模型与智能体交互相关的技能。",
+      "tags": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "seed": {
+        "stars": 8250,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Skills for the Gemini API, SDK and model/agent interactions",
+      "pushedAt": "2026-12-18",
+      "ecosystems": [
+        "gemini-qwen"
+      ],
+      "pluginRole": "skill"
     }
   ]
 }

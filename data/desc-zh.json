@@ -1615,5 +1615,6 @@
   "antigravity-chinese-localization": "面向需要中文界面的 Antigravity 用户，提供一键汉化。",
   "universalthroat": "面向语音相关开发者，UniversalThroat 可模拟喉咙，实现实时发声。",
   "sandbox-runtime": "面向运行任意进程的开发者，该轻量工具在系统层面限制文件系统与网络访问，无需容器。",
-  "opensky": "面向 macOS、Windows 和 Linux 用户的开源桌面控制工具，可用语音或文字操作电脑。"
+  "opensky": "面向 macOS、Windows 和 Linux 用户的开源桌面控制工具，可用语音或文字操作电脑。",
+  "gemini-skills": "面向使用 Gemini API 与 SDK 的开发者，提供模型与智能体交互相关的技能。"
 }
