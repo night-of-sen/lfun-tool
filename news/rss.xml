@@ -7,6 +7,18 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-27 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-27/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights include Intel&#39;s GPU D270 software-readiness claim and discussion of model capability gaps: Epoch AI says frontier AI reaches laptop-sized open models in about 11 months. A post examines &quot;new model decay,&quot; while OSAI Defense advocates user-controlled AI.
+
+- Intel GPU D270: Software Ready for Evolving AI Models (Hacker News)
+- New Model Decay (Hacker News)
+- OSAI Defense: AI You Control, Not AI That Controls You (Hacker News)
+- Frontier AI arrives in laptop-sized open models approximately 11 months later (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-26 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-26/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-26/</guid>
@@ -203,22 +215,6 @@
 - shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) (Simon Willison)
 - GPT-6.3 Astra is a beast at video creation and 3D modeling (Simon Willison)
 - GitHub availability report: November 2026 (GitHub Blog)</description>
-    </item>
-    <item>
-      <title>2026-12-13 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-13/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-13/</guid>
-      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI shipped GPT-6.3 Astra and shared how Mozilla used GPT-6 Cyber to find 146 Firefox bugs. In open source, Datasette gained GraphQL support, while Hugging Face, NVIDIA and AllenAI posted on agent swarms, Nemotron&#39;s open data and training the next Olmo on TPUs. GitHub also updated its May 2026 security incident.
-
-- Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) (Simon Willison)
-- GPT-6.3 Astra (Simon Willison)
-- Introducing GPT‑6.3 Astra (OpenAI)
-- How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)
-- Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face)
-- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face)
-- Update on the May 2026 GitHub security incident (GitHub Blog)
-- The Open Data Behind Nemotron Models (Hugging Face)</description>
     </item>
   </channel>
 </rss>
