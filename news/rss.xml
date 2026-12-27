@@ -11,12 +11,16 @@
       <link>https://lfun.cloud/news/2026-12-27/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-27/</guid>
       <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights include Intel&#39;s GPU D270 software-readiness claim and discussion of model capability gaps: Epoch AI says frontier AI reaches laptop-sized open models in about 11 months. A post examines &quot;new model decay,&quot; while OSAI Defense advocates user-controlled AI.
+      <description>Today&#39;s thread is on-device and open-model efficiency: Epoch AI finds frontier capability reaches laptop-sized open models about 11 months later, and Liquid AI&#39;s DFlash2 drafters speed up LFM3 up to 4.5x on phones and laptops. On hardware and agents, Intel details software readiness for GPU D270, NVIDIA demos agentic control of Microduck in Isaac Sim and Jetson Orin Nano, and GitHub shares its QuBot analytics agent and the Copilot skills employees use daily.
 
 - Intel GPU D270: Software Ready for Evolving AI Models (Hacker News)
-- New Model Decay (Hacker News)
-- OSAI Defense: AI You Control, Not AI That Controls You (Hacker News)
-- Frontier AI arrives in laptop-sized open models approximately 11 months later (Hacker News)</description>
+- Frontier AI arrives in laptop-sized open models approximately 11 months later (Hacker News)
+- Quoting Sholto Douglas, Anthropic (Simon Willison)
+- Animating worlds (OpenAI)
+- A Sonnet for Another Machine (OpenAI)
+- What if your data analytics agent can learn in between requests? (GitHub Blog)
+- Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face)
+- From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-26 · Daily News</title>

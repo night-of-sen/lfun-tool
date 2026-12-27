@@ -15397,5 +15397,33 @@
     "source": "README.md",
     "rawLength": 5822,
     "fetchedAt": "2026-12-26T09:04:04.730Z"
+  },
+  "agent-sprite-forge": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 87340,
+    "fetchedAt": "2026-12-27T09:16:54.150Z"
+  },
+  "ace-music-v1-flash": {
+    "summary": "ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB. It is built on Qwen3.5…",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 18591,
+    "fetchedAt": "2026-12-27T09:17:57.862Z"
+  },
+  "transitions-dev": {
+    "summary": "Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8419,
+    "fetchedAt": "2026-12-27T09:17:57.862Z"
+  },
+  "liquid-glass": {
+    "summary": "Glass components for React, drawn in WebGL2, with behaviour from UI SDK. Each is named for the one thing it does: press, merge, travel, flow, drag, hold. Copy a file, get exactly what the demo shows. MIT.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7545,
+    "fetchedAt": "2026-12-27T09:17:57.862Z"
   }
 }

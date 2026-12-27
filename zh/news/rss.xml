@@ -11,12 +11,16 @@
       <link>https://lfun.cloud/zh/news/2026-12-27/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-27/</guid>
       <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻涵盖英特尔 GPU D270 的软件就绪声明，以及围绕模型能力差距的讨论：Epoch AI 指出前沿 AI 约 11 个月后即可进入笔记本大小的开源模型。另有随笔谈“新的模型衰退”，OSAI Defense 则倡导用户掌控 AI。
+      <description>今日焦点是端侧与开源效率：Epoch AI 指出前沿能力约 11 个月后即可在笔记本级开源模型中出现，Liquid AI 的 DFlash2 草稿器让 LFM3 在手机和笔记本上最快提速 4.5 倍。硬件与智能体两侧，英特尔介绍 GPU D270 的软件准备，NVIDIA 演示在 Isaac Sim 与 Jetson Orin Nano 上的智能体控制，GitHub 则分享内部数据分析智能体 QuBot 与员工常用 Copilot 技能。
 
-- 英特尔 GPU D270：软件已为演进的 AI 模型做好准备 (Hacker News)
-- 新的模型衰退 (Hacker News)
-- OSAI Defense：由你掌控的 AI，而非控制你的 AI (Hacker News)
-- 前沿 AI 约 11 个月后出现在笔记本大小的开源模型中 (Hacker News)</description>
+- 英特尔 GPU D270：软件已为不断演进的 AI 模型做好准备 (Hacker News)
+- 前沿 AI 约 11 个月后以笔记本可运行的开源模型形式到来 (Hacker News)
+- 引自 Anthropic 的 Sholto Douglas (Simon Willison)
+- 为世界赋予动画 (OpenAI)
+- 献给另一台机器的一首十四行诗 (OpenAI)
+- 如果数据分析智能体能在两次请求之间学习会怎样？ (GitHub Blog)
+- 借助 DFlash2 草稿器，LFM3 在笔记本和手机上最快提速 4.5 倍 (Hugging Face)
+- From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-26 · 每日新闻</title>

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:09:17.281Z",
+  "updatedAt": "2026-12-27T09:23:23.799Z",
   "days": [
     {
       "date": "2026-12-27",
@@ -10,29 +10,9 @@
           "source": "Hacker News",
           "date": "2026-12-27",
           "ecosystems": [],
-          "zhTitle": "英特尔 GPU D270：软件已为演进的 AI 模型做好准备",
-          "zh": "英特尔介绍 GPU D270，称其软件已为不断演进的 AI 模型做好准备。",
-          "en": "Intel presents GPU D270, saying its software is ready for evolving AI models."
-        },
-        {
-          "title": "New Model Decay",
-          "link": "https://jeremycai.com/writing/new-model-decay",
-          "source": "Hacker News",
-          "date": "2026-12-27",
-          "ecosystems": [],
-          "zhTitle": "新的模型衰退",
-          "zh": "一篇讨论“新的模型衰退”的随笔。",
-          "en": "A blog post on the new model decay phenomenon."
-        },
-        {
-          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "link": "https://osaidefense.org/",
-          "source": "Hacker News",
-          "date": "2026-12-27",
-          "ecosystems": [],
-          "zhTitle": "OSAI Defense：由你掌控的 AI，而非控制你的 AI",
-          "zh": "OSAI Defense 主张 AI 应由你掌控，而非反过来控制你。",
-          "en": "OSAI Defense advocates AI you control, not AI that controls you."
+          "zhTitle": "英特尔 GPU D270：软件已为不断演进的 AI 模型做好准备",
+          "zh": "英特尔介绍 GPU D270，强调其软件栈可适配不断演进的 AI 模型。",
+          "en": "Intel highlights its GPU D270 and the software stack ready for evolving AI models."
         },
         {
           "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -40,15 +20,166 @@
           "source": "Hacker News",
           "date": "2026-12-26",
           "ecosystems": [],
-          "zhTitle": "前沿 AI 约 11 个月后出现在笔记本大小的开源模型中",
-          "zh": "Epoch AI 数据洞察：前沿 AI 约 11 个月后进入笔记本大小的开源模型。",
-          "en": "Epoch AI: frontier AI reaches laptop-sized open models after roughly 11 months."
+          "zhTitle": "前沿 AI 约 11 个月后以笔记本可运行的开源模型形式到来",
+          "zh": "Epoch AI 数据洞察：前沿模型约 11 个月后可在笔记本级开源模型中复现。",
+          "en": "Epoch AI: frontier capability shows up in laptop-sized open models about 11 months later."
+        },
+        {
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "date": "2026-12-26",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "引自 Anthropic 的 Sholto Douglas",
+          "zh": "Simon Willison 摘录并评论 Anthropic 的 Sholto Douglas 的一段话。",
+          "en": "Simon Willison quotes and comments on a passage from Anthropic's Sholto Douglas."
+        },
+        {
+          "title": "Animating worlds",
+          "link": "https://openai.com/index/animating-worlds",
+          "source": "OpenAI",
+          "date": "2026-12-23",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "为世界赋予动画",
+          "zh": "OpenAI 发布题为“Animating worlds”的文章。",
+          "en": "OpenAI publishes a post titled Animating worlds."
+        },
+        {
+          "title": "A Sonnet for Another Machine",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "OpenAI",
+          "date": "2026-12-23",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "献给另一台机器的一首十四行诗",
+          "zh": "OpenAI 发布文章，谈及 eim1 中令人意外的智能体行为。",
+          "en": "OpenAI post on surprising agent behavior observed in eim1."
+        },
+        {
+          "title": "What if your data analytics agent can learn in between requests?",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "source": "GitHub Blog",
+          "date": "2026-12-22",
+          "ecosystems": [],
+          "zhTitle": "如果数据分析智能体能在两次请求之间学习会怎样？",
+          "zh": "GitHub 介绍其内部数据分析智能体 QuBot 如何在请求之间学习。",
+          "en": "GitHub explains how its in-house analytics agent QuBot learns between requests."
+        },
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "借助 DFlash2 草稿器，LFM3 在笔记本和手机上最快提速 4.5 倍",
+          "zh": "Liquid AI 介绍 DFlash2 草稿器让 LFM3 在端侧最快提速 4.5 倍。",
+          "en": "Liquid AI's DFlash2 drafters speed up LFM3 up to 4.5x on laptops and phones."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "Hugging Face",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": null,
+          "zh": null,
+          "en": null
+        },
+        {
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "source": "GitHub Blog",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "claude-code",
+            "coding-agents"
+          ],
+          "zhTitle": "GitHub 员工每天都在用的 Copilot 技能",
+          "zh": "GitHub 盘点其员工日常使用的 Copilot 技能。",
+          "en": "GitHub lists the Copilot skills its employees use every day."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日要闻涵盖英特尔 GPU D270 的软件就绪声明，以及围绕模型能力差距的讨论：Epoch AI 指出前沿 AI 约 11 个月后即可进入笔记本大小的开源模型。另有随笔谈“新的模型衰退”，OSAI Defense 则倡导用户掌控 AI。",
-      "rollupEn": "Today's highlights include Intel's GPU D270 software-readiness claim and discussion of model capability gaps: Epoch AI says frontier AI reaches laptop-sized open models in about 11 months. A post examines \"new model decay,\" while OSAI Defense advocates user-controlled AI.",
+      "toolsNew": [
+        {
+          "id": "agent-sprite-forge",
+          "name": "Agent Sprite Forge",
+          "repo": "0x0funky/agent-sprite-forge",
+          "stars": 8353
+        },
+        {
+          "id": "ace-music-v1-flash",
+          "name": "ACE Music V1 Flash",
+          "repo": "ACE-Music/ACE-Music-V1-Flash",
+          "stars": 8269
+        },
+        {
+          "id": "transitions-dev",
+          "name": "Transitions.dev",
+          "repo": "Jakubantalik/transitions.dev",
+          "stars": 8249
+        },
+        {
+          "id": "liquid-glass",
+          "name": "Liquid Glass",
+          "repo": "bilalgursen/liquid-glass",
+          "stars": 8201
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "agent-sprite-forge",
+          "name": "Agent Sprite Forge",
+          "repo": "0x0funky/agent-sprite-forge",
+          "stars": 8353,
+          "gain": 8353
+        },
+        {
+          "id": "ace-music-v1-flash",
+          "name": "ACE Music V1 Flash",
+          "repo": "ACE-Music/ACE-Music-V1-Flash",
+          "stars": 8269,
+          "gain": 8269
+        },
+        {
+          "id": "transitions-dev",
+          "name": "Transitions.dev",
+          "repo": "Jakubantalik/transitions.dev",
+          "stars": 8249,
+          "gain": 8249
+        },
+        {
+          "id": "liquid-glass",
+          "name": "Liquid Glass",
+          "repo": "bilalgursen/liquid-glass",
+          "stars": 8201,
+          "gain": 8201
+        },
+        {
+          "id": "dsh-go",
+          "name": "Dsh Go",
+          "repo": "ccch1mneyyy/dsh-Go",
+          "stars": 80778,
+          "gain": 2112
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 14477,
+          "gain": 2111
+        }
+      ],
+      "rollupZh": "今日焦点是端侧与开源效率：Epoch AI 指出前沿能力约 11 个月后即可在笔记本级开源模型中出现，Liquid AI 的 DFlash2 草稿器让 LFM3 在手机和笔记本上最快提速 4.5 倍。硬件与智能体两侧，英特尔介绍 GPU D270 的软件准备，NVIDIA 演示在 Isaac Sim 与 Jetson Orin Nano 上的智能体控制，GitHub 则分享内部数据分析智能体 QuBot 与员工常用 Copilot 技能。",
+      "rollupEn": "Today's thread is on-device and open-model efficiency: Epoch AI finds frontier capability reaches laptop-sized open models about 11 months later, and Liquid AI's DFlash2 drafters speed up LFM3 up to 4.5x on phones and laptops. On hardware and agents, Intel details software readiness for GPU D270, NVIDIA demos agentic control of Microduck in Isaac Sim and Jetson Orin Nano, and GitHub shares its QuBot analytics agent and the Copilot skills employees use daily.",
       "failures": []
     },
     {
