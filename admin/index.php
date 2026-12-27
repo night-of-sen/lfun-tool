@@ -181,7 +181,7 @@ function rows(string $sql, array $args = []): array {
 $sponsors = rows('SELECT * FROM sponsorships ORDER BY start_date DESC LIMIT 200');
 $inquiries = rows('SELECT * FROM partner_inquiries ORDER BY id DESC LIMIT 200');
 $affiliates = rows('SELECT * FROM affiliates ORDER BY updated_at DESC LIMIT 500');
-$subs = rows("SELECT * FROM submissions ORDER BY (tier = 'free') ASC, (status = 'paid_pending') DESC, id DESC LIMIT 200");
+$subs = rows("SELECT * FROM submissions ORDER BY (tier = 'free') ASC, (status = 'paid_pending') DESC, id DESC LIMIT 1000");
 $subscribers = rows("SELECT COUNT(*) AS n FROM subscribers WHERE status = 'active'");
 $clickRows = rows('SELECT tool_id, COUNT(*) AS n FROM clicks GROUP BY tool_id ORDER BY n DESC LIMIT 20');
 // P6 互动统计（表不存在时 rows() 返回 []，页面不报错；第一版仅站长看，不开放作者后台）
