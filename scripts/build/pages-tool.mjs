@@ -356,6 +356,8 @@ ${shellStart(ctx, { lang, rel, activeNav: "explore", activeCat: t.category, acti
         </div>`
           : ""
       }
+
+      ${isAdsRisk ? "" : `<div class="sponsor-block aside-sponsor" id="sponsor-tool-aside" data-slot="tool_sidebar" hidden><div class="grid"></div></div>`}
     </aside>
   </div>
 
@@ -400,5 +402,5 @@ ${shellStart(ctx, { lang, rel, activeNav: "explore", activeCat: t.category, acti
       : ""
   }
 </div>
-${shellEnd(ctx, { lang })}`;
+${shellEnd(ctx, { lang, extraScripts: isAdsRisk ? [] : [{ src: `/sponsors.js?v=${ctx.ASSET_V}`, defer: true }] })}`;
 }

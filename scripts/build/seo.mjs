@@ -107,6 +107,7 @@ export function robotsTxt() {
     "Disallow: /data/",
     "Disallow: /scripts/",
     "Disallow: /.git/",
+    "Disallow: /sponsor-report.php",
     "",
     "Sitemap: " + DOMAIN + "/sitemap.xml",
     "Sitemap: " + DOMAIN + "/sitemap-guides.xml",

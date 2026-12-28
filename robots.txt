@@ -8,6 +8,7 @@ Disallow: /go/
 Disallow: /data/
 Disallow: /scripts/
 Disallow: /.git/
+Disallow: /sponsor-report.php
 
 Sitemap: https://lfun.cloud/sitemap.xml
 Sitemap: https://lfun.cloud/sitemap-guides.xml

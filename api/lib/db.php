@@ -183,3 +183,81 @@ function ensure_seo_articles_table(): void {
   ];
   foreach ($sqls as $sql) { try { $pdo->exec($sql); } catch (Throwable $e) { /* 已存在时忽略 */ } }
 }
+
+// 赞助广告升级表：幂等扩展 sponsorships 字段（支持品牌自定义广告、分类定向、只读报表 token）并创建 sponsor_events 曝光/点击表。
+function ensure_sponsor_tables(): void {
+  $pdo = db();
+  $mysql = !db_is_sqlite();
+  $id = $mysql ? 'INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY' : 'INTEGER PRIMARY KEY AUTOINCREMENT';
+  $ai = $mysql ? 'ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci' : '';
+  $ts = $mysql ? 'DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP' : "TEXT NOT NULL DEFAULT (datetime('now'))";
+  $d = $mysql ? 'DATE' : 'TEXT';
+
+  // 确保基础 sponsorships 表存在
+  try {
+    $pdo->exec(
+      "CREATE TABLE IF NOT EXISTS sponsorships (id $id, tool_id VARCHAR(80) NOT NULL DEFAULT '', slot VARCHAR(24) NOT NULL DEFAULT 'homepage', " .
+      "start_date $d NOT NULL, end_date $d NOT NULL, status VARCHAR(16) NOT NULL DEFAULT 'scheduled', note VARCHAR(300) NOT NULL DEFAULT '', " .
+      "created_at $ts) $ai"
+    );
+  } catch (Throwable $e) {}
+
+  // 扩展 sponsorships 字段（兼容存量表）
+  $extraCols = [
+    'ad_type' => "VARCHAR(16) NOT NULL DEFAULT 'tool'",
+    'category' => "VARCHAR(40) NOT NULL DEFAULT ''",
+    'brand_name' => "VARCHAR(120) NOT NULL DEFAULT ''",
+    'title_zh' => "VARCHAR(200) NOT NULL DEFAULT ''",
+    'title_en' => "VARCHAR(200) NOT NULL DEFAULT ''",
+    'desc_zh' => "VARCHAR(400) NOT NULL DEFAULT ''",
+    'desc_en' => "VARCHAR(400) NOT NULL DEFAULT ''",
+    'cta_zh' => "VARCHAR(60) NOT NULL DEFAULT ''",
+    'cta_en' => "VARCHAR(60) NOT NULL DEFAULT ''",
+    'badge_zh' => "VARCHAR(40) NOT NULL DEFAULT ''",
+    'badge_en' => "VARCHAR(40) NOT NULL DEFAULT ''",
+    'image_url' => "VARCHAR(500) NOT NULL DEFAULT ''",
+    'target_url' => "VARCHAR(500) NOT NULL DEFAULT ''",
+    'report_token' => "CHAR(32) NOT NULL DEFAULT ''",
+    'amount_cny' => "INT NOT NULL DEFAULT 0",
+  ];
+  try {
+    $existing = [];
+    if (db_is_sqlite()) {
+      foreach ($pdo->query('PRAGMA table_info(sponsorships)') as $col) { $existing[] = (string) ($col['name'] ?? ''); }
+    } else {
+      $st = $pdo->prepare("SELECT COLUMN_NAME FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'sponsorships'");
+      $st->execute();
+      $existing = $st->fetchAll(PDO::FETCH_COLUMN) ?: [];
+      // 扩大 slot 列宽度以支持 home_banner / tool_sidebar
+      try { $pdo->exec("ALTER TABLE sponsorships MODIFY COLUMN slot VARCHAR(24) NOT NULL DEFAULT 'homepage'"); } catch (Throwable $e) {}
+    }
+    foreach ($extraCols as $name => $def) {
+      if (!in_array($name, $existing, true)) {
+        try { $pdo->exec("ALTER TABLE sponsorships ADD COLUMN $name $def"); } catch (Throwable $e) {}
+      }
+    }
+  } catch (Throwable $e) {}
+
+  // 补齐历史记录缺失的 report_token
+  try {
+    $missing = $pdo->query("SELECT id FROM sponsorships WHERE report_token = '' OR report_token IS NULL")->fetchAll();
+    if ($missing) {
+      $up = $pdo->prepare('UPDATE sponsorships SET report_token = ? WHERE id = ?');
+      foreach ($missing as $r) {
+        $up->execute([bin2hex(random_bytes(16)), (int) $r['id']]);
+      }
+    }
+  } catch (Throwable $e) {}
+
+  // 曝光与点击事件表
+  $sqls = [
+    "CREATE TABLE IF NOT EXISTS sponsor_events (id $id, sponsor_id INT UNSIGNED NOT NULL, event_type VARCHAR(16) NOT NULL, " .
+    "slot VARCHAR(24) NOT NULL DEFAULT '', lang VARCHAR(8) NOT NULL DEFAULT '', page_path VARCHAR(255) NOT NULL DEFAULT '', " .
+    "visitor_hash CHAR(32) NOT NULL DEFAULT '', created_at $ts) $ai",
+    'CREATE INDEX idx_sp_events_main ON sponsor_events (sponsor_id, event_type, created_at)',
+    'CREATE INDEX idx_sp_events_dedup ON sponsor_events (sponsor_id, event_type, visitor_hash, created_at)',
+    'CREATE INDEX idx_sp_events_day ON sponsor_events (created_at)',
+    'CREATE INDEX idx_sponsorships_token ON sponsorships (report_token)',
+  ];
+  foreach ($sqls as $sql) { try { $pdo->exec($sql); } catch (Throwable $e) {} }
+}

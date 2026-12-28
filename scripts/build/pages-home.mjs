@@ -206,6 +206,10 @@ ${shellStart(ctx, { lang, rel, activeNav: "home", crumbs: [{ name: L.navHome, ur
   </section>
 
   <div id="home-showcase">
+    <section class="sponsor-block section-block" id="sponsor-home-banner" data-slot="home_banner" hidden>
+      <div class="grid" id="sponsor-home-banner-grid"></div>
+    </section>
+
     <section class="section-block wizard-box fx-card" id="tool-wizard">
       <div class="sec-head">
         <div>

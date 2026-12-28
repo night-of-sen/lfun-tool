@@ -1493,3 +1493,26 @@ body:not(.fx-calm) .spotlight-card:hover .card-foil-glare { opacity: 0.9; }
 .guide-footer-links a:hover{color:#2563eb;text-decoration:underline}
 .guide-footer-note{margin:0;font-size:12.5px;color:var(--ink-muted)}
 @media (max-width:640px){.guide-article{padding:20px 18px}.guide-submit-btn{display:none}}
+
+/* Custom Brand Sponsor Slots (home_banner / tool_sidebar / brand card) */
+.sp-banner{display:grid;grid-template-columns:220px minmax(0,1fr) auto;gap:20px;align-items:center;padding:18px 22px;background:linear-gradient(135deg,rgba(255,255,255,.94),rgba(239,246,255,.88));border:1px solid rgba(37,99,235,.22);border-radius:18px;box-shadow:0 14px 32px -18px rgba(37,99,235,.24)}
+.sp-banner.sp-banner-noimg{grid-template-columns:minmax(0,1fr) auto}
+.sp-banner-media{display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(15,23,42,.08);background:#fff}
+.sp-banner-media img{display:block;width:100%;height:112px;object-fit:cover}
+.sp-banner-top{display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.sp-brand-name{font-size:12.5px;font-weight:700;color:var(--ink-sub)}
+.sp-banner-title{margin:0 0 6px;font-size:19px;line-height:1.3}
+.sp-banner-title a{color:var(--ink-main);text-decoration:none}
+.sp-banner-title a:hover{color:#2563eb}
+.sp-banner-desc{margin:0;font-size:14px;line-height:1.55;color:var(--ink-sub)}
+.sp-banner-cta .btn-primary{white-space:nowrap;padding:10px 18px}
+.sp-side-card{border:1px solid rgba(37,99,235,.22)!important;background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(239,246,255,.86))!important}
+.sp-side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.sp-side-media{display:block;margin-bottom:10px;border-radius:10px;overflow:hidden;border:1px solid rgba(15,23,42,.08)}
+.sp-side-media img{display:block;width:100%;height:auto;max-height:140px;object-fit:cover}
+.sp-side-title{margin:0 0 6px;font-size:15.5px;line-height:1.35}
+.sp-side-title a{color:var(--ink-main);text-decoration:none}
+.sp-side-title a:hover{color:#2563eb}
+.sp-side-desc{margin:0 0 12px;font-size:13px;line-height:1.55;color:var(--ink-sub)}
+.sp-brand-logo{object-fit:contain;background:#fff;padding:3px}
+@media (max-width:860px){.sp-banner{grid-template-columns:1fr;gap:14px}.sp-banner-media img{height:150px}.sp-banner-cta .btn-primary{width:100%;text-align:center}}
