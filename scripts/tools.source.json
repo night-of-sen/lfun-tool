@@ -8553,7 +8553,7 @@
       "caution": "",
       "pushedAt": "2026-09-20",
       "ecosystems": [
-        "coding-agents"
+        "chatgpt"
       ],
       "pluginRole": "cli"
     },
@@ -39100,7 +39100,10 @@
       "cloud": "",
       "descEn": "Open-source AI brand visibility and competitor reports. Official website: https://niubigeo.ai/ | Paid services: AI testing by real people and GEO optimization. Pricing: https://niu",
       "pushedAt": "2026-11-03",
-      "ecosystems": [],
+      "ecosystems": [
+        "chatgpt",
+        "gemini-qwen"
+      ],
       "pluginRole": ""
     },
     {
@@ -44336,6 +44339,8 @@
       "descEn": "Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.",
       "pushedAt": "2026-11-20",
       "ecosystems": [
+        "claude-code",
+        "chatgpt",
         "mcp",
         "coding-agents"
       ],
@@ -54560,10 +54565,7 @@
       "cloud": "",
       "descEn": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Andro",
       "pushedAt": "2026-12-13",
-      "ecosystems": [
-        "chatgpt",
-        "gemini-qwen"
-      ],
+      "ecosystems": [],
       "pluginRole": ""
     },
     {
@@ -59068,6 +59070,104 @@
       "cloud": "",
       "descEn": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
       "pushedAt": "2026-12-25",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "smooth",
+      "name": "Smooth",
+      "repo": "fursonek/smooth",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "一款用 Rust 编写的 Windows 11 工具，提供栏、主面板、开始菜单和窗口切换器。",
+      "tags": [],
+      "seed": {
+        "stars": 9728,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "pushedAt": "2026-12-26",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "linkedin-skills",
+      "name": "Linkedin Skills",
+      "repo": "sergebulaev/linkedin-skills",
+      "homepage": "https://cccrafts.ai",
+      "category": "ai-agents",
+      "desc": "面向 LinkedIn 创作者：12 项 Claude Code/Codex 技能，可写帖子、写评论、分析信息流并规划发布节奏。",
+      "tags": [
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "ai-content"
+      ],
+      "seed": {
+        "stars": 8424,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cad",
+      "pushedAt": "2026-12-23",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "humanoit",
+      "name": "Humanoit",
+      "repo": "azakhary/humanoit",
+      "homepage": "https://humanoit.dev",
+      "category": "dev-tools",
+      "desc": "面向3D角色创作者的开源编辑器，支持身体与面部雕刻、发丝梳理、服装设计与动画。",
+      "tags": [],
+      "seed": {
+        "stars": 8382,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "pushedAt": "2026-12-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "dubias",
+      "name": "Dubias",
+      "repo": "Ikaleio/dubias",
+      "homepage": "https://lm.ikale.io",
+      "category": "dev-tools",
+      "desc": "面向开发者，Dubias 借助共享的 Web 与 Bun CLI 参考库检测模型指纹。",
+      "tags": [],
+      "seed": {
+        "stars": 8289,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
+      "pushedAt": "2026-12-27",
       "ecosystems": [],
       "pluginRole": ""
     }

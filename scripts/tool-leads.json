@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:23:12.864Z",
+  "generatedAt": "2026-12-28T10:19:35.872Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8816,6 +8816,22 @@
     "ace-music-v1-flash": {
       "en": "ACE Music V1 Flash lets developers generate whole songs from text on their own computer, streaming faster than playback with MLX, PyTorch/vLLM and C++.",
       "zh": "面向在本地用文本生成整首歌的开发者，支持 MLX 等后端，流式输出快于播放。"
+    },
+    "smooth": {
+      "en": "A tool for Windows 11 users, written in Rust, offering a bar, home panel, Start and window switcher.",
+      "zh": "一款用 Rust 编写的 Windows 11 工具，提供栏、主面板、开始菜单和窗口切换器。"
+    },
+    "humanoit": {
+      "en": "An open-source 3D character editor for artists, covering body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "zh": "面向3D角色创作者的开源编辑器，支持身体与面部雕刻、发丝梳理、服装设计与动画。"
+    },
+    "dubias": {
+      "en": "For developers, Dubias detects model fingerprints using a shared Web and Bun CLI reference bank.",
+      "zh": "面向开发者，Dubias 借助共享的 Web 与 Bun CLI 参考库检测模型指纹。"
+    },
+    "linkedin-skills": {
+      "en": "For Claude Code and Codex users who post on LinkedIn: 12 skills that draft posts, write comments, analyze your feed, and plan a cadence.",
+      "zh": "面向 LinkedIn 创作者：12 项 Claude Code/Codex 技能，可写帖子、写评论、分析信息流并规划发布节奏。"
     }
   }
 }

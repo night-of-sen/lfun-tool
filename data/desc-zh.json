@@ -1620,5 +1620,9 @@
   "agent-sprite-forge": "创作者可用这套 Agent 技能，把一句需求变成 2D 游戏美术：角色、动作、地图，以及可在浏览器里游玩的完整游戏。",
   "ace-music-v1-flash": "面向在本地用文本生成整首歌的开发者，支持 MLX 等后端，流式输出快于播放。",
   "transitions-dev": "为UI设计与开发者提供动效agent，内置66+精制过渡动效，可适配你的工作流。",
-  "liquid-glass": "面向 React 开发者：每个按钮、开关和滑块都是带弹簧物理的折射 WebGL 透镜。"
+  "liquid-glass": "面向 React 开发者：每个按钮、开关和滑块都是带弹簧物理的折射 WebGL 透镜。",
+  "smooth": "一款用 Rust 编写的 Windows 11 工具，提供栏、主面板、开始菜单和窗口切换器。",
+  "linkedin-skills": "面向 LinkedIn 创作者：12 项 Claude Code/Codex 技能，可写帖子、写评论、分析信息流并规划发布节奏。",
+  "humanoit": "面向3D角色创作者的开源编辑器，支持身体与面部雕刻、发丝梳理、服装设计与动画。",
+  "dubias": "面向开发者，Dubias 借助共享的 Web 与 Bun CLI 参考库检测模型指纹。"
 }

@@ -15425,5 +15425,33 @@
     "source": "README.md",
     "rawLength": 7545,
     "fetchedAt": "2026-12-27T09:17:57.862Z"
+  },
+  "smooth": {
+    "summary": "Smooth is an independent project, not affiliated with or endorsed by Microsoft. Windows is a trademark of Microsoft.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14014,
+    "fetchedAt": "2026-12-28T10:13:15.776Z"
+  },
+  "linkedin-skills": {
+    "summary": "LinkedIn flattens reply threads to 2 levels. When replying to a reply, parentComment must point to the top-level comment URN, not the reply's URN. The linkedin-reply-handler skill handles this correctly.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 33073,
+    "fetchedAt": "2026-12-28T10:14:19.509Z"
+  },
+  "humanoit": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 8748,
+    "fetchedAt": "2026-12-28T10:14:19.509Z"
+  },
+  "dubias": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7266,
+    "fetchedAt": "2026-12-28T10:14:19.509Z"
   }
 }

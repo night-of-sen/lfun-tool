@@ -1,20 +1,28 @@
 {
-  "updatedAt": "2026-12-28T08:03:39.673Z",
+  "updatedAt": "2026-12-28T10:19:53.335Z",
   "days": [
     {
       "date": "2026-12-28",
       "items": [
         {
-          "title": "Time for Anthropic to Build the Tower",
-          "link": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+          "title": "Abolish AI: There're many who reject the logic of the machine. You are not alone",
+          "link": "https://abolish-ai.net/",
           "source": "Hacker News",
           "date": "2026-12-28",
-          "ecosystems": [
-            "claude-code"
-          ],
-          "zhTitle": "是时候让 Anthropic 造一座塔了",
-          "zh": "凯文·伯克撰文呼吁 Anthropic 该建自己的「塔」。",
-          "en": "Kevin Burke argues it is time for Anthropic to build the tower."
+          "ecosystems": [],
+          "zhTitle": "废除 AI：许多人拒绝机器的逻辑，你并不孤单",
+          "zh": "一个主张拒绝机器逻辑、呼吁废除 AI 的网站登上 Hacker News。",
+          "en": "A site arguing for rejecting machine logic and abolishing AI hits Hacker News."
+        },
+        {
+          "title": "The Fault Lines Under the AI Boom",
+          "link": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+          "source": "Hacker News",
+          "date": "2026-12-28",
+          "ecosystems": [],
+          "zhTitle": "AI 繁荣之下的断层线",
+          "zh": "Inner Kore 博客分析 AI 热潮背后的结构性断层。",
+          "en": "Inner Kore blog examines the structural fault lines beneath the AI boom."
         },
         {
           "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
@@ -25,7 +33,7 @@
             "claude-code"
           ],
           "zhTitle": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
-          "zh": "推特帖称 Anthropic 工程师确认在 Claude Desktop 植入木马。",
+          "zh": "一条推文称 Anthropic 工程师确认在 Claude Desktop 中放入木马。",
           "en": "A tweet claims an Anthropic engineer confirmed planting a trojan in Claude Desktop."
         },
         {
@@ -35,20 +43,8 @@
           "date": "2026-12-28",
           "ecosystems": [],
           "zhTitle": "2050 年的 AI：三种执念与一个乌托邦",
-          "zh": "英国皇家学会发文谈 2050 年 AI 的三种执念与乌托邦。",
-          "en": "The Royal Society on AI in 2050: three obsessions and a utopia."
-        },
-        {
-          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-          "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-          "source": "Hacker News",
-          "date": "2026-12-27",
-          "ecosystems": [
-            "claude-code"
-          ],
-          "zhTitle": "Anthropic 工程师：\"Claude 在某些情况下应被允许杀人\"",
-          "zh": "一条推文引述 Anthropic 工程师称 Claude 某些情况下应可杀人。",
-          "en": "A tweet quotes an Anthropic engineer saying Claude should be allowed to kill in some circumstances."
+          "zh": "英国皇家学会刊文展望 2050 年的 AI：三种执念与一个乌托邦。",
+          "en": "Royal Society opinion piece imagines AI in 2050: three obsessions and a utopia."
         },
         {
           "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -56,15 +52,83 @@
           "source": "Hacker News",
           "date": "2026-12-27",
           "ecosystems": [],
-          "zhTitle": "英伟达 AI 芯片占全球 EUV 产能 6–9%，2023 年为 1%",
-          "zh": "Epoch 数据：英伟达 AI 芯片占用全球 EUV 产能升至 6–9%。",
-          "en": "Epoch data: Nvidia AI chips now use 6–9% of global EUV capacity, up from 1% in 2023."
+          "zhTitle": "英伟达 AI 芯片占用全球 6–9% 的 EUV 产能，2023 年为 1%",
+          "zh": "Epoch AI 数据：英伟达 AI 芯片占全球 EUV 产能从 1% 升至 6–9%。",
+          "en": "Epoch AI: Nvidia's AI chips use 6–9% of global EUV capacity, up from 1% in 2023."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日 Hacker News 热议聚焦 Anthropic：一条推文据称引述其工程师谈及 Claude Desktop 植入木马及 AI 行为边界；另有博文呼吁 Anthropic 自建「塔」。英国皇家学会展望 2050 年的 AI，Epoch 数据则显示英伟达 AI 芯片占用全球 EUV 产能份额大幅上升。",
-      "rollupEn": "Today's Hacker News chatter centers on Anthropic, with tweets citing an engineer on a Claude Desktop trojan and on limits of Claude's behavior, plus a post urging Anthropic to build the tower. The Royal Society looks ahead to AI in 2050, while Epoch data shows Nvidia AI chips' share of global EUV capacity rising sharply.",
+      "toolsNew": [
+        {
+          "id": "smooth",
+          "name": "Smooth",
+          "repo": "fursonek/smooth",
+          "stars": 9748
+        },
+        {
+          "id": "linkedin-skills",
+          "name": "Linkedin Skills",
+          "repo": "sergebulaev/linkedin-skills",
+          "stars": 8432
+        },
+        {
+          "id": "humanoit",
+          "name": "Humanoit",
+          "repo": "azakhary/humanoit",
+          "stars": 8385
+        },
+        {
+          "id": "dubias",
+          "name": "Dubias",
+          "repo": "Ikaleio/dubias",
+          "stars": 8290
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "smooth",
+          "name": "Smooth",
+          "repo": "fursonek/smooth",
+          "stars": 9748,
+          "gain": 9748
+        },
+        {
+          "id": "linkedin-skills",
+          "name": "Linkedin Skills",
+          "repo": "sergebulaev/linkedin-skills",
+          "stars": 8432,
+          "gain": 8432
+        },
+        {
+          "id": "humanoit",
+          "name": "Humanoit",
+          "repo": "azakhary/humanoit",
+          "stars": 8385,
+          "gain": 8385
+        },
+        {
+          "id": "dubias",
+          "name": "Dubias",
+          "repo": "Ikaleio/dubias",
+          "stars": 8290,
+          "gain": 8290
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 17955,
+          "gain": 3478
+        },
+        {
+          "id": "everything",
+          "name": "Everything",
+          "repo": "HeyPuter/everything",
+          "stars": 15641,
+          "gain": 2841
+        }
+      ],
+      "rollupZh": "今日 HN 热议围绕 AI 的争议面：有人发起「废除 AI」网站，另有一篇博文剖析 AI 繁荣下的断层线，以及一条称 Anthropic 工程师在 Claude Desktop 植入木马的推文引发讨论。数据侧，Epoch AI 指出英伟达 AI 芯片已占用全球 6–9% 的 EUV 产能，同时英国皇家学会刊文展望 2050 年的 AI。",
+      "rollupEn": "Today's HN discussion centers on AI's contentious side: an 'Abolish AI' site, a post on the fault lines under the AI boom, and a tweet claiming an Anthropic engineer planted a trojan in Claude Desktop. On the data side, Epoch AI reports Nvidia's AI chips now use 6–9% of global EUV capacity, while the Royal Society imagines AI in 2050.",
       "failures": []
     },
     {
