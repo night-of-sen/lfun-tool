@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-27T09:23:23.799Z",
+  "updatedAt": "2026-12-28T08:03:39.673Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "title": "Time for Anthropic to Build the Tower",
+          "link": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+          "source": "Hacker News",
+          "date": "2026-12-28",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "是时候让 Anthropic 造一座塔了",
+          "zh": "凯文·伯克撰文呼吁 Anthropic 该建自己的「塔」。",
+          "en": "Kevin Burke argues it is time for Anthropic to build the tower."
+        },
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News",
+          "date": "2026-12-28",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "zh": "推特帖称 Anthropic 工程师确认在 Claude Desktop 植入木马。",
+          "en": "A tweet claims an Anthropic engineer confirmed planting a trojan in Claude Desktop."
+        },
+        {
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "source": "Hacker News",
+          "date": "2026-12-28",
+          "ecosystems": [],
+          "zhTitle": "2050 年的 AI：三种执念与一个乌托邦",
+          "zh": "英国皇家学会发文谈 2050 年 AI 的三种执念与乌托邦。",
+          "en": "The Royal Society on AI in 2050: three obsessions and a utopia."
+        },
+        {
+          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+          "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "source": "Hacker News",
+          "date": "2026-12-27",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Anthropic 工程师：\"Claude 在某些情况下应被允许杀人\"",
+          "zh": "一条推文引述 Anthropic 工程师称 Claude 某些情况下应可杀人。",
+          "en": "A tweet quotes an Anthropic engineer saying Claude should be allowed to kill in some circumstances."
+        },
+        {
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "date": "2026-12-27",
+          "ecosystems": [],
+          "zhTitle": "英伟达 AI 芯片占全球 EUV 产能 6–9%，2023 年为 1%",
+          "zh": "Epoch 数据：英伟达 AI 芯片占用全球 EUV 产能升至 6–9%。",
+          "en": "Epoch data: Nvidia AI chips now use 6–9% of global EUV capacity, up from 1% in 2023."
+        }
+      ],
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日 Hacker News 热议聚焦 Anthropic：一条推文据称引述其工程师谈及 Claude Desktop 植入木马及 AI 行为边界；另有博文呼吁 Anthropic 自建「塔」。英国皇家学会展望 2050 年的 AI，Epoch 数据则显示英伟达 AI 芯片占用全球 EUV 产能份额大幅上升。",
+      "rollupEn": "Today's Hacker News chatter centers on Anthropic, with tweets citing an engineer on a Claude Desktop trojan and on limits of Claude's behavior, plus a post urging Anthropic to build the tower. The Royal Society looks ahead to AI in 2050, while Epoch data shows Nvidia AI chips' share of global EUV capacity rising sharply.",
+      "failures": []
+    },
     {
       "date": "2026-12-27",
       "items": [
@@ -7030,365 +7096,6 @@
       ],
       "rollupZh": "AI在芯片架构设计与黑洞物理问题求解上取得进展，Anthropic完成纳斯达克首秀。OpenAI介绍ChatGPT性能保障、Daybreak部署及Codex安全插件等资源。GitHub关注AI错误报告与跨设备会话协议，MIT科技评论则聚焦AI嗅觉、AI炒作和水电困境。",
       "rollupEn": "AI shows progress in chip architecture design and black hole physics, while Anthropic makes its Nasdaq debut. OpenAI highlights ChatGPT performance, Daybreak deployment, and Codex security resources. GitHub covers AI bug reports and cross-device sessions, and MIT Technology Review focuses on AI smell, hype, and hydropower.",
-      "failures": []
-    },
-    {
-      "date": "2026-11-19",
-      "items": [
-        {
-          "title": "Anthropic prices initial public offering",
-          "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-          "source": "Hacker News",
-          "date": "2026-11-18",
-          "zhTitle": "Anthropic 敲定首次公开募股发行价",
-          "zh": "Anthropic公布其首次公开募股的发行价。",
-          "en": "Anthropic prices its initial public offering."
-        },
-        {
-          "title": "LLM assisted reverse engineering",
-          "link": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-          "source": "Hacker News",
-          "date": "2026-11-18",
-          "zhTitle": "大语言模型辅助的逆向工程",
-          "zh": "一文介绍如何用大语言模型辅助逆向工程。",
-          "en": "A post on doing reverse engineering with LLM assistance."
-        },
-        {
-          "title": "Gemini 4 Neon",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-          "source": "Hacker News",
-          "date": "2026-11-18",
-          "zhTitle": "Gemini 4 Neon 来了",
-          "zh": "谷歌发布新模型Gemini 4 Neon。",
-          "en": "Google introduces the Gemini 4 Neon model."
-        },
-        {
-          "title": "Seven new models at scalable price-performance",
-          "link": "https://microsoft.ai/news/microsoft-ignite-2026/",
-          "source": "Hacker News",
-          "date": "2026-11-18",
-          "zhTitle": "七款新模型：可扩展的性价比",
-          "zh": "微软推出七款主打可扩展性价比的新模型。",
-          "en": "Microsoft unveils seven new models built for scalable price-performance."
-        },
-        {
-          "title": "The AI Hype Index: AI is everywhere",
-          "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-18",
-          "zhTitle": "AI 炒作指数：AI 无处不在",
-          "zh": "MIT科技评论AI炒作指数显示AI已无处不在。",
-          "en": "MIT Technology Review's AI Hype Index finds AI is everywhere."
-        },
-        {
-          "title": "The Download: AI learns to smell and hydropower struggles",
-          "link": "https://www.technologyreview.com/2026/11/18/1148845/the-download-ai-learns-to-smell-hydropower-struggles/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-18",
-          "zhTitle": "《下载》：AI 学会闻味，水电陷入困境",
-          "zh": "本期关注AI学习嗅觉与水电行业面临的困境。",
-          "en": "AI learns to smell, while hydropower struggles."
-        },
-        {
-          "title": "This smell startup says its AI nose is as good as a human’s",
-          "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-18",
-          "zhTitle": "这家嗅觉初创公司称其 AI 鼻子可媲美人类",
-          "zh": "初创公司Osmo称其AI鼻子与人类嗅觉一样好。",
-          "en": "Smell startup Osmo says its AI nose is as good as a human's."
-        },
-        {
-          "title": "The Silent Consensus",
-          "link": "https://openai.com/index/the-silent-consensus",
-          "source": "OpenAI",
-          "date": "2026-11-18",
-          "zhTitle": "沉默的共识",
-          "zh": "OpenAI发布《沉默的共识》一文。",
-          "en": "OpenAI publishes \"The Silent Consensus.\""
-        },
-        {
-          "title": "Research acceleration: The jagged frontier",
-          "link": "https://openai.com/index/research-acceleration-jagged-frontier",
-          "source": "OpenAI",
-          "date": "2026-11-18",
-          "zhTitle": "研究加速：参差不齐的前沿",
-          "zh": "OpenAI探讨AI加速科研中的“参差前沿”。",
-          "en": "OpenAI discusses research acceleration and the jagged frontier."
-        },
-        {
-          "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-          "link": "https://openai.com/business/customer-stories/sumitomo-life",
-          "source": "OpenAI",
-          "date": "2026-11-18",
-          "zhTitle": "住友生命的领导者如何推动团队采用 ChatGPT 企业版",
-          "zh": "住友生命管理层推动团队采用ChatGPT企业版。",
-          "en": "How Sumitomo Life's leaders helped teams adopt ChatGPT Enterprise."
-        },
-        {
-          "title": "Inside the Codex sandbox",
-          "link": "https://openai.com/index/inside-the-codex-sandbox",
-          "source": "OpenAI",
-          "date": "2026-11-18",
-          "zhTitle": "走进 Codex 沙箱",
-          "zh": "介绍Codex沙箱内部机制的官方文章。",
-          "en": "An inside look at the Codex sandbox."
-        },
-        {
-          "title": "Managing frontier AI risk: From training to deployment",
-          "link": "https://openai.com/index/managing-frontier-ai-risk",
-          "source": "OpenAI",
-          "date": "2026-11-18",
-          "zhTitle": "管理前沿 AI 风险：从训练到部署",
-          "zh": "OpenAI谈从前沿AI训练到部署的风险管理。",
-          "en": "Managing frontier AI risk, from training to deployment."
-        },
-        {
-          "title": "Maintainers don&#8217;t need more AI bug reports. They need fixes.",
-          "link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-          "source": "GitHub Blog",
-          "date": "2026-11-17",
-          "zhTitle": "维护者不需要更多 AI 缺陷报告，他们要的是修复",
-          "zh": "开源维护者需要的是修复，而非更多AI缺陷报告。",
-          "en": "Maintainers need fixes, not more AI-generated bug reports."
-        },
-        {
-          "title": "Building the Agent Host Protocol for sessions that continue across devices",
-          "link": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-          "source": "GitHub Blog",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Building trustworthy AI by fencing it in, not predicting it",
-          "link": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-16",
-          "zhTitle": "用“围栏”而非预测来构建可信 AI",
-          "zh": "文章主张靠设限而非预测来打造可信AI。",
-          "en": "Building trustworthy AI by fencing it in, not predicting it."
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "artex",
-          "name": "ARTEX",
-          "repo": "BaaRai/ARTEX",
-          "stars": 10458
-        },
-        {
-          "id": "gestaltx",
-          "name": "GestaltX",
-          "repo": "huami1314/GestaltX",
-          "stars": 8467
-        },
-        {
-          "id": "treg",
-          "name": "Treg",
-          "repo": "superdesigndev/treg",
-          "stars": 8463
-        },
-        {
-          "id": "archivetune",
-          "name": "ArchiveTune",
-          "repo": "rukamori/ArchiveTune",
-          "stars": 8449
-        },
-        {
-          "id": "yunx",
-          "name": "YunX",
-          "repo": "CYQawa/YunX",
-          "stars": 8438
-        },
-        {
-          "id": "openfilm",
-          "name": "Openfilm",
-          "repo": "openfilm/openfilm",
-          "stars": 8433
-        },
-        {
-          "id": "ds-bot",
-          "name": "DS Bot",
-          "repo": "Fei2411/DS-Bot",
-          "stars": 8421
-        },
-        {
-          "id": "android-ad-cleaner",
-          "name": "Android Ad Cleaner",
-          "repo": "rddmwmddr/android-ad-cleaner",
-          "stars": 8409
-        },
-        {
-          "id": "deep-searcher",
-          "name": "Deep Searcher",
-          "repo": "zilliztech/deep-searcher",
-          "stars": 8400
-        },
-        {
-          "id": "isaac-gr00t",
-          "name": "Isaac GR00T",
-          "repo": "NVIDIA/Isaac-GR00T",
-          "stars": 8398
-        },
-        {
-          "id": "higgs-audio",
-          "name": "Higgs Audio",
-          "repo": "boson-ai/higgs-audio",
-          "stars": 8391
-        },
-        {
-          "id": "capsule-fs",
-          "name": "Capsule Fs",
-          "repo": "unicity-aos/capsule-fs",
-          "stars": 8381
-        },
-        {
-          "id": "jiangshan-map",
-          "name": "Jiangshan Map",
-          "repo": "DeanChensj/jiangshan-map",
-          "stars": 8379
-        },
-        {
-          "id": "marketing-skills",
-          "name": "Marketing Skills",
-          "repo": "irinabuht12-oss/marketing-skills",
-          "stars": 8369
-        },
-        {
-          "id": "google-ads-meta-ads-mcp",
-          "name": "Google Ads Meta Ads Mcp",
-          "repo": "irinabuht12-oss/google-ads-meta-ads-mcp",
-          "stars": 8366
-        },
-        {
-          "id": "thinkrail",
-          "name": "Thinkrail",
-          "repo": "JetBrains/thinkrail",
-          "stars": 8357
-        },
-        {
-          "id": "pi-web",
-          "name": "Pi Web",
-          "repo": "agegr/pi-web",
-          "stars": 8323
-        },
-        {
-          "id": "aisoc",
-          "name": "AiSOC",
-          "repo": "beenuar/AiSOC",
-          "stars": 8322
-        },
-        {
-          "id": "xianyu-auto-reply",
-          "name": "Xianyu Auto Reply",
-          "repo": "zhinianboke/xianyu-auto-reply",
-          "stars": 8319
-        },
-        {
-          "id": "skills-9",
-          "name": "Skills",
-          "repo": "trailofbits/skills",
-          "stars": 8292
-        },
-        {
-          "id": "chinese-buy-us-stock-guide",
-          "name": "Chinese Buy Us Stock Guide",
-          "repo": "zgwl/chinese-buy-us-stock-guide",
-          "stars": 8287
-        },
-        {
-          "id": "potencializando-estudos-carreira-com-ia",
-          "name": "Potencializando Estudos Carreira Com Ia",
-          "repo": "digitalinnovationone/potencializando-estudos-carreira-com-ia",
-          "stars": 8282
-        },
-        {
-          "id": "cadcraft",
-          "name": "Cadcraft",
-          "repo": "storytold/cadcraft",
-          "stars": 8278
-        },
-        {
-          "id": "zerobrew",
-          "name": "Zerobrew",
-          "repo": "zerobrewhq/zerobrew",
-          "stars": 8272
-        },
-        {
-          "id": "kimi-code",
-          "name": "Kimi Code",
-          "repo": "MoonshotAI/kimi-code",
-          "stars": 8259
-        },
-        {
-          "id": "pi-autoresearch",
-          "name": "Pi Autoresearch",
-          "repo": "davebcn87/pi-autoresearch",
-          "stars": 8247
-        },
-        {
-          "id": "open-codesign",
-          "name": "Open Codesign",
-          "repo": "OpenCoworkAI/open-codesign",
-          "stars": 8241
-        },
-        {
-          "id": "seedance-2-0",
-          "name": "Seedance 2.0",
-          "repo": "Emily2040/seedance-2.0",
-          "stars": 8236
-        },
-        {
-          "id": "nullclaw",
-          "name": "Nullclaw",
-          "repo": "nullclaw/nullclaw",
-          "stars": 8235
-        },
-        {
-          "id": "engram",
-          "name": "Engram",
-          "repo": "Gentleman-Programming/engram",
-          "stars": 8235
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "artex",
-          "name": "ARTEX",
-          "repo": "BaaRai/ARTEX",
-          "stars": 10458,
-          "gain": 10458
-        },
-        {
-          "id": "gestaltx",
-          "name": "GestaltX",
-          "repo": "huami1314/GestaltX",
-          "stars": 8467,
-          "gain": 8467
-        },
-        {
-          "id": "treg",
-          "name": "Treg",
-          "repo": "superdesigndev/treg",
-          "stars": 8463,
-          "gain": 8463
-        },
-        {
-          "id": "archivetune",
-          "name": "ArchiveTune",
-          "repo": "rukamori/ArchiveTune",
-          "stars": 8449,
-          "gain": 8449
-        },
-        {
-          "id": "yunx",
-          "name": "YunX",
-          "repo": "CYQawa/YunX",
-          "stars": 8438,
-          "gain": 8438
-        }
-      ],
-      "rollupZh": "今日模型发布密集：谷歌推出Gemini 4 Neon，微软一次发布七款主打性价比的新模型，Anthropic则为首次公开募股定价。OpenAI连发多文，谈前沿AI风险管理、Codex沙箱与研究加速。GitHub与MIT科技评论关注开源维护负担、跨设备Agent会话，以及AI嗅觉与炒作现状。",
-      "rollupEn": "Model news dominates: Google debuts Gemini 4 Neon, Microsoft ships seven price-performance models, and Anthropic prices its IPO. OpenAI publishes several pieces on frontier risk management, the Codex sandbox, and research acceleration. GitHub and MIT Technology Review cover maintainer burden, cross-device agent sessions, AI smell, and the hype index.",
       "failures": []
     }
   ]
