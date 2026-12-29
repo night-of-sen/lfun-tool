@@ -7,6 +7,21 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-29 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-29/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日 Hacker News 的热议集中在 AI 信任与伦理：既有对 Anthropic 公众形象的质疑，也有关于 Claude 桌面端隐藏设备检测与移除欺诈预防测试的讨论。另有文章称“失控 AI”事件多由提示诱导，以及一个面向无审查模型的路由服务。开源与工程方面，GitHub 分享了 DNS 架构重构，Simon Willison 发布了 llm-anthropic 0.32。
+
+- Ask HN：Anthropic 是否成功成为最招人恨的公司？ (Hacker News)
+- 每起“失控 AI”事件其实都是被提示成失控的 (Hacker News)
+- 面向无审查模型的 OpenRouter (Hacker News)
+- 从 Claude 中移除一项欺诈预防测试 (Hacker News)
+- 检查 Claude Desktop 的隐藏设备检测是否在你的电脑上运行过 (Hacker News)
+- 重构 GitHub 的 DNS：构建更简单、更具韧性的技术栈 (GitHub Blog)
+- llm-anthropic 0.32 (Simon Willison)</description>
+    </item>
+    <item>
       <title>2026-12-28 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-28/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-28/</guid>
@@ -202,20 +217,6 @@
 - 用 Fly Sprites 为 Datasette Agent 构建沙箱化代码执行环境（Advent 第15天） (Simon Willison)
 - datasette-agent-sandbox-sprites 0.1a0 发布 (Simon Willison)
 - datasette-agent-sandbox 0.1a0 发布 (Simon Willison)</description>
-    </item>
-    <item>
-      <title>2026-12-15 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-15/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-15/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻：OpenAI 与 NORAD 合作升级圣诞老人追踪活动；开源方面出现面向开发者的后训练栈 Grad 与 Agent 间通信工具 AgentJam，ngrok 则盘点约 300 万个开放权重模型。同时，OSAI Defense 发起反对对开放模型进行身份核查的立法倡议。
-
-- OpenAI 与北美防空司令部为“北美防空司令部追踪圣诞老人”增添节日魔力 (OpenAI)
-- Show HN：Grad——面向开发者的开源后训练技术栈 (Hacker News)
-- 300 万个开放权重模型，以及其中一个的内部结构 (Hacker News)
-- 橙剂暴露与越南老兵更高的骨髓增生异常综合征风险相关 (Hacker News)
-- 呼吁国会：不要对开放模型进行身份核查——OSAI Defense (Hacker News)
-- Launch HN：AgentJam（YC W25）——让你的智能体与网上任何智能体对话 (Hacker News)</description>
     </item>
   </channel>
 </rss>

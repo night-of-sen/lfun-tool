@@ -7,6 +7,21 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-29 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-29/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s Hacker News discussion centered on AI trust and ethics, from questions about Anthropic&#39;s public image to Claude Desktop&#39;s hidden device check and removing a fraud prevention test. Also surfaced: a claim that &#39;rogue AI&#39; incidents were prompted, and a routing service for uncensored models. On the engineering side, GitHub detailed its DNS re-architecture and Simon Willison shipped llm-anthropic 0.32.
+
+- Ask HN: Did Anthropic succeed in their quest to become the most hated company? (Hacker News)
+- Every &quot;rogue AI&quot; incident was prompted to go rogue (Hacker News)
+- OpenRouter for Uncensored Models (Hacker News)
+- Removing a fraud prevention test from Claude (Hacker News)
+- Check if Claude Desktop&#39;s hidden device check ran on your computer (Hacker News)
+- Re-architecting GitHub’s DNS: Building a simpler, more resilient stack (GitHub Blog)
+- llm-anthropic 0.32 (Simon Willison)</description>
+    </item>
+    <item>
       <title>2026-12-28 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-28/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-28/</guid>
@@ -202,20 +217,6 @@
 - Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) (Simon Willison)
 - datasette-agent-sandbox-sprites 0.1a0 (Simon Willison)
 - datasette-agent-sandbox 0.1a0 (Simon Willison)</description>
-    </item>
-    <item>
-      <title>2026-12-15 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-15/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-15/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights: OpenAI partners with NORAD for the NORAD Tracks Santa experience, while open source sees Grad, a post-training stack, and AgentJam for agent-to-agent communication, plus ngrok&#39;s survey of three million open-weight models. OSAI Defense also launched a campaign against ID checks for open models.
-
-- OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” (OpenAI)
-- Show HN: Grad – open-source post-training stack for developers (Hacker News)
-- 3M open-weight models, and what&#39;s inside one (Hacker News)
-- Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets (Hacker News)
-- Tell Congress: No ID Checks for Open Models – OSAI Defense (Hacker News)
-- Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web (Hacker News)</description>
     </item>
   </channel>
 </rss>
