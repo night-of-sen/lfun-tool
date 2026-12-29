@@ -11,14 +11,14 @@
       <link>https://lfun.cloud/zh/news/2026-12-29/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-29/</guid>
       <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日 Hacker News 的热议集中在 AI 信任与伦理：既有对 Anthropic 公众形象的质疑，也有关于 Claude 桌面端隐藏设备检测与移除欺诈预防测试的讨论。另有文章称“失控 AI”事件多由提示诱导，以及一个面向无审查模型的路由服务。开源与工程方面，GitHub 分享了 DNS 架构重构，Simon Willison 发布了 llm-anthropic 0.32。
+      <description>今日 Hacker News 热门聚焦 Claude 的隐私与合规细节：官方文档新增移除欺诈预防测试的说明，社区也出现检测 Claude Desktop 隐藏设备检查的工具，另有无审查模型路由服务引发讨论。开源方面，Facebook Research 发布音乐源分离模型 Stem Fission；GitHub 则分享了更简单、更有韧性的 DNS 架构重构。
 
-- Ask HN：Anthropic 是否成功成为最招人恨的公司？ (Hacker News)
-- 每起“失控 AI”事件其实都是被提示成失控的 (Hacker News)
 - 面向无审查模型的 OpenRouter (Hacker News)
 - 从 Claude 中移除一项欺诈预防测试 (Hacker News)
-- 检查 Claude Desktop 的隐藏设备检测是否在你的电脑上运行过 (Hacker News)
-- 重构 GitHub 的 DNS：构建更简单、更具韧性的技术栈 (GitHub Blog)
+- Show HN：Stem Fission，一个新的音乐源分离模型 (Hacker News)
+- 检查 Claude Desktop 的隐藏设备检查是否在你的电脑上运行过 (Hacker News)
+- 一位 DeepSeek 工程师的思考 (Hacker News)
+- 重构 GitHub 的 DNS：构建更简单、更有韧性的技术栈 (GitHub Blog)
 - llm-anthropic 0.32 (Simon Willison)</description>
     </item>
     <item>

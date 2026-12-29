@@ -17248,7 +17248,7 @@
     {
       "id": "opencut",
       "name": "OpenCut",
-      "repo": "OpenCut-app/OpenCut",
+      "repo": "OpenCut-app/editor",
       "homepage": "https://opencut.app",
       "category": "video-media",
       "desc": "开源的 CapCut 替代品。",
@@ -59168,6 +59168,61 @@
       "cloud": "",
       "descEn": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
       "pushedAt": "2026-12-27",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "twindesk",
+      "name": "TwinDesk",
+      "repo": "InukaAsith/TwinDesk",
+      "homepage": "https://twindesk.org",
+      "category": "mobile-iot",
+      "desc": "让多设备用户把电脑与手机当作一个桌面，共享屏幕、应用、文件、剪贴板和键鼠。",
+      "tags": [
+        "android",
+        "apple-ecosystem",
+        "connect",
+        "electron"
+      ],
+      "seed": {
+        "stars": 8345,
+        "language": "JavaScript"
+      },
+      "usage": [
+        "mobile",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux ",
+      "pushedAt": "2026-12-29",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "lastwave-native",
+      "name": "LastWave Native",
+      "repo": "Clash-Projects/LastWave-Native",
+      "homepage": "https://lastwave.clashprojects.in",
+      "category": "dev-tools",
+      "desc": "为想要 Material UI、Bit-Perfect 播放、Automix 与无损插件的 Android 用户提供 YouTube Music 客户端。",
+      "tags": [
+        "autoeq",
+        "automix",
+        "bit-perfect",
+        "dolby-atmos"
+      ],
+      "seed": {
+        "stars": 8326,
+        "language": "Kotlin"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
+      "pushedAt": "2026-12-29",
       "ecosystems": [],
       "pluginRole": ""
     }

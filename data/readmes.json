@@ -15453,5 +15453,124 @@
     "source": "README.md",
     "rawLength": 7266,
     "fetchedAt": "2026-12-28T10:14:19.509Z"
+  },
+  "twindesk": {
+    "summary": "TwinDesk is free and has no paid Apple Developer ID or Windows code-signing certificate, so macOS and Windows don't know who made it and ask once before opening it. The source is all here.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 106425,
+    "fetchedAt": "2026-12-29T09:59:30.896Z"
+  },
+  "lastwave-native": {
+    "summary": "LastWave is a fast, native YouTube Music client for Android that looks great and sounds even better. Built with Material 3 Expressive and Liquid Glass UI, it gives you a clean, fluid design that adapts to your music.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12540,
+    "fetchedAt": "2026-12-29T09:59:36.010Z"
+  },
+  "duskbot": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 21908,
+    "fetchedAt": "2026-12-29T09:59:36.010Z"
+  },
+  "quotemem": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16718,
+    "fetchedAt": "2026-12-29T09:59:36.010Z"
+  },
+  "proxy-workbench": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 76285,
+    "fetchedAt": "2026-12-29T09:59:36.010Z"
+  },
+  "mcp-server": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 30951,
+    "fetchedAt": "2026-12-29T09:59:36.010Z"
+  },
+  "vamiredteam": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:05:47.955Z",
+    "missing": true
+  },
+  "vibe-skills": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:05:47.955Z",
+    "missing": true
+  },
+  "layerapart": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:05:47.955Z",
+    "missing": true
+  },
+  "block-torture": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:05:47.955Z",
+    "missing": true
+  },
+  "c2pa-url-checker-c2pa-lab": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:06:49.478Z",
+    "missing": true
+  },
+  "excellent-survey": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:06:49.478Z",
+    "missing": true
+  },
+  "muart-api": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:06:49.478Z",
+    "missing": true
+  },
+  "geo-skill-for-claude-code-and-codex-citerepair": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:06:49.478Z",
+    "missing": true
+  },
+  "twitch-clip-maker-by-talkslice": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:06:49.478Z",
+    "missing": true
+  },
+  "2d-normal-map-generator-by-spritemo": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:06:49.478Z",
+    "missing": true
+  },
+  "free-12-season-color-analysis-by-face-dossier": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-29T10:07:51.238Z",
+    "missing": true
   }
 }

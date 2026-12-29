@@ -1,31 +1,9 @@
 {
-  "updatedAt": "2026-12-29T08:18:19.189Z",
+  "updatedAt": "2026-12-29T10:08:32.040Z",
   "days": [
     {
       "date": "2026-12-29",
       "items": [
-        {
-          "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
-          "link": "https://news.ycombinator.com/item?id=51100230",
-          "source": "Hacker News",
-          "date": "2026-12-29",
-          "ecosystems": [
-            "claude-code"
-          ],
-          "zhTitle": "Ask HN：Anthropic 是否成功成为最招人恨的公司？",
-          "zh": "Hacker News 讨论 Anthropic 是否已成为最招人反感的公司。",
-          "en": "Hacker News asks whether Anthropic has succeeded in becoming the most hated company."
-        },
-        {
-          "title": "Every \"rogue AI\" incident was prompted to go rogue",
-          "link": "https://emeraldbook.org/news/dec-2526-2/",
-          "source": "Hacker News",
-          "date": "2026-12-29",
-          "ecosystems": [],
-          "zhTitle": "每起“失控 AI”事件其实都是被提示成失控的",
-          "zh": "文章主张每起“失控 AI”事件实为人为提示所致。",
-          "en": "Article argues every 'rogue AI' incident was actually prompted to go rogue."
-        },
         {
           "title": "OpenRouter for Uncensored Models",
           "link": "https://openuncensored.com",
@@ -33,8 +11,8 @@
           "date": "2026-12-29",
           "ecosystems": [],
           "zhTitle": "面向无审查模型的 OpenRouter",
-          "zh": "一个为无审查模型提供统一路由访问的站点。",
-          "en": "A routing site offering unified access to uncensored models."
+          "zh": "Hacker News 讨论一个提供无审查模型的 OpenRouter 服务站点。",
+          "en": "Hacker News discusses an OpenRouter-style service for uncensored models."
         },
         {
           "title": "Removing a fraud prevention test from Claude",
@@ -45,8 +23,18 @@
             "claude-code"
           ],
           "zhTitle": "从 Claude 中移除一项欺诈预防测试",
-          "zh": "Claude 支持文档说明如何移除一项欺诈预防测试。",
-          "en": "Claude support doc explains how to remove a fraud prevention test."
+          "zh": "Claude 支持文档说明如何从 Claude 中移除一项欺诈预防测试。",
+          "en": "Claude support doc explains how to remove a fraud prevention test from Claude."
+        },
+        {
+          "title": "Show HN: Stem Fission, a new music source separation model",
+          "link": "https://github.com/facebookresearch/stem-fission",
+          "source": "Hacker News",
+          "date": "2026-12-28",
+          "ecosystems": [],
+          "zhTitle": "Show HN：Stem Fission，一个新的音乐源分离模型",
+          "zh": "Facebook Research 在 GitHub 发布音乐源分离模型 Stem Fission。",
+          "en": "Facebook Research releases Stem Fission, a new music source separation model."
         },
         {
           "title": "Check if Claude Desktop's hidden device check ran on your computer",
@@ -56,9 +44,21 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "检查 Claude Desktop 的隐藏设备检测是否在你的电脑上运行过",
-          "zh": "GitHub 工具用于核查 Claude Desktop 隐藏设备检测是否运行。",
-          "en": "GitHub tool checks whether Claude Desktop's hidden device check ran on your machine."
+          "zhTitle": "检查 Claude Desktop 的隐藏设备检查是否在你的电脑上运行过",
+          "zh": "GitHub 工具可检查 Claude Desktop 的隐藏设备检查是否在本机运行。",
+          "en": "A GitHub tool checks whether Claude Desktop's hidden device check ran on your machine."
+        },
+        {
+          "title": "The Mind of a DeepSeek Engineer",
+          "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "source": "Hacker News",
+          "date": "2026-12-28",
+          "ecosystems": [
+            "deepseek"
+          ],
+          "zhTitle": "一位 DeepSeek 工程师的思考",
+          "zh": "文章讲述一位 DeepSeek 工程师的思维与工作方式。",
+          "en": "A piece on the mindset of a DeepSeek engineer."
         },
         {
           "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
@@ -66,9 +66,9 @@
           "source": "GitHub Blog",
           "date": "2026-12-28",
           "ecosystems": [],
-          "zhTitle": "重构 GitHub 的 DNS：构建更简单、更具韧性的技术栈",
-          "zh": "GitHub 介绍 DNS 架构重构，使技术栈更简单、更有韧性。",
-          "en": "GitHub explains its DNS re-architecture for a simpler, more resilient stack."
+          "zhTitle": "重构 GitHub 的 DNS：构建更简单、更有韧性的技术栈",
+          "zh": "GitHub 工程博客介绍其 DNS 架构重构，追求更简单与更有韧性。",
+          "en": "GitHub engineering blog details a simpler, more resilient DNS re-architecture."
         },
         {
           "title": "llm-anthropic 0.32",
@@ -79,14 +79,70 @@
             "claude-code"
           ],
           "zhTitle": "llm-anthropic 0.32",
-          "zh": "Simon Willison 发布 llm-anthropic 插件 0.32 版本。",
-          "en": "Simon Willison releases version 0.32 of the llm-anthropic plugin."
+          "zh": "Simon Willison 发布 llm-anthropic 0.32 版本。",
+          "en": "Simon Willison releases llm-anthropic 0.32."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日 Hacker News 的热议集中在 AI 信任与伦理：既有对 Anthropic 公众形象的质疑，也有关于 Claude 桌面端隐藏设备检测与移除欺诈预防测试的讨论。另有文章称“失控 AI”事件多由提示诱导，以及一个面向无审查模型的路由服务。开源与工程方面，GitHub 分享了 DNS 架构重构，Simon Willison 发布了 llm-anthropic 0.32。",
-      "rollupEn": "Today's Hacker News discussion centered on AI trust and ethics, from questions about Anthropic's public image to Claude Desktop's hidden device check and removing a fraud prevention test. Also surfaced: a claim that 'rogue AI' incidents were prompted, and a routing service for uncensored models. On the engineering side, GitHub detailed its DNS re-architecture and Simon Willison shipped llm-anthropic 0.32.",
+      "toolsNew": [
+        {
+          "id": "twindesk",
+          "name": "TwinDesk",
+          "repo": "InukaAsith/TwinDesk",
+          "stars": 8346
+        },
+        {
+          "id": "lastwave-native",
+          "name": "LastWave Native",
+          "repo": "Clash-Projects/LastWave-Native",
+          "stars": 8327
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "twindesk",
+          "name": "TwinDesk",
+          "repo": "InukaAsith/TwinDesk",
+          "stars": 8346,
+          "gain": 8346
+        },
+        {
+          "id": "lastwave-native",
+          "name": "LastWave Native",
+          "repo": "Clash-Projects/LastWave-Native",
+          "stars": 8327,
+          "gain": 8327
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 21040,
+          "gain": 3085
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 221590,
+          "gain": 2916
+        },
+        {
+          "id": "decepticon",
+          "name": "Decepticon",
+          "repo": "BitterSecurity/Decepticon",
+          "stars": 29068,
+          "gain": 2409
+        },
+        {
+          "id": "agent-sprite-forge",
+          "name": "Agent Sprite Forge",
+          "repo": "0x0funky/agent-sprite-forge",
+          "stars": 11822,
+          "gain": 1979
+        }
+      ],
+      "rollupZh": "今日 Hacker News 热门聚焦 Claude 的隐私与合规细节：官方文档新增移除欺诈预防测试的说明，社区也出现检测 Claude Desktop 隐藏设备检查的工具，另有无审查模型路由服务引发讨论。开源方面，Facebook Research 发布音乐源分离模型 Stem Fission；GitHub 则分享了更简单、更有韧性的 DNS 架构重构。",
+      "rollupEn": "Hacker News today focused on Claude's privacy details: an official doc on removing a fraud prevention test and a community tool to detect Claude Desktop's hidden device check, plus discussion of an uncensored-model router. On the open-source side, Facebook Research released the Stem Fission music source separation model, while GitHub shared its simpler, more resilient DNS re-architecture.",
       "failures": []
     },
     {

@@ -1624,5 +1624,19 @@
   "smooth": "一款用 Rust 编写的 Windows 11 工具，提供栏、主面板、开始菜单和窗口切换器。",
   "linkedin-skills": "面向 LinkedIn 创作者：12 项 Claude Code/Codex 技能，可写帖子、写评论、分析信息流并规划发布节奏。",
   "humanoit": "面向3D角色创作者的开源编辑器，支持身体与面部雕刻、发丝梳理、服装设计与动画。",
-  "dubias": "面向开发者，Dubias 借助共享的 Web 与 Bun CLI 参考库检测模型指纹。"
+  "dubias": "面向开发者，Dubias 借助共享的 Web 与 Bun CLI 参考库检测模型指纹。",
+  "twindesk": "让多设备用户把电脑与手机当作一个桌面，共享屏幕、应用、文件、剪贴板和键鼠。",
+  "lastwave-native": "为想要 Material UI、Bit-Perfect 播放、Automix 与无损插件的 Android 用户提供 YouTube Music 客户端。",
+  "duskbot": "面向已订阅 ChatGPT、Claude 或 Grok 的用户，Duskbot 让你在自有模型上运行一队各有记忆和电脑的机器人。",
+  "quotemem": "给 AI 智能体用户：本地 MCP 提供长期记忆，保留原文引用与旧版本，删除后不复现。",
+  "proxy-workbench": "面向需要免费 VPN 或代理的用户：开源应用在设备上查找并检查公共服务器，一键连接。",
+  "mcp-server": "智能体可连Bitpont托管MCP，查代币、比兑换报价、查跨链路由，无需服务器。",
+  "vamiredteam": "面向开发者与安全审查人员，提供带证据、修复建议和人工审批的 AI 辅助安全审查。",
+  "vibe-skills": "为 Codex 与 Claude Code 使用者提供本地技能，用于规划功能、审查 diff 并记录测试结果。",
+  "c2pa-url-checker-c2pa-lab": "面向需要核查 C2PA 内容凭证的开发者，可在浏览器本地检查任意媒体 URL 的数字来源信息。",
+  "muart-api": "面向构建 AI 智能体的用户：提供统一的多模态 AI 媒体 API 网关与远程 MCP 服务器。",
+  "geo-skill-for-claude-code-and-codex-citerepair": "面向 Claude Code 与 Codex 用户的免费技能，用于审计并修复爬虫访问、llms.txt 与 JSON-LD。",
+  "twitch-clip-maker-by-talkslice": "面向需要从长直播中剪辑片段的 Twitch 主播：在浏览器本地处理 8 小时录像并添加字幕。",
+  "2d-normal-map-generator-by-spritemo": "面向游戏精灵美术，生成像素对齐的 1:1 法线贴图，用于 Unity 与 Godot 的光照。",
+  "free-12-season-color-analysis-by-face-dossier": "面向不确定自己色彩季型的人，上传一张照片即可免费在本地分析出所属的12季型。"
 }

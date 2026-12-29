@@ -11,13 +11,13 @@
       <link>https://lfun.cloud/news/2026-12-29/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-29/</guid>
       <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s Hacker News discussion centered on AI trust and ethics, from questions about Anthropic&#39;s public image to Claude Desktop&#39;s hidden device check and removing a fraud prevention test. Also surfaced: a claim that &#39;rogue AI&#39; incidents were prompted, and a routing service for uncensored models. On the engineering side, GitHub detailed its DNS re-architecture and Simon Willison shipped llm-anthropic 0.32.
+      <description>Hacker News today focused on Claude&#39;s privacy details: an official doc on removing a fraud prevention test and a community tool to detect Claude Desktop&#39;s hidden device check, plus discussion of an uncensored-model router. On the open-source side, Facebook Research released the Stem Fission music source separation model, while GitHub shared its simpler, more resilient DNS re-architecture.
 
-- Ask HN: Did Anthropic succeed in their quest to become the most hated company? (Hacker News)
-- Every &quot;rogue AI&quot; incident was prompted to go rogue (Hacker News)
 - OpenRouter for Uncensored Models (Hacker News)
 - Removing a fraud prevention test from Claude (Hacker News)
+- Show HN: Stem Fission, a new music source separation model (Hacker News)
 - Check if Claude Desktop&#39;s hidden device check ran on your computer (Hacker News)
+- The Mind of a DeepSeek Engineer (Hacker News)
 - Re-architecting GitHub’s DNS: Building a simpler, more resilient stack (GitHub Blog)
 - llm-anthropic 0.32 (Simon Willison)</description>
     </item>
