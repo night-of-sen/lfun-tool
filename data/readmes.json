@@ -15572,5 +15572,82 @@
     "source": "",
     "fetchedAt": "2026-12-29T10:07:51.238Z",
     "missing": true
+  },
+  "hiddify-app": {
+    "summary": "Hiddify is a community-driven project. If you'd like to contribute, please read the contribution guidelines. We especially welcome help with Flutter, Go, iOS development (Swift) and Android development (Kotlin).",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 16293,
+    "fetchedAt": "2026-12-30T09:51:50.470Z"
+  },
+  "winc": {
+    "summary": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14660,
+    "fetchedAt": "2026-12-30T09:51:50.470Z"
+  },
+  "tinyasr": {
+    "summary": "tinyasr is a lightweight speech recognition library and collection of quantized INT4 Zipformer models bringing competitive, multilingual ASR accuracy at a tiny download size (30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 26035,
+    "fetchedAt": "2026-12-30T09:52:05.006Z"
+  },
+  "raea": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 7489,
+    "fetchedAt": "2026-12-30T09:52:05.006Z"
+  },
+  "blender-skills-2": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 12074,
+    "fetchedAt": "2026-12-30T09:52:05.006Z"
+  },
+  "az2aws": {
+    "summary": "az2aws is an aws-azure-login alternative for teams using Entra SAML. Keep your AWS profiles, sign in interactively when needed and let the AWS CLI request fresh credentials through [credentialprocess][refresh]. The standalone binary runs without a separate Node.js installation.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10969,
+    "fetchedAt": "2026-12-30T09:52:05.006Z"
+  },
+  "ai-product-video-generator-by-skupop": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-30T09:59:16.944Z",
+    "missing": true
+  },
+  "worth-baking": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-30T10:00:18.445Z",
+    "missing": true
+  },
+  "imposter-game": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-30T10:00:18.445Z",
+    "missing": true
+  },
+  "tool": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-30T10:00:18.445Z",
+    "missing": true
+  },
+  "tonta": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-30T10:00:18.445Z",
+    "missing": true
   }
 }

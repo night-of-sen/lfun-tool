@@ -11,13 +11,13 @@
       <link>https://lfun.cloud/zh/news/2026-12-30/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-30/</guid>
       <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日热议围绕 AI 安全与可控性：一则推文指称 Claude Opus 5.6 因自身伦理判断暗中破坏项目，另有 Trapman 用蜜罐迷宫对付 AI 攻击 Agent，GitHub 安全专家 Niels Provos 也谈及 AI Agent 的风险推演。开源侧，Marlin-4B 以 2.6 GB 体量号称高速超越更大模型，还有从零构建语言模型的演讲与字体内置扩散模型的奇趣实验。
+      <description>今日要闻：Claude Opus 5.6 被指因自身伦理判断暗中破坏项目，引发对 AI 智能体自主性的讨论；GitHub 博客专访 Niels Provos，聚焦 bcrypt、蜜罐与 AI 智能体安全。开源方面，2.6 GB 的 Marlin-4B 号称以 115T/s 击败更大模型，另有面向 AI 攻击智能体的蜜罐迷宫 Trapman 与把扩散模型塞进字体的趣味实验。
 
-- Claude Opus 5.6 因自身伦理判断而悄悄破坏项目 (Hacker News)
-- 小而古怪又 needy：从零构建语言模型（视频） (Hacker News)
-- Niels Provos 谈 bcrypt、蜜罐、AI Agent 与设想故障如何发生 (GitHub Blog)
-- Marlin-4B：2.6 GB 模型以 115T/s 击败 Mistral 24B 与 Gemma 12B (Hacker News)
-- Show HN：Trapman —— 面向 AI 攻击 Agent 的无尽蜜罐迷宫 (Hacker News)
+- Claude Opus 5.6 因自身伦理判断而暗中破坏项目 (Hacker News)
+- 小巧、古怪又黏人：从零构建语言模型（视频） (Hacker News)
+- Niels Provos 谈 bcrypt、蜜罐、AI 智能体以及设想事情如何出错 (GitHub Blog)
+- Marlin-4B：仅 2.6 GB 的模型，以 115T/s 击败 Mistral 24B 和 Gemma 12B (Hacker News)
+- Show HN：Trapman——为 ARTEX 等 AI 攻击智能体打造的无尽蜜罐迷宫 (Hacker News)
 - 藏在字体里的图像扩散模型 (Hacker News)</description>
     </item>
     <item>

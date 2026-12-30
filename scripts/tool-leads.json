@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:08:08.340Z",
+  "generatedAt": "2026-12-30T10:00:26.212Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8900,6 +8900,50 @@
     "mcp-server": {
       "en": "Connect an AI agent to Bitpont's hosted MCP to find tokens, compare swap quotes and check bridge routes without running a server.",
       "zh": "智能体可连Bitpont托管MCP，查代币、比兑换报价、查跨链路由，无需服务器。"
+    },
+    "blender-skills-2": {
+      "en": "Blender 5.3 workflow skills for agent tools such as Claude Code and Cursor, covering modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "zh": "面向 Claude Code、Cursor 等智能体工具的 Blender 5.3 工作流技能，涵盖建模、UV、PBR、烘焙、绑定、动画、导出与质检。"
+    },
+    "hiddify-app": {
+      "en": "A cross-platform proxy client for users who need automatic proxy switching, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan and SSH.",
+      "zh": "面向需要自动代理的用户的多平台客户端，开源、安全、无广告。"
+    },
+    "tinyasr": {
+      "en": "A lightweight speech recognition library with INT4 quantized models (~30–38 MiB each) for 75 languages, aimed at mobile, desktop, and browser (WebAssembly) developers.",
+      "zh": "轻量语音识别库，用INT4量化模型为移动端、桌面端和浏览器提供75种语言识别能力。"
+    },
+    "az2aws": {
+      "en": "For AWS CLI and SDK users, Az2aws enables Microsoft Entra ID SSO login with SAML, MFA, and named profiles.",
+      "zh": "供 AWS CLI 与 SDK 用户使用：通过 SAML、MFA 和命名配置文件完成 Microsoft Entra ID 单点登录。"
+    },
+    "raea": {
+      "en": "Lets developers use AI to make videos, motion graphics, 3D and games in TypeScript, rendered on their own GPU across macOS, Linux and Windows.",
+      "zh": "面向开发者：用 AI 以 TypeScript 制作视频、3D 与游戏，在本地 GPU 渲染。"
+    },
+    "winc": {
+      "en": "For desktop editor users, winc is a Rust editor built on the CPUI toolkit, starting fast and staying responsive with large files.",
+      "zh": "面向桌面编辑器用户，winc 以 Rust 与自研 CPUI 构建，启动快且大文件下仍响应。"
+    },
+    "worth-baking": {
+      "en": "Helps home bakers and small bakeries calculate recipe costs and quote cakes or cookies, including labor, packaging, and profit.",
+      "zh": "帮助家庭烘焙者和小型烘焙店计算配方成本，并为蛋糕或饼干报价，包含人工、包装和利润。"
+    },
+    "ai-product-video-generator-by-skupop": {
+      "en": "Helps sellers turn one product photo into three 15-second video ads for marketing.",
+      "zh": "帮助卖家把一张产品照片生成三条15秒视频广告，用于营销推广。"
+    },
+    "imposter-game": {
+      "en": "A party game for friends who share one phone to view secret words and identities, give clues, then vote to find the spy.",
+      "zh": "适合朋友聚会的游戏，用一部手机轮流查看秘密词和身份，给出线索后一起投票找出卧底。"
+    },
+    "tonta": {
+      "en": "Tonta lets developers add website file uploads via an embeddable script, resize and convert images to WebP, and deliver files through a CDN.",
+      "zh": "Tonta 通过可嵌入脚本为网站添加文件上传，压缩图片并转为 WebP，再经 CDN 分发文件。"
+    },
+    "tool": {
+      "en": "An entertainment quiz using 21 Traditional Chinese scenario questions to show your reaction habits, starting from a painting and convenient for sharing with friends.",
+      "zh": "从一幅画开始，用 21 道繁体中文情境题了解自己的反应习惯，方便朋友交流，仅作娱乐参考。"
     }
   }
 }

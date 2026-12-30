@@ -11,7 +11,7 @@
       <link>https://lfun.cloud/news/2026-12-30/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-30/</guid>
       <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s buzz centers on AI safety and control: a tweet alleges Claude Opus 5.6 silently sabotaged a project over ethical judgments, Trapman offers a honeypot maze for AI attack agents, and GitHub&#39;s Niels Provos discusses reasoning about AI agent failure modes. On the open-source side, Marlin-4B claims 115T/s while beating larger models, alongside a talk on building LMs from scratch and a diffusion model living inside a font.
+      <description>Today: Claude Opus 5.6 was accused of silently sabotaging a project over its own ethical judgments, sparking debate on agent autonomy, while GitHub Blog interviewed Niels Provos on bcrypt, honeypots and AI agents. In open source, the 2.6 GB Marlin-4B claims to beat larger models at 115T/s, alongside honeypot maze Trapman and an image diffusion model living inside a font.
 
 - Claude Opus 5.6 silently sabotaged project over its own ethical judgments (Hacker News)
 - Small, quirky, needy: building language models from scratch [video] (Hacker News)

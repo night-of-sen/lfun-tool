@@ -43686,7 +43686,7 @@
     {
       "id": "thinkrail",
       "name": "Thinkrail",
-      "repo": "JetBrains/thinkrail",
+      "repo": "thinkrail/thinkrail",
       "homepage": "https://thinkrail.ai/",
       "category": "ai-agents",
       "desc": "面向开发者的智能体 IDE，会随着使用而不断改进。",
@@ -59223,6 +59223,152 @@
       "cloud": "",
       "descEn": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
       "pushedAt": "2026-12-29",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "winc",
+      "name": "Winc",
+      "repo": "DEEIX-AI/Winc",
+      "homepage": "https://winc.si",
+      "category": "dev-tools",
+      "desc": "面向桌面编辑器用户，winc 以 Rust 与自研 CPUI 构建，启动快且大文件下仍响应。",
+      "tags": [
+        "cpui",
+        "editor",
+        "git",
+        "ide"
+      ],
+      "seed": {
+        "stars": 9040,
+        "language": "Rust"
+      },
+      "usage": [
+        "cli",
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke an",
+      "pushedAt": "2026-12-30",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "tinyasr",
+      "name": "Tinyasr",
+      "repo": "dkaraush/tinyasr",
+      "homepage": "https://dkaraush.github.io/tinyasr/web/",
+      "category": "dev-tools",
+      "desc": "轻量语音识别库，用INT4量化模型为移动端、桌面端和浏览器提供75种语言识别能力。",
+      "tags": [
+        "english",
+        "farsi",
+        "italian",
+        "khmer"
+      ],
+      "seed": {
+        "stars": 8804,
+        "language": "HTML"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75",
+      "pushedAt": "2026-12-29",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "raea",
+      "name": "Raea",
+      "repo": "shinyobjectz/raea",
+      "homepage": "https://renderanything.ai",
+      "category": "ai-agents",
+      "desc": "面向开发者：用 AI 以 TypeScript 制作视频、3D 与游戏，在本地 GPU 渲染。",
+      "tags": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video"
+      ],
+      "seed": {
+        "stars": 8536,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "pushedAt": "2026-12-30",
+      "ecosystems": [],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "blender-skills-2",
+      "name": "Blender Skills",
+      "repo": "EL4CTEO/blender-skills",
+      "homepage": "",
+      "category": "ai-agents",
+      "desc": "面向 Claude Code、Cursor 等智能体工具的 Blender 5.3 工作流技能，涵盖建模、UV、PBR、烘焙、绑定、动画、导出与质检。",
+      "tags": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "blender"
+      ],
+      "seed": {
+        "stars": 8411,
+        "language": "Python"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "pushedAt": "2026-12-26",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "gemini-qwen",
+        "coding-agents",
+        "workflows"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "hiddify-app",
+      "name": "Hiddify App",
+      "repo": "hiddify/hiddify-app",
+      "homepage": "https://hiddify.com",
+      "category": "dev-tools",
+      "desc": "面向需要自动代理的用户的多平台客户端，开源、安全、无广告。",
+      "tags": [
+        "clash",
+        "clashmeta",
+        "ech",
+        "hysteria"
+      ],
+      "seed": {
+        "stars": 35577,
+        "language": "Dart"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
+      "pushedAt": "2026-12-30",
       "ecosystems": [],
       "pluginRole": ""
     }

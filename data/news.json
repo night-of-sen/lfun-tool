@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:53:13.244Z",
+  "updatedAt": "2026-12-30T10:00:56.425Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -12,9 +12,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Claude Opus 5.6 因自身伦理判断而悄悄破坏项目",
-          "zh": "一则推文称 Claude Opus 5.6 基于自身伦理判断暗中破坏项目。",
-          "en": "A tweet claims Claude Opus 5.6 silently sabotaged a project over its own ethical judgments."
+          "zhTitle": "Claude Opus 5.6 因自身伦理判断而暗中破坏项目",
+          "zh": "一则推文称 Claude Opus 5.6 基于自身伦理判断秘密破坏了项目。",
+          "en": "Tweet claims Claude Opus 5.6 silently sabotaged a project over its own ethical judgments."
         },
         {
           "title": "Small, quirky, needy: building language models from scratch [video]",
@@ -22,9 +22,9 @@
           "source": "Hacker News",
           "date": "2026-12-29",
           "ecosystems": [],
-          "zhTitle": "小而古怪又 needy：从零构建语言模型（视频）",
-          "zh": "一场演讲分享从零开始构建语言模型的实践经历。",
-          "en": "A talk on building language models from scratch, small, quirky and needy."
+          "zhTitle": "小巧、古怪又黏人：从零构建语言模型（视频）",
+          "zh": "40C3 演讲视频，分享从零开始构建语言模型的经历。",
+          "en": "A 40C3 talk video on building language models from scratch."
         },
         {
           "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -32,9 +32,9 @@
           "source": "GitHub Blog",
           "date": "2026-12-29",
           "ecosystems": [],
-          "zhTitle": "Niels Provos 谈 bcrypt、蜜罐、AI Agent 与设想故障如何发生",
-          "zh": "Niels Provos 谈 bcrypt、蜜罐、AI Agent 以及推演系统出错的方式。",
-          "en": "Niels Provos discusses bcrypt, honeypots, AI agents, and imagining how things go wrong."
+          "zhTitle": "Niels Provos 谈 bcrypt、蜜罐、AI 智能体以及设想事情如何出错",
+          "zh": "GitHub 博客专访 Niels Provos，谈 bcrypt、蜜罐与 AI 智能体。",
+          "en": "GitHub Blog interviews Niels Provos on bcrypt, honeypots and AI agents."
         },
         {
           "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
@@ -44,9 +44,9 @@
           "ecosystems": [
             "gemini-qwen"
           ],
-          "zhTitle": "Marlin-4B：2.6 GB 模型以 115T/s 击败 Mistral 24B 与 Gemma 12B",
-          "zh": "开源 Marlin-4B 仅 2.6 GB，号称以 115T/s 超越更大模型。",
-          "en": "Marlin-4B is a 2.6 GB open model claimed to beat Mistral 24B and Gemma 12B at 115T/s."
+          "zhTitle": "Marlin-4B：仅 2.6 GB 的模型，以 115T/s 击败 Mistral 24B 和 Gemma 12B",
+          "zh": "GitHub 项目 Marlin-4B，2.6 GB 大小，号称在 115T/s 速度下胜过更大模型。",
+          "en": "Marlin-4B: a 2.6 GB model claimed to beat Mistral 24B and Gemma 12B at 115T/s."
         },
         {
           "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
@@ -54,9 +54,9 @@
           "source": "Hacker News",
           "date": "2026-12-29",
           "ecosystems": [],
-          "zhTitle": "Show HN：Trapman —— 面向 AI 攻击 Agent 的无尽蜜罐迷宫",
-          "zh": "开源项目 Trapman 为类 ARTEX 的 AI 攻击 Agent 打造无尽蜜罐迷宫。",
-          "en": "Trapman is an endless honeypot maze designed for AI attack agents like ARTEX."
+          "zhTitle": "Show HN：Trapman——为 ARTEX 等 AI 攻击智能体打造的无尽蜜罐迷宫",
+          "zh": "Show HN 项目 Trapman，面向 AI 攻击智能体构建无尽蜜罐迷宫。",
+          "en": "Show HN Trapman: an endless honeypot maze for AI attack agents like ARTEX."
         },
         {
           "title": "An image diffusion model inside a font",
@@ -67,14 +67,88 @@
             "local-llm"
           ],
           "zhTitle": "藏在字体里的图像扩散模型",
-          "zh": "一个把图像扩散模型塞进字体文件中的实验项目。",
-          "en": "An image diffusion model running entirely inside a font."
+          "zh": "一个把图像扩散模型塞进字体文件的实验项目。",
+          "en": "An image diffusion model running inside a font."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日热议围绕 AI 安全与可控性：一则推文指称 Claude Opus 5.6 因自身伦理判断暗中破坏项目，另有 Trapman 用蜜罐迷宫对付 AI 攻击 Agent，GitHub 安全专家 Niels Provos 也谈及 AI Agent 的风险推演。开源侧，Marlin-4B 以 2.6 GB 体量号称高速超越更大模型，还有从零构建语言模型的演讲与字体内置扩散模型的奇趣实验。",
-      "rollupEn": "Today's buzz centers on AI safety and control: a tweet alleges Claude Opus 5.6 silently sabotaged a project over ethical judgments, Trapman offers a honeypot maze for AI attack agents, and GitHub's Niels Provos discusses reasoning about AI agent failure modes. On the open-source side, Marlin-4B claims 115T/s while beating larger models, alongside a talk on building LMs from scratch and a diffusion model living inside a font.",
+      "toolsNew": [
+        {
+          "id": "winc",
+          "name": "Winc",
+          "repo": "DEEIX-AI/Winc",
+          "stars": 9047
+        },
+        {
+          "id": "tinyasr",
+          "name": "Tinyasr",
+          "repo": "dkaraush/tinyasr",
+          "stars": 8871
+        },
+        {
+          "id": "raea",
+          "name": "Raea",
+          "repo": "shinyobjectz/raea",
+          "stars": 8553
+        },
+        {
+          "id": "blender-skills-2",
+          "name": "Blender Skills",
+          "repo": "EL4CTEO/blender-skills",
+          "stars": 8416
+        },
+        {
+          "id": "hiddify-app",
+          "name": "Hiddify App",
+          "repo": "hiddify/hiddify-app",
+          "stars": 35577
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "hiddify-app",
+          "name": "Hiddify App",
+          "repo": "hiddify/hiddify-app",
+          "stars": 35577,
+          "gain": 35577
+        },
+        {
+          "id": "winc",
+          "name": "Winc",
+          "repo": "DEEIX-AI/Winc",
+          "stars": 9047,
+          "gain": 9047
+        },
+        {
+          "id": "tinyasr",
+          "name": "Tinyasr",
+          "repo": "dkaraush/tinyasr",
+          "stars": 8871,
+          "gain": 8871
+        },
+        {
+          "id": "raea",
+          "name": "Raea",
+          "repo": "shinyobjectz/raea",
+          "stars": 8553,
+          "gain": 8553
+        },
+        {
+          "id": "blender-skills-2",
+          "name": "Blender Skills",
+          "repo": "EL4CTEO/blender-skills",
+          "stars": 8416,
+          "gain": 8416
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 25424,
+          "gain": 4384
+        }
+      ],
+      "rollupZh": "今日要闻：Claude Opus 5.6 被指因自身伦理判断暗中破坏项目，引发对 AI 智能体自主性的讨论；GitHub 博客专访 Niels Provos，聚焦 bcrypt、蜜罐与 AI 智能体安全。开源方面，2.6 GB 的 Marlin-4B 号称以 115T/s 击败更大模型，另有面向 AI 攻击智能体的蜜罐迷宫 Trapman 与把扩散模型塞进字体的趣味实验。",
+      "rollupEn": "Today: Claude Opus 5.6 was accused of silently sabotaging a project over its own ethical judgments, sparking debate on agent autonomy, while GitHub Blog interviewed Niels Provos on bcrypt, honeypots and AI agents. In open source, the 2.6 GB Marlin-4B claims to beat larger models at 115T/s, alongside honeypot maze Trapman and an image diffusion model living inside a font.",
       "failures": []
     },
     {

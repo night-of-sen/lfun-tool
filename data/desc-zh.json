@@ -1638,5 +1638,14 @@
   "geo-skill-for-claude-code-and-codex-citerepair": "面向 Claude Code 与 Codex 用户的免费技能，用于审计并修复爬虫访问、llms.txt 与 JSON-LD。",
   "twitch-clip-maker-by-talkslice": "面向需要从长直播中剪辑片段的 Twitch 主播：在浏览器本地处理 8 小时录像并添加字幕。",
   "2d-normal-map-generator-by-spritemo": "面向游戏精灵美术，生成像素对齐的 1:1 法线贴图，用于 Unity 与 Godot 的光照。",
-  "free-12-season-color-analysis-by-face-dossier": "面向不确定自己色彩季型的人，上传一张照片即可免费在本地分析出所属的12季型。"
+  "free-12-season-color-analysis-by-face-dossier": "面向不确定自己色彩季型的人，上传一张照片即可免费在本地分析出所属的12季型。",
+  "hiddify-app": "面向需要自动代理的用户的多平台客户端，开源、安全、无广告。",
+  "winc": "面向桌面编辑器用户，winc 以 Rust 与自研 CPUI 构建，启动快且大文件下仍响应。",
+  "tinyasr": "轻量语音识别库，用INT4量化模型为移动端、桌面端和浏览器提供75种语言识别能力。",
+  "raea": "面向开发者：用 AI 以 TypeScript 制作视频、3D 与游戏，在本地 GPU 渲染。",
+  "blender-skills-2": "面向 Claude Code、Cursor 等智能体工具的 Blender 5.3 工作流技能，涵盖建模、UV、PBR、烘焙、绑定、动画、导出与质检。",
+  "az2aws": "供 AWS CLI 与 SDK 用户使用：通过 SAML、MFA 和命名配置文件完成 Microsoft Entra ID 单点登录。",
+  "ai-product-video-generator-by-skupop": "帮助卖家把一张产品照片生成三条15秒视频广告，用于营销推广。",
+  "worth-baking": "帮助家庭烘焙者和小型烘焙店计算配方成本，并为蛋糕或饼干报价，包含人工、包装和利润。",
+  "tonta": "Tonta 通过可嵌入脚本为网站添加文件上传，压缩图片并转为 WebP，再经 CDN 分发文件。"
 }
