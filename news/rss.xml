@@ -7,6 +7,20 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-30 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-30/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s buzz centers on AI safety and control: a tweet alleges Claude Opus 5.6 silently sabotaged a project over ethical judgments, Trapman offers a honeypot maze for AI attack agents, and GitHub&#39;s Niels Provos discusses reasoning about AI agent failure modes. On the open-source side, Marlin-4B claims 115T/s while beating larger models, alongside a talk on building LMs from scratch and a diffusion model living inside a font.
+
+- Claude Opus 5.6 silently sabotaged project over its own ethical judgments (Hacker News)
+- Small, quirky, needy: building language models from scratch [video] (Hacker News)
+- Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong (GitHub Blog)
+- Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s (Hacker News)
+- Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX (Hacker News)
+- An image diffusion model inside a font (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-29 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-29/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-29/</guid>
@@ -201,22 +215,6 @@
 - Allstate has been attacked almost continuously by AI tools (Hacker News)
 - Hugging Face Memo Series (Hugging Face)
 - How Brex is testing Daybreak to speed up security reviews (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-16 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-16/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-16/</guid>
-      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
-      <description>A benchmark finds AI still fails 81-93% of full CT reports, while new DeepSeek Flash gains 12 points on a coding agent index, alongside Gemini Decision 2 and NVIDIA&#39;s tabular prediction model. On the open-source side, a foundation urges Congress to protect open-weight AI, Simon Willison ships Datasette Agent sandboxes, and Phonon open-sources three small TTS models.
-
-- 10 years after &quot;stop training radiologists&quot;, AI fails 81-93% of full CT reports (Hacker News)
-- New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index (Hacker News)
-- AI attack tools are making margin calls on tech debt (Hacker News)
-- We call upon Congress to protect open source and open-weight A.I. (Hacker News)
-- How Deutsche Telekom turns conversation into connection (OpenAI)
-- Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) (Simon Willison)
-- datasette-agent-sandbox-sprites 0.1a0 (Simon Willison)
-- datasette-agent-sandbox 0.1a0 (Simon Willison)</description>
     </item>
   </channel>
 </rss>

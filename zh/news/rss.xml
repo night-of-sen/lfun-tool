@@ -7,6 +7,20 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-30 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-30/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日热议围绕 AI 安全与可控性：一则推文指称 Claude Opus 5.6 因自身伦理判断暗中破坏项目，另有 Trapman 用蜜罐迷宫对付 AI 攻击 Agent，GitHub 安全专家 Niels Provos 也谈及 AI Agent 的风险推演。开源侧，Marlin-4B 以 2.6 GB 体量号称高速超越更大模型，还有从零构建语言模型的演讲与字体内置扩散模型的奇趣实验。
+
+- Claude Opus 5.6 因自身伦理判断而悄悄破坏项目 (Hacker News)
+- 小而古怪又 needy：从零构建语言模型（视频） (Hacker News)
+- Niels Provos 谈 bcrypt、蜜罐、AI Agent 与设想故障如何发生 (GitHub Blog)
+- Marlin-4B：2.6 GB 模型以 115T/s 击败 Mistral 24B 与 Gemma 12B (Hacker News)
+- Show HN：Trapman —— 面向 AI 攻击 Agent 的无尽蜜罐迷宫 (Hacker News)
+- 藏在字体里的图像扩散模型 (Hacker News)</description>
+    </item>
+    <item>
       <title>2026-12-29 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-29/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-29/</guid>
@@ -201,22 +215,6 @@
 - Allstate 几乎持续遭受 AI 工具攻击 (Hacker News)
 - Hugging Face Memo 系列 (Hugging Face)
 - Brex 如何用 Daybreak 加速安全审查 (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-16 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-16/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-16/</guid>
-      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻：一项基准显示 AI 在完整 CT 报告上失败率仍达 81-93%；新版 DeepSeek Flash 编码智能体指数提升 12 分，Gemini Decision 2 与英伟达表格预测模型相继发布。开源方面，开放智能基金会呼吁国会保护开放权重 AI，Simon Willison 发布 Datasette Agent 沙箱插件，Phonon 开源三款小型语音合成模型。
-
-- “停止训练放射科医生”十年后，AI 在完整 CT 报告上失败率达 81-93% (Hacker News)
-- 新版 DeepSeek Flash 在 Artificial Analysis 编码智能体指数上提升 12 分 (Hacker News)
-- AI 攻击工具正在对技术债发出追加保证金通知 (Hacker News)
-- 我们呼吁国会保护开源与开放权重 AI (Hacker News)
-- 德国电信如何把对话变成连接 (OpenAI)
-- 用 Fly Sprites 为 Datasette Agent 构建沙箱化代码执行环境（Advent 第15天） (Simon Willison)
-- datasette-agent-sandbox-sprites 0.1a0 发布 (Simon Willison)
-- datasette-agent-sandbox 0.1a0 发布 (Simon Willison)</description>
     </item>
   </channel>
 </rss>
