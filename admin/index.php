@@ -352,16 +352,16 @@ function send_submission_decision_mail(string $to, string $repo, string $tier, s
         'category top $39/mo, Newsletter feature $150/issue. See our partnership page for details.<br>' .
         '想要更好的展现效果？欢迎赞助：首页推荐 $49/月起、分类页置顶 $39/月、Newsletter 专期 $150/期，详见商务合作页。</p>';
       return send_mail($to, '【lfun.cloud】收录已通过 / Submission approved',
-        mail_template('收录已通过 / Submission approved', $body, '商务合作 / Partnership', $site . '/partner/'));
+        mail_template('收录已通过 / Submission approved', $body, '商务合作 / Partnership', $site . '/partner/'), 'hello@lfun.cloud');
     }
     return send_mail($to, '【lfun.cloud】收录已通过 / Submission approved',
-      mail_template('收录已通过 / Submission approved', $body));
+      mail_template('收录已通过 / Submission approved', $body), 'hello@lfun.cloud');
   }
   $body = '<p>Thanks for submitting <b>' . h($repo) . '</b> to lfun.cloud. It did not pass review this time, ' .
     'but you are welcome to improve it and submit again.</p>' .
     '<p>感谢你向 lfun.cloud 提交 <b>' . h($repo) . '</b>，本次审核未通过。欢迎改进后重新提交。</p>';
   return send_mail($to, '【lfun.cloud】收录审核结果 / Submission review result',
-    mail_template('收录审核结果 / Submission review result', $body));
+    mail_template('收录审核结果 / Submission review result', $body), 'hello@lfun.cloud');
 }
 
 function rows(string $sql, array $args = []): array {

@@ -21,12 +21,14 @@ function send_mail(string $to, string $subject, string $htmlBody, string $replyT
 }
 
 function resend_mail(string $to, string $subject, string $htmlBody, string $replyTo): bool {
-  $payload = json_encode([
+  $data = [
     'from' => (string) cfg('mail_from'),
     'to' => [$to],
     'subject' => $subject,
     'html' => $htmlBody,
-  ], JSON_UNESCAPED_UNICODE);
+  ];
+  if ($replyTo !== '' && valid_email($replyTo)) { $data['reply_to'] = $replyTo; }
+  $payload = json_encode($data, JSON_UNESCAPED_UNICODE);
   $ch = curl_init('https://api.resend.com/emails');
   curl_setopt_array($ch, [
     CURLOPT_POST => true,
