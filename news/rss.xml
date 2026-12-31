@@ -7,6 +7,22 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2026-12-31 · Daily News</title>
+      <link>https://lfun.cloud/news/2026-12-31/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-31/</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights center on Anthropic controversies: a site for requesting your Claude data and a Reddit claim that Umber Finch was replaced by Glistening Summit. GitHub recapped 2026 posts on coding agents and Git internals, while OpenAI published &#39;Animating worlds&#39; and discussed surprising agent behavior in EIM1. On the edge side, LiquidAI&#39;s DFlash2 drafters speed up LFM3 up to 4.5x on laptops and phones, and NVIDIA demoed agentic control of Microduck.
+
+- Request Your Claude Data (Hacker News)
+- Anthropic replaced the spyware Umber Finch with another: Glistening Summit (Hacker News)
+- Shrooms.md – recreational drugs for your agent (Hacker News)
+- Coding agents, automation, and Git under the hood: Top blog posts of 2026 (GitHub Blog)
+- Quoting Sholto Douglas, Anthropic (Simon Willison)
+- Animating worlds (OpenAI)
+- A Sonnet for Another Machine (OpenAI)
+- Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face)</description>
+    </item>
+    <item>
       <title>2026-12-30 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-30/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-30/</guid>
@@ -199,22 +215,6 @@
 - Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face)
 - Mistral 5 Nano and Flash (Hacker News)
 - Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face)</description>
-    </item>
-    <item>
-      <title>2026-12-17 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-17/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights: Google released Gemini Live 1 and Gemini Live Duplex 1, while Hugging Face shipped tokenizers v1.0.0 and launched a Memo Series starting with security. GitHub shared how evals improve Copilot, fast.ai questioned AI&#39;s impact on problem-solving research, and Allstate reported nearly continuous AI-tool attacks.
-
-- Show HN: I&#39;m 80 and built a wisdom playground with AI (Hacker News)
-- Gemini Live 1 and Gemini Live Duplex 1 (Hacker News)
-- Further theorems beyond the 41 dropped by Alpöge–Anon–Claude (Hacker News)
-- How to use evals to make GitHub Copilot more effective (GitHub Blog)
-- AI undermines decades of research on effective problem solving (Hacker News)
-- Allstate has been attacked almost continuously by AI tools (Hacker News)
-- Hugging Face Memo Series (Hugging Face)
-- How Brex is testing Daybreak to speed up security reviews (OpenAI)</description>
     </item>
   </channel>
 </rss>

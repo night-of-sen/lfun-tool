@@ -7,6 +7,22 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-31 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2026-12-31/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-31/</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今日要闻集中在 Anthropic 相关争议：Hacker News 上出现索取 Claude 个人数据的站点，以及指控其以 Glistening Summit 替换被指为间谍软件的 Umber Finch 的讨论。GitHub 盘点 2026 年编码 agent 与 Git 底层机制的热门文章，OpenAI 则发布《Animating worlds》并讨论 EIM1 中出人意料的 agent 行为。端侧方面，LiquidAI 的 DFlash2 drafter 让 LFM3 在笔记本与手机上最快提速 4.5 倍，NVIDIA 展示了在 Isaac Sim 与 Jetson Orin Nano 上的 agent 控制演示。
+
+- 索取你的 Claude 数据 (Hacker News)
+- Anthropic 再次替换了间谍软件 Umber Finch：新工具名为 Glistening Summit (Hacker News)
+- Shrooms.md——给你的 agent 的娱乐性药物 (Hacker News)
+- 编码 agent、自动化与 Git 底层：2026 年热门博客文章 (GitHub Blog)
+- 引用 Anthropic 的 Sholto Douglas (Simon Willison)
+- 让世界动起来 (OpenAI)
+- 为另一台机器写的十四行诗 (OpenAI)
+- 借助 DFlash2 drafter，LFM3 在笔记本与手机上最快提速 4.5 倍 (Hugging Face)</description>
+    </item>
+    <item>
       <title>2026-12-30 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-30/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-30/</guid>
@@ -199,22 +215,6 @@
 - 为 Molmo 3 在 vLLM 中加入分割与无文本指向能力 (Hugging Face)
 - Mistral 5 Nano 与 Flash (Hacker News)
 - Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 (Hugging Face)</description>
-    </item>
-    <item>
-      <title>2026-12-17 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-17/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻：谷歌推出 Gemini Live 1 与 Gemini Live Duplex 1 实时语音模型；Hugging Face 发布 tokenizers v1.0.0 并启动 Memo 系列，首篇聚焦安全。GitHub 分享用 evals 提升 Copilot 效果的实践，同时 fast.ai 讨论 AI 对问题求解研究的冲击，Allstate 称几乎持续遭受 AI 工具攻击。
-
-- Show HN：80岁老人用 AI 打造智慧平台 (Hacker News)
-- Gemini Live 1 与 Gemini Live Duplex 1 (Hacker News)
-- Alpöge–Anon–Claude 所弃 41 条之外的更多定理 (Hacker News)
-- 如何用评估提升 GitHub Copilot 的效果 (GitHub Blog)
-- AI 正在动摇数十年有效问题求解研究 (Hacker News)
-- Allstate 几乎持续遭受 AI 工具攻击 (Hacker News)
-- Hugging Face Memo 系列 (Hugging Face)
-- Brex 如何用 Daybreak 加速安全审查 (OpenAI)</description>
     </item>
   </channel>
 </rss>

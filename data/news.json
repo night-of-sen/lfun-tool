@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-12-30T10:00:56.425Z",
+  "updatedAt": "2026-12-31T07:56:10.419Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "title": "Request Your Claude Data",
+          "link": "https://declauding.org/",
+          "source": "Hacker News",
+          "date": "2026-12-31",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "索取你的 Claude 数据",
+          "zh": "一个站点，提供向 Anthropic 申请导出个人 Claude 数据的入口。",
+          "en": "A site offering a way to request your personal Claude data from Anthropic."
+        },
+        {
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "source": "Hacker News",
+          "date": "2026-12-31",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "Anthropic 再次替换了间谍软件 Umber Finch：新工具名为 Glistening Summit",
+          "zh": "Reddit 帖称 Anthropic 以 Glistening Summit 替换了被称为间谍软件的 Umber Finch。",
+          "en": "Reddit post claims Anthropic replaced spyware-like Umber Finch with Glistening Summit."
+        },
+        {
+          "title": "Shrooms.md – recreational drugs for your agent",
+          "link": "https://github.com/xraymemory/shrooms.md",
+          "source": "Hacker News",
+          "date": "2026-12-30",
+          "ecosystems": [],
+          "zhTitle": "Shrooms.md——给你的 agent 的娱乐性药物",
+          "zh": "一个 GitHub 项目，为 AI agent 提供“娱乐性药物”式的设定文件。",
+          "en": "A GitHub project offering recreational drugs-for-your-agent style files."
+        },
+        {
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "source": "GitHub Blog",
+          "date": "2026-12-30",
+          "ecosystems": [
+            "coding-agents"
+          ],
+          "zhTitle": "编码 agent、自动化与 Git 底层：2026 年热门博客文章",
+          "zh": "GitHub 盘点 2026 年关于编码 agent、自动化与 Git 底层机制的博客。",
+          "en": "GitHub rounds up its 2026 posts on coding agents, automation, and Git internals."
+        },
+        {
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "date": "2026-12-26",
+          "ecosystems": [
+            "claude-code"
+          ],
+          "zhTitle": "引用 Anthropic 的 Sholto Douglas",
+          "zh": "Simon Willison 摘录了 Anthropic 的 Sholto Douglas 的一段发言。",
+          "en": "Simon Willison quotes Anthropic's Sholto Douglas."
+        },
+        {
+          "title": "Animating worlds",
+          "link": "https://openai.com/index/animating-worlds",
+          "source": "OpenAI",
+          "date": "2026-12-23",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "让世界动起来",
+          "zh": "OpenAI 发布文章《Animating worlds》。",
+          "en": "OpenAI publishes a post titled 'Animating worlds'."
+        },
+        {
+          "title": "A Sonnet for Another Machine",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "OpenAI",
+          "date": "2026-12-23",
+          "ecosystems": [
+            "chatgpt"
+          ],
+          "zhTitle": "为另一台机器写的十四行诗",
+          "zh": "OpenAI 文章讲述 EIM1 中出人意料的 agent 行为。",
+          "en": "OpenAI post on surprising agent behavior observed in EIM1."
+        },
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "借助 DFlash2 drafter，LFM3 在笔记本与手机上最快提速 4.5 倍",
+          "zh": "LiquidAI 介绍 DFlash2 drafter 让 LFM3 在端侧推理提速至多 4.5 倍。",
+          "en": "LiquidAI introduces DFlash2 drafters for up to 4.5x faster LFM3 on devices."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "Hugging Face",
+          "date": "2026-12-21",
+          "ecosystems": [
+            "local-llm"
+          ],
+          "zhTitle": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 的 agent 控制",
+          "zh": "NVIDIA 演示在 Isaac Sim 与 Jetson Orin Nano 上用 agent 控制 Microduck。",
+          "en": "NVIDIA demos agentic control of Microduck in Isaac Sim and Jetson Orin Nano."
+        }
+      ],
+      "toolsNew": [],
+      "toolsTrending": [],
+      "rollupZh": "今日要闻集中在 Anthropic 相关争议：Hacker News 上出现索取 Claude 个人数据的站点，以及指控其以 Glistening Summit 替换被指为间谍软件的 Umber Finch 的讨论。GitHub 盘点 2026 年编码 agent 与 Git 底层机制的热门文章，OpenAI 则发布《Animating worlds》并讨论 EIM1 中出人意料的 agent 行为。端侧方面，LiquidAI 的 DFlash2 drafter 让 LFM3 在笔记本与手机上最快提速 4.5 倍，NVIDIA 展示了在 Isaac Sim 与 Jetson Orin Nano 上的 agent 控制演示。",
+      "rollupEn": "Today's highlights center on Anthropic controversies: a site for requesting your Claude data and a Reddit claim that Umber Finch was replaced by Glistening Summit. GitHub recapped 2026 posts on coding agents and Git internals, while OpenAI published 'Animating worlds' and discussed surprising agent behavior in EIM1. On the edge side, LiquidAI's DFlash2 drafters speed up LFM3 up to 4.5x on laptops and phones, and NVIDIA demoed agentic control of Microduck.",
+      "failures": []
+    },
     {
       "date": "2026-12-30",
       "items": [
@@ -6413,323 +6529,6 @@
       ],
       "rollupZh": "今日焦点包括智谱发布首个 Loop Transformer 模型 GLM-5.4，主打通用编程能力。开源侧，GitHub 博客呼吁维护者需要的是修复而非更多 AI 报告，并介绍可跨设备延续会话的 Agent Host 协议。此外还有本地 AI 入门指南、一款扮演 LLM 子代理的游戏，以及 MIT 科技评论对 AI 最被误解图表的更新解读。",
       "rollupEn": "Today's highlights include Z.ai's GLM-5.4, its first Loop Transformer, pitched at generalized coding. On the open-source side, GitHub Blog argues maintainers need fixes rather than more AI bug reports, and details an Agent Host Protocol for sessions that continue across devices. Also featured: a beginner's guide to local AI, a game where you play an LLM's subagent, and MIT Technology Review's update on AI's most misunderstood graph.",
-      "failures": []
-    },
-    {
-      "date": "2026-11-22",
-      "items": [
-        {
-          "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-          "link": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-          "source": "Hacker News",
-          "date": "2026-11-22",
-          "zhTitle": "2028年，Anthropic 87%的电力将来自天然气，11%来自煤炭",
-          "zh": "2028年Anthropic电力87%来自天然气、11%来自煤炭。",
-          "en": "In 2028, 87% of Anthropic's power will come from gas and 11% from coal."
-        },
-        {
-          "title": "The Mythology of Conscious AI",
-          "link": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
-          "source": "Hacker News",
-          "date": "2026-11-22",
-          "zhTitle": "有意识AI的神话",
-          "zh": "文章探讨有意识人工智能的神话。",
-          "en": "The article explores the mythology of conscious AI."
-        },
-        {
-          "title": "Pandex – Official European Law for AI Agents, over MCP",
-          "link": "https://www.pandex.io",
-          "source": "Hacker News",
-          "date": "2026-11-21",
-          "zhTitle": "Pandex——基于MCP的AI代理欧洲官方法律",
-          "zh": "Pandex提供基于MCP的AI代理欧洲官方法律。",
-          "en": "Pandex offers official European law for AI agents over MCP."
-        },
-        {
-          "title": "The most misunderstood graph in AI just got a major update",
-          "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-20",
-          "zhTitle": "AI中最被误解的图表刚刚获得重大更新",
-          "zh": "AI领域最被误解的图表获重大更新。",
-          "en": "The most misunderstood graph in AI just got a major update."
-        },
-        {
-          "title": "Combatting adversarial distillation",
-          "link": "https://openai.com/index/combatting-adversarial-distillation",
-          "source": "OpenAI",
-          "date": "2026-11-20",
-          "zhTitle": "应对对抗性蒸馏",
-          "zh": "探讨如何应对对抗性蒸馏。",
-          "en": "Combatting adversarial distillation."
-        },
-        {
-          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-          "link": "https://openai.com/business/customer-stories/hebbia",
-          "source": "OpenAI",
-          "date": "2026-11-20",
-          "zhTitle": "Hebbia借助GPT-6 Astra在金融研究中取得改进",
-          "zh": "Hebbia用GPT-6 Astra提升金融研究。",
-          "en": "Hebbia sees improvements in financial research with GPT-6 Astra."
-        },
-        {
-          "title": "Can AI help scientists identify promising drug candidates?",
-          "link": "https://openai.com/index/introducing-medchembench",
-          "source": "OpenAI",
-          "date": "2026-11-20",
-          "zhTitle": "AI能帮助科学家识别有前景的候选药物吗？",
-          "zh": "探讨AI能否帮助科学家识别有前景的候选药物。",
-          "en": "Can AI help scientists identify promising drug candidates?"
-        },
-        {
-          "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-          "link": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
-          "source": "MIT Technology Review",
-          "date": "2026-11-19",
-          "zhTitle": "The Download：活体肝脏、十亿美元电池交易与AI炒作",
-          "zh": "今日下载：活体肝脏、十亿美元电池交易与AI炒作。",
-          "en": "The Download: a living liver, a billion-dollar battery deal, and AI hype."
-        },
-        {
-          "title": "Maintainers don&#8217;t need more AI bug reports. They need fixes.",
-          "link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-          "source": "GitHub Blog",
-          "date": "2026-11-17",
-          "zhTitle": "维护者不需要更多AI错误报告，他们需要修复",
-          "zh": "维护者需要的是修复，而非更多AI错误报告。",
-          "en": "Maintainers don’t need more AI bug reports; they need fixes."
-        },
-        {
-          "title": "Building the Agent Host Protocol for sessions that continue across devices",
-          "link": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-          "source": "GitHub Blog",
-          "date": "2026-11-17",
-          "zhTitle": "为跨设备延续的会话构建Agent Host Protocol",
-          "zh": "构建支持跨设备持续会话的Agent Host Protocol。",
-          "en": "Building the Agent Host Protocol for sessions that continue across devices."
-        }
-      ],
-      "toolsNew": [
-        {
-          "id": "leonida",
-          "name": "Leonida",
-          "repo": "ItsNotRexed/Leonida",
-          "stars": 9064
-        },
-        {
-          "id": "magnitude",
-          "name": "Magnitude",
-          "repo": "magnitudedev/magnitude",
-          "stars": 8145
-        },
-        {
-          "id": "instagram-agent-skill",
-          "name": "Instagram Agent Skill",
-          "repo": "Jakeschincariol/instagram-agent-skill",
-          "stars": 8106
-        },
-        {
-          "id": "nx2apple",
-          "name": "NX2Apple",
-          "repo": "LNPANDY/NX2Apple",
-          "stars": 8089
-        },
-        {
-          "id": "hex",
-          "name": "Hex",
-          "repo": "anomalyco/hex",
-          "stars": 8039
-        },
-        {
-          "id": "qingjian",
-          "name": "Qingjian",
-          "repo": "qingjian-team/qingjian",
-          "stars": 8017
-        },
-        {
-          "id": "skills-10",
-          "name": "Skills",
-          "repo": "MengTo/Skills",
-          "stars": 8014
-        },
-        {
-          "id": "rails",
-          "name": "Rails",
-          "repo": "rails/rails",
-          "stars": 59135
-        },
-        {
-          "id": "zustand",
-          "name": "Zustand",
-          "repo": "pmndrs/zustand",
-          "stars": 58975
-        },
-        {
-          "id": "serviette",
-          "name": "Serviette",
-          "repo": "pathwaycom/serviette",
-          "stars": 58689
-        },
-        {
-          "id": "awesome-android-ui",
-          "name": "Awesome Android Ui",
-          "repo": "wasabeef/awesome-android-ui",
-          "stars": 58612
-        },
-        {
-          "id": "appwrite",
-          "name": "Appwrite",
-          "repo": "appwrite/appwrite",
-          "stars": 58550
-        },
-        {
-          "id": "yolov5",
-          "name": "Yolov5",
-          "repo": "ultralytics/yolov5",
-          "stars": 58295
-        },
-        {
-          "id": "fanqiang",
-          "name": "Fanqiang",
-          "repo": "bannedbook/fanqiang",
-          "stars": 58116
-        },
-        {
-          "id": "rich",
-          "name": "Rich",
-          "repo": "Textualize/rich",
-          "stars": 57843
-        },
-        {
-          "id": "deeplearning-500-questions",
-          "name": "DeepLearning 500 Questions",
-          "repo": "scutan90/DeepLearning-500-questions",
-          "stars": 57728
-        },
-        {
-          "id": "html5-boilerplate",
-          "name": "Html5 Boilerplate",
-          "repo": "h5bp/html5-boilerplate",
-          "stars": 57699
-        },
-        {
-          "id": "private-gpt",
-          "name": "Private Gpt",
-          "repo": "zylon-ai/private-gpt",
-          "stars": 57641
-        },
-        {
-          "id": "faceswap",
-          "name": "Faceswap",
-          "repo": "deepfakes/faceswap",
-          "stars": 57627
-        },
-        {
-          "id": "typst",
-          "name": "Typst",
-          "repo": "typst/typst",
-          "stars": 57346
-        },
-        {
-          "id": "freqtrade",
-          "name": "Freqtrade",
-          "repo": "freqtrade/freqtrade",
-          "stars": 57154
-        },
-        {
-          "id": "first-contributions",
-          "name": "First Contributions",
-          "repo": "firstcontributions/first-contributions",
-          "stars": 56966
-        },
-        {
-          "id": "face-recognition",
-          "name": "Face Recognition",
-          "repo": "ageitgey/face_recognition",
-          "stars": 56919
-        },
-        {
-          "id": "you-get",
-          "name": "You Get",
-          "repo": "soimort/you-get",
-          "stars": 56852
-        },
-        {
-          "id": "project-layout",
-          "name": "Project Layout",
-          "repo": "golang-standards/project-layout",
-          "stars": 56757
-        },
-        {
-          "id": "fuel-core",
-          "name": "Fuel Core",
-          "repo": "FuelLabs/fuel-core",
-          "stars": 56739
-        },
-        {
-          "id": "react-router",
-          "name": "React Router",
-          "repo": "remix-run/react-router",
-          "stars": 56652
-        },
-        {
-          "id": "powershell",
-          "name": "PowerShell",
-          "repo": "PowerShell/PowerShell",
-          "stars": 56274
-        },
-        {
-          "id": "odoo",
-          "name": "Odoo",
-          "repo": "odoo/odoo",
-          "stars": 56017
-        },
-        {
-          "id": "imhex",
-          "name": "ImHex",
-          "repo": "WerWolv/ImHex",
-          "stars": 56000
-        }
-      ],
-      "toolsTrending": [
-        {
-          "id": "rails",
-          "name": "Rails",
-          "repo": "rails/rails",
-          "stars": 59135,
-          "gain": 59135
-        },
-        {
-          "id": "zustand",
-          "name": "Zustand",
-          "repo": "pmndrs/zustand",
-          "stars": 58975,
-          "gain": 58975
-        },
-        {
-          "id": "serviette",
-          "name": "Serviette",
-          "repo": "pathwaycom/serviette",
-          "stars": 58689,
-          "gain": 58689
-        },
-        {
-          "id": "awesome-android-ui",
-          "name": "Awesome Android Ui",
-          "repo": "wasabeef/awesome-android-ui",
-          "stars": 58612,
-          "gain": 58612
-        },
-        {
-          "id": "appwrite",
-          "name": "Appwrite",
-          "repo": "appwrite/appwrite",
-          "stars": 58550,
-          "gain": 58550
-        }
-      ],
-      "rollupZh": "今日要闻围绕AI的能源、治理与安全展开：Anthropic 2028年电力结构显示87%来自天然气、11%来自煤炭，Pandex提供基于MCP的AI代理欧洲官方法律，OpenAI讨论应对对抗性蒸馏。技术进展方面，MIT解读AI中最被误解图表的重大更新，Hebbia借助GPT-6 Astra改进金融研究，GitHub关注维护者负担与跨设备Agent会话协议。",
-      "rollupEn": "Today’s highlights center on AI power, governance, and safety: Anthropic’s 2028 power mix is 87% gas and 11% coal, Pandex offers official European law for AI agents over MCP, and OpenAI addresses adversarial distillation. On the technical side, MIT Technology Review covers a major update to AI’s most misunderstood graph, Hebbia reports financial-research gains with GPT-6 Astra, and GitHub focuses on maintainer fixes and a cross-device Agent Host Protocol.",
       "failures": []
     }
   ]
