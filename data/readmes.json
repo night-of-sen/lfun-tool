@@ -15649,5 +15649,75 @@
     "source": "",
     "fetchedAt": "2026-12-30T10:00:18.445Z",
     "missing": true
+  },
+  "prism-download-manager": {
+    "summary": "Prism also walks you through this on first start (and any time from Settings → Browser integration). Firefox, Edge/Opera notes, troubleshooting and privacy details: Browser extension guide.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 14159,
+    "fetchedAt": "2026-12-31T09:51:50.406Z"
+  },
+  "alma": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4377,
+    "fetchedAt": "2026-12-31T09:51:55.764Z"
+  },
+  "future-agi": {
+    "summary": "Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 37419,
+    "fetchedAt": "2026-12-31T09:51:55.764Z"
+  },
+  "toolknit-desktop": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 18797,
+    "fetchedAt": "2026-12-31T09:51:55.764Z"
+  },
+  "mcp-memory-server": {
+    "summary": "memory://item/{memoryid} opens one saved memory by its id (the id: line of a memoryread result) for clients that attach MCP resources. It returns the memory's memoryid, content and domain as JSON. It reads your own store only: a memory read from a shared room cannot be opened by id.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 49101,
+    "fetchedAt": "2026-12-31T09:51:55.764Z"
+  },
+  "scans2any": {
+    "summary": "",
+    "docker": "docker build -t scans2any .\ndocker run -v $(pwd):/data scans2any",
+    "source": "README.md",
+    "rawLength": 16861,
+    "fetchedAt": "2026-12-31T09:51:55.764Z"
+  },
+  "phprunner": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-31T10:01:11.671Z",
+    "missing": true
+  },
+  "postdashpro": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-31T10:01:11.671Z",
+    "missing": true
+  },
+  "shopquote-flow-scrap-rate-calculator": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-31T10:01:11.671Z",
+    "missing": true
+  },
+  "psdgen-codex": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2026-12-31T10:01:11.671Z",
+    "missing": true
   }
 }

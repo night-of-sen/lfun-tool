@@ -39102,9 +39102,11 @@
       "pushedAt": "2026-11-03",
       "ecosystems": [
         "chatgpt",
-        "gemini-qwen"
+        "deepseek",
+        "gemini-qwen",
+        "mcp"
       ],
-      "pluginRole": ""
+      "pluginRole": "mcp"
     },
     {
       "id": "plannotator",
@@ -46495,7 +46497,9 @@
       "descEn": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, ",
       "pushedAt": "2026-11-23",
       "ecosystems": [
-        "claude-code"
+        "claude-code",
+        "chatgpt",
+        "coding-agents"
       ],
       "pluginRole": "skill"
     },
@@ -59369,6 +59373,84 @@
       "cloud": "",
       "descEn": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "pushedAt": "2026-12-30",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "prism-download-manager",
+      "name": "Prism Download Manager",
+      "repo": "FortoGraphy/prism-download-manager",
+      "homepage": "https://prismdl.site",
+      "category": "productivity",
+      "desc": "面向 Windows、macOS 和 Linux 用户，提供免费开源的下载管理，支持浏览器集成与崩溃安全续传。",
+      "tags": [
+        "bittorrent",
+        "browser-extension",
+        "cross-platform",
+        "download-accelerator"
+      ],
+      "seed": {
+        "stars": 8437,
+        "language": "Rust"
+      },
+      "usage": [
+        "extension",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "pushedAt": "2026-12-29",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "alma",
+      "name": "Alma",
+      "repo": "yetone/alma",
+      "homepage": "https://alma.now",
+      "category": "dev-tools",
+      "desc": "面向 herdr 用户的 AI agent harness 与图形客户端，支持 macOS、Windows、Linux、iPhone 和 Android。",
+      "tags": [],
+      "seed": {
+        "stars": 8389,
+        "language": "Go"
+      },
+      "usage": [
+        "mobile",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "pushedAt": "2026-12-31",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "future-agi",
+      "name": "Future Agi",
+      "repo": "future-agi/future-agi",
+      "homepage": "https://futureagi.com",
+      "category": "ai-agents",
+      "desc": "面向 LLM 与 AI 智能体团队，开源可自托管的追踪、评估、仿真与防护平台。",
+      "tags": [
+        "agent-evaluation",
+        "ai-agents",
+        "ai-evals",
+        "ai-gateway"
+      ],
+      "seed": {
+        "stars": 8376,
+        "language": "Python"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hosta",
+      "pushedAt": "2026-12-31",
       "ecosystems": [],
       "pluginRole": ""
     }

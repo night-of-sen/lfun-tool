@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:00:26.212Z",
+  "generatedAt": "2026-12-31T10:01:26.411Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8944,6 +8944,46 @@
     "tool": {
       "en": "An entertainment quiz using 21 Traditional Chinese scenario questions to show your reaction habits, starting from a painting and convenient for sharing with friends.",
       "zh": "从一幅画开始，用 21 道繁体中文情境题了解自己的反应习惯，方便朋友交流，仅作娱乐参考。"
+    },
+    "prism-download-manager": {
+      "en": "For Windows, macOS and Linux users who want a free open-source download manager with browser integration and crash-safe resume.",
+      "zh": "面向 Windows、macOS 和 Linux 用户，提供免费开源的下载管理，支持浏览器集成与崩溃安全续传。"
+    },
+    "toolknit-desktop": {
+      "en": "For desktop users handling audio, video, images, PDFs, and AI tasks, this open-source toolbox offers one-stop processing.",
+      "zh": "面向需处理音视频、图片、PDF 和 AI 任务的桌面用户，这款开源工具箱提供一站式处理。"
+    },
+    "phprunner": {
+      "en": "PHPRunner helps developers build database-driven web apps with forms, reports and dashboards for their own server.",
+      "zh": "PHPRunner 面向开发者，可在自有服务器上搭建带表单、报表和仪表盘的数据库驱动网页应用。"
+    },
+    "mcp-memory-server": {
+      "en": "For AI agent developers: hosted persistent memory over MCP that re-ranks recalled memories from feedback, with shared rooms and one key or OAuth.",
+      "zh": "为 AI Agent 开发者提供 MCP 托管持久记忆，可按反馈重排召回，支持多智能体共享房间。"
+    },
+    "future-agi": {
+      "en": "Open-source platform for teams building LLM and AI agent apps to trace, evaluate, simulate, and guard them, self-hosted under Apache 2.0.",
+      "zh": "面向 LLM 与 AI 智能体团队，开源可自托管的追踪、评估、仿真与防护平台。"
+    },
+    "postdashpro": {
+      "en": "For social media managers who need to draft and schedule posts across 12 networks using AI and a visual calendar.",
+      "zh": "面向需要在 12 个平台上用 AI 起草并排期社交帖子的运营人员，提供可视化日历。"
+    },
+    "scans2any": {
+      "en": "Helps users convert infrastructure scan results into Markdown, YAML, HTML, CSV, and other formats, and generate launch scripts for other scanners.",
+      "zh": "帮助用户将基础设施扫描结果转换为多种格式，并生成其他扫描器的启动脚本。"
+    },
+    "shopquote-flow-scrap-rate-calculator": {
+      "en": "For CNC shops, it calculates scrap and yield for a completed batch or plans how many parts to start to meet an order.",
+      "zh": "面向 CNC 加工场景，计算已完成批次的废品率与良率，或推算为满足订单需投料的零件数。"
+    },
+    "psdgen-codex": {
+      "en": "For designers and e-commerce teams, it prechecks PSD smart objects in Codex and checks SKU delivery packs for missing, duplicate, or mismatched images.",
+      "zh": "面向设计者，在 Codex 里预检 PSD 智能对象，按 SKU 查漏图、重复和疑似错款。"
+    },
+    "alma": {
+      "en": "A GUI client and AI agent harness for herdr users on macOS, Windows, Linux, iPhone and Android.",
+      "zh": "面向 herdr 用户的 AI agent harness 与图形客户端，支持 macOS、Windows、Linux、iPhone 和 Android。"
     }
   }
 }

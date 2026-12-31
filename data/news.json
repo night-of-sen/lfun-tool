@@ -1,32 +1,40 @@
 {
-  "updatedAt": "2026-12-31T07:56:10.419Z",
+  "updatedAt": "2026-12-31T10:01:59.111Z",
   "days": [
     {
       "date": "2026-12-31",
       "items": [
         {
-          "title": "Request Your Claude Data",
-          "link": "https://declauding.org/",
+          "title": "Claude Sift Beacon Evidence",
+          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
           "source": "Hacker News",
           "date": "2026-12-31",
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "索取你的 Claude 数据",
-          "zh": "一个站点，提供向 Anthropic 申请导出个人 Claude 数据的入口。",
-          "en": "A site offering a way to request your personal Claude data from Anthropic."
+          "zhTitle": "Claude Sift Beacon Evidence",
+          "zh": "GitHub 开源项目 Claude Sift Beacon Evidence 登上 Hacker News。",
+          "en": "A GitHub project named Claude Sift Beacon Evidence, featured on Hacker News."
         },
         {
-          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-          "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "title": "California outlaws free AI tools that won't tag your pictures",
+          "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
           "source": "Hacker News",
           "date": "2026-12-31",
-          "ecosystems": [
-            "claude-code"
-          ],
-          "zhTitle": "Anthropic 再次替换了间谍软件 Umber Finch：新工具名为 Glistening Summit",
-          "zh": "Reddit 帖称 Anthropic 以 Glistening Summit 替换了被称为间谍软件的 Umber Finch。",
-          "en": "Reddit post claims Anthropic replaced spyware-like Umber Finch with Glistening Summit."
+          "ecosystems": [],
+          "zhTitle": "加州禁止不对图片加标签的免费 AI 工具",
+          "zh": "加州新规禁止未对图片加标记的免费 AI 工具。",
+          "en": "California outlaws free AI tools that won't tag your pictures."
+        },
+        {
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+          "source": "Hacker News",
+          "date": "2026-12-31",
+          "ecosystems": [],
+          "zhTitle": "谷歌 Chrome 所基于的开源浏览器 Chromium 已上架 F-Droid",
+          "zh": "开源浏览器 Chromium 现可通过 F-Droid 获取。",
+          "en": "Chromium, the open-source browser Google Chrome is built from, is now in F-Droid."
         },
         {
           "title": "Shrooms.md – recreational drugs for your agent",
@@ -34,9 +42,9 @@
           "source": "Hacker News",
           "date": "2026-12-30",
           "ecosystems": [],
-          "zhTitle": "Shrooms.md——给你的 agent 的娱乐性药物",
-          "zh": "一个 GitHub 项目，为 AI agent 提供“娱乐性药物”式的设定文件。",
-          "en": "A GitHub project offering recreational drugs-for-your-agent style files."
+          "zhTitle": "Shrooms.md——给智能体的“消遣性药物”",
+          "zh": "Shrooms.md 项目为你的 AI 智能体提供“消遣性药物”。",
+          "en": "Shrooms.md offers recreational drugs for your agent."
         },
         {
           "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -46,9 +54,9 @@
           "ecosystems": [
             "coding-agents"
           ],
-          "zhTitle": "编码 agent、自动化与 Git 底层：2026 年热门博客文章",
-          "zh": "GitHub 盘点 2026 年关于编码 agent、自动化与 Git 底层机制的博客。",
-          "en": "GitHub rounds up its 2026 posts on coding agents, automation, and Git internals."
+          "zhTitle": "编码智能体、自动化与 Git 底层：2026 年热门博客文章",
+          "zh": "GitHub 盘点 2026 年编码智能体、自动化与 Git 热门博文。",
+          "en": "GitHub rounds up its top 2026 blog posts on coding agents, automation and Git."
         },
         {
           "title": "Quoting Sholto Douglas, Anthropic",
@@ -59,8 +67,8 @@
             "claude-code"
           ],
           "zhTitle": "引用 Anthropic 的 Sholto Douglas",
-          "zh": "Simon Willison 摘录了 Anthropic 的 Sholto Douglas 的一段发言。",
-          "en": "Simon Willison quotes Anthropic's Sholto Douglas."
+          "zh": "Simon Willison 摘录 Anthropic 的 Sholto Douglas 的言论。",
+          "en": "Simon Willison quotes Sholto Douglas of Anthropic."
         },
         {
           "title": "Animating worlds",
@@ -70,9 +78,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "让世界动起来",
-          "zh": "OpenAI 发布文章《Animating worlds》。",
-          "en": "OpenAI publishes a post titled 'Animating worlds'."
+          "zhTitle": "Animate worlds：动画世界",
+          "zh": "OpenAI 发布《Animating worlds》一文。",
+          "en": "OpenAI publishes a piece titled 'Animating worlds'."
         },
         {
           "title": "A Sonnet for Another Machine",
@@ -82,9 +90,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "为另一台机器写的十四行诗",
-          "zh": "OpenAI 文章讲述 EIM1 中出人意料的 agent 行为。",
-          "en": "OpenAI post on surprising agent behavior observed in EIM1."
+          "zhTitle": "献给另一台机器的十四行诗",
+          "zh": "OpenAI 发布 eim1 中智能体意外行为的相关内容。",
+          "en": "OpenAI post on surprising agent behavior in eim1."
         },
         {
           "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -94,9 +102,9 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "借助 DFlash2 drafter，LFM3 在笔记本与手机上最快提速 4.5 倍",
-          "zh": "LiquidAI 介绍 DFlash2 drafter 让 LFM3 在端侧推理提速至多 4.5 倍。",
-          "en": "LiquidAI introduces DFlash2 drafters for up to 4.5x faster LFM3 on devices."
+          "zhTitle": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
+          "zh": "LiquidAI：DFlash2 草稿模型让 LFM3 端侧最高提速 4.5 倍。",
+          "en": "LiquidAI: DFlash2 drafters speed LFM3 up to 4.5x faster on laptops and phones."
         },
         {
           "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -106,15 +114,77 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 的 agent 控制",
-          "zh": "NVIDIA 演示在 Isaac Sim 与 Jetson Orin Nano 上用 agent 控制 Microduck。",
-          "en": "NVIDIA demos agentic control of Microduck in Isaac Sim and Jetson Orin Nano."
+          "zhTitle": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上智能体控制 Microduck",
+          "zh": "英伟达展示在 Isaac Sim 与 Jetson Orin Nano 上智能体控制 Microduck。",
+          "en": "NVIDIA demos agentic control of Microduck in Isaac Sim on Jetson Orin Nano."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日要闻集中在 Anthropic 相关争议：Hacker News 上出现索取 Claude 个人数据的站点，以及指控其以 Glistening Summit 替换被指为间谍软件的 Umber Finch 的讨论。GitHub 盘点 2026 年编码 agent 与 Git 底层机制的热门文章，OpenAI 则发布《Animating worlds》并讨论 EIM1 中出人意料的 agent 行为。端侧方面，LiquidAI 的 DFlash2 drafter 让 LFM3 在笔记本与手机上最快提速 4.5 倍，NVIDIA 展示了在 Isaac Sim 与 Jetson Orin Nano 上的 agent 控制演示。",
-      "rollupEn": "Today's highlights center on Anthropic controversies: a site for requesting your Claude data and a Reddit claim that Umber Finch was replaced by Glistening Summit. GitHub recapped 2026 posts on coding agents and Git internals, while OpenAI published 'Animating worlds' and discussed surprising agent behavior in EIM1. On the edge side, LiquidAI's DFlash2 drafters speed up LFM3 up to 4.5x on laptops and phones, and NVIDIA demoed agentic control of Microduck.",
+      "toolsNew": [
+        {
+          "id": "prism-download-manager",
+          "name": "Prism Download Manager",
+          "repo": "FortoGraphy/prism-download-manager",
+          "stars": 8438
+        },
+        {
+          "id": "alma",
+          "name": "Alma",
+          "repo": "yetone/alma",
+          "stars": 8391
+        },
+        {
+          "id": "future-agi",
+          "name": "Future Agi",
+          "repo": "future-agi/future-agi",
+          "stars": 8378
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "prism-download-manager",
+          "name": "Prism Download Manager",
+          "repo": "FortoGraphy/prism-download-manager",
+          "stars": 8438,
+          "gain": 8438
+        },
+        {
+          "id": "alma",
+          "name": "Alma",
+          "repo": "yetone/alma",
+          "stars": 8391,
+          "gain": 8391
+        },
+        {
+          "id": "future-agi",
+          "name": "Future Agi",
+          "repo": "future-agi/future-agi",
+          "stars": 8378,
+          "gain": 8378
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 30293,
+          "gain": 4869
+        },
+        {
+          "id": "tinyasr",
+          "name": "Tinyasr",
+          "repo": "dkaraush/tinyasr",
+          "stars": 13204,
+          "gain": 4333
+        },
+        {
+          "id": "toolknit-desktop",
+          "name": "Toolknit Desktop",
+          "repo": "zihangdong/toolknit-desktop",
+          "stars": 3227,
+          "gain": 3227
+        }
+      ],
+      "rollupZh": "今日热点包括加州立法禁止不对图片加标记的免费 AI 工具，以及开源浏览器 Chromium 正式上架 F-Droid。GitHub 与 OpenAI 分别回顾编码智能体和发布智能体相关新内容；LiquidAI 称 DFlash2 草稿模型让 LFM3 在端侧最高提速 4.5 倍。",
+      "rollupEn": "Today's highlights include California outlawing free AI tools that don't tag images and Chromium arriving on F-Droid. GitHub and OpenAI posted on coding agents and agent behavior, while LiquidAI reports up to 4.5x faster LFM3 on-device with DFlash2 drafters.",
       "failures": []
     },
     {
