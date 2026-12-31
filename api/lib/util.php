@@ -61,6 +61,16 @@ function client_ip(): string {
   return '';
 }
 
+// 机器人 / 爬虫 / 探针 User-Agent 识别：用于过滤广告曝光与点击统计中的非人类流量
+function is_bot_request(): bool {
+  $ua = trim((string) ($_SERVER['HTTP_USER_AGENT'] ?? ''));
+  if ($ua === '' || strlen($ua) < 12) { return true; }
+  return (bool) preg_match(
+    '/(bot|crawler|spider|slurp|bingpreview|facebookexternalhit|twitterbot|linkedinbot|discordbot|telegrambot|whatsapp|slackbot|applebot|yandex|baiduspider|sogou|bytespider|semrush|ahrefs|mj12bot|dotbot|petalbot|gptbot|claudebot|perplexity|ccbot|headlesschrome|phantomjs|puppeteer|playwright|selenium|python-requests|python-urllib|curl\/|wget\/|go-http-client|java\/|okhttp|axios\/|node-fetch|libwww|scrapy|httpclient|lighthouse|pagespeed|gtmetrix|pingdom|uptimerobot|statuscake|datadog|newrelic)/i',
+    $ua
+  );
+}
+
 // IP 归属国家（ip-api.com 免费接口，无 key）：失败、内网 IP、接口不可用时返回 ''，绝不阻塞提交
 function ip_country(string $ip): string {
   if ($ip === '' || !filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE)) { return ''; }

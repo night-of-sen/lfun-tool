@@ -5,6 +5,7 @@ require_once __DIR__ . '/lib/db.php';
 require_once __DIR__ . '/lib/util.php';
 
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { fail('只接受 POST', 405); }
+if (is_bot_request()) { json_out(['ok' => true, 'counted' => false, 'bot' => true]); }
 rate_limit('sp_imp', 240, 3600);
 
 $in = $_POST;

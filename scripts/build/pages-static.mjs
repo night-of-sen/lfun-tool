@@ -356,6 +356,24 @@ else{msg.textContent=(res.d&&res.d.error)||ERR;msg.className='form-msg err';}
 });
 })();`;
 
+  const isZh = lang === "zh";
+  const termsItems = isZh
+    ? [
+        ["中英文双站覆盖与直链 GitHub", "单次 Featured 投放同时覆盖英文站（/）与中文站（/zh/）。卡片支持明确 Sponsored/Featured 标识，可直接链接至公开 GitHub 仓库或项目官网（不绕经工具详情页），维护者可自行提供中英文文案素材。"],
+        ["独立只读报表与反作弊口径", "每次投放配备免登录实时只读数据报表链接与 CSV 导出，曝光与点击数据与普通收录及 /go/ 联盟链接完全隔离。可见曝光按 ≥30% 进入视口统计并 5 分钟去重；点击按 60 秒连点去重并同时展示有效总点击与每日独立点击，服务端自动过滤爬虫与监控 Bot。"],
+        ["代理商与多项目批量投放", "支持代理机构凭项目维护者书面授权代付并自主向客户开票。支持 1 / 3 / 5 个及以上独立项目投放（无需绑定长期量级承诺），并可提供统一到期管理与代理商汇总只读报表链接。"],
+        ["取消与退款条款", "投放开始前取消可全额退还；已启动的投放周期不支持中途部分退款，但支持投放期内免费更新一次文案或目标链接，或按双方协商顺延未消耗展示天数。若因本站故障导致展示中断超过 24 小时，按中断天数免费顺延补足。"],
+      ]
+    : [
+        ["Bilingual Coverage & Direct GitHub Links", "A single Featured placement covers both the English (/) and Chinese (/zh/) editions. Labelled Sponsored/Featured cards can link directly to a public GitHub repository or official site (bypassing the internal detail page), using copy supplied by the maintainer."],
+        ["Isolated Reporting & Bot Filtering", "Every campaign includes a passwordless read-only report link with CSV export. Impressions and clicks are logged in an isolated table—completely separate from organic listings and /go/ affiliate links. Viewable impressions require >=30% viewport visibility (5-min dedup); clicks suppress <60s accidental repeats, report both Valid Clicks and Daily Unique Clicks, and filter known bot/crawler User-Agents."],
+        ["Agency & Multi-Project Placements", "Agencies may pay on behalf of maintainers (with written maintainer permission) and invoice their clients independently. Available for 1, 3, 5+ independent projects with no volume commitment, including unified expiry management and a consolidated agency report link."],
+        ["Cancellation & Refund Terms", "Full refund if cancelled before the scheduled start date. Once live, active terms are non-refundable on a pro-rata basis, but you may update copy/destination once free of charge or pause/carry over remaining days by mutual agreement. Any site downtime exceeding 24 hours is compensated with free extension days."],
+      ];
+  const termsHtml = termsItems
+    .map(([h, p]) => `<div class="way fx-card"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`)
+    .join("\n");
+
   return `${head(ctx, { lang, title: `${L.partnerTitle} · ${L.siteName}`, desc: L.partnerDesc, rel, jsonLd })}
 ${shellStart(ctx, { lang, rel, activeNav: "partner", crumbs })}
 <section class="hero-stage hero-compact fx-card">
@@ -374,7 +392,11 @@ ${shellStart(ctx, { lang, rel, activeNav: "partner", crumbs })}
   <table class="price-table fx-card"><thead><tr><th>${esc(L.partnerPriceCol)}</th><th>${esc(L.partnerPriceVal)}</th></tr></thead><tbody>${rows}</tbody></table>
 </section>
 <section class="section-block">
-  <h2 class="sec-title"><span class="mono-idx">[03]</span> ${esc(L.partnerForm)}</h2>
+  <h2 class="sec-title"><span class="mono-idx">[03]</span> ${esc(isZh ? "投放规则、数据报表与退款条款" : "Placement Terms, Reporting & Refund Policy")}</h2>
+  <div class="ways">${termsHtml}</div>
+</section>
+<section class="section-block">
+  <h2 class="sec-title"><span class="mono-idx">[04]</span> ${esc(L.partnerForm)}</h2>
   <p class="sec-sub">${esc(L.partnerFormHint)}</p>
   ${form}
 </section>

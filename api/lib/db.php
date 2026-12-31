@@ -217,6 +217,10 @@ function ensure_sponsor_tables(): void {
     'badge_en' => "VARCHAR(40) NOT NULL DEFAULT ''",
     'image_url' => "VARCHAR(500) NOT NULL DEFAULT ''",
     'target_url' => "VARCHAR(500) NOT NULL DEFAULT ''",
+    'direct_link' => "TINYINT NOT NULL DEFAULT 0",
+    'agency_name' => "VARCHAR(120) NOT NULL DEFAULT ''",
+    'batch_code' => "VARCHAR(40) NOT NULL DEFAULT ''",
+    'batch_token' => "CHAR(32) NOT NULL DEFAULT ''",
     'report_token' => "CHAR(32) NOT NULL DEFAULT ''",
     'amount_cny' => "INT NOT NULL DEFAULT 0",
   ];
@@ -258,6 +262,7 @@ function ensure_sponsor_tables(): void {
     'CREATE INDEX idx_sp_events_dedup ON sponsor_events (sponsor_id, event_type, visitor_hash, created_at)',
     'CREATE INDEX idx_sp_events_day ON sponsor_events (created_at)',
     'CREATE INDEX idx_sponsorships_token ON sponsorships (report_token)',
+    'CREATE INDEX idx_sponsorships_batch ON sponsorships (batch_token)',
   ];
   foreach ($sqls as $sql) { try { $pdo->exec($sql); } catch (Throwable $e) {} }
 }
