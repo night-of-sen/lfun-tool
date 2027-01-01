@@ -7,6 +7,20 @@
     <description>AI 行业动态＋本站工具动态，每天更新。</description>
     <language>zh-CN</language>
     <item>
+      <title>2027-01-01 · 每日新闻</title>
+      <link>https://lfun.cloud/zh/news/2027-01-01/</link>
+      <guid isPermaLink="true">https://lfun.cloud/zh/news/2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <description>今日焦点包括 Codex Desktop 被指在关闭分析后仍回传原始 Git diff 的隐私争议，以及 Science 报道 AI 论文审查中的是非之辩；模型侧，River 推出 2.66 万亿参数开放权重模型 River-1-Base，Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan 以连接智能体与开放数据。
+
+- Codex Desktop 在禁用分析的情况下仍将原始 Git diff 发送给分析服务 (Hacker News)
+- 诚实错误还是造假？AI 论文审查引发诸多疑问 (Hacker News)
+- Ask HN：Claude 有哪些不错的替代品？ (Hacker News)
+- Claude Shannon：杂耍的科学层面（1993）[PDF] (Hacker News)
+- River-1-Base：2.66 万亿参数开放权重模型 (Hacker News)
+- Agentic Resource Discovery 1.0 与 Banyan：让智能体连接全球开放数据 (Hugging Face)</description>
+    </item>
+    <item>
       <title>2026-12-31 · 每日新闻</title>
       <link>https://lfun.cloud/zh/news/2026-12-31/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-31/</guid>
@@ -199,22 +213,6 @@
 - 保持在环：衡量人类对智能体介导的 AI 研究的监督 (OpenAI)
 - 我们如何在 ChatGPT 中构建 Intelligent UI (OpenAI)
 - 推出支持全双工视频的 GPT-Live-1.2 (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-18 · 每日新闻</title>
-      <link>https://lfun.cloud/zh/news/2026-12-18/</link>
-      <guid isPermaLink="true">https://lfun.cloud/zh/news/2026-12-18/</guid>
-      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今日要闻包括 Mistral 发布 Mistral 5 Nano 与 Flash，以及知识截止于 1999 年的模型 Relic-Y2K 引发关注。工程侧，vLLM 为 Molmo 3 加入分割与无文本指向能力，Simon Willison 推出通过 Codex 调用 OpenAI 的插件。此外，IBM 的 Granite Switch 4.1.2 与 SmolSwarm 自蒸馏协作研究也值得一看。
-
-- llm-openai-via-codex 0.1a1 (Simon Willison)
-- OpenAI Skydive 的开源 Go 替代方案，仅约 30 MB (Hacker News)
-- 用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：为何提示语言很关键 (Hugging Face)
-- Relic-Y2K：知识截止于 1999 年 12 月 31 日的新模型 (Hacker News)
-- GitHub Copilot Fusion 如何选择模型，以及 Copilot Day 的更多问答 (GitHub Blog)
-- 为 Molmo 3 在 vLLM 中加入分割与无文本指向能力 (Hugging Face)
-- Mistral 5 Nano 与 Flash (Hacker News)
-- Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 (Hugging Face)</description>
     </item>
   </channel>
 </rss>

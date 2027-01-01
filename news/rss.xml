@@ -7,6 +7,20 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2027-01-01 · Daily News</title>
+      <link>https://lfun.cloud/news/2027-01-01/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Today&#39;s highlights include a privacy dispute over Codex Desktop reportedly sending raw Git diffs despite analytics being disabled, and Science&#39;s look at the questions raised by AI audits of papers. On the model side, River released the 2.66T-parameter open-weight River-1-Base, while Hugging Face introduced Agentic Resource Discovery 1.0 and Banyan to connect agents with open data.
+
+- Codex Desktop sends raw Git diffs to analytics with analytics disabled (Hacker News)
+- Honest errors or fraud? AI audits of scientific papers raise host of questions (Hacker News)
+- Ask HN: Good alternatives to Claude? (Hacker News)
+- Claude Shannon: Scientific Aspects of Juggling (1993) [pdf] (Hacker News)
+- River-1-Base: 2.66T-parameter open-weight model (Hacker News)
+- Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#39;s Open Data (Hugging Face)</description>
+    </item>
+    <item>
       <title>2026-12-31 · Daily News</title>
       <link>https://lfun.cloud/news/2026-12-31/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2026-12-31/</guid>
@@ -199,22 +213,6 @@
 - Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)
 - How we built Intelligent UI in ChatGPT (OpenAI)
 - Introducing GPT-Live-1.2 with full-duplex video (OpenAI)</description>
-    </item>
-    <item>
-      <title>2026-12-18 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-18/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-18/</guid>
-      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Mistral released Mistral 5 Nano and Flash, while Relic-Y2K drew attention for its 1999 knowledge cutoff. On the engineering side, vLLM added segmentation and text-free pointing for Molmo 3, and Simon Willison shipped a plugin routing OpenAI calls via Codex. IBM&#39;s Granite Switch 4.1.2 and SmolSwarm&#39;s self-distillation collaboration work also stood out.
-
-- llm-openai-via-codex 0.1a1 (Simon Willison)
-- Open-source ~30 MB Go alternative to OpenAI Skydive (Hacker News)
-- Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (Hugging Face)
-- Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999 (Hacker News)
-- How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day (GitHub Blog)
-- Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face)
-- Mistral 5 Nano and Flash (Hacker News)
-- Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face)</description>
     </item>
   </channel>
 </rss>
