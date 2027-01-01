@@ -33171,7 +33171,10 @@
       "descEn": "Personal memory across agents",
       "pushedAt": "2026-11-05",
       "ecosystems": [
-        "claude-code"
+        "claude-code",
+        "chatgpt",
+        "coding-agents",
+        "openclaw"
       ],
       "pluginRole": "skill"
     },
@@ -56174,7 +56177,7 @@
     {
       "id": "mochy-music",
       "name": "Mochy Music",
-      "repo": "realidkroo/Mochy-Music",
+      "repo": "The-Mochy-Projects/Mochy-Music",
       "homepage": "https://mochy.fun/",
       "category": "video-media",
       "desc": "Mochy Music 是一款现代、简洁的音乐播放器，适合想轻松播放音乐的用户。",
@@ -58539,10 +58542,9 @@
       "pushedAt": "2026-12-21",
       "ecosystems": [
         "claude-code",
-        "mcp",
         "coding-agents"
       ],
-      "pluginRole": "mcp"
+      "pluginRole": "skill"
     },
     {
       "id": "priceai",
@@ -59342,10 +59344,7 @@
       "pushedAt": "2026-12-26",
       "ecosystems": [
         "claude-code",
-        "chatgpt",
-        "gemini-qwen",
-        "coding-agents",
-        "workflows"
+        "coding-agents"
       ],
       "pluginRole": "skill"
     },
@@ -59451,6 +59450,81 @@
       "cloud": "",
       "descEn": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hosta",
       "pushedAt": "2026-12-31",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "bloodshot",
+      "name": "Bloodshot",
+      "repo": "anomalyco/bloodshot",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "用 Blood 语言编写的代码优先电影工作室，面向希望以代码创作影片的人。",
+      "tags": [],
+      "seed": {
+        "stars": 8656,
+        "language": "C"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "A code-first film studio written in Blood",
+      "pushedAt": "2027-01-01",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "omega",
+      "name": "Omega",
+      "repo": "future-agi/omega",
+      "homepage": "https://futureagi.com",
+      "category": "ai-agents",
+      "desc": "面向需要构建长期运行、可自我改进的自主 AI 智能体与智能体团队的开发者的开源框架。",
+      "tags": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp"
+      ],
+      "seed": {
+        "stars": 8484,
+        "language": "TypeScript"
+      },
+      "usage": [
+        "selfhost",
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "pushedAt": "2027-01-01",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "github-chinese-top-charts",
+      "name": "GitHub Chinese Top Charts",
+      "repo": "GrowingGit/GitHub-Chinese-Top-Charts",
+      "homepage": "",
+      "category": "dev-tools",
+      "desc": "为开发者按语言提供「软件 | 资料」两类 GitHub 中文项目榜单。",
+      "tags": [],
+      "seed": {
+        "stars": 108343,
+        "language": "Java"
+      },
+      "usage": [
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Helps developers find Chinese-language GitHub projects, with per-language software and learning-material charts.",
+      "pushedAt": "2024-10-12",
       "ecosystems": [],
       "pluginRole": ""
     }

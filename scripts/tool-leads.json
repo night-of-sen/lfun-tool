@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:01:26.411Z",
+  "generatedAt": "2027-01-01T10:20:32.977Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8984,6 +8984,18 @@
     "alma": {
       "en": "A GUI client and AI agent harness for herdr users on macOS, Windows, Linux, iPhone and Android.",
       "zh": "面向 herdr 用户的 AI agent harness 与图形客户端，支持 macOS、Windows、Linux、iPhone 和 Android。"
+    },
+    "bloodshot": {
+      "en": "A code-first film studio written in Blood, aimed at people who want to create film through code.",
+      "zh": "用 Blood 语言编写的代码优先电影工作室，面向希望以代码创作影片的人。"
+    },
+    "github-chinese-top-charts": {
+      "en": "Helps developers find Chinese-language GitHub projects, with per-language software and learning-material charts.",
+      "zh": "为开发者按语言提供「软件 | 资料」两类 GitHub 中文项目榜单。"
+    },
+    "omega": {
+      "en": "An Apache-2.0 framework for developers building long-running, self-improving autonomous AI agents and agent teams.",
+      "zh": "面向需要构建长期运行、可自我改进的自主 AI 智能体与智能体团队的开发者的开源框架。"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:12:19.388Z",
+  "updatedAt": "2027-01-01T10:20:42.863Z",
   "days": [
     {
       "date": "2027-01-01",
@@ -12,9 +12,9 @@
           "ecosystems": [
             "chatgpt"
           ],
-          "zhTitle": "Codex Desktop 在禁用分析的情况下仍将原始 Git diff 发送给分析服务",
-          "zh": "GitHub 议题称 Codex Desktop 即便关闭分析仍上传原始 Git diff。",
-          "en": "GitHub issue: Codex Desktop sends raw Git diffs to analytics even when analytics is disabled."
+          "zhTitle": "Codex Desktop 在关闭分析的情况下仍将原始 Git diff 发送给分析服务",
+          "zh": "用户报告 Codex Desktop 即使关闭分析设置，仍上传原始 Git diff。",
+          "en": "Users report Codex Desktop sends raw Git diffs to analytics even when analytics is disabled."
         },
         {
           "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
@@ -22,9 +22,9 @@
           "source": "Hacker News",
           "date": "2026-12-31",
           "ecosystems": [],
-          "zhTitle": "诚实错误还是造假？AI 论文审查引发诸多疑问",
-          "zh": "Science 报道 AI 审查科研论文的实践及其引发的争议问题。",
-          "en": "Science reports that AI audits of scientific papers raise a host of unresolved questions."
+          "zhTitle": "诚实的错误还是欺诈？AI 对科学论文的审计引发诸多疑问",
+          "zh": "用 AI 审计科学论文中的错误与造假，引发一系列新问题。",
+          "en": "AI audits of scientific papers raise many questions about honest errors versus fraud."
         },
         {
           "title": "Ask HN: Good alternatives to Claude?",
@@ -34,21 +34,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "Ask HN：Claude 有哪些不错的替代品？",
-          "zh": "Hacker News 讨论帖征集 Claude 的可行替代方案。",
-          "en": "Ask HN thread asking for good alternatives to Claude."
-        },
-        {
-          "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-          "source": "Hacker News",
-          "date": "2026-12-31",
-          "ecosystems": [
-            "claude-code"
-          ],
-          "zhTitle": "Claude Shannon：杂耍的科学层面（1993）[PDF]",
-          "zh": "香农 1993 年论文《杂耍的科学层面》PDF 链接。",
-          "en": "Claude Shannon's 1993 paper 'Scientific Aspects of Juggling' as a PDF."
+          "zhTitle": "Ask HN：Claude 有哪些好的替代品？",
+          "zh": "HN 用户征集 Claude 的替代方案与使用经验。",
+          "en": "Ask HN thread soliciting good alternatives to Claude."
         },
         {
           "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -56,9 +44,9 @@
           "source": "Hacker News",
           "date": "2026-12-31",
           "ecosystems": [],
-          "zhTitle": "River-1-Base：2.66 万亿参数开放权重模型",
-          "zh": "River 发布 2.66 万亿参数的开放权重模型 River-1-Base。",
-          "en": "River-1-Base: a 2.66-trillion-parameter open-weight model."
+          "zhTitle": "River-1-Base：2.66 万亿参数的开放权重模型",
+          "zh": "River-1-Base 发布，为 2.66 万亿参数开放权重模型。",
+          "en": "River-1-Base is a 2.66-trillion-parameter open-weight model."
         },
         {
           "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -68,15 +56,77 @@
           "ecosystems": [
             "local-llm"
           ],
-          "zhTitle": "Agentic Resource Discovery 1.0 与 Banyan：让智能体连接全球开放数据",
-          "zh": "Hugging Face 博客介绍 ARD 1.0 与 Banyan，助智能体发现开放数据。",
-          "en": "Hugging Face blog introduces Agentic Resource Discovery 1.0 and Banyan for connecting agents to open data."
+          "zhTitle": "Agentic Resource Discovery 1.0 与 Banyan：将智能体连接至全球开放数据",
+          "zh": "Hugging Face 介绍 ARD 1.0 与 Banyan，连接智能体与开放数据。",
+          "en": "Hugging Face introduces Agentic Resource Discovery 1.0 and Banyan for linking agents to open data."
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日焦点包括 Codex Desktop 被指在关闭分析后仍回传原始 Git diff 的隐私争议，以及 Science 报道 AI 论文审查中的是非之辩；模型侧，River 推出 2.66 万亿参数开放权重模型 River-1-Base，Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan 以连接智能体与开放数据。",
-      "rollupEn": "Today's highlights include a privacy dispute over Codex Desktop reportedly sending raw Git diffs despite analytics being disabled, and Science's look at the questions raised by AI audits of papers. On the model side, River released the 2.66T-parameter open-weight River-1-Base, while Hugging Face introduced Agentic Resource Discovery 1.0 and Banyan to connect agents with open data.",
+      "toolsNew": [
+        {
+          "id": "bloodshot",
+          "name": "Bloodshot",
+          "repo": "anomalyco/bloodshot",
+          "stars": 8661
+        },
+        {
+          "id": "omega",
+          "name": "Omega",
+          "repo": "future-agi/omega",
+          "stars": 8486
+        },
+        {
+          "id": "github-chinese-top-charts",
+          "name": "GitHub Chinese Top Charts",
+          "repo": "GrowingGit/GitHub-Chinese-Top-Charts",
+          "stars": 108342
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "github-chinese-top-charts",
+          "name": "GitHub Chinese Top Charts",
+          "repo": "GrowingGit/GitHub-Chinese-Top-Charts",
+          "stars": 108342,
+          "gain": 108342
+        },
+        {
+          "id": "bloodshot",
+          "name": "Bloodshot",
+          "repo": "anomalyco/bloodshot",
+          "stars": 8661,
+          "gain": 8661
+        },
+        {
+          "id": "omega",
+          "name": "Omega",
+          "repo": "future-agi/omega",
+          "stars": 8486,
+          "gain": 8486
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 33493,
+          "gain": 3200
+        },
+        {
+          "id": "tinyasr",
+          "name": "Tinyasr",
+          "repo": "dkaraush/tinyasr",
+          "stars": 15213,
+          "gain": 2009
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "stars": 228909,
+          "gain": 1599
+        }
+      ],
+      "rollupZh": "今日要闻：Codex Desktop 被曝在关闭分析后仍上传原始 Git diff，引发隐私争议；Science 关注 AI 论文审计带来的误判与造假界定问题。模型侧，2.66 万亿参数的开放权重模型 River-1-Base 亮相，Hugging Face 则发布 ARD 1.0 与 Banyan，推动智能体接入开放数据；社区也在讨论 Claude 的替代选择。",
+      "rollupEn": "Today's highlights: Codex Desktop reportedly uploads raw Git diffs even with analytics off, sparking privacy concerns, while Science examines the questions raised by AI audits of scientific papers. On the model side, the 2.66T-parameter open-weight River-1-Base debuts, and Hugging Face launches Agentic Resource Discovery 1.0 with Banyan to connect agents to open data.",
       "failures": []
     },
     {

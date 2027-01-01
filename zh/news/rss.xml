@@ -11,14 +11,13 @@
       <link>https://lfun.cloud/zh/news/2027-01-01/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2027-01-01/</guid>
       <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
-      <description>今日焦点包括 Codex Desktop 被指在关闭分析后仍回传原始 Git diff 的隐私争议，以及 Science 报道 AI 论文审查中的是非之辩；模型侧，River 推出 2.66 万亿参数开放权重模型 River-1-Base，Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan 以连接智能体与开放数据。
+      <description>今日要闻：Codex Desktop 被曝在关闭分析后仍上传原始 Git diff，引发隐私争议；Science 关注 AI 论文审计带来的误判与造假界定问题。模型侧，2.66 万亿参数的开放权重模型 River-1-Base 亮相，Hugging Face 则发布 ARD 1.0 与 Banyan，推动智能体接入开放数据；社区也在讨论 Claude 的替代选择。
 
-- Codex Desktop 在禁用分析的情况下仍将原始 Git diff 发送给分析服务 (Hacker News)
-- 诚实错误还是造假？AI 论文审查引发诸多疑问 (Hacker News)
-- Ask HN：Claude 有哪些不错的替代品？ (Hacker News)
-- Claude Shannon：杂耍的科学层面（1993）[PDF] (Hacker News)
-- River-1-Base：2.66 万亿参数开放权重模型 (Hacker News)
-- Agentic Resource Discovery 1.0 与 Banyan：让智能体连接全球开放数据 (Hugging Face)</description>
+- Codex Desktop 在关闭分析的情况下仍将原始 Git diff 发送给分析服务 (Hacker News)
+- 诚实的错误还是欺诈？AI 对科学论文的审计引发诸多疑问 (Hacker News)
+- Ask HN：Claude 有哪些好的替代品？ (Hacker News)
+- River-1-Base：2.66 万亿参数的开放权重模型 (Hacker News)
+- Agentic Resource Discovery 1.0 与 Banyan：将智能体连接至全球开放数据 (Hugging Face)</description>
     </item>
     <item>
       <title>2026-12-31 · 每日新闻</title>

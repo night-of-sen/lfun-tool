@@ -15719,5 +15719,26 @@
     "source": "",
     "fetchedAt": "2026-12-31T10:01:11.671Z",
     "missing": true
+  },
+  "github-chinese-top-charts": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 20152,
+    "fetchedAt": "2027-01-01T10:09:57.198Z"
+  },
+  "bloodshot": {
+    "summary": "Bloodshot ships standalone CLI builds for macOS arm64 and Linux x8664 from Anomaly Releases. Pick whichever install method fits your machine.",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 6347,
+    "fetchedAt": "2027-01-01T10:11:17.144Z"
+  },
+  "omega": {
+    "summary": "Omega runs on macOS and Linux. CI tests Linux x64; macOS has no CI job yet. On Linux, the chat shell sandbox needs unprivileged user namespaces, which Ubuntu 23.10 and later restrict by default (Installation). Windows support is partial: CI runs only the subagent tests there, and that job doesn't bl…",
+    "docker": "git clone https://github.com/future-agi/omega.git && cd omega\ncp .env.example .env                                   # add your vendor key\ndocker compose up -d --wait                            # pulls the prebuilt release images (:4100 & Studio :4110)\ndocker compose exec omega-studio cat /data/serve-token # Studio bearer token for :4110 (created on startup)\ndocker compose exec omega-server cat /data/serve-token # Server bearer token for API calls on :4100 (distinct from Studio token)",
+    "source": "README.md",
+    "rawLength": 79774,
+    "fetchedAt": "2027-01-01T10:11:17.144Z"
   }
 }
