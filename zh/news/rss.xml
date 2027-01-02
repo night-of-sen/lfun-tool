@@ -11,14 +11,12 @@
       <link>https://lfun.cloud/zh/news/2027-01-02/</link>
       <guid isPermaLink="true">https://lfun.cloud/zh/news/2027-01-02/</guid>
       <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
-      <description>今日 HN 讨论集中在 AI 的社会与职业影响：有人发现新版 Claude 似乎更愿意实现用户追踪，也有人感叹 AI 时代的 Show HN 体验，并探讨如何避免 AI 锁定以及开发者的转行出路。技术侧则有一篇论文展示仅用 18 KiB C 代码、不依赖 AI 的语音检测，Simon Willison 也发布了 llm-anthropic 0.32。
-
-- 仅用 18 KiB 的 C 代码实现不依赖 AI 的语音检测 (Hacker News)
-- 新版 Claude 似乎更愿意实现用户追踪 (Hacker News)
-- AI 时代 Show HN 的挫败感 (Hacker News)
-- Ask HN：你用什么工具避免被 AI 锁定？ (Hacker News)
-- Ask HN：AI 取代开发者后你会转行做什么？ (Hacker News)
-- llm-anthropic 0.32 版本发布 (Simon Willison)</description>
+      <description>- Maple Mono 8: open-source rounded monospace font with variable weight (Hacker News)
+- Detecting speech without AI in just 18 KiB of C (Hacker News)
+- Newer Claude seems more willing to implement user tracking (Hacker News)
+- The frustrations of Show HN in the AI age (Hacker News)
+- Ask HN: What tools are you using to avoid AI lock in? (Hacker News)
+- llm-anthropic 0.32 (Simon Willison)</description>
     </item>
     <item>
       <title>2027-01-01 · 每日新闻</title>

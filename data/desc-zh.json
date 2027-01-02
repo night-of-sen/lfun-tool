@@ -1659,5 +1659,13 @@
   "shopquote-flow-scrap-rate-calculator": "面向 CNC 加工场景，计算已完成批次的废品率与良率，或推算为满足订单需投料的零件数。",
   "github-chinese-top-charts": "为开发者按语言提供「软件 | 资料」两类 GitHub 中文项目榜单。",
   "bloodshot": "用 Blood 语言编写的代码优先电影工作室，面向希望以代码创作影片的人。",
-  "omega": "面向需要构建长期运行、可自我改进的自主 AI 智能体与智能体团队的开发者的开源框架。"
+  "omega": "面向需要构建长期运行、可自我改进的自主 AI 智能体与智能体团队的开发者的开源框架。",
+  "unithroat": "开源音视频处理项目：Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a",
+  "nv-uefi-unlocker": "给使用 NVIDIA 显卡的 EFI 启动系统用户的 Rust 工具，在驱动加载前解锁 SS、ReBAR、GPC/TPC 等设置。",
+  "explainer-video": "面向 Claude Code、Codex、Cursor 用户，用 Three.js 与 Canvas 代码复刻热门 YouTube 动画风格。",
+  "financial-api": "面向 AI Agent 与量化开发者，提供同花顺官方A股行情、财报、指数等数据。",
+  "nessa-ai-reference-architecture": "为私有 AI 团队估算本地 LLM 内存与 KV 缓存，支持双机调度实验与离线测试。",
+  "brow-salon": "一款免费浏览器游戏，供玩家为三位沙龙顾客修形、修剪和染眉。",
+  "12-grapes-wish": "给想请朋友用每月一颗葡萄来预测自己一年的人。",
+  "dingcents": "面向通过语音、收据照片或支付截图记录 iPhone 开销的用户。"
 }

@@ -17475,9 +17475,10 @@
       "ecosystems": [
         "claude-code",
         "chatgpt",
+        "mcp",
         "coding-agents"
       ],
-      "pluginRole": "skill"
+      "pluginRole": "mcp"
     },
     {
       "id": "impeccable",
@@ -48467,7 +48468,7 @@
     {
       "id": "nectarlink",
       "name": "Nectarlink",
-      "repo": "thtbee/nectarlink",
+      "repo": "offhive/nectarlink",
       "homepage": "",
       "category": "mobile-iot",
       "desc": "Nectarlink 让 Android 手机与 Windows、Mac、Linux 电脑本地优先同步，端到端加密，无需账号。",
@@ -58541,8 +58542,7 @@
       "descEn": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "pushedAt": "2026-12-21",
       "ecosystems": [
-        "claude-code",
-        "coding-agents"
+        "claude-code"
       ],
       "pluginRole": "skill"
     },
@@ -59525,6 +59525,125 @@
       "cloud": "",
       "descEn": "Helps developers find Chinese-language GitHub projects, with per-language software and learning-material charts.",
       "pushedAt": "2024-10-12",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "nv-uefi-unlocker",
+      "name": "Nv Uefi Unlocker",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+      "category": "dev-tools",
+      "desc": "给使用 NVIDIA 显卡的 EFI 启动系统用户的 Rust 工具，在驱动加载前解锁 SS、ReBAR、GPC/TPC 等设置。",
+      "tags": [
+        "ad10x",
+        "ada",
+        "ampere",
+        "ga10x"
+      ],
+      "seed": {
+        "stars": 10173,
+        "language": "Rust"
+      },
+      "usage": [
+        "desktop",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> genera",
+      "pushedAt": "2027-01-02",
+      "ecosystems": [],
+      "pluginRole": ""
+    },
+    {
+      "id": "explainer-video",
+      "name": "Explainer Video",
+      "repo": "doorlessai/explainer-video",
+      "homepage": "https://doorlessai.github.io/explainer-video/",
+      "category": "ai-agents",
+      "desc": "面向 Claude Code、Codex、Cursor 用户，用 Three.js 与 Canvas 代码复刻热门 YouTube 动画风格。",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation"
+      ],
+      "seed": {
+        "stars": 8714,
+        "language": "HTML"
+      },
+      "usage": [
+        "cli",
+        "online",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Cl",
+      "pushedAt": "2027-01-01",
+      "ecosystems": [
+        "claude-code",
+        "chatgpt",
+        "coding-agents"
+      ],
+      "pluginRole": "skill"
+    },
+    {
+      "id": "financial-api",
+      "name": "Financial API",
+      "repo": "Hithink-Tech-Org/Financial-API",
+      "homepage": "https://fuyao.aicubes.cn/",
+      "category": "ai-agents",
+      "desc": "面向 AI Agent 与量化开发者，提供同花顺官方A股行情、财报、指数等数据。",
+      "tags": [
+        "a-share",
+        "ai-agent",
+        "china-stock-market",
+        "cli"
+      ],
+      "seed": {
+        "stars": 8473,
+        "language": "HTML"
+      },
+      "usage": [
+        "cli",
+        "lib"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Gives AI agents and quantitative developers official A-share real-time and historical quotes, financial statements, indices, sectors and limit-up data via API, MCP, CLI and Python.",
+      "pushedAt": "2026-12-25",
+      "ecosystems": [
+        "mcp"
+      ],
+      "pluginRole": "mcp"
+    },
+    {
+      "id": "unithroat",
+      "name": "UniThroat",
+      "repo": "babysor/UniThroat",
+      "homepage": "https://babysor.github.io/UniThroat/",
+      "category": "video-media",
+      "desc": "开源音视频处理项目：Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a",
+      "tags": [
+        "audio",
+        "beatbox",
+        "bioacoustics",
+        "browser"
+      ],
+      "seed": {
+        "stars": 36851,
+        "language": "Rust"
+      },
+      "usage": [
+        "selfhost",
+        "desktop"
+      ],
+      "scene": "",
+      "cloud": "",
+      "descEn": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+      "pushedAt": "2027-01-01",
       "ecosystems": [],
       "pluginRole": ""
     }

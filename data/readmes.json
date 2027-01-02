@@ -15740,5 +15740,61 @@
     "source": "README.md",
     "rawLength": 79774,
     "fetchedAt": "2027-01-01T10:11:17.144Z"
+  },
+  "unithroat": {
+    "summary": "",
+    "docker": "# Zero-clone 1-line Docker (CPU-only, Swagger UI at http://127.0.0.1:8780/docs):\ndocker run -p 8780:8780 ghcr.io/babysor/unithroat:latest\n# Or run locally from repo:\n./tools/quickstart.sh --serve\n# Or Docker Compose with Open WebUI (http://localhost:3000):\ndocker compose -f tools/docker/docker-compose.openwebui.yml up --build",
+    "source": "README.md",
+    "rawLength": 16186,
+    "fetchedAt": "2027-01-02T09:37:00.254Z"
+  },
+  "nv-uefi-unlocker": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 70421,
+    "fetchedAt": "2027-01-02T09:37:05.919Z"
+  },
+  "explainer-video": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 95792,
+    "fetchedAt": "2027-01-02T09:38:08.083Z"
+  },
+  "financial-api": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 10665,
+    "fetchedAt": "2027-01-02T09:38:08.083Z"
+  },
+  "nessa-ai-reference-architecture": {
+    "summary": "",
+    "docker": "",
+    "source": "README.md",
+    "rawLength": 4711,
+    "fetchedAt": "2027-01-02T09:38:08.083Z"
+  },
+  "brow-salon": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2027-01-02T09:47:22.504Z",
+    "missing": true
+  },
+  "12-grapes-wish": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2027-01-02T09:47:22.504Z",
+    "missing": true
+  },
+  "dingcents": {
+    "summary": "",
+    "docker": "",
+    "source": "",
+    "fetchedAt": "2027-01-02T09:47:22.504Z",
+    "missing": true
   }
 }

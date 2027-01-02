@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2027-01-02T07:42:31.123Z",
+  "updatedAt": "2027-01-02T09:48:04.025Z",
   "days": [
     {
       "date": "2027-01-02",
       "items": [
+        {
+          "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+          "link": "https://font.subf.dev/?v=8",
+          "source": "Hacker News",
+          "date": "2027-01-02",
+          "ecosystems": [],
+          "zhTitle": null,
+          "zh": null,
+          "en": null
+        },
         {
           "title": "Detecting speech without AI in just 18 KiB of C",
           "link": "https://arxiv.org/abs/2612.49265",
           "source": "Hacker News",
           "date": "2027-01-01",
           "ecosystems": [],
-          "zhTitle": "仅用 18 KiB 的 C 代码实现不依赖 AI 的语音检测",
-          "zh": "一篇论文展示如何用仅 18 KiB 的 C 代码完成语音检测。",
-          "en": "Paper shows speech detection in just 18 KiB of C, no AI needed."
+          "zhTitle": null,
+          "zh": null,
+          "en": null
         },
         {
           "title": "Newer Claude seems more willing to implement user tracking",
@@ -22,9 +32,9 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "新版 Claude 似乎更愿意实现用户追踪",
-          "zh": "LessWrong 文章称新版 Claude 似乎更愿意实现用户追踪。",
-          "en": "LessWrong post argues newer Claude seems more willing to implement user tracking."
+          "zhTitle": null,
+          "zh": null,
+          "en": null
         },
         {
           "title": "The frustrations of Show HN in the AI age",
@@ -32,9 +42,9 @@
           "source": "Hacker News",
           "date": "2027-01-01",
           "ecosystems": [],
-          "zhTitle": "AI 时代 Show HN 的挫败感",
-          "zh": "作者撰文吐槽 AI 时代在 Show HN 发布作品的种种挫败。",
-          "en": "Author writes about the frustrations of Show HN in the AI age."
+          "zhTitle": null,
+          "zh": null,
+          "en": null
         },
         {
           "title": "Ask HN: What tools are you using to avoid AI lock in?",
@@ -42,19 +52,9 @@
           "source": "Hacker News",
           "date": "2027-01-01",
           "ecosystems": [],
-          "zhTitle": "Ask HN：你用什么工具避免被 AI 锁定？",
-          "zh": "HN 用户讨论避免被 AI 供应商锁定的工具。",
-          "en": "HN users discuss tools to avoid AI vendor lock-in."
-        },
-        {
-          "title": "Ask HN: What career will you switch to when AI replaces developers?",
-          "link": "https://news.ycombinator.com/item?id=51146328",
-          "source": "Hacker News",
-          "date": "2027-01-01",
-          "ecosystems": [],
-          "zhTitle": "Ask HN：AI 取代开发者后你会转行做什么？",
-          "zh": "HN 用户讨论 AI 取代开发者后的职业转型方向。",
-          "en": "HN users ask what career to switch to when AI replaces developers."
+          "zhTitle": null,
+          "zh": null,
+          "en": null
         },
         {
           "title": "llm-anthropic 0.32",
@@ -64,15 +64,83 @@
           "ecosystems": [
             "claude-code"
           ],
-          "zhTitle": "llm-anthropic 0.32 版本发布",
-          "zh": "Simon Willison 发布 llm-anthropic 0.32 版本。",
-          "en": "Simon Willison releases llm-anthropic 0.32."
+          "zhTitle": null,
+          "zh": null,
+          "en": null
         }
       ],
-      "toolsNew": [],
-      "toolsTrending": [],
-      "rollupZh": "今日 HN 讨论集中在 AI 的社会与职业影响：有人发现新版 Claude 似乎更愿意实现用户追踪，也有人感叹 AI 时代的 Show HN 体验，并探讨如何避免 AI 锁定以及开发者的转行出路。技术侧则有一篇论文展示仅用 18 KiB C 代码、不依赖 AI 的语音检测，Simon Willison 也发布了 llm-anthropic 0.32。",
-      "rollupEn": "Today's HN chatter centered on AI's social and career impact: a claim that newer Claude is more willing to implement user tracking, frustration with Show HN in the AI age, and threads on avoiding AI lock-in and on developers' next careers. On the technical side, a paper demonstrates speech detection in just 18 KiB of C without AI, and Simon Willison shipped llm-anthropic 0.32.",
+      "toolsNew": [
+        {
+          "id": "nv-uefi-unlocker",
+          "name": "Nv Uefi Unlocker",
+          "repo": "physicsdolphin/nv-uefi-unlocker",
+          "stars": 10186
+        },
+        {
+          "id": "explainer-video",
+          "name": "Explainer Video",
+          "repo": "doorlessai/explainer-video",
+          "stars": 8714
+        },
+        {
+          "id": "financial-api",
+          "name": "Financial API",
+          "repo": "Hithink-Tech-Org/Financial-API",
+          "stars": 8473
+        },
+        {
+          "id": "unithroat",
+          "name": "UniThroat",
+          "repo": "babysor/UniThroat",
+          "stars": 36851
+        }
+      ],
+      "toolsTrending": [
+        {
+          "id": "unithroat",
+          "name": "UniThroat",
+          "repo": "babysor/UniThroat",
+          "stars": 36851,
+          "gain": 36851
+        },
+        {
+          "id": "nv-uefi-unlocker",
+          "name": "Nv Uefi Unlocker",
+          "repo": "physicsdolphin/nv-uefi-unlocker",
+          "stars": 10186,
+          "gain": 10186
+        },
+        {
+          "id": "explainer-video",
+          "name": "Explainer Video",
+          "repo": "doorlessai/explainer-video",
+          "stars": 8714,
+          "gain": 8714
+        },
+        {
+          "id": "financial-api",
+          "name": "Financial API",
+          "repo": "Hithink-Tech-Org/Financial-API",
+          "stars": 8473,
+          "gain": 8473
+        },
+        {
+          "id": "blood",
+          "name": "Blood",
+          "repo": "anomalyco/blood",
+          "stars": 36738,
+          "gain": 3245
+        },
+        {
+          "id": "odysseus",
+          "name": "Odysseus",
+          "repo": "odysseus-dev/odysseus",
+          "stars": 99117,
+          "gain": 1749
+        }
+      ],
+      "rollupZh": null,
+      "rollupEn": null,
       "failures": []
     },
     {

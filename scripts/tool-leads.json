@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:20:32.977Z",
+  "generatedAt": "2027-01-02T09:47:41.447Z",
   "items": {
     "build-your-own-x": {
       "en": "For learners who want hands-on practice, this collection guides you through rebuilding databases, compilers, operating systems, and Git from scratch.",
@@ -8996,6 +8996,34 @@
     "omega": {
       "en": "An Apache-2.0 framework for developers building long-running, self-improving autonomous AI agents and agent teams.",
       "zh": "面向需要构建长期运行、可自我改进的自主 AI 智能体与智能体团队的开发者的开源框架。"
+    },
+    "nv-uefi-unlocker": {
+      "en": "For users of EFI-bootable systems with NVIDIA GPUs: a Rust pre-driver unlocker for SS, ReBAR, GPC/TPC and related settings.",
+      "zh": "给使用 NVIDIA 显卡的 EFI 启动系统用户的 Rust 工具，在驱动加载前解锁 SS、ReBAR、GPC/TPC 等设置。"
+    },
+    "brow-salon": {
+      "en": "A free browser game for players who shape, trim and tint eyebrows for three salon clients.",
+      "zh": "一款免费浏览器游戏，供玩家为三位沙龙顾客修形、修剪和染眉。"
+    },
+    "financial-api": {
+      "en": "Gives AI agents and quantitative developers official A-share real-time and historical quotes, financial statements, indices, sectors and limit-up data via API, MCP, CLI and Python.",
+      "zh": "面向 AI Agent 与量化开发者，提供同花顺官方A股行情、财报、指数等数据。"
+    },
+    "12-grapes-wish": {
+      "en": "For anyone who wants friends to predict their year, using one grape per month.",
+      "zh": "给想请朋友用每月一颗葡萄来预测自己一年的人。"
+    },
+    "explainer-video": {
+      "en": "Lets Claude Code, Codex, Cursor users recreate viral YouTube animation styles in Three.js and Canvas code.",
+      "zh": "面向 Claude Code、Codex、Cursor 用户，用 Three.js 与 Canvas 代码复刻热门 YouTube 动画风格。"
+    },
+    "nessa-ai-reference-architecture": {
+      "en": "For teams running private AI, estimate local LLM memory and KV cache, and try a two-computer scheduling lab.",
+      "zh": "为私有 AI 团队估算本地 LLM 内存与 KV 缓存，支持双机调度实验与离线测试。"
+    },
+    "dingcents": {
+      "en": "For iPhone users who track expenses by voice, receipt photo, or payment screenshot.",
+      "zh": "面向通过语音、收据照片或支付截图记录 iPhone 开销的用户。"
     }
   }
 }
