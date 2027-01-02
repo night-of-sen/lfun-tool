@@ -7,6 +7,20 @@
     <description>AI industry news + site tool updates, refreshed daily.</description>
     <language>en</language>
     <item>
+      <title>2027-01-02 · Daily News</title>
+      <link>https://lfun.cloud/news/2027-01-02/</link>
+      <guid isPermaLink="true">https://lfun.cloud/news/2027-01-02/</guid>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Today&#39;s HN chatter centered on AI&#39;s social and career impact: a claim that newer Claude is more willing to implement user tracking, frustration with Show HN in the AI age, and threads on avoiding AI lock-in and on developers&#39; next careers. On the technical side, a paper demonstrates speech detection in just 18 KiB of C without AI, and Simon Willison shipped llm-anthropic 0.32.
+
+- Detecting speech without AI in just 18 KiB of C (Hacker News)
+- Newer Claude seems more willing to implement user tracking (Hacker News)
+- The frustrations of Show HN in the AI age (Hacker News)
+- Ask HN: What tools are you using to avoid AI lock in? (Hacker News)
+- Ask HN: What career will you switch to when AI replaces developers? (Hacker News)
+- llm-anthropic 0.32 (Simon Willison)</description>
+    </item>
+    <item>
       <title>2027-01-01 · Daily News</title>
       <link>https://lfun.cloud/news/2027-01-01/</link>
       <guid isPermaLink="true">https://lfun.cloud/news/2027-01-01/</guid>
@@ -196,22 +210,6 @@
 - SSHush – a policy-aware SSH agent (Hacker News)
 - MIT + NO CLAUDE License (MITNC-1.0) (Hacker News)
 - Anthropic is becoming one of the greatest threats to scientific freedom (Hacker News)</description>
-    </item>
-    <item>
-      <title>2026-12-19 · Daily News</title>
-      <link>https://lfun.cloud/news/2026-12-19/</link>
-      <guid isPermaLink="true">https://lfun.cloud/news/2026-12-19/</guid>
-      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s highlights include Anthropic expanding AI research safeguards and OpenAI&#39;s updates on Intelligent UI, GPT-Live-1.2 full-duplex video, and human oversight of agent research. In open source and security, Redis confirmed a GitHub breach, a project demoed 107.9 tok/s on one RTX 3090, and Qwen4 shared a single LoRA adapter.
-
-- Ask HN: How can one help improve open models? (Hacker News)
-- Expanding our safeguards on AI research (Hacker News)
-- Three bugs in Anthropic&#39;s verified Rattle parser (Hacker News)
-- Redis confirms GitHub breach: Hijacked accounts hit signing key (Hacker News)
-- Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (Hacker News)
-- Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)
-- How we built Intelligent UI in ChatGPT (OpenAI)
-- Introducing GPT-Live-1.2 with full-duplex video (OpenAI)</description>
     </item>
   </channel>
 </rss>
